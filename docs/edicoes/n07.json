@@ -845,8 +845,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-11-28T16:35+00:00",
-  "atualizadoLabel": "28 de novembro, 16h35",
+  "atualizado": "2026-11-28T23:31+00:00",
+  "atualizadoLabel": "28 de novembro, 23h31",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "27 de novembro"
@@ -1815,13 +1815,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 24
+    "encontradas": 25
    },
    "base": {
     "ultima": "2026-11-27 15:48",
     "em": "2026-11-27"
    },
-   "novas": 2,
+   "novas": 3,
    "enquadramento": "Durante 60 dias, a cobertura mediática focou-se na recusa do Governo em implementar medidas aprovadas no Orçamento de Estado para 2027, nomeadamente a redução do IVA dos alimentos e a atualização das pensões. As notícias detalham declarações do Primeiro-Ministro Luís Montenegro, que afirmou que o Governo não iria executar certas medidas aprovadas pelo Parlamento, como o IVA zero sobre bens alimentares essenciais e a alteração do IRS sobre rendas moderadas. A cobertura evoluiu de uma discussão sobre a viabilidade destas medidas para um debate sobre a legitimidade do Governo para não as executar, com críticas da oposição e questões levantadas por constitucionalistas. O debate na Assembleia da República, agendado para 3 de dezembro, visa apurar responsabilidades e exigir explicações sobre a falta de execução destas medidas."
   },
   "2026-12-03-48781-ministra-da-sa-de-instituto-nacional-de-eme": {
@@ -9048,14 +9048,20 @@
    ],
    "novo": "2026-11-28",
    "cobertura": {
-    "n": 15,
-    "n7": 1,
+    "n": 16,
+    "n7": 2,
     "n7ant": 0,
     "dias": 60,
     "ref": "2026-11-28",
     "metodo": "palavras",
-    "ultima": "2026-11-24 18:45",
+    "ultima": "2026-11-28 19:23",
     "ultimas": [
+     {
+      "data": "2026-11-28",
+      "fonte": "Observador",
+      "titulo": "Bolseiros avançam com manifestação nacional",
+      "url": "https://observador.pt/2026/11/28/bolseiros-de-investigacao-avancam-com-manifestacao-nacional-contra-precariedade-em-janeiro/"
+     },
      {
       "data": "2026-11-24",
       "fonte": "ECO",
@@ -9067,15 +9073,15 @@
       "fonte": "Jornal Económico",
       "titulo": "“Temos de olhar para a reabilitação como a solução”, diz associação dos condomínios",
       "url": "https://jornaleconomico.sapo.pt/noticias/temos-de-olhar-para-a-reabilitacao-como-a-solucao-diz-associacao-dos-condominios/"
-     },
-     {
-      "data": "2026-11-11",
-      "fonte": "Jornal Económico",
-      "titulo": "AEP, SGS e Conselho Islâmico promovem certificação Halal",
-      "url": "https://jornaleconomico.sapo.pt/noticias/aep-sgs-e-conselho-islamico-promovem-certificacao-halal/"
      }
     ],
     "todas": [
+     [
+      "2026-11-28 19:23",
+      "Observador",
+      "Bolseiros avançam com manifestação nacional",
+      "https://observador.pt/2026/11/28/bolseiros-de-investigacao-avancam-com-manifestacao-nacional-contra-precariedade-em-janeiro/"
+     ],
      [
       "2026-11-24 18:45",
       "ECO",
@@ -9318,14 +9324,20 @@
    ],
    "novo": "2026-11-27",
    "cobertura": {
-    "n": 1246,
-    "n7": 175,
+    "n": 1247,
+    "n7": 177,
     "n7ant": 137,
     "dias": 60,
     "ref": "2026-11-28",
     "metodo": "palavras",
-    "ultima": "2026-11-28 14:54",
+    "ultima": "2026-11-28 20:28",
     "ultimas": [
+     {
+      "data": "2026-11-28",
+      "fonte": "Jornal de Notícias",
+      "titulo": "Médio Tejo prepara 1084 hectares para atrair indústria",
+      "url": "https://www.jn.pt/economia/artigo/medio-tejo-prepara-1084-hectares-para-atrair-industria/18153396"
+     },
      {
       "data": "2026-11-28",
       "fonte": "Diário de Notícias da Madeira",
@@ -9337,15 +9349,15 @@
       "fonte": "JM Madeira",
       "titulo": "PSD sublinha IRS mínimo para aumentar rendimentos",
       "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010332/psd-sublinha-irs-minimo-para-aumentar-rendimentos.html"
-     },
-     {
-      "data": "2026-11-28",
-      "fonte": "JM Madeira",
-      "titulo": "Francisco Gomes acusa PS e PSD de \"destruírem a habitação\"",
-      "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010331/francisco-gomes-acusa-ps-e-psd-de-destruirem-a-habitacao.html"
      }
     ],
     "todas": [
+     [
+      "2026-11-28 20:28",
+      "Jornal de Notícias",
+      "Médio Tejo prepara 1084 hectares para atrair indústria",
+      "https://www.jn.pt/economia/artigo/medio-tejo-prepara-1084-hectares-para-atrair-industria/18153396"
+     ],
      [
       "2026-11-28 14:54",
       "Diário de Notícias da Madeira",
@@ -9423,6 +9435,12 @@
       "Observador",
       "PSD acusa Chega de \"truque\" para tapar erros no OE",
       "https://observador.pt/2026/11/27/oe2027-hugo-soares-acusa-andre-ventura-de-criar-truques-para-esconder-trapalhadas-do-orcamento-do-estado/"
+     ],
+     [
+      "2026-11-27 23:19",
+      "TSF",
+      "Prémios Inova Mais - Edição 2026 - MeioB — CIM Médio Tejo",
+      "https://www.tsf.pt/programa/especiais?ep=18144634&page=5"
      ],
      [
       "2026-11-27 22:58",
@@ -11733,18 +11751,6 @@
       "Açoriano Oriental",
       "Paulo Moniz entrega propostas de alteração ao OE2027",
       "https://www.acorianooriental.pt/noticia/paulo-moniz-entrega-propostas-de-alteracao-ao-oe2027-381898"
-     ],
-     [
-      "2026-11-09 15:41",
-      "Jornal Económico",
-      "Bolieiro defende liderança dos Açores na ciência e investigação do oceano",
-      "https://jornaleconomico.sapo.pt/noticias/bolieiro-defende-lideranca-dos-acores-na-ciencia-e-investigacao-do-oceano/"
-     ],
-     [
-      "2026-11-09 13:09",
-      "Observador",
-      "PS e PSD vão unir-se para combater Chega? — Debate",
-      "https://observador.pt/programas/contra-corrente/ps-e-psd-vao-unir-se-para-combater-chega-debate/"
      ]
     ]
    }
@@ -17301,14 +17307,20 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 24,
-    "n7": 19,
+    "n": 25,
+    "n7": 20,
     "n7ant": 1,
     "dias": 60,
     "ref": "2026-11-28",
     "metodo": "expressoes",
-    "ultima": "2026-11-28 13:56",
+    "ultima": "2026-11-28 21:19",
     "ultimas": [
+     {
+      "data": "2026-11-28",
+      "fonte": "RTP Notícias",
+      "titulo": "Carneiro acusa primeiro-ministro de afrontar o país e pede intervenção de Seguro",
+      "url": "https://www.rtp.pt/noticias/pais/carneiro-acusa-primeiro-ministro-de-afrontar-o-pais-e-pede-intervencao-de-seguro_v1782290"
+     },
      {
       "data": "2026-11-28",
       "fonte": "Público",
@@ -17320,15 +17332,15 @@
       "fonte": "ECO",
       "titulo": "Melão incluído, melancia de fora. Veja a lista dos alimentos com ‘IVA zero’ que o Chega quer recuperar",
       "url": "https://eco.sapo.pt/2026/11/27/melao-incluido-melancia-de-fora-veja-a-lista-dos-alimentos-com-iva-zero-que-o-chega-quer-recuperar/"
-     },
-     {
-      "data": "2026-11-27",
-      "fonte": "ECO",
-      "titulo": "Chega entrega projeto de lei para aplicar ‘IVA zero’ ao mesmo cabaz alimentar de 2023",
-      "url": "https://eco.sapo.pt/2026/11/27/chega-apresenta-projeto-de-lei-para-aplicar-iva-zero-ao-mesmo-cabaz-alimentar-de-2023/"
      }
     ],
     "todas": [
+     [
+      "2026-11-28 21:19",
+      "RTP Notícias",
+      "Carneiro acusa primeiro-ministro de afrontar o país e pede intervenção de Seguro",
+      "https://www.rtp.pt/noticias/pais/carneiro-acusa-primeiro-ministro-de-afrontar-o-pais-e-pede-intervencao-de-seguro_v1782290"
+     ],
      [
       "2026-11-28 13:56",
       "Público",
