@@ -839,8 +839,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-11-29T16:30+00:00",
-  "atualizadoLabel": "29 de novembro, 16h30",
+  "atualizado": "2026-11-29T23:53+00:00",
+  "atualizadoLabel": "29 de novembro, 23h53",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "27 de novembro"
@@ -1446,13 +1446,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 1133
+    "encontradas": 1134
    },
    "base": {
     "ultima": "2026-11-29 14:14",
     "em": "2026-11-29"
    },
-   "novas": 0,
+   "novas": 1,
    "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em debates políticos entre o PSD e o Chega, com discussões sobre alterações legislativas, propostas de investimento e críticas mútuas. Embora a Petição n.º 200/XVI/1 sobre a preservação da praia de Albarquel tenha sido apresentada com 12639 assinaturas, não houve notícias específicas sobre a sua audição na Assembleia da República. A cobertura inclui anúncios de promoção de produtos regionais, discussões sobre políticas de habitação e críticas a medidas governamentais, mas não há menções diretas à audiência ou ao tema da petição."
   },
   "2026-12-10-48728-plen-rio-15-00": {
@@ -6346,14 +6346,20 @@
    ],
    "varrimento": "2026-12-03-48777-audi-o-de-peticion-rios-relator-deputado-pe",
    "cobertura": {
-    "n": 1133,
-    "n7": 139,
+    "n": 1134,
+    "n7": 140,
     "n7ant": 154,
     "dias": 60,
     "ref": "2026-11-29",
     "metodo": "palavras",
-    "ultima": "2026-11-29 14:14",
+    "ultima": "2026-11-29 18:02",
     "ultimas": [
+     {
+      "data": "2026-11-29",
+      "fonte": "Jornal Económico",
+      "titulo": "Chega faz aditamento ao seu projeto de revisão constitucional sobre acesso à reforma",
+      "url": "https://jornaleconomico.sapo.pt/noticias/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/"
+     },
      {
       "data": "2026-11-29",
       "fonte": "JM Madeira",
@@ -6365,15 +6371,15 @@
       "fonte": "Diário de Notícias da Madeira",
       "titulo": "PSD destaca nova descida do IRC para 12,6% em 2027",
       "url": "https://www.dnoticias.pt/2026/11/29/514681-psd-destaca-nova-descida-do-irc-para-126-em-2027/"
-     },
-     {
-      "data": "2026-11-29",
-      "fonte": "Executive Digest",
-      "titulo": "Ferro Rodrigues admite regresso do Bloco Central e aponta Mário Centeno como alternativa em caso de impasse entre PS e PSD",
-      "url": "https://executivedigest.sapo.pt/ferro-rodrigues-admite-regresso-do-bloco-central-e-aponta-mario-centeno-como-alternativa-em-caso-de-impasse-entre-ps-e-psd/"
      }
     ],
     "todas": [
+     [
+      "2026-11-29 18:02",
+      "Jornal Económico",
+      "Chega faz aditamento ao seu projeto de revisão constitucional sobre acesso à reforma",
+      "https://jornaleconomico.sapo.pt/noticias/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/"
+     ],
      [
       "2026-11-29 14:14",
       "JM Madeira",
@@ -8767,12 +8773,6 @@
       "Público",
       "Das propinas às deduções no IRS, PS e Chega podem entender-se à revelia do PSD | Orçamento do Estado 2027",
       "https://www.publico.pt/2026/11/07/politica/noticia/propinas-deducoes-irs-ps-chega-podem-voltar-entenderse-revelia-psd-2194090"
-     ],
-     [
-      "2026-11-06 21:46",
-      "Jornal de Notícias",
-      "PSD quer que se apurem responsabilidades sobre prédio em risco de ruir",
-      "https://www.jn.pt/pais/artigo/psd-quer-que-se-apurem-responsabilidades-sobre-predio-em-risco-de-ruir/18145565"
      ]
     ]
    },
@@ -9264,14 +9264,20 @@
    ],
    "novo": "2026-11-27",
    "cobertura": {
-    "n": 1205,
-    "n7": 152,
+    "n": 1206,
+    "n7": 153,
     "n7ant": 160,
     "dias": 60,
     "ref": "2026-11-29",
     "metodo": "palavras",
-    "ultima": "2026-11-29 14:14",
+    "ultima": "2026-11-29 18:02",
     "ultimas": [
+     {
+      "data": "2026-11-29",
+      "fonte": "Jornal Económico",
+      "titulo": "Chega faz aditamento ao seu projeto de revisão constitucional sobre acesso à reforma",
+      "url": "https://jornaleconomico.sapo.pt/noticias/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/"
+     },
      {
       "data": "2026-11-29",
       "fonte": "JM Madeira",
@@ -9283,15 +9289,15 @@
       "fonte": "Diário de Notícias da Madeira",
       "titulo": "PSD destaca nova descida do IRC para 12,6% em 2027",
       "url": "https://www.dnoticias.pt/2026/11/29/514681-psd-destaca-nova-descida-do-irc-para-126-em-2027/"
-     },
-     {
-      "data": "2026-11-29",
-      "fonte": "Executive Digest",
-      "titulo": "Ferro Rodrigues admite regresso do Bloco Central e aponta Mário Centeno como alternativa em caso de impasse entre PS e PSD",
-      "url": "https://executivedigest.sapo.pt/ferro-rodrigues-admite-regresso-do-bloco-central-e-aponta-mario-centeno-como-alternativa-em-caso-de-impasse-entre-ps-e-psd/"
      }
     ],
     "todas": [
+     [
+      "2026-11-29 18:02",
+      "Jornal Económico",
+      "Chega faz aditamento ao seu projeto de revisão constitucional sobre acesso à reforma",
+      "https://jornaleconomico.sapo.pt/noticias/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/"
+     ],
      [
       "2026-11-29 14:14",
       "JM Madeira",
@@ -11685,12 +11691,6 @@
       "Observador",
       "Saúde. \"Estas questões criam alarme social\"",
       "https://observador.pt/programas/resposta-pronta/cristovao-norte-ha-precipitacao-de-responsaveis-politicos/"
-     ],
-     [
-      "2026-11-10 07:00",
-      "ECO",
-      "Rui Rio: “O Governo não está a fazer reformas. Concordo com Passos”",
-      "https://eco.sapo.pt/2026/11/10/rui-rio-o-governo-nao-esta-a-fazer-reformas-concordo-com-passos/"
      ]
     ]
    }
