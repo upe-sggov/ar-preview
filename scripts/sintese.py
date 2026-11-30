@@ -1,7 +1,7 @@
 """Elementos curtos de cada matéria, partilhados pelo email, pela página e pelos ficheiros de calendário:
   membro_governo(x)  — membro(s) do Governo presentes, tal como a AR os indica na ordem de trabalhos;
   sintese(x)         — síntese muito curta da sessão, tirada da ordem de trabalhos (sem atas, «outros assuntos», tempos);
-  pagina_ar(x)       — página própria da matéria ou do órgão no sítio da AR; nunca a agenda geral (agenda.parlamento.pt);
+  pagina_ar(x)       — página própria da matéria ou do órgão no sítio da AR; sem ela, a reunião na agenda da AR (contentAnchor);
   ics(x, ...)        — evento de calendário (.ics) para acrescentar ao Outlook.
 Só se usa o texto publicado pela AR: nada é inferido."""
 import re, hashlib
@@ -106,6 +106,8 @@ def pagina_ar(x):
     for u in cands:
         if u and 'parlamento.pt' in u and 'agenda.parlamento.pt' not in u:
             return u, ('página da comissão' if '/sites/com/' in u else 'página na AR')
+    if x.get('id_ar'):   # sem página própria (ex.: comissões de inquérito): a reunião na agenda da AR
+        return f"https://agenda.parlamento.pt/?contentAnchor={x['id_ar']}", 'agenda da AR'
     return None, None
 
 def _inicio(x):
