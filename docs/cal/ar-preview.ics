@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-CALDESC:Matérias Imediato e Vigilância da agenda da Assembleia da República (AR Preview). Atualização automática.
 BEGIN:VEVENT
 UID:ar-48685@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261116T143000Z
 DTEND:20261116T163000Z
 SUMMARY:AR · Comissão de Orçamento\, Finanças e Administração Públi
@@ -30,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48695@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261117T140000Z
 DTEND:20261117T160000Z
 SUMMARY:AR · Grupo de Trabalho de Escrutínio de Iniciativas Europeias
@@ -45,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48711@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261117T160000Z
 DTEND:20261117T180000Z
 SUMMARY:AR · Audição com a Secretária de Estado dos Assuntos Europeus 
@@ -66,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48673@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261118T100000Z
 DTEND:20261118T120000Z
 SUMMARY:AR · Orçamento do Estado 2027
@@ -83,7 +83,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48700@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261118T141500Z
 DTEND:20261118T161500Z
 SUMMARY:AR · Escrutínio de iniciativa europeia sobre segurança digital
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48686@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261118T150000Z
 DTEND:20261118T170000Z
 SUMMARY:AR · Comissão de Orçamento\, Finanças e Administração Públi
@@ -119,7 +119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48674@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261119T100000Z
 DTEND:20261119T120000Z
 SUMMARY:AR · Debate e Votações do Orçamento do Estado para 2027
@@ -136,7 +136,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48687@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261119T150000Z
 DTEND:20261119T170000Z
 SUMMARY:AR · Comissão de Orçamento\, Finanças e Administração Públi
@@ -155,7 +155,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48675@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261120T100000Z
 DTEND:20261120T120000Z
 SUMMARY:AR · Debate e votação de artigos do Orçamento do Estado para 2
@@ -172,7 +172,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48688@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261120T150000Z
 DTEND:20261120T170000Z
 SUMMARY:AR · Comissão de Orçamento\, Finanças e Administração Públi
@@ -191,7 +191,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48676@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261123T090000Z
 DTEND:20261123T110000Z
 SUMMARY:AR · Plenário — Discussão de normas avocadas
@@ -207,7 +207,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48689@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261123T133000Z
 DTEND:20261123T153000Z
 SUMMARY:AR · Comissão de Orçamento\, Finanças e Administração Públi
@@ -226,7 +226,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48748@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261124T110000Z
 DTEND:20261124T130000Z
 SUMMARY:AR · Audiência com RELX-Elsevier
@@ -244,7 +244,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48677@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261124T143000Z
 DTEND:20261124T163000Z
 SUMMARY:AR · Plenário — Discussão de artigos remetidos a Plenário e 
@@ -261,7 +261,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48744@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261126T150000Z
 DTEND:20261126T170000Z
 SUMMARY:AR · Audiência com Stefan Löfven\, Presidente do PES e anterior
@@ -277,7 +277,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48800@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T090000Z
 DTEND:20261202T110000Z
 SUMMARY:AR · Comissão de Infraestruturas\, Mobilidade e Habitação
@@ -294,7 +294,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48747@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Comissão de Assuntos Constitucionais\, Direitos\, Liberdade
@@ -313,25 +313,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48786@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Comissão de Agricultura e Pescas
-LOCATION:Assembleia da República
-DESCRIPTION:Comissão de Agricultura e Pescas · Reunião n.º 74\nSíntes
- e: Votação do Plano de Atividades para a 2.ª Sessão Legislativa com a
- s propostas apresentadas pelos grupos parlamentares\nPágina na AR: https
- ://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.aspx\nEmiss
- ões em direto (quando houver): https://canal.parlamento.pt/\nAR Preview:
-  https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agen
- da da AR pode mudar.
+LOCATION:Assembleia da República · Sala 9
+DESCRIPTION:Comissão de Agricultura e Pescas · Reunião n.º 74 · Sala 
+ 9\nSíntese: Votação do Plano de Atividades para a 2.ª Sessão Legisla
+ tiva com as propostas apresentadas pelos grupos parlamentares\nPágina na
+  AR: https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.a
+ spx\nEmissões em direto (quando houver): https://canal.parlamento.pt/\nA
+ R Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim indicativ
+ a\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.asp
  x
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48801@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Regime fiscal para pensionistas emigrantes
@@ -350,7 +350,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48749@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Ministra da Cultura\, Juventude e Desporto: Audição da Min
@@ -370,7 +370,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48789@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Requerimentos de audição da Ministra da Saúde (PS\, CH)
@@ -387,7 +387,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48785@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T110000Z
 DTEND:20261202T130000Z
 SUMMARY:AR · Recuperação pós-cheias e atribuição de apoios
@@ -405,7 +405,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48780@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T110000Z
 DTEND:20261202T130000Z
 SUMMARY:AR · Audiência com a Direção da Comissão de Concorrência da 
@@ -421,26 +421,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48822@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T113000Z
 DTEND:20261202T133000Z
 SUMMARY:AR · Requerimento de audição da Ministra do Trabalho (CH) — P
  roteção Social e Segurança no Trabalho
-LOCATION:Assembleia da República
+LOCATION:Assembleia da República · Sala 10
 DESCRIPTION:Comissão de Trabalho\, Segurança Social e Inclusão · Reuni
- ão n.º 78\nSíntese: Apreciação e votação das atas das reuniões n.
- ºs 73\, 74\, 75\, 76 e 77\, respetivamente\, de 20\, 21 e 26 de outubro 
- e de 5 e 6 de novembro de…\nPágina na AR: https://www.parlamento.pt/si
- tes/com/XVIILeg/10CTSSI/Paginas/default.aspx\nEmissões em direto (quando
-  houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.git
- hub.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+ ão n.º 78 · Sala 10\nSíntese: Apreciação e votação das atas das r
+ euniões n.ºs 73\, 74\, 75\, 76 e 77\, respetivamente\, de 20\, 21 e 26 
+ de outubro e de 5 e 6 de novembro de…\nPágina na AR: https://www.parla
+ mento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx\nEmissões em dir
+ eto (quando houver): https://canal.parlamento.pt/\nAR Preview: https://up
+ e-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR po
+ de mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.as
  px
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48776@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T140000Z
 DTEND:20261202T160000Z
 SUMMARY:AR · Alterações Climáticas e Ambiente
@@ -458,7 +459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48779@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T140000Z
 DTEND:20261202T160000Z
 SUMMARY:AR · Audição do primeiro peticionário da Petição n.º 213/XV
@@ -475,7 +476,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48745@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T150000Z
 DTEND:20261202T170000Z
 SUMMARY:AR · Alterações à designação dos membros dos órgãos de adm
@@ -492,7 +493,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48820@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T170000Z
 DTEND:20261202T190000Z
 SUMMARY:AR · Incêndios Rurais
@@ -509,7 +510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48819@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T170000Z
 DTEND:20261202T190000Z
 SUMMARY:AR · Classificação digital dos exames nacionais 2025-2026
@@ -527,26 +528,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48802@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261202T180000Z
 DTEND:20261202T200000Z
 SUMMARY:AR · Intervenção de Luís Neves na Polícia Judiciária
-LOCATION:Assembleia da República
+LOCATION:Assembleia da República · Sala 3
 DESCRIPTION:Comissão Parlamentar de Inquérito para avaliação da interv
  enção de Luís Neves enquanto diretor da Polícia Judiciária durante t
  odos os seus mandatos (2018-2026) e eventual responsabilidade de membros 
- do Governo que o nomearam e tutelaram · Reunião n.º 4\nSíntese: Desig
- nação de relator\, nos termos do artigo 10.º do Regime Jurídico dos I
- nquéritos Parlamentares\nPágina na AR: https://agenda.parlamento.pt/?co
- ntentAnchor=48802\nEmissões em direto (quando houver): https://canal.par
- lamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de
-  fim indicativa\; a agenda da AR pode mudar.
+ do Governo que o nomearam e tutelaram · Reunião n.º 4 · Sala 3\nSínt
+ ese: Designação de relator\, nos termos do artigo 10.º do Regime Jurí
+ dico dos Inquéritos Parlamentares\nPágina na AR: https://agenda.parlame
+ nto.pt/?contentAnchor=48802\nEmissões em direto (quando houver): https:/
+ /canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview
+ /\nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://agenda.parlamento.pt/?contentAnchor=48802
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48777@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261203T140000Z
 DTEND:20261203T160000Z
 SUMMARY:AR · Audição de Peticionários (Relator: Deputado Pedro Roque (
@@ -563,7 +564,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48803@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261203T140000Z
 DTEND:20261203T160000Z
 SUMMARY:AR · Requerimentos de audição do Ministro da Educação (PS\, C
@@ -582,7 +583,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48732@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261203T150000Z
 DTEND:20261203T170000Z
 SUMMARY:AR · IVA dos alimentos e pensões
@@ -599,7 +600,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48781@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261203T170000Z
 DTEND:20261203T190000Z
 SUMMARY:AR · Requerimento de audição da Ministra da Saúde (PS) — Ins
@@ -617,7 +618,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48821@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261203T170000Z
 DTEND:20261203T190000Z
 SUMMARY:AR · Incêndios Rurais
@@ -634,7 +635,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48730@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261204T100000Z
 DTEND:20261204T120000Z
 SUMMARY:AR · Equilíbrio de género em cargos dirigentes
@@ -651,7 +652,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48729@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261209T150000Z
 DTEND:20261209T170000Z
 SUMMARY:AR · Plenário — 15:00
@@ -668,7 +669,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48728@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261210T150000Z
 DTEND:20261210T170000Z
 SUMMARY:AR · Plenário — 15:00
@@ -685,7 +686,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48727@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261216T150000Z
 DTEND:20261216T170000Z
 SUMMARY:AR · Plenário — 15:00
@@ -701,7 +702,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48731@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261217T150000Z
 DTEND:20261217T170000Z
 SUMMARY:AR · Plenário — 15:00
@@ -718,7 +719,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48733@ar-preview
-DTSTAMP:20261130T145108Z
+DTSTAMP:20261130T200945Z
 DTSTART:20261218T100000Z
 DTEND:20261218T120000Z
 SUMMARY:AR · Plenário — 10:00
