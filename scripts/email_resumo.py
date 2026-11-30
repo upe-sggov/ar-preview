@@ -38,12 +38,15 @@ def linha(x):
     pag, rotulo = pagina_ar(x)
     reg = x['pertinencia'] not in ('Imediato', 'Vigilância')      # Registo: linha mais discreta, só para informação
     ft = 'font:400 13px Arial,sans-serif;color:#3d4249' if reg else 'font:600 14px Arial,sans-serif;color:#171715'
-    tema = (f'<a href="{e(pag)}" style="{ft};text-decoration:none;line-height:1.4">{e(x["tema"])}</a>'
-            if pag else f'<span style="{ft};line-height:1.4">{e(x["tema"])}</span>')
+    org = x.get('orgaoLabel') or x.get('orgao') or ''
+    # o título é o que a AR publica (o nome da comissão ou do órgão), para se encontrar a reunião na agenda da AR;
+    # o assunto da reunião vem logo a seguir (decisão de 30/11/2026)
+    titulo, assunto = (org, x['tema']) if org and org != x['tema'] else (x['tema'], '')
+    tema = (f'<a href="{e(pag)}" style="{ft};text-decoration:none;line-height:1.4">{e(titulo)}</a>'
+            if pag else f'<span style="{ft};line-height:1.4">{e(titulo)}</span>')
     novo = ''   # sem a etiqueta «novo» no email: para quem o recebe, tudo é novo (na página, «novo» é o que mudou desde o fecho da edição)
     gov, sin = membro_governo(x), ('' if reg else sintese(x))
-    org = x.get('orgaoLabel') or x.get('orgao') or ''
-    info = f'<div style="font:400 11.5px Arial,sans-serif;color:#8a9098;padding-top:2px;line-height:1.45">{e(org)}</div>' if org and org != x['tema'] else ''
+    info = f'<div style="font:400 12.5px Arial,sans-serif;color:{"#5b6068" if reg else "#171715"};padding-top:2px;line-height:1.45">{e(assunto)}</div>' if assunto else ''
     if x.get('conjunta') and not x.get('comissoes'): info += f'<div style="font:400 11.5px Arial,sans-serif;color:#8a9098;padding-top:2px;line-height:1.45">Audição conjunta com a {e(" e a ".join(x["conjunta"]))}</div>'
     if gov: info += f'<div style="font:400 12px Arial,sans-serif;color:#171715;padding-top:3px;line-height:1.45"><span style="color:#8a9098">Governo:</span> {e(gov)}</div>'
     if sin: info += f'<div style="font:400 12px Arial,sans-serif;color:#5b6068;padding-top:3px;line-height:1.45">{e(sin)}</div>'
