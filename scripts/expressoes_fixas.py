@@ -12,6 +12,7 @@ FIXO = [(c, f['expressoes']) for f in regras.get('pertinencia', {}).get('fundo_m
 ASSUNTO = [(re.compile(f['assunto'], re.I), f['expressoes']) for f in regras.get('pertinencia', {}).get('fundo_mediatico_fixo', []) if f.get('assunto')]
 n = 0
 for x in dados['destaques'] + dados['agenda'] + dados.get('futuro', []):
+    if x.get('expressoesRevistas'): continue          # revistas à mão (correcoes.csv): prevalecem
     fx = next((e for c, e in FIXO if (x.get('orgao') or '').startswith(c)), None)
     if not fx and x.get('pertinencia') in ('Imediato', 'Vigilância') and not x.get('validado'):
         fx = next((e for rx, e in ASSUNTO if rx.search((x.get('tema') or '') + ' ' + (x.get('ordemTrabalhos') or ''))), None)

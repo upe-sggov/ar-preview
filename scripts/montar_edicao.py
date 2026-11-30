@@ -238,9 +238,15 @@ if cor_p.exists():
                     x['uo'] = [u.strip() for u in re.split(r'[,|]', r['uo']) if u.strip() and u.strip() != '-']   # aceita vírgula ou |
                 if (r.get('pertinencia') or '').strip(): x['pertinencia'] = r['pertinencia'].strip()
                 if (r.get('assunto') or '').strip(): x['tema'] = r['assunto'].strip()
-                if (r.get('expressoes') or '').strip(): x['expressoes'] = [e.strip() for e in r['expressoes'].split('|') if e.strip()]
-                x['validado'] = True
-                x['criterio'] = ['revisão humana (correcoes.csv)']
+                if (r.get('expressoes') or '').strip():
+                    x['expressoes'] = [e.strip() for e in r['expressoes'].split('|') if e.strip()]
+                    x['expressoesFixas'] = x['expressoesRevistas'] = True
+                if (r.get('pertinencia') or '').strip() or (r.get('uo') or '').strip():
+                    x['validado'] = True
+                    x['criterio'] = ['revisão humana (correcoes.csv)']
+                elif 'expressões de pesquisa revistas pela UPE' not in (x.get('criterio') or []):
+                    # só as expressões (auditoria às notícias): a prioridade continua a seguir as regras
+                    x['criterio'] = (x.get('criterio') or []) + ['expressões de pesquisa revistas pela UPE']
 
 ed.update(atualizado=agora.isoformat(timespec='minutes'), atualizadoLabel=f"{extenso(agora.date(), False)}, {agora:%Hh%M}")
 primeira = (ed.get('alteracoes') or [{}])[0].get('data') if ed.get('alteracoes') else None

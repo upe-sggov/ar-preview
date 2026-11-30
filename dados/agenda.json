@@ -839,216 +839,13 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-11-30T08:39+00:00",
-  "atualizadoLabel": "30 de novembro, 08h39",
+  "atualizado": "2026-11-30T08:43+00:00",
+  "atualizadoLabel": "30 de novembro, 08h43",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "27 de novembro"
  },
  "fichas": {
-  "2026-12-02-48747-comiss-o-de-assuntos-constitucionais-direit": {
-   "titulo": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
-   "meta": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 111 · quarta, 2 dez, 10h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-09-30",
-     "fonte": "Dinheiro Vivo",
-     "url": "https://www.dn.pt/pol%C3%ADtica/oe-2027-montenegro-sublinha-sinal-importante-dado-pelo-ps",
-     "sintese": "O Dinheiro Vivo noticiou que Montenegro sublinhou um 'sinal importante' dado pelo PS relativamente ao OE2027, embora a notícia não detalhe a natureza específica deste sinal.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-08",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/economia/complemento-solidrio-para-idosos-oe-2027-aposta-em-estagnao-nos-beneficirios",
-     "sintese": "O Diário de Notícias reportou que o Complemento Solidário para Idosos no OE2027 poderá levar a uma estagnação no número de beneficiários, indicando uma possível redução de apoios.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-08",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/oe-2027-estado-preve-arrecadar-3-796-me-com-imposto-sobre-combustiveis/",
-     "sintese": "O Executive Digest informou que o Estado prevê arrecadar 3.796 milhões de euros com um imposto sobre combustíveis incluído no OE2027, um aspeto fiscal relevante.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-09",
-     "fonte": "Agroportal",
-     "url": "https://www.agroportal.pt/proposta-de-orcamento-do-estado-2027-desperdica-oportunidade-de-acelerar-a-transicao-ecologica/",
-     "sintese": "O Agroportal destacou que o OE2027 poderá não acelerar a transição ecológica devido a uma falta de investimento em iniciativas ambientais.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-09",
-     "fonte": "Sábado",
-     "url": "https://www.sabado.pt/video/detalhe/quais-as-medidas-do-oe-2027-para-os-jovens",
-     "sintese": "O Sábado questionou quais as medidas do OE2027 para os jovens, indicando um interesse público em políticas direcionadas a este grupo etário.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-11",
-     "fonte": "Healthnews",
-     "url": "https://healthnews.pt/2026/10/11/hospital-de-gaia-ps-critica-governo-por-ausencia-de-financiamento-no-oe2027/#utm_source=rss&utm_medium=rss&utm_campaign=hospital-de-gaia-ps-critica-governo-por-ausencia-de-financiamento-no-oe2027",
-     "sintese": "O Healthnews noticiou que o Hospital de Gaia enfrentou críticas do PS devido à ausência de financiamento no OE2027 para um projeto de 280 milhões de euros.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-12",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/especiais/orcamento-do-estado/2026-10-12-video-empresarios-dizem-que-falta-ambicao-ao-oe-2027-mas-elogiam-equilibrio-das-contas-269a685f",
-     "sintese": "A SIC Notícias reportou que empresários consideraram o OE2027 carente de ambição, embora sem detalhar aspetos específicos.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-23",
-     "fonte": "JM Madeira",
-     "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30007742/pedro-coelho-destaca-aumento-das-transferencias-do-estado-para-a-madeira-no-oe-2027.html",
-     "sintese": "O JM Madeira noticiou que Pedro Coelho destacou um aumento das transferências do Estado para a Madeira no OE2027, um aspeto positivo para a região.",
-     "natureza": "positivo",
-     "naturezaLabel": "Positiva"
-    },
-    {
-     "data": "2026-10-27",
-     "fonte": "Visão",
-     "url": "https://visao.pt/atualidade/economia/2026-10-27-parlamento-comeca-hoje-a-debater-da-proposta-de-oe2027-do-governo/?utm_source=rss&utm_medium=rss&utm_campaign=parlamento-comeca-hoje-a-debater-da-proposta-de-oe2027-do-governo",
-     "sintese": "A Visão informou que o Parlamento iniciou o debate sobre a proposta de OE2027, marcando o início da discussão parlamentar.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-06",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/orcamento-do-estado/orcamento-do-estado-2027/2026-11-06-do-irc-trocado-por-combustiveis-a-descida-do-irs-veja-aqui-algumas-das-mais-duas-mil-alteracoes-que-os-partidos-querem-fazer-ao-oe-2027-257a06b8",
-     "sintese": "O Expresso detalhou algumas das mais de duas mil alterações propostas pelos partidos ao OE2027, incluindo alterações fiscais e sociais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-14",
-     "fonte": "Açoriano Oriental",
-     "url": "https://www.acorianooriental.pt/noticia/oe2027-chega-apresenta-22-medidas-especificas-para-os-acores-382068",
-     "sintese": "O Açoriano Oriental reportou que o Chega apresentou 22 medidas específicas para os Açores no âmbito do OE2027, demonstrando um foco regional.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-18",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/oe2027-governo-obrigado-a-criar-garantia-publica-para-pagamento-de-rendas-proposta-pelo-ps/",
-     "sintese": "O Jornal Económico noticiou que o Governo foi obrigado a criar uma garantia pública para o pagamento de rendas, uma iniciativa proposta pelo PS.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-21",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/politica/2026/11/21/oe-2027-passos-coelho-diz-que-nao-aceitaria-que-fosse-o-parlamento-a-governar/494504/?utm_source=cxultimas",
-     "sintese": "A Renascença reportou que Passos Coelho expressou a sua oposição a que o Parlamento governasse, um comentário sobre a dinâmica entre os poderes.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-22",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/politica/oe2027-psd-acusa-oposicao-de-ingerencia-no-poder-executivo-e-rejeita-postura-de-vitimizacao_n1780893",
-     "sintese": "A RTP Notícias acusou o PSD de 'ingerência no poder executivo' e rejeitou a postura de vitimização, um debate político sobre a relação entre os partidos.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-23",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/detalhe/chega-vai-votar-contra-proposta-de-oe-2027-na-votacao-final-global",
-     "sintese": "O Jornal de Negócios noticiou que o Chega votaria contra o OE2027 na votação final global, demonstrando uma oposição clara.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-24",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/politica/3089597/orcamento-do-estado-2027-aprovado-com-apoio-de-psd-e-cds-pp#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "O Notícias ao Minuto reportou que o OE2027 foi aprovado com o apoio do PSD e do CDS-PP.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-24",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/24/orcamento-do-estado-para-2027-aprovado-em-votacao-final-gracas-a-abstencao-do-ps/",
-     "sintese": "O ECO noticiou que o OE2027 foi aprovado em votação final graças à abstenção do PS, um momento crucial para a aprovação do orçamento.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-25",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/11/25/oe2027-albuquerque-diz-que-alianca-entre-ps-e-chega-desvirtuou-o-orcamento/",
-     "sintese": "O Público noticiou que Carneiro acusou Montenegro de fazer 'ajuste de contas' com o Parlamento e recusa uma crise, um comentário sobre a situação política.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/26/politica/noticia/carneiro-acusa-montenegro-ajuste-contas-parlamento-recusa-crise-2196351",
-     "sintese": "A Observador reportou que Albuquerque criticou o PS e o Chega por desvirtuarem o OE2027, com potenciais implicações no défice.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "TSF",
-     "url": "https://www.tsf.pt/programa/tem-a-palavra?ep=18152647",
-     "sintese": "A TSF noticiou declarações de Pedro Neto sobre o OE2027, embora o conteúdo específico não esteja detalhado.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 20,
-    "encontradas": 346
-   },
-   "base": {
-    "ultima": "2026-11-27 11:30",
-    "em": "2026-11-27"
-   },
-   "novas": 2,
-   "enquadramento": "Nos últimos dias, a cobertura mediática tem-se focado na discussão e votação do Orçamento do Estado para 2027 (OE2027), com o Parlamento a iniciar o debate na generalidade. O PSD e o CDS-PP, partidos que sustentam o Governo de Luís Montenegro, votaram contra algumas propostas, enquanto o Chega propôs medidas específicas para os Açores. O PS absteve-se na votação final global, permitindo a aprovação do OE2027. O debate tem sido marcado por críticas de partidos da oposição, como o Chega, que antecipa problemas de défice, e por acusações de interferência entre o Governo e o Parlamento. A cobertura evoluiu de anúncios iniciais do OE2027 para a discussão de alterações propostas e a votação final, com foco nas implicações económicas e políticas."
-  },
-  "2026-12-02-48785-comiss-o-da-reforma-do-estado-e-poder-local": {
-   "titulo": "Recuperação pós-cheias e atribuição de apoios",
-   "meta": "Comissão da Reforma do Estado e Poder Local · Reunião n.º 64 · quarta, 2 dez, 11h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [],
-   "amostra": {
-    "analisadas": 0,
-    "encontradas": 0
-   },
-   "base": {
-    "ultima": "",
-    "em": "2026-11-26"
-   },
-   "novas": 0,
-   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
-  },
   "2026-12-02-48780-audi-ncia-com-a-dire-o-da-comiss-o-de-conco": {
    "titulo": "Audiência com a Direção da Comissão de Concorrência da ICC Portugal",
    "meta": "Comissão de Economia e Coesão Territorial · Reunião n.º 56 · quarta, 2 dez, 11h00",
@@ -1069,391 +866,6 @@
    },
    "novas": 0,
    "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
-  },
-  "2026-12-02-48776-comiss-o-de-ambiente-e-energia": {
-   "titulo": "Alterações Climáticas e Ambiente",
-   "meta": "Comissão de Ambiente e Energia · Reunião n.º 63 · quarta, 2 dez, 14h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-02",
-     "fonte": "Agroportal",
-     "url": "https://www.agroportal.pt/alteracoes-climaticas-girassois-mais-resistentes-a-seca-e-ao-calor-estao-a-ser-desenvolvidos-na-europa/",
-     "sintese": "Desenvolvimento de girassóis mais resistentes à seca e ao calor na Europa, com foco na adaptação agrícola às alterações climáticas.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-09",
-     "fonte": "Dinheiro Vivo",
-     "url": "https://www.dn.pt/opiniao-dn/espanha-alteraes-climticas",
-     "sintese": "Relato sobre o impacto das alterações climáticas em Espanha, com foco em políticas e medidas de adaptação.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-14",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/energia-e-alteracoes-climaticas-ameacam-perspetivas-economicas-da-asia-pacifico/",
-     "sintese": "Alerta sobre o impacto de crises energéticas e climáticas nas perspetivas económicas da Ásia-Pacífico, durante um painel de discussão.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-19",
-     "fonte": "Sábado",
-     "url": "https://www.sabado.pt/ciencia---saude/detalhe/degelo-e-alteracoes-climaticas-metais-pesados-contaminam-agua-da-torneira-em-localidade-norueguesa",
-     "sintese": "Contaminação da água da torneira por metais pesados devido ao degelo e alterações climáticas numa localidade norueguesa.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-27",
-     "fonte": "Agroportal",
-     "url": "https://www.agroportal.pt/alteracoes-climaticas-prejudicam-aparecimento-de-cogumelos-no-nordeste-transmontano/",
-     "sintese": "Impacto das alterações climáticas na produção de cogumelos no Nordeste Transmontano, afetando a agricultura local.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-04",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/detalhe/custos-economicos-das-alteracoes-climaticas-vao-aumentar-alerta-lagarde",
-     "sintese": "Alerta sobre o aumento dos custos económicos das alterações climáticas, com implicações para a economia global.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-07",
-     "fonte": "JM Madeira",
-     "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30008801/ifcn-garante-que-vigilantes-da-natureza-estao-em-seguranca.html",
-     "sintese": "Declaração de segurança dos vigilantes da natureza, após a discussão sobre a reforma antecipada.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-09",
-     "fonte": "Diário de Notícias da Madeira",
-     "url": "https://www.dnoticias.pt/2026/11/9/512248-ministra-do-ambiente-aponta-importancia-de-preparacao-para-alteracoes-climaticas/",
-     "sintese": "Declaração da importância da preparação para as alterações climáticas por parte da Ministra do Ambiente.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-10",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/10/azul/noticia/preco-combustiveis-ajuda-travar-emissoes-co2-sera-temporario-2194321",
-     "sintese": "Impacto temporário da subida dos preços dos combustíveis na redução das emissões de CO2.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-12",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/aguiar-branco/chuvas/aguiar-branco-considera-que-tempestades-serao-cada-vez-mais-recorrentes-como-dizem-todos-os-entendidos-nas-alteracoes-climaticas/20261112/6af5d064d34e9ce6f1b442e7",
-     "sintese": "Aumento da frequência de tempestades devido às alterações climáticas, segundo especialistas.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-14",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/bill-gates-investe-no-combate-as-alteracoes-climaticas-mas-ganha-milhares-de-milhoes-com-aterros-que-libertam-metano/",
-     "sintese": "Investimento de Bill Gates no combate às alterações climáticas, apesar de lucros com aterros que libertam metano.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-18",
-     "fonte": "Nascer do SOL",
-     "url": "https://sol.iol.pt/internacional/noticias/encontrado-novo-inseto-junto-a-glaciar-na-patagonia-pode-tornar-se-um-aliado-no-combate-as-alteracoes-climaticas/20261118/6afdb0150cf235b99ef515a5",
-     "sintese": "Descoberta de um novo inseto na Patagónia que poderá auxiliar no combate às alterações climáticas.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-22",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/mundo/3088400/cop31-paises-nordicos-reafirmam-multilateralismo-contra-alteracoes-climaticas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "Reafirmação do multilateralismo pelos países nórdicos contra as alterações climáticas na COP31.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-23",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/mundo/china-manifesta-profunda-dececao-com-fracasso-da-cimeira-do-clima-cop31_n1781022",
-     "sintese": "Declaração de deceção da China com o resultado da COP31, mas apelo à confiança no processo multilateral.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-23",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/mundo/amp/alteracoes-climaticas-ameacam-producao-de-arandos",
-     "sintese": "Ameaça à produção de arandos devido às alterações climáticas, afetando a agricultura regional.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-24",
-     "fonte": "Healthnews",
-     "url": "https://healthnews.pt/2026/11/24/cpsa-quer-saude-integrada-na-adaptacao-as-alteracoes-climaticas/",
-     "sintese": "Proposta de integração da saúde na adaptação às alterações climáticas pela CPSA.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "Agroportal",
-     "url": "https://www.agroportal.pt/alteracoes-climaticas-pressoes-sobre-as-margens-e-rastreabilidade-gs1-portugal-lanca-comunidade-local-hortofruticola-para-apoiar-o-setor/",
-     "sintese": "Lançamento de uma comunidade local hortofrutícola para apoiar o setor agrícola face às pressões climáticas.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "Ambiente Magazine",
-     "url": "https://www.ambientemagazine.com/cimpor-e-oyak-cimento-lancam-declaracao-da-alianca-de-transicao-da-argila-calcinada-na-cop31/",
-     "sintese": "Declaração de aliança para a transição da argila calcinada na COP31 por parte da CIMPO e OYAK Çimento.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-28",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/especiais/alteracoes-climaticas/2026-11-28-video-alteracoes-climaticas-deixam-crias-de-ourico-cacheiro-sem-condicoes-para-sobreviver-ao-inverno-e9536156?utm_source=sicnot&utm_medium=root&utm_campaign=WEB&utm_content=/especiais/alteracoes-climaticas/2026-11-28-video-alteracoes-climaticas-deixam-crias-de-ourico-cacheiro-sem-condicoes-para-sobreviver-ao-inverno-e9536156",
-     "sintese": "Impacto das alterações climáticas na sobrevivência das crias de ouriço-cacheiro durante o inverno.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-29",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/opiniao/artigo/cop31/18153464",
-     "sintese": "Discussão sobre o consenso global nas alterações climáticas na COP31.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    }
-   ],
-   "amostra": {
-    "analisadas": 20,
-    "encontradas": 150
-   },
-   "base": {
-    "ultima": "2026-11-29 00:03",
-    "em": "2026-11-29"
-   },
-   "novas": 0,
-   "enquadramento": "A cobertura noticiosa abrange um período de 60 dias, com 151 notícias relacionadas com alterações climáticas e ambiente. Os temas predominantes incluem o impacto das alterações climáticas em setores específicos, como a agricultura, a segurança dos vigilantes da natureza e a gestão de recursos hídricos. Algumas notícias destacam iniciativas legislativas e políticas ambientais, enquanto outras reportam consequências ambientais, como a contaminação da água ou a ameaça à produção agrícola. A cobertura evolui de relatos de impacto ambiental para anúncios de medidas e políticas de adaptação às alterações climáticas."
-  },
-  "2026-12-02-48779-audi-o-do-primeiro-peticion-rio-da-peti-o-n": {
-   "titulo": "Audição do primeiro peticionário da Petição n.º 213/XVII/1.ª – Pela Revisão dos Critérios de Elegibilidade…",
-   "meta": "Comissão de Economia e Coesão Territorial · Reunião n.º 24 · quarta, 2 dez, 14h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [],
-   "amostra": {
-    "analisadas": 0,
-    "encontradas": 0
-   },
-   "base": {
-    "ultima": "",
-    "em": "2026-11-26"
-   },
-   "novas": 0,
-   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
-  },
-  "2026-12-03-48777-audi-o-de-peticion-rios-relator-deputado-pe": {
-   "titulo": "Audição de Peticionários (Relator: Deputado Pedro Roque (GP PSD)): Petição n.º 200/XVI/1 - Querem Tirar-nos a…",
-   "meta": "Comissão de Ambiente e Energia · Reunião n.º 4 · quinta, 3 dez, 14h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-09-30",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/psd-e-chega-chegam-a-acordo-para-alterar-na-especialidade-proposta-do-governo-sobre-novo-regime-do-arrendamento-urbano/",
-     "sintese": "O PSD e o Chega chegaram a um acordo para alterar a proposta do Governo sobre o novo regime do arrendamento urbano, com o PSD a comprometer-se a levar as alterações à especialidade.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-05",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/05-outubro-chega-diz-que-discurso-de-seguro-foi-mais-do-mesmo-ao-apelar-para-uniao-de-psd-e-ps/",
-     "sintese": "O Chega criticou o discurso de Seguro, acusando-o de apelar à união entre o PSD e o PS.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-13",
-     "fonte": "Açoriano Oriental",
-     "url": "https://www.acorianooriental.pt/noticia/paulo-silveira-destaca-promocao-do-queijo-de-sao-jorge-381079",
-     "sintese": "O deputado Paulo Silveira destacou a promoção do queijo de São Jorge durante as Jornadas Parlamentares do PSD/Açores.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-18",
-     "fonte": "Healthnews",
-     "url": "https://healthnews.pt/2026/10/18/jpp-critica-espera-superior-a-cinco-anos-por-cuidados-de-saude-na-madeira/#utm_source=rss&utm_medium=rss&utm_campaign=jpp-critica-espera-superior-a-cinco-anos-por-cuidados-de-saude-na-madeira",
-     "sintese": "O JPP criticou a espera superior a cinco anos por cuidados de saúde na Madeira, responsabilizando o Governo Regional PSD/CDS.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-20",
-     "fonte": "TSF",
-     "url": "https://www.tsf.pt/amp/18139209/habitacao-ps-acusa-psd-de-desculpas-de-mau-pagador-e-chega-de-ziguezagues-constantes",
-     "sintese": "O PS acusou o PSD de 'desculpas de mau pagador' e o Chega de 'ziguezagues constantes' em relação à habitação.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-29",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/especial/hora-da-verdade/2026/10/29/vice-do-psd-recusa-mexer-no-direito-a-manifestacao-esta-perfeitamente-atual/491297/",
-     "sintese": "O vice do PSD recusou mexer no direito à manifestação, afirmando que está perfeitamente atual.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-31",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/opiniao/nota-editorial/amp/o-psd-a-querer-ser-chega",
-     "sintese": "O PSD e o Chega foram criticados por alguns partidos, com o Chega a excluir o PSD das legislativas e a apontar dois modelos de civilização entre o Chega e o PS.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-06",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/pais/artigo/psd-quer-que-se-apurem-responsabilidades-sobre-predio-em-risco-de-ruir/18145565",
-     "sintese": "O PSD quer apurar responsabilidades sobre um prédio em risco de ruir.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-08",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/detalhe/ventura-exclui-psd-das-legislativas-e-aponta-dois-modelos-de-civilizacao-entre-chega-e-ps",
-     "sintese": "O PSD e o CDS-PP propuseram baixar o investimento mínimo para 'vistos gold' de 500 mil para 250 mil euros.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-12",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/politica/2026-11-12-um-novo-partido-e-irreversivel-diz-isaltino-morais-d8822f12",
-     "sintese": "André Ventura excluiu o PSD das legislativas e apontou dois modelos de civilização entre o Chega e o PS.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-18",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-psd-altera-voto-e-aprova-propostas-do-chega-e-do-pan-sobre-habitao",
-     "sintese": "Isaltino criou um partido para travar o Chega, afirmando que este já não é o seu PSD.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-22",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/podcasts/isto-e-gozar-com-quem-trabalha/2026-11-22-o-estudo-que-passos-fez-foi-saber-o-melhor-momento-para-substituir-ferreira-leite-como-lider-do-psd.-agora-esta-a-tentar-fazer-o-mesmo-682c672a",
-     "sintese": "O PSD alterou o seu voto e aprovou propostas do Chega e do PAN sobre habitação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-23",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/23/investimento-minimo-em-investigacao-cientifica-para-vistos-gold-baixa-para-250-mil-euros/",
-     "sintese": "O estudo que Passos fez foi saber o melhor momento para substituir Ferreira Leite como líder do PSD.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-23",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/economia/investimento-minimo-em-investigacao-cientifica-para-vistos-gold-baixa-para-250-mil-euros_n1781182",
-     "sintese": "O investimento mínimo para 'vistos gold' vai baixar de 500 mil para 250 mil euros, segundo uma proposta do PSD e CDS-PP.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-24",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/videos/aquilo-que-o-ps-fez-nesta-negociacao-orcamental-sera-devolvido-em-dobro-pelo-psd-e-pelo-chega/6b060bdb0cf294b9345eb97a",
-     "sintese": "O PS acusou o PSD de 'desculpas de mau pagador' e o Chega de 'ziguezagues constantes' em relação à habitação.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-25",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/26/opiniao/opiniao/problema-tres-corpos-aplicado-parlamento-portugues-2196256?ref=opiniao",
-     "sintese": "O PSD recusa mexer no direito à manifestação, afirmando que está perfeitamente atual.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/pais/3090922/oe2027-livre-queria-antecipar-debate-quinzenal-mas-diz-que-psd-se-opos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "Ventura excluiu o PSD das legislativas e apontou dois modelos de civilização entre o Chega e o PS.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/11/27/oe2027-hugo-soares-acusa-andre-ventura-de-criar-truques-para-esconder-trapalhadas-do-orcamento-do-estado/",
-     "sintese": "O PSD acusa o Chega de 'truque' para tapar erros no OE.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-28",
-     "fonte": "Diário de Notícias da Madeira",
-     "url": "https://www.dnoticias.pt/2026/11/28/514610-psd-defende-irs-minimo-para-reforcar-rendimento-disponivel-das-familias/",
-     "sintese": "O PSD defende o IRS mínimo para reforçar o rendimento disponível das famílias.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-29",
-     "fonte": "JM Madeira",
-     "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010366/psd-enaltece-descida-de-irc-prevista-no-oram-2027.html",
-     "sintese": "O PSD enaltece a descida do IRC prevista no ORAM 2027.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    }
-   ],
-   "amostra": {
-    "analisadas": 20,
-    "encontradas": 1086
-   },
-   "base": {
-    "ultima": "2026-11-29 14:14",
-    "em": "2026-11-29"
-   },
-   "novas": 3,
-   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em debates políticos entre o PSD e o Chega, com discussões sobre alterações legislativas, propostas de investimento e críticas mútuas. Embora a Petição n.º 200/XVI/1 sobre a preservação da praia de Albarquel tenha sido apresentada com 12639 assinaturas, não houve notícias específicas sobre a sua audição na Assembleia da República. A cobertura inclui anúncios de promoção de produtos regionais, discussões sobre políticas de habitação e críticas a medidas governamentais, mas não há menções diretas à audiência ou ao tema da petição."
   },
   "2026-12-10-48728-plen-rio-15-00": {
    "titulo": "Plenário — 15:00",
@@ -1497,27 +909,6 @@
    "novas": 0,
    "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
   },
-  "2026-12-02-48749-ministra-da-cultura-juventude-e-desporto-au": {
-   "titulo": "Ministra da Cultura, Juventude e Desporto: Audição da Ministra da Cultura e Juventude e Desporto",
-   "meta": "Comissão de Cultura, Comunicação, Juventude e Desporto · Reunião n.º 58 · quarta, 2 dez, 10h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [],
-   "amostra": {
-    "analisadas": 0,
-    "encontradas": 0
-   },
-   "base": {
-    "ultima": "",
-    "em": "2026-11-27"
-   },
-   "novas": 0,
-   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
-  },
   "2026-12-02-48789-ministra-da-sa-de-sobre-a-situa-o-dos-servi": {
    "titulo": "Ministra da Saúde «sobre a situação dos serviços de urgência na Unidade Local de Saúde do Algarve, em particular das mortes ocorridas no Hospital de Portimão»: Procriação Medicamente Assistida e Nutrição Infantil",
    "meta": "Comissão de Saúde · Reunião n.º 68 · quarta, 2 dez, 10h00",
@@ -1555,27 +946,6 @@
    },
    "novas": 0,
    "enquadramento": "O Parlamento aprovou um projeto-lei para criar o Estatuto do Conselho Nacional de Procriação Medicamente Assistida, com abstenções à esquerda e críticas do PS. O PSD apresentou e obteve aprovação na generalidade para a iniciativa."
-  },
-  "2026-12-02-48791-ministro-da-educa-o-jo-o-de-deus-pinheiro-4": {
-   "titulo": "Ministro da Educação, João de Deus Pinheiro: 40 anos da Lei de Bases do Sistema Educativo",
-   "meta": "Comissão de Educação e Ciência · Reunião n.º 10 · Sala Senado · quarta, 2 dez, 11h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [],
-   "amostra": {
-    "analisadas": 0,
-    "encontradas": 0
-   },
-   "base": {
-    "ultima": "",
-    "em": "2026-11-27"
-   },
-   "novas": 0,
-   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
   },
   "2026-12-02-48792-ministra-do-trabalho-solidariedade-e-segura": {
    "titulo": "Ministra do Trabalho, Solidariedade e Segurança Social, Prof: Proteção Social e Trabalho em Condições Extremas",
@@ -1925,502 +1295,6 @@
    "novas": 0,
    "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: Diretiva 2022/2381). A ficha é refeita automaticamente quando surgirem notícias."
   },
-  "2026-12-02-48801-regime-fiscal-para-pensionistas-emigrantes": {
-   "titulo": "Regime fiscal para pensionistas emigrantes",
-   "meta": "Comissão de Orçamento, Finanças e Administração Pública · Reunião n.º 149 · quarta, 2 dez, 10h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-09-30",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/09/30/parlamento-aprova-obrigatoriedade-do-capacete-em-trotinetes-e-bicicletas-eletricas/",
-     "sintese": "O PSD propôs um projeto de lei que obriga o uso de capacetes para trotinetes e bicicletas elétricas, prevendo multas entre 30 e 300 euros para quem não cumprir, e que passou na generalidade com ampla maioria.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-09",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/09/ps-quer-processos-suspensos-para-advogados-por-doenca-luto-ou-parentalidade/",
-     "sintese": "O PS propôs um projeto de lei que permite a suspensão de processos judiciais para advogados em caso de doença grave, parentalidade ou luto, por um período máximo de 120 dias.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-15",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/mundo/governo-australiano-apresenta-lei-para-proteger-criancas-dos-gigantes-da-tecnologia_n1771765",
-     "sintese": "O Governo australiano apresentou um projeto de lei para proteger crianças dos gigantes da tecnologia, restringindo o acesso a algoritmos e promovendo a privacidade online.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-15",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/10/15/psd-avanca-com-estatuto-para-melhorar-regulacao-da-pma-que-levanta-preocupacoes-ao-ps/",
-     "sintese": "O PSD propôs um projeto de lei que dota o CNPMA de estatuto próprio, mas o PS criticou o desaparecimento de referências à gestação de substituição.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-16",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/mercados/materias-primas/petroleo/detalhe/barril-de-petroleo-brent-ultrapassa-os-110-dolares-pela-primeira-vez-desde-maio",
-     "sintese": "O Brent atingiu os 110 dólares pela primeira vez desde maio, devido a ataques na Arábia Saudita, Rússia e Ucrânia, e a um projeto de lei nos EUA que bloqueia o acordo sobre o gasóleo russo.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-20",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/economia/amp/seguro-promulga-diploma-que-altera-codigo-do-irs",
-     "sintese": "O Presidente da República, António José Seguro, promulgou um diploma que altera o código do IRS, reduzindo as taxas para os primeiros seis escalões de rendimento.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-20",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/20/seguro-promulga-diploma-que-altera-codigo-do-irs/",
-     "sintese": "O Presidente da República, António José Seguro, promulgou um diploma que altera o código do IRS, reduzindo as taxas para os primeiros seis escalões de rendimento.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-27",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/mundo/3073500/senado-frances-debate-projeto-de-lei-com-penas-severas-para-disturbios#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "O Senado francês debateu um projeto de lei com penas severas para distúrbios, e o projeto foi aprovado com algumas alterações.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-28",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/mundo/2026/10/28/franca-senado-aprova-projeto-de-lei-que-endurece-penas-para-autores-de-disturbios/491006/",
-     "sintese": "O Senado francês aprovou um projeto de lei que endurece as penas para autores de distúrbios, com penas mais severas para crimes de perturbação da ordem pública.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-28",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/franca/2026-10-28-senado-frances-aprova-projeto-de-lei-para-agravar-penas-para-autores-de-disturbios-a744afa8",
-     "sintese": "O Senado francês aprovou um projeto de lei para agravar penas para autores de distúrbios, com penas mais severas para crimes de perturbação da ordem pública.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-29",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/delas/artigo/governo-de-andorra-apresenta-projeto-de-lei-que-descriminaliza-parcialmente-aborto/18142247",
-     "sintese": "O Governo de Andorra apresentou um projeto de lei que descriminaliza parcialmente o aborto.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-20",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/mundo/amp/senado-dos-eua-aprova-lei-para-facilitar-realizacao-de-grandes-projetos-energeticos",
-     "sintese": "O Senado dos EUA aprovou um projeto de lei para facilitar a realização de grandes projetos energéticos.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-23",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/oposicao-timorense-entrega-no-parlamento-projeto-de-lei-para-prevenir-e-punir-feminicidio/",
-     "sintese": "A oposição timorense entregou no parlamento um projeto de lei para prevenir e punir o feminicídio.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-23",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/mundo/oposicao-timorense-entrega-no-parlamento-projeto-de-lei-para-prevenir-e-punir-feminicidio_n1781014",
-     "sintese": "A oposição timorense entregou no parlamento um projeto de lei para prevenir e punir o feminicídio.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/andy-burnham/reino-unido/governo-britanico-apresenta-projeto-de-lei-para-aplicar-acordo-pos-brexit-com-a-uniao-europeia/20261126/6b07cc8b0cf294b9345ebb8a",
-     "sintese": "O Governo britânico apresentou um projeto de lei para aplicar o acordo pós-Brexit com a União Europeia.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/politica/3091360/chega-apresenta-projeto-para-isencao-de-iva-no-cabaz-alimentar#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "O Chega propôs um projeto de lei para aplicar IVA zero ao cabaz alimentar, contornando a recusa do Governo em concretizar esta medida do Orçamento.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/pol%C3%ADtica/chega-apresenta-projeto-de-lei-para-aplicar-iva-zero-ao-mesmo-cabaz-alimentar-de-2023",
-     "sintese": "O Chega apresentou um projeto de lei para aplicar IVA zero ao mesmo cabaz alimentar de 2023, com o objetivo de facilitar o acesso a bens essenciais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/detalhe/chega-avanca-com-projeto-de-lei-para-aplicar-iva-zero-ao-mesmo-cabaz-alimentar-de-2023",
-     "sintese": "O Chega avançou com um projeto de lei para aplicar IVA zero ao cabaz alimentar, procurando contornar a recusa do Governo em implementar esta medida.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/27/chega-apresenta-projeto-de-lei-para-aplicar-iva-zero-ao-mesmo-cabaz-alimentar-de-2023/",
-     "sintese": "O Chega apresentou um projeto de lei para aplicar IVA zero ao cabaz alimentar, com o objetivo de facilitar o acesso a bens essenciais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "Observador",
-     "url": "https://observador.pt/programas/noticiario/as-noticias-das-16h-2428/",
-     "sintese": "O Chega apresentou um projeto de lei para aplicar IVA zero ao cabaz alimentar, procurando contornar a recusa do Governo em implementar esta medida.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    }
-   ],
-   "amostra": {
-    "analisadas": 20,
-    "encontradas": 39
-   },
-   "base": {
-    "ultima": "2026-11-27 16:16",
-    "em": "2026-11-27"
-   },
-   "novas": 2,
-   "enquadramento": "A cobertura noticiosa de 60 dias revelou um foco crescente em alterações fiscais, particularmente no IRS, com destaque para a promulgação de um diploma que reduz as taxas para os primeiros seis escalões de rendimento pelo Presidente da República, António José Seguro. Este diploma, noticiado a 20 de outubro de 2026, representa uma medida relevante diretamente relacionada com a matéria em discussão na Assembleia da República. Outras notícias, como a discussão de projetos de lei sobre capacetes para trotinetes e bicicletas elétricas, ou a apresentação de medidas para advogados em caso de doença, luto ou parentalidade, foram consideradas fora do âmbito desta matéria. A cobertura não incluiu quaisquer notícias que criticassem diretamente o regime fiscal para pensionistas emigrantes, mas a discussão de projetos de lei relevantes no IRS demonstra um interesse contínuo em alterações fiscais que poderiam afetar este grupo."
-  },
-  "2026-12-02-48820-inc-ndios-rurais": {
-   "titulo": "Incêndios Rurais",
-   "meta": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 53 · quarta, 2 dez, 17h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-14",
-     "fonte": "Dinheiro Vivo",
-     "url": "https://www.dn.pt/pol%C3%ADtica/incio-da-cpi-a-lus-neves-ventura-e-aguiar-branco-divergem-sobre-bloqueios-e-livre-quer-ouvir-lder-do-chega",
-     "sintese": "A divergência entre Ventura e Aguiar-Branco sobre bloqueios e a CPI a Luís Neves são mencionados.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-23",
-     "fonte": "Observador",
-     "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1795/",
-     "sintese": "O Chega propõe ouvir mais de 50 pessoas na CPI a Luís Neves, incluindo a ministra da Justiça.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-27",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/27/cpi-a-luis-neves-aprova-audicao-de-montenegro-costa-e-ventura-mas-rejeita-a-de-marcelo/",
-     "sintese": "A CPI a Luís Neves aprova a audição de Montenegro, Costa e Ventura, mas rejeita a de Marcelo.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/economia/opo-de-aeroporto-de-santarm-em-risco-devido-a-plataforma-logstica",
-     "sintese": "A opção de aeroporto de Santarém é mencionada num contexto de plataforma logística.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/27/enter/noticia/hackers-invadem-principal-plataforma-computacao-nuvem-forca-aerea-eua-2196542",
-     "sintese": "Hackers invadem a plataforma de computação na nuvem da Força Aérea dos EUA.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-28",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/mundo/ciberataque-atinge-infraestrutura-digital-da-forca-aerea-norte-americana_n1782183",
-     "sintese": "Ciberataque atinge a infraestrutura digital da Força Aérea norte-americana.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 6,
-    "encontradas": 316
-   },
-   "base": {
-    "ultima": "2026-11-28 11:51",
-    "em": "2026-11-28"
-   },
-   "novas": 0,
-   "enquadramento": "Em 60 dias, foram noticiados eventos diversos, incluindo a discussão de temas de transportes, uma comissão de inquérito sobre a Polícia Judiciária e a segurança da Força Aérea. Não existe informação específica sobre incêndios rurais nesta amostra."
-  },
-  "2026-12-02-48819-classifica-o-digital-dos-exames-nacionais-2": {
-   "titulo": "Classificação digital dos exames nacionais 2025-2026",
-   "meta": "Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 · Reunião n.º 3 · quarta, 2 dez, 17h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-09-29",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/09/29/da-ma-impressao-aos-codigos-qr-deloitte-aponta-varias-falhas-na-correcao-dos-exames-nacionais/",
-     "sintese": "A Deloitte identificou falhas no processo dos exames nacionais, incluindo problemas na impressão das provas, na leitura de códigos QR e na correção de perguntas de escolha múltipla, conforme reportado pelo Governo.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-09-30",
-     "fonte": "SAPO Tek",
-     "url": "https://tek.sapo.pt/noticias/ciencia/artigos/exames-nacionais-o-plano-b-para-os-codigos-qr-tambem-falhou-e-espalhou-erros-pela-correcao-digital/",
-     "sintese": "A Deloitte e o JNE indicaram que o mecanismo alternativo de leitura do número convencional teve pior desempenho do que os códigos QR, propagando erros, e que um novo algoritmo foi necessário para resolver o problema na segunda fase.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-03",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/pais/andre-ventura-vai-presidir-a-comissao-parlamentar-de-inquerito-a-luis-neves_v1769346",
-     "sintese": "André Ventura anunciou que presidiria à comissão de inquérito proposta pelo seu partido a Luís Neves, prometendo imparcialidade e participação de todos os partidos.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-07",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/politica/amp/comissoes-parlamentares-de-inquerito-aos-exames-nacionais-e-a-luis-neves-ja-tem-data-marcada",
-     "sintese": "O presidente do Chega, André Ventura, anunciou que presidiria à comissão de inquérito proposta pelo seu partido a Luís Neves, assegurando a imparcialidade e a participação de todos os partidos.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-07",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/pais/politica/2026-10-07-comissoes-de-inquerito-a-luis-neves-e-exames-nacionais-tomam-posse-este-mes-mas-podem-arrancar--so--no-final-do-ano-07cd8d1f",
-     "sintese": "As comissões parlamentares de inquérito aos exames nacionais e a Luís Neves foram marcadas para este mês, embora a sua arranque possa ocorrer no final do ano.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-10",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/o-que-e-e-para-que-serve-uma-comissao-parlamentar-de-inquerito",
-     "sintese": "As comissões de inquérito a Luís Neves e exames nacionais tomaram posse este mês, mas a sua atividade poderá começar mais tarde no final do ano.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-13",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/topic/comisso-parlamentar-de-inqurito-aos-negcios-dos-incndios-rurais",
-     "sintese": "O explicador esclarece a função das comissões parlamentares de inquérito, que são instrumentos do poder legislativo para investigar assuntos de interesse público.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-14",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/politica/2026/10/14/exames-nacionais-aguiar-branco-pede-aos-deputados-que-evitem-jogos-partidarios/489142/",
-     "sintese": "A comissão parlamentar de inquérito sobre exames nacionais foi suspensa até 2 de dezembro.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-14",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/parlamento/2026-10-14-aguiar-branco-pede-que-cpi-sobre-exames-nacionais-nao-fique-refem-de-jogos-partidarios-51630948?utm_source=expresso&utm_medium=category&utm_campaign=WEB&utm_content=/parlamento/2026-10-14-aguiar-branco-pede-que-cpi-sobre-exames-nacionais-nao-fique-refem-de-jogos-partidarios-51630948",
-     "sintese": "A comissão parlamentar de inquérito sobre exames nacionais foi suspensa até 2 de dezembro.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-23",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/10/23/sociedade/noticia/ministerio-garante-pagamentos-reapreciacoes-exames-nacionais-estao-2192480",
-     "sintese": "Estudantes exigem o fim dos exames nacionais, alegando que penalizam alunos mais pobres.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-26",
-     "fonte": "Dinheiro Vivo",
-     "url": "https://www.dn.pt/pol%C3%ADtica/iniciativa-liberal-chama-pessoas-por-identificar-a-serem-ouvidas-na-cpi-dos-exames-nacionais",
-     "sintese": "O Ministério garante que os pagamentos de reapreciações dos exames nacionais estão a ser efetuados.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-27",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/comissao-parlamentar-de-inquerito-sobre-exames-suspensa-ate-02-de-dezembro/",
-     "sintese": "A Iniciativa Liberal chamou pessoas para serem ouvidas na CPI dos exames nacionais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-27",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/comissao-parlamentar-de-inquerito/cpi/comissao-parlamentar-de-inquerito-sobre-exames-nacionais-suspensa-ate-2-de-dezembro/20261027/6ae0dd81d34e9a786e75e0f4",
-     "sintese": "A comissão parlamentar de inquérito sobre exames nacionais foi suspensa até 2 de dezembro.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-30",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/sociedade/estudantes-exigem-fim-dos-exames-nacionais-por-penalizarem-alunos-mais-pobres",
-     "sintese": "Estudantes exigem o fim dos exames nacionais, defendendo uma valorização da avaliação contínua.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-30",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/10/30/estudantes-exigem-fim-dos-exames-nacionais-por-penalizarem-alunos-mais-pobres/",
-     "sintese": "Estudantes exigem o fim dos exames nacionais, alegando que privilegiam quem pode pagar a sua educação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-02",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/ranking-das-escolas/2025/2026-11-02-exames-nacionais-do-secundario-veja-o-mapa-interativo-de-todas-as-escolas-secundarias-9e7e6a7e",
-     "sintese": "Foi apresentado um mapa interativo de todas as escolas secundárias para os exames nacionais do secundário.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-12",
-     "fonte": "TSF",
-     "url": "https://www.tsf.pt/programa/nao-alinhados-com-monica-quintela?ep=18147599",
-     "sintese": "O desgaste da Comissão Parlamentar de Inquérito aos exames nacionais será enorme, de acordo com um especialista.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/26/pgr-e-csm-juntam-se-para-reforcar-formacao-de-juizes-e-procuradores/",
-     "sintese": "A PGR e o CSM vão articular a formação de juízes e procuradores.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 18,
-    "encontradas": 89
-   },
-   "base": {
-    "ultima": "2026-11-26 01:36",
-    "em": "2026-11-27"
-   },
-   "novas": 1,
-   "enquadramento": "Nos últimos meses, a cobertura mediática tem-se focado na investigação parlamentar sobre falhas na classificação digital dos exames nacionais, com destaque para problemas técnicos como a impressão das provas, a leitura de códigos QR e a correção de perguntas de escolha múltipla. A comissão parlamentar de inquérito, presidida por André Ventura, tem sido o centro desta discussão, com apelos à imparcialidade e à transparência. O Ministério da Educação tem assegurado que as reapreciações estão a ser efetuadas, enquanto os estudantes exigem o fim dos exames. A cobertura evoluiu de problemas técnicos para questões políticas e de responsabilidade, com a investigação a abranger contratações e potenciais irregularidades."
-  },
-  "2026-12-02-48802-interven-o-de-lu-s-neves-na-pol-cia-judici": {
-   "titulo": "Intervenção de Luís Neves na Polícia Judiciária",
-   "meta": "Comissão Parlamentar de Inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram · Reunião n.º 4 · quarta, 2 dez, 18h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-14",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/justica/2026-10-14-bancos-carregosa-e-banco-angolano-de-investimento-alvos-de-buscas-da-policia-judiciaria-e-da-autoridade-tributaria-1e88b946?utm_source=expresso&utm_medium=content&utm_campaign=WEB&utm_content=/justica/2026-10-14-bancos-carregosa-e-banco-angolano-de-investimento-alvos-de-buscas-da-policia-judiciaria-e-da-autoridade-tributaria-1e88b946",
-     "sintese": "A Polícia Judiciária realizou buscas em bancos Carregosa e Banco Angolano de Investimento, e a Autoridade Tributária participou nas operações.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-20",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/policia-judiciaria-e-um-pilar-da-democracia-diz-presidente-na-celebracao-do-81o-aniversario/",
-     "sintese": "O Presidente da República elogiou a Polícia Judiciária, afirmando que soube evoluir e adaptar-se às transformações da sociedade.",
-     "natureza": "positivo",
-     "naturezaLabel": "Positiva"
-    },
-    {
-     "data": "2026-11-04",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/04/sociedade/noticia/alvaro-pires-afastado-cargo-director-financeiro-policia-judiciaria-2193694",
-     "sintese": "Álvaro Pires foi afastado do cargo de diretor financeiro da Polícia Judiciária.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-23",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/crime/pj/tecnico-de-laboratorio-da-policia-judiciaria-detido-esta-indiciado-por-mais-de-200-crimes/20261123/6b048a1c0cf2c0fc744b747f",
-     "sintese": "Um técnico de laboratório da Polícia Judiciária foi detido e indiciado por mais de 200 crimes.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/portugal/detalhe/policia-judiciaria-investiga-morte-de-bebe-em-tanque",
-     "sintese": "A Polícia Judiciária investiga a morte de um bebé num tanque.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/pais/homem-de-22-anos-detido-em-viseu-por-coacao-sexual-e-pornografia-de-menores_n1782008",
-     "sintese": "Um homem de 22 anos foi detido em Viseu por coação sexual e pornografia de menores.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-28",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/portugal/amp/111-elementos-sairam-da-psp-para-a-policia-judiciaria-em-cinco-anos",
-     "sintese": "111 elementos da PSP saíram para a Polícia Judiciária em cinco anos.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    }
-   ],
-   "amostra": {
-    "analisadas": 7,
-    "encontradas": 137
-   },
-   "base": {
-    "ultima": "2026-11-28 00:30",
-    "em": "2026-11-28"
-   },
-   "novas": 0,
-   "enquadramento": "A Polícia Judiciária esteve envolvida em várias operações, incluindo buscas a bancos e investigações de crimes graves, e a sua atuação foi elogiada pelo Presidente da República. A comissão parlamentar investiga a atuação de Luís Neves como diretor da Polícia Judiciária entre 2018 e 2026."
-  },
   "2026-12-03-48803-ministro-da-educa-o-ci-ncia-e-inova-o-ferna": {
    "titulo": "Ministro da Educação, Ciência e Inovação, Fernando Alexandre: Programa FCT-Tenure e Aliança Ciência",
    "meta": "Comissão de Educação e Ciência · Reunião n.º 60 · quinta, 3 dez, 14h00",
@@ -2506,84 +1380,6 @@
    },
    "novas": 0,
    "enquadramento": "A Comissão de Educação e Ciência discute o cancelamento de programas de financiamento científico e as implicações para a investigação, com o Ministro da Educação, Ciência e Inovação, Fernando Alexandre, a apresentar o Programa FCT-Tenure e a Aliança Ciência. Deputados questionam o Governo sobre o futuro do emprego científico e a integridade dos dados escolares."
-  },
-  "2026-12-03-48821-inc-ndios-rurais": {
-   "titulo": "Incêndios Rurais",
-   "meta": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 54 · quinta, 3 dez, 17h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-14",
-     "fonte": "Dinheiro Vivo",
-     "url": "https://www.dn.pt/pol%C3%ADtica/incio-da-cpi-a-lus-neves-ventura-e-aguiar-branco-divergem-sobre-bloqueios-e-livre-quer-ouvir-lder-do-chega",
-     "sintese": "A divergência entre Ventura e Aguiar-Branco sobre bloqueios e a CPI a Luís Neves é mencionada, mas não está relacionada com incêndios rurais.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-23",
-     "fonte": "Observador",
-     "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1795/",
-     "sintese": "O Chega quer ouvir mais de 50 pessoas na CPI a Luís Neves, mas não há menção direta a incêndios rurais.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-27",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/27/cpi-a-luis-neves-aprova-audicao-de-montenegro-costa-e-ventura-mas-rejeita-a-de-marcelo/",
-     "sintese": "A CPI a Luís Neves aprova a audição de Montenegro, Costa e Ventura, mas não há menção direta a incêndios rurais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-25",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/mundo/europa/2026-11-25-forca-aerea-real-britanica-reforca-protecao-de-aeronaves-face-a-possiveis-ameacas-russas-a1b8b0c7",
-     "sintese": "A Força Aérea Real britânica transfere aeronaves para hangares devido a possíveis ameaças de drones russos, não estando relacionada com incêndios rurais.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/economia/opo-de-aeroporto-de-santarm-em-risco-devido-a-plataforma-logstica",
-     "sintese": "A opção de aeroporto de Santarém está em risco devido a uma plataforma logística, não estando relacionada com incêndios rurais.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/27/enter/noticia/hackers-invadem-principal-plataforma-computacao-nuvem-forca-aerea-eua-2196542",
-     "sintese": "Hackers invadem a principal plataforma de computação na 'nuvem' da Força Aérea dos EUA, não estando relacionada com incêndios rurais.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-28",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/mundo/ciberataque-atinge-infraestrutura-digital-da-forca-aerea-norte-americana_n1782183",
-     "sintese": "Ciberataque atinge a infraestrutura digital da Força Aérea norte-americana, não estando relacionada com incêndios rurais.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 7,
-    "encontradas": 319
-   },
-   "base": {
-    "ultima": "2026-11-28 11:51",
-    "em": "2026-11-28"
-   },
-   "novas": 0,
-   "enquadramento": "Durante 60 dias, foram noticiados eventos relacionados com a Força Aérea, incluindo a transferência de aeronaves devido a ameaças de drones russos, a opção de aeroporto de Santarém em risco devido a uma plataforma logística e ciberataques à infraestrutura digital da Força Aérea norte-americana. A comissão parlamentar de inquérito aos mandatos de Luís Neves à frente da Polícia Judiciária (PJ) também esteve em foco, com audições de figuras políticas."
   }
  },
  "destaques": [
@@ -2608,7 +1404,8 @@
    "pertinencia": "Imediato",
    "criterio": [
     "«proposta de lei» (DAPL)",
-    "comissão da área de cliente com pedidos à UPE (Ministro da Presidência; Secretário de Estado Adjunto da Presidência e Imigração) → Imediato"
+    "comissão da área de cliente com pedidos à UPE (Ministro da Presidência; Secretário de Estado Adjunto da Presidência e Imigração) → Imediato",
+    "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Manhã",
    "ligacoes": [
@@ -2617,13 +1414,9 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx"
     }
    ],
-   "varrimento": "2026-12-02-48747-comiss-o-de-assuntos-constitucionais-direit",
    "expressoes": [
-    "OE 2027",
-    "OE2027",
-    "Orçamento do Estado para 2027",
-    "Orçamento do Estado 2027",
-    "Proposta de Lei n.º 110/XVII"
+    "arguido colaborador",
+    "Estatuto do Arguido Colaborador"
    ],
    "cobertura": {
     "n": 346,
@@ -4732,7 +3525,9 @@
      ]
     ]
    },
-   "alterado": "2026-11-27"
+   "alterado": "2026-11-27",
+   "expressoesFixas": true,
+   "expressoesRevistas": true
   },
   {
    "tema": "Regime fiscal para pensionistas emigrantes",
@@ -4755,7 +3550,8 @@
    "pertinencia": "Imediato",
    "criterio": [
     "«orçamento do estado» (transversal)",
-    "assunto acompanhado pela área: Orçamento do Estado para 2027 — levantamento das propostas de alteração (DACDP, com apoio da UPE) → Imediato"
+    "assunto acompanhado pela área: Orçamento do Estado para 2027 — levantamento das propostas de alteração (DACDP, com apoio da UPE) → Imediato",
+    "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Manhã",
    "ligacoes": [
@@ -4783,9 +3579,9 @@
     ]
    },
    "expressoes": [
-    "IRS",
-    "Projeto de Lei",
-    "Código do IRS"
+    "pensionistas emigrantes",
+    "Programa Regressar",
+    "regime fiscal de apoio ao regresso"
    ],
    "cobertura": {
     "n": 39,
@@ -5052,7 +3848,8 @@
      ]
     ]
    },
-   "varrimento": "2026-12-02-48801-regime-fiscal-para-pensionistas-emigrantes"
+   "expressoesFixas": true,
+   "expressoesRevistas": true
   },
   {
    "tema": "Recuperação pós-cheias e atribuição de apoios",
@@ -5077,7 +3874,8 @@
    "criterio": [
     "«assuntos europeus» (DACDP)",
     "«reforma do estado» (transversal)",
-    "comissão da área de cliente com pedidos à UPE (Ministro Adjunto e da Reforma do Estado; Secretário de Estado para a Digitalização) → Imediato"
+    "comissão da área de cliente com pedidos à UPE (Ministro Adjunto e da Reforma do Estado; Secretário de Estado para a Digitalização) → Imediato",
+    "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Manhã",
    "ligacoes": [
@@ -5086,7 +3884,6 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/13CREPL/Paginas/default.aspx"
     }
    ],
-   "varrimento": "2026-12-02-48785-comiss-o-da-reforma-do-estado-e-poder-local",
    "cobertura": {
     "n": 0,
     "n7": 0,
@@ -5113,7 +3910,15 @@
      "Comunidade Intermunicipal do Alentejo Litoral",
      "pegada legislativa"
     ]
-   }
+   },
+   "expressoes": [
+    "pós-cheias",
+    "Clarisse Campos",
+    "apoios às cheias",
+    "consequências das cheias"
+   ],
+   "expressoesFixas": true,
+   "expressoesRevistas": true
   },
   {
    "tema": "Audiência com a Direção da Comissão de Concorrência da ICC Portugal",
@@ -5191,7 +3996,8 @@
    "uo": [],
    "pertinencia": "Imediato",
    "criterio": [
-    "comissão da área de cliente com pedidos à UPE (Ministra do Ambiente e Energia) → Imediato"
+    "comissão da área de cliente com pedidos à UPE (Ministra do Ambiente e Energia) → Imediato",
+    "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Tarde",
    "ligacoes": [
@@ -5200,7 +4006,6 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.aspx"
     }
    ],
-   "varrimento": "2026-12-02-48776-comiss-o-de-ambiente-e-energia",
    "cobertura": {
     "n": 150,
     "n7": 5,
@@ -6146,12 +4951,15 @@
     ]
    },
    "expressoes": [
-    "Alterações Climáticas",
-    "Vigilantes da Natureza",
-    "Estratégia Nacional de Adaptação",
-    "Estratégia 2030"
+    "vigilantes da natureza",
+    "voos noturnos",
+    "Urgeiriça",
+    "água para reutilização",
+    "Estratégia Nacional de Adaptação às Alterações Climáticas"
    ],
-   "alterado": "2026-11-27"
+   "alterado": "2026-11-27",
+   "expressoesFixas": true,
+   "expressoesRevistas": true
   },
   {
    "tema": "Audição do primeiro peticionário da Petição n.º 213/XVII/1.ª – Pela Revisão dos Critérios de Elegibilidade…",
@@ -6175,7 +4983,8 @@
    "pertinencia": "Imediato",
    "criterio": [
     "comissão da área de cliente com pedidos à UPE (Secretário de Estado da Economia; Secretário de Estado do Turismo, Comércio e Serviços) → Imediato",
-    "unidade pelo Amália: A DACDP pode coordenar a análise técnica das implicações políticas e setoriais da petição, enquanto a UPE pode fornecer dados estatísticos s"
+    "unidade pelo Amália: A DACDP pode coordenar a análise técnica das implicações políticas e setoriais da petição, enquanto a UPE pode fornecer dados estatísticos s",
+    "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Tarde",
    "ligacoes": [
@@ -6184,7 +4993,6 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx"
     }
    ],
-   "varrimento": "2026-12-02-48779-audi-o-do-primeiro-peticion-rio-da-peti-o-n",
    "cobertura": {
     "n": 0,
     "n7": 0,
@@ -6213,7 +5021,13 @@
      "Fixação de População"
     ]
    },
-   "alterado": "2026-11-27"
+   "alterado": "2026-11-27",
+   "expressoes": [
+    "territórios de baixa densidade",
+    "Portugal 2030"
+   ],
+   "expressoesFixas": true,
+   "expressoesRevistas": true
   },
   {
    "tema": "Audição de Peticionários (Relator: Deputado Pedro Roque (GP PSD)): Petição n.º 200/XVI/1 - Querem Tirar-nos a…",
@@ -6233,7 +5047,8 @@
    "uo": [],
    "pertinencia": "Imediato",
    "criterio": [
-    "comissão da área de cliente com pedidos à UPE (Ministra do Ambiente e Energia) → Imediato"
+    "comissão da área de cliente com pedidos à UPE (Ministra do Ambiente e Energia) → Imediato",
+    "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Tarde",
    "ligacoes": [
@@ -6242,7 +5057,6 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.aspx"
     }
    ],
-   "varrimento": "2026-12-03-48777-audi-o-de-peticion-rios-relator-deputado-pe",
    "cobertura": {
     "n": 1086,
     "n7": 102,
@@ -8687,7 +7501,12 @@
      "assinaturas",
      "Comissão Ambiente Energia"
     ]
-   }
+   },
+   "expressoes": [
+    "Albarquel"
+   ],
+   "expressoesFixas": true,
+   "expressoesRevistas": true
   }
  ],
  "agenda": [
@@ -11723,7 +10542,8 @@
    "pertinencia": "Vigilância",
    "criterio": [
     "«rtp» (UPE)",
-    "presença de membro do Governo → Vigilância"
+    "presença de membro do Governo → Vigilância",
+    "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Manhã",
    "ligacoes": [
@@ -11759,7 +10579,13 @@
      "Ministério da Cultura"
     ]
    },
-   "varrimento": "2026-12-02-48749-ministra-da-cultura-juventude-e-desporto-au"
+   "expressoes": [
+    "Ministra da Cultura",
+    "Conselho Geral Independente da RTP",
+    "Sofia Galvão"
+   ],
+   "expressoesFixas": true,
+   "expressoesRevistas": true
   },
   {
    "tema": "Comissão de Agricultura e Pescas",
@@ -11997,7 +10823,7 @@
    }
   },
   {
-   "tema": "Ministro da Educação, João de Deus Pinheiro: 40 anos da Lei de Bases do Sistema Educativo",
+   "tema": "Sessão comemorativa dos 40 anos da Lei de Bases do Sistema Educativo",
    "data": "2026-12-02",
    "hora": "11h00",
    "interveniente": "",
@@ -12014,9 +10840,9 @@
    "uo": [
     "DACDP"
    ],
-   "pertinencia": "Vigilância",
+   "pertinencia": "Registo",
    "criterio": [
-    "presença de membro do Governo → Vigilância"
+    "revisão humana (correcoes.csv)"
    ],
    "periodo": "Manhã",
    "ligacoes": [
@@ -12049,7 +10875,7 @@
      "Parlamento"
     ]
    },
-   "varrimento": "2026-12-02-48791-ministro-da-educa-o-jo-o-de-deus-pinheiro-4"
+   "validado": true
   },
   {
    "tema": "Ministra do Trabalho, Solidariedade e Segurança Social, Prof: Proteção Social e Trabalho em Condições Extremas",
@@ -12676,7 +11502,8 @@
    "pertinencia": "Vigilância",
    "criterio": [
     "«comissão parlamentar de inquérito» → Vigilância",
-    "dossier acompanhado: Incêndios (UPE-2026-014) → Vigilância"
+    "dossier acompanhado: Incêndios (UPE-2026-014) → Vigilância",
+    "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Tarde",
    "ligacoes": [],
@@ -12695,10 +11522,9 @@
     ]
    },
    "expressoes": [
-    "CPI",
-    "Força Aérea",
-    "Logística",
-    "Tenente-General"
+    "meios aéreos",
+    "incêndios rurais",
+    "combate aos incêndios"
    ],
    "cobertura": {
     "n": 316,
@@ -14627,8 +13453,9 @@
      ]
     ]
    },
-   "varrimento": "2026-12-02-48820-inc-ndios-rurais",
-   "alterado": "2026-11-27"
+   "alterado": "2026-11-27",
+   "expressoesFixas": true,
+   "expressoesRevistas": true
   },
   {
    "tema": "Classificação digital dos exames nacionais 2025-2026",
@@ -14650,7 +13477,8 @@
    ],
    "pertinencia": "Vigilância",
    "criterio": [
-    "«comissão parlamentar de inquérito» → Vigilância"
+    "«comissão parlamentar de inquérito» → Vigilância",
+    "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Tarde",
    "ligacoes": [],
@@ -14669,10 +13497,9 @@
     ]
    },
    "expressoes": [
-    "Comissão Parlamentar de Inquérito",
-    "Procuradoria-Geral da República",
-    "Regime Jurídico dos Inquéritos Parlamentares",
-    "Exames nacionais"
+    "exames nacionais",
+    "classificação digital",
+    "inflação de notas"
    ],
    "cobertura": {
     "n": 89,
@@ -15239,7 +14066,8 @@
      ]
     ]
    },
-   "varrimento": "2026-12-02-48819-classifica-o-digital-dos-exames-nacionais-2"
+   "expressoesFixas": true,
+   "expressoesRevistas": true
   },
   {
    "tema": "Visita à exposição “30 anos do Centro Cultural Português”",
@@ -15339,7 +14167,8 @@
    ],
    "pertinencia": "Vigilância",
    "criterio": [
-    "«comissão parlamentar de inquérito» → Vigilância"
+    "«comissão parlamentar de inquérito» → Vigilância",
+    "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Tarde",
    "ligacoes": [],
@@ -15358,9 +14187,10 @@
     ]
    },
    "expressoes": [
-    "Comissão de Inquérito Parlamentar",
-    "Polícia Judiciária",
-    "Luís Neves"
+    "inquérito a Luís Neves",
+    "comissão de inquérito a Luís Neves",
+    "CPI a Luís Neves",
+    "Luís Neves enquanto diretor"
    ],
    "cobertura": {
     "n": 137,
@@ -16215,7 +15045,8 @@
      ]
     ]
    },
-   "varrimento": "2026-12-02-48802-interven-o-de-lu-s-neves-na-pol-cia-judici"
+   "expressoesFixas": true,
+   "expressoesRevistas": true
   },
   {
    "tema": "Audiências do Grupo Parlamentar do PCP",
@@ -17289,7 +16120,8 @@
    "pertinencia": "Vigilância",
    "criterio": [
     "«comissão parlamentar de inquérito» → Vigilância",
-    "dossier acompanhado: Incêndios (UPE-2026-014) → Vigilância"
+    "dossier acompanhado: Incêndios (UPE-2026-014) → Vigilância",
+    "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Tarde",
    "ligacoes": [],
@@ -17311,10 +16143,9 @@
     ]
    },
    "expressoes": [
-    "CPI",
-    "Força Aérea",
-    "Logística",
-    "Incêndios Rurais"
+    "meios aéreos",
+    "incêndios rurais",
+    "combate aos incêndios"
    ],
    "cobertura": {
     "n": 319,
@@ -19261,8 +18092,9 @@
      ]
     ]
    },
-   "varrimento": "2026-12-03-48821-inc-ndios-rurais",
-   "alterado": "2026-11-27"
+   "alterado": "2026-11-27",
+   "expressoesFixas": true,
+   "expressoesRevistas": true
   },
   {
    "tema": "Grupo de Trabalho - Audição de Peticionários e Audiências",
