@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48819@ar-preview
-DTSTAMP:20261130T122051Z
+DTSTAMP:20261130T124829Z
 DTSTART:20261202T170000Z
 DTEND:20261202T190000Z
 SUMMARY:AR · Classificação digital dos exames nacionais 2025-2026
@@ -15,10 +15,11 @@ DESCRIPTION:Comissão Parlamentar de Inquérito relativa às decisões\, c
  ontratações e responsabilidades na conceção e execução da classific
  ação digital dos exames nacionais de 2025 e 2026 · Reunião n.º 3 · 
  Sala 2\nSíntese: Após Plenário\; Deliberação sobre a metodologia par
- a a realização das audições aprovadas\nEmissões em direto (quando ho
- uver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github
- .io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://canal.parlamento.pt/
+ a a realização das audições aprovadas\nPágina na AR: https://agenda.
+ parlamento.pt/?contentAnchor=48819\nEmissões em direto (quando houver): 
+ https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-
+ preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48819
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

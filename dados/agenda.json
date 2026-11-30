@@ -843,10 +843,16 @@
     "novos": 1,
     "alterados": 2,
     "retirados": 0
+   },
+   {
+    "data": "2026-11-30",
+    "novos": 0,
+    "alterados": 1,
+    "retirados": 0
    }
   ],
-  "atualizado": "2026-11-30T12:15+00:00",
-  "atualizadoLabel": "30 de novembro, 12h15",
+  "atualizado": "2026-11-30T12:41+00:00",
+  "atualizadoLabel": "30 de novembro, 12h41",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "27 de novembro"
@@ -1351,7 +1357,7 @@
   },
   "2026-12-02-48801-regime-fiscal-para-pensionistas-emigrantes": {
    "titulo": "Regime fiscal para pensionistas emigrantes",
-   "meta": "Comissão de Orçamento, Finanças e Administração Pública · Reunião n.º 149 · quarta, 2 dez, 10h00",
+   "meta": "Comissão de Orçamento, Finanças e Administração Pública · Reunião n.º 149 · Sala 10 · quarta, 2 dez, 10h00",
    "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -2422,6 +2428,172 @@
    },
    "novas": 0,
    "enquadramento": "Nos últimos seis meses, a cobertura mediática focou-se principalmente em questões relacionadas com a aquisição de novas fragatas para a Marinha Portuguesa, envolvendo a Airbus Helicopters e a NTGroup. A Airbus está a avaliar a possibilidade de renovar os helicópteros das fragatas, enquanto a NTGroup, uma empresa portuguesa, teve as suas reivindicações financeiras e negociações com a Fincantieri destacadas. Entretanto, a cobertura também incluiu discussões sobre a melhoria das condições de trabalho dos técnicos da AIMA, com pedidos de aumentos salariais e melhorias nas condições de atendimento. Não foram reportadas notícias diretamente relacionadas com a agenda da Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias."
+  },
+  "2026-12-02-48786-comiss-o-de-agricultura-e-pescas": {
+   "titulo": "Comissão de Agricultura e Pescas",
+   "meta": "Comissão de Agricultura e Pescas · Reunião n.º 74 · quarta, 2 dez, 10h00",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [
+    {
+     "data": "2026-10-01",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/10/01/ps-pede-audicao-urgente-do-ministro-da-agricultura-sobre-gravidade-da-situacao-do-setor/",
+     "sintese": "O PS solicitou uma audição urgente do ministro da Agricultura, acusando o Governo de não responder aos pedidos das estruturas representativas do setor e alertando para o risco de perda de relevância nas negociações dos Fundos Agrícolas Europeus.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-10-01",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/10/01/ps-pede-audicao-urgente-do-ministro-da-agricultura-sobre-gravidade-da-situacao-do-setor/",
+     "sintese": "O PS reiterou a sua preocupação com a situação do setor agrícola, reiterando a necessidade de uma resposta urgente do Governo face aos desafios enfrentados pelas estruturas representativas.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-10-06",
+     "fonte": "CNN Portugal",
+     "url": "https://cnnportugal.iol.pt/animais/chip/animais-de-companhia-estao-a-ser-vendidos-online-com-chip-e-numero-de-criador-falsos/20261006/6ac5324ed34e53c759c752fe",
+     "sintese": "Animais de companhia estão a ser vendidos online com chip e número de criador falsos",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-10-12",
+     "fonte": "SIC Notícias",
+     "url": "https://sicnoticias.pt/pais/2026-10-12-ministro-da-agricultura-diz-que-so-em-2027-e-que-havera-162-milhoes-de-euros-em-apoios-344f8f29",
+     "sintese": "O Ministro da Agricultura afirmou que os apoios financeiros para o setor agrícola só estarão disponíveis em 2027, gerando alguma preocupação sobre a resposta imediata às necessidades dos agricultores.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-13",
+     "fonte": "Açoriano Oriental",
+     "url": "https://www.acorianooriental.pt/noticia/omv-discorda-da-dispensa-de-uso-de-coleira-em-animais-de-companhia-381061",
+     "sintese": "O Ministro da Agricultura defendeu a necessidade de mais fundos europeus para o setor, enfatizando a importância do apoio financeiro para a sua sustentabilidade.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
+    },
+    {
+     "data": "2026-10-13",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/10/13/ministro-da-agricultura-e-mar-defende-mecanismo-europeu-de-resseguros-perante-falha-no-mercado/",
+     "sintese": "Ministro da Agricultura e Mar defende mecanismo europeu de resseguros perante falha no mercado",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-10-15",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/pais/3067415/ministro-da-agricultura-defende-mais-fundos-europeus-para-o-setor#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "Ministro da Agricultura defende mais fundos europeus para o setor",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-10-16",
+     "fonte": "Agroportal",
+     "url": "https://www.agroportal.pt/relatorio-de-2025-do-programa-de-apoios-financeiros-para-o-bem-estar-dos-animais-de-companhia/",
+     "sintese": "Relatório de 2025 do Programa de Apoios Financeiros para o Bem-Estar dos Animais de Companhia",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-10-23",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/10/23/ministro-da-agricultura-anuncia-linha-de-apoio-de-35-milhoes-de-euros-para-jovens-agricultores/",
+     "sintese": "O Ministro da Agricultura anunciou uma linha de apoio de 35 milhões de euros para jovens agricultores, demonstrando um compromisso com o apoio ao desenvolvimento do setor.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
+    },
+    {
+     "data": "2026-10-23",
+     "fonte": "Diário de Notícias",
+     "url": "https://www.dn.pt/economia/ministro-da-agricultura-anuncia-linha-de-apoio-de-35-milhes-para-jovens-agricultores",
+     "sintese": "O Ministro da Agricultura anunciou uma linha de apoio de 35 milhões de euros para jovens agricultores, reforçando o compromisso com o apoio ao desenvolvimento do setor.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
+    },
+    {
+     "data": "2026-10-29",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/10/29/veterinarios-entregam-peticao-na-assembleia-da-republica-para-baixar-iva-dos-cuidados-com-animais-de-companhia/",
+     "sintese": "Veterinários entregam petição na Assembleia da República para baixar IVA dos cuidados com animais de companhia",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-10-29",
+     "fonte": "Diário de Notícias",
+     "url": "https://www.dn.pt/economia/veterinrios-entregam-petio-na-ar-para-baixar-iva-dos-cuidados-com-animais-de-companhia",
+     "sintese": "Veterinários entregam petição na AR para baixar IVA dos cuidados com animais de companhia",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-03",
+     "fonte": "Agroportal",
+     "url": "https://www.agroportal.pt/ministro-da-agricultura-garante-reforco-financeiro-para-o-leader-no-qca-2028-20234-e-defende-maior-capacidade-de-intervencao-dos-grupos-de-acao-local/",
+     "sintese": "Ministro da Agricultura garante reforço financeiro para o LEADER no QCA 2028-20234 e defende maior capacidade de intervenção dos Grupos de Ação Local",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-04",
+     "fonte": "Executive Digest",
+     "url": "https://executivedigest.sapo.pt/lisboa-prepara-novas-regras-para-proteger-os-animais-de-companhia-saiba-o-que-esta-em-causa-2/",
+     "sintese": "Lisboa prepara novas regras para proteger os animais de companhia: saiba o que está em causa",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-06",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/economia/oe2027-ministro-anuncia-maior-orcamento-de-sempre_v1777410",
+     "sintese": "O Ministro da Agricultura anunciou um orçamento de 1600 milhões de euros para o Ministério da Agricultura, afirmando que será o maior de sempre, demonstrando um compromisso com o investimento no setor.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
+    },
+    {
+     "data": "2026-11-11",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/pais/3082635/animais-de-companhia-psp-recorda-os-cuidados-a-ter-durante-o-mau-tempo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "Animais de companhia? PSP recorda os cuidados a ter durante o mau tempo",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-14",
+     "fonte": "Agroportal",
+     "url": "https://www.agroportal.pt/ministro-da-agricultura-e-mar-jose-manuel-fernandes-alerta-para-os-desafios-do-mundo-rural-e-a-protecao-das-exploracoes-agricolas/",
+     "sintese": "Ministro da Agricultura e Mar, José Manuel Fernandes, alerta para os desafios do mundo rural e a proteção das explorações agrícolas",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-16",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/pais/3084842/ministro-da-agricultura-elogia-investigacao-sobre-lamas-de-etar#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "Ministro da Agricultura elogia investigação sobre lamas de ETAR",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    }
+   ],
+   "amostra": {
+    "analisadas": 18,
+    "encontradas": 71
+   },
+   "base": {
+    "ultima": "2026-11-24 09:39",
+    "em": "2026-11-30"
+   },
+   "novas": 0,
+   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em questões relacionadas com a agricultura e o setor animal, com um número significativo de notícias a destacar desafios e propostas de apoio. O PS criticou o Governo por não responder adequadamente aos pedidos do setor agrícola, levantando preocupações sobre a perda de relevância nas negociações dos Fundos Agrícolas Europeus. Foram anunciados vários apoios financeiros, como uma linha de 35 milhões de euros para jovens agricultores e um reforço financeiro para o programa LEADER, demonstrando uma resposta positiva a algumas das necessidades do setor. O Ministro da Agricultura e Mar defendeu a necessidade de um mecanismo europeu de resseguros para mitigar os riscos associados às alterações climáticas e às pragas, evidenciando a importância da resiliência do setor. Embora algumas notícias tenham abordado questões ambientais e de bem-estar animal, estas não estão diretamente relacionadas com a agenda da Comissão de Agricultura e Pescas."
   }
  },
  "destaques": [
@@ -2559,13 +2731,517 @@
    "varrimento": "2026-12-02-48747-comiss-o-de-assuntos-constitucionais-direit"
   },
   {
+   "tema": "Comissão de Agricultura e Pescas",
+   "data": "2026-12-02",
+   "hora": "10h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Agricultura e Pescas · Reunião n.º 74",
+   "resumo": "Informações.\n Votação do Plano de Atividades para a 2.ª Sessão Legislativa com as propostas apresentadas pelos grupos parlamentares.\n Discussão e votação do relatório referente à Proposta de Lei n.º 93/XVII/1.ª (ALRAM) – Quinta alteração à Lei n.º 54/2005, de 15 de novembro, que estabelece a titular",
+   "ordemTrabalhos": "Informações.\n Votação do Plano de Atividades para a 2.ª Sessão Legislativa com as propostas apresentadas pelos grupos parlamentares.\n Discussão e votação do relatório referente à Proposta de Lei n.º 93/XVII/1.ª (ALRAM) – Quinta alteração à Lei n.º 54/2005, de 15 de novembro, que estabelece a titularidade dos recursos hídricos. Relator: Deputado Filipe Sousa (JPP).\n Fixação da redação final do texto relativo ao Projeto de Resolução n.º 1184/XVII/1.ª (CH) – Pela atualização do diagnóstico e reforço da rede de Centros de Recolha Oficial de animais de companhia.\n Fixação da redação final:\n relativa à fusão entre o texto de substituição do Projeto de Lei n.º 528/XVII/1.ª (PAN) – Regula a contenção e treino de animais de companhia, vedando a comercialização e utilização de “coleiras de choque” e de “coleiras estranguladoras'', procedendo à décima alteração ao Decreto-Lei n.º 276/2001, de 17 de outubro e o texto de substituição do Projeto de Lei n.º 581/XVII/1.ª (PAN) – Regula o acorrentamento e o alojamento permanente em varandas e espaços afins, e prevê a implementação do Plano Nacional de Desacorrentamento.\n Ou\n relativa ao texto de substituição do Projeto de Lei n.º 528/XVII/1.ª (PAN) – Regula a contenção e treino de animais de companhia, vedando a comercialização e utilização de “coleiras de choque” e de “coleiras estranguladoras'', procedendo à décima alteração ao Decreto-Lei n.º 276/2001, de 17 de outubro.\n relativa ao texto de substituição do Projeto de Lei n.º 581/XVII/1.ª (PAN) – Regula o acorrentamento e o alojamento permanente em varandas e espaços afins, e prevê a implementação do Plano Nacional de Desacorrentamento.\n Discussão e votação do Projeto de Voto n.º 794/XVII/2.ª (PSD) – De saudação pelo Dia Mundial da Alimentação.\n Apreciação da nota de admissibilidade da Petição n.º 245/XVII/2.ª – Controle ÉTICO de javalis; 5082 assinaturas; Cabe ao GP do CH.\n Discussão e votação na especialidade do Projeto de Lei n.º 236/XVII/1.ª (JPP) – Uso exclusivo de aguardente vínica com origem e produção na RDD na beneficiação do Vinho do Porto e do Moscatel do Douro, alterando o Decreto-Lei n.º 106/2025, de 15 de setembro (e propostas de alteração apresentadas pelo GP do PSD).\n Petição para conhecimento:\n– Petição n.º 260/XVII/2.ª – Redução do IVA dos Serviços Médico Veterinários para 6%: por cuidados de saúde veterinários acessíveis para todos – 8042 assinaturas (Baixou à Comissão de Orçamento, Finanças e Administração Pública, com conhecimento à Comissão de Agricultura e Pescas).\n Informação sobre iniciativas europeias:\n– COM/2026/0960 – CARTA RETIFICATIVA N.º 1 AO PROJETO DE ORÇAMENTO GERAL PARA O EXERCÍCIO DE 2027 Ajustamentos das necessidades estimadas para as despesas agrícolas. Outros ajustamentos e atualizações técnicas;\n– COM/2026/0547 – Proposta de REGULAMENTO DO CONSELHO relativo à repartição das possibilidades de pesca previstas no Protocolo de Aplicação do Acordo de Parceria no domínio da Pesca Sustentável entre a União Europeia e a República da Maurícia (2026-2030);\n– COM/2026/0545 – Proposta de DECISÃO DO CONSELHO relativa à celebração do Acordo de Parceria no domínio da Pesca Sustentável entre a União Europeia e a República da Maurícia e do seu protocolo de aplicação (2026-2030);\n– COM/2026/0589 – RELATÓRIO DA COMISSÃO AO PARLAMENTO EUROPEU E AO CONSELHO sobre o exercício da delegação de poderes conferida à Comissão nos termos do Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho, de 22 de maio de 2012, relativo à disponibilização no mercado e à utilização de produtos biocidas, em conformidade com o artigo 83.º, n.º 2, do mesmo regulamento;\n– COM/2026/0562 – Proposta de DECISÃO DO CONSELHO relativa à posição a tomar em nome da União Europeia no âmbito do Conselho dos Membros do Conselho Oleícola Internacional no respeitante à norma comercial aplicável aos azeites e aos óleos de bagaço de azeitona e a dois métodos de análise;\n– COM/2026/0537 – Proposta de DECISÃO DO CONSELHO relativa à posição a adotar, em nome da União Europeia, no âmbito do Comité Misto do EEE, sobre a alteração do anexo II (Regulamentação técnica, normas, ensaios e certificação) e do Protocolo n.º 37 (que contém a lista prevista no artigo 101.º) do Acordo EEE (Diretiva Mel);\n– COM/2026/0715 – RELATÓRIO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES sobre a simplificação, a aplicação e a execução;\n– COM/2026/0613 – Proposta de REGULAMENTO DO CONSELHO que altera o Regulamento (UE) 2021/2283 relativo à abertura e ao modo de gestão de contingentes pautais autónomos da União para determinados produtos agrícolas e industriais;\n– COM/2026/0612 – Proposta de REGULAMENTO DO CONSELHO que altera o Regulamento (UE) 2021/2278 que suspende os direitos da pauta aduaneira comum referidos no artigo 56.º, n.º 2, alínea c), do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho para certos produtos agrícolas e industriais.\n 11. Outros assuntos.",
+   "orgao": "Comissão de Agricultura e Pescas",
+   "id_ar": 48786,
+   "chave": "ar-48786",
+   "dataLabel": "quarta, 2 dez",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "DAPL",
+    "DCIRI"
+   ],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "«proposta de lei» (DAPL)",
+    "«diretiva» (DAPL)",
+    "«união europeia» (DCIRI)",
+    "comissão acompanhada pela área (Ministro da Agricultura e Mar — gabinete com quem a área já trabalhou) → Imediato",
+    "expressões de pesquisa revistas pela UPE"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.aspx"
+    }
+   ],
+   "cobertura": {
+    "n": 71,
+    "n7": 2,
+    "n7ant": 3,
+    "dias": 60,
+    "ref": "2026-11-30",
+    "metodo": "expressoes",
+    "ultima": "2026-11-24 09:39",
+    "ultimas": [
+     {
+      "data": "2026-11-24",
+      "fonte": "Expresso",
+      "titulo": "Quercus contesta instalação de centro de dados para inteligência artificial em Coruche",
+      "url": "https://expresso.pt/sustentabilidade/ambiente/2026-11-24-quercus-contesta-instalacao-de-centro-de-dados-para-inteligencia-artificial-em-coruche-2820e1d0"
+     },
+     {
+      "data": "2026-11-24",
+      "fonte": "Jornal Económico",
+      "titulo": "Quercus contesta instalação de centro de dados para inteligência artificial em Coruche",
+      "url": "https://jornaleconomico.sapo.pt/noticias/quercus-contesta-instalacao-de-centro-de-dados-para-inteligencia-artificial-em-coruche/"
+     },
+     {
+      "data": "2026-11-23",
+      "fonte": "Observador",
+      "titulo": "Animais de companhia: o que os faz viver mais?",
+      "url": "https://observador.pt/especiais/animais-de-companhia-o-que-os-faz-viver-mais/"
+     }
+    ],
+    "todas": [
+     [
+      "2026-11-24 09:39",
+      "Expresso",
+      "Quercus contesta instalação de centro de dados para inteligência artificial em Coruche",
+      "https://expresso.pt/sustentabilidade/ambiente/2026-11-24-quercus-contesta-instalacao-de-centro-de-dados-para-inteligencia-artificial-em-coruche-2820e1d0"
+     ],
+     [
+      "2026-11-24 09:11",
+      "Jornal Económico",
+      "Quercus contesta instalação de centro de dados para inteligência artificial em Coruche",
+      "https://jornaleconomico.sapo.pt/noticias/quercus-contesta-instalacao-de-centro-de-dados-para-inteligencia-artificial-em-coruche/"
+     ],
+     [
+      "2026-11-23 14:58",
+      "Observador",
+      "Animais de companhia: o que os faz viver mais?",
+      "https://observador.pt/especiais/animais-de-companhia-o-que-os-faz-viver-mais/"
+     ],
+     [
+      "2026-11-20 16:34",
+      "Açoriano Oriental",
+      "\"Inaceitável\" Comissão Europeia esquecer 900 ME para os Açores e Madeira",
+      "https://www.acorianooriental.pt/noticia/inaceitavel-comissao-europeia-esquecer-900-me-para-os-acores-e-madeira-382265"
+     ],
+     [
+      "2026-11-19 14:40",
+      "Agroportal",
+      "Magusto reúne colaboradores do IVV com a presença do Ministro da Agricultura e Mar",
+      "https://www.agroportal.pt/magusto-reune-colaboradores-do-ivv-com-a-presenca-do-ministro-da-agricultura-e-mar/"
+     ],
+     [
+      "2026-11-16 13:59",
+      "Notícias ao Minuto",
+      "Ministro da Agricultura elogia investigação sobre lamas de ETAR",
+      "https://www.noticiasaominuto.com/pais/3084842/ministro-da-agricultura-elogia-investigacao-sobre-lamas-de-etar#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-11-16 13:51",
+      "Jornal Económico",
+      "Ministro da Agricultura enaltece investigação sobre crimes ambientais com lamas de ETAR",
+      "https://jornaleconomico.sapo.pt/noticias/ministro-da-agricultura-enaltece-investigacao-sobre-crimes-ambientais-com-lamas-de-etar/"
+     ],
+     [
+      "2026-11-14 06:24",
+      "Agroportal",
+      "Ministro da Agricultura e Mar, José Manuel Fernandes, alerta para os desafios do mundo rural e a proteção das explorações agrícolas",
+      "https://www.agroportal.pt/ministro-da-agricultura-e-mar-jose-manuel-fernandes-alerta-para-os-desafios-do-mundo-rural-e-a-protecao-das-exploracoes-agricolas/"
+     ],
+     [
+      "2026-11-11 19:10",
+      "Público",
+      "PAN pediu activação de planos de contingência e protecção dos animais",
+      "https://www.publico.pt/2026/11/11/azul/noticia/pan-pediu-activacao-planos-contingencia-proteccao-animais-2194627"
+     ],
+     [
+      "2026-11-11 19:06",
+      "Notícias ao Minuto",
+      "Animais de companhia? PSP recorda os cuidados a ter durante o mau tempo",
+      "https://www.noticiasaominuto.com/pais/3082635/animais-de-companhia-psp-recorda-os-cuidados-a-ter-durante-o-mau-tempo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-11-10 13:27",
+      "Ambiente Magazine",
+      "COP31: Portugal defende papel central dos agricultores na resposta climática e prepara acordo florestal com a Turquia",
+      "https://www.ambientemagazine.com/cop31-portugal-defende-papel-central-dos-agricultores-na-resposta-climatica-e-prepara-acordo-florestal-com-a-turquia/"
+     ],
+     [
+      "2026-11-09 13:30",
+      "Ambiente Magazine",
+      "Algarve investe mais de nove milhões de euros em tecnologia para melhorar a gestão da água",
+      "https://www.ambientemagazine.com/algarve-investe-mais-de-nove-milhoes-de-euros-em-tecnologia-para-melhorar-a-gestao-da-agua/"
+     ],
+     [
+      "2026-11-09 07:48",
+      "Agroportal",
+      "Ministro da Agricultura e Mar destaca qualidade e afirmação internacional dos vinhos portugueses na Expovina 2026",
+      "https://www.agroportal.pt/ministro-da-agricultura-e-mar-destaca-qualidade-e-afirmacao-internacional-dos-vinhos-portugueses-na-expovina-2026/"
+     ],
+     [
+      "2026-11-08 13:35",
+      "Observador",
+      "PS e Chega reclamam 23 milhões para agricultores açorianos",
+      "https://observador.pt/2026/11/08/ps-e-chega-pedem-ao-governo-da-republica-que-pague-23-milhoes-aos-agricultores-acorianos/"
+     ],
+     [
+      "2026-11-06 14:26",
+      "RTP Notícias",
+      "OE2027. Ministro anuncia maior orçamento \"de sempre\"",
+      "https://www.rtp.pt/noticias/economia/oe2027-ministro-anuncia-maior-orcamento-de-sempre_v1777410"
+     ],
+     [
+      "2026-11-06 11:45",
+      "Jornal Económico",
+      "Start-ups para animais de estimação e habitação vencem BOOST Pitch Day em Matosinhos",
+      "https://jornaleconomico.sapo.pt/noticias/start-ups-para-animais-de-estimacao-e-habitacao-vencem-boost-pitch-day-em-matosinhos/"
+     ],
+     [
+      "2026-11-06 08:25",
+      "Jornal Económico",
+      "Apoio para os viticultores do Douro recebeu 380 candidaturas, afirma ministro",
+      "https://jornaleconomico.sapo.pt/noticias/apoio-para-os-viticultores-do-douro-recebeu-380-candidaturas-afirma-ministro/"
+     ],
+     [
+      "2026-11-06 00:23",
+      "Jornal Económico",
+      "OE2027: Governo quer terrenos do Estado utilizados por jovens agricultores",
+      "https://jornaleconomico.sapo.pt/noticias/oe2027-governo-quer-terrenos-do-estado-utilizados-por-jovens-agricultores/"
+     ],
+     [
+      "2026-11-05 21:54",
+      "RTP Notícias",
+      "Ministro diz que agricultura terá \"maior orçamento de sempre\"",
+      "https://www.rtp.pt/noticias/economia/ministro-diz-que-agricultura-tera-maior-orcamento-de-sempre_n1777240"
+     ],
+     [
+      "2026-11-05 21:53",
+      "ECO",
+      "Apoio aos agricultores é um “subsídio direto a cada português”, reclama ministro",
+      "https://eco.sapo.pt/2026/11/05/apoio-aos-agricultores-e-um-subsidio-direto-a-cada-portugues-reclama-ministro/"
+     ],
+     [
+      "2026-11-04 15:12",
+      "Executive Digest",
+      "Lisboa prepara novas regras para proteger os animais de companhia: saiba o que está em causa",
+      "https://executivedigest.sapo.pt/lisboa-prepara-novas-regras-para-proteger-os-animais-de-companhia-saiba-o-que-esta-em-causa-2/"
+     ],
+     [
+      "2026-11-04 11:46",
+      "Ambiente Magazine",
+      "Governo canaliza receitas de concessões hidroelétricas para recuperar Parque Natural da Serra da Estrela",
+      "https://www.ambientemagazine.com/governo-canaliza-receitas-de-concessoes-hidroeletricas-para-recuperar-parque-natural-da-serra-da-estrela/"
+     ],
+     [
+      "2026-11-03 08:46",
+      "Agroportal",
+      "Ministro da Agricultura garante reforço financeiro para o LEADER no QCA 2028-20234 e defende maior capacidade de intervenção dos Grupos de Ação Local",
+      "https://www.agroportal.pt/ministro-da-agricultura-garante-reforco-financeiro-para-o-leader-no-qca-2028-20234-e-defende-maior-capacidade-de-intervencao-dos-grupos-de-acao-local/"
+     ],
+     [
+      "2026-10-30 16:45",
+      "ECO",
+      "Governo quer aplicar na Serra da Estrela parte das receitas das concessões das hidroelétricas",
+      "https://eco.sapo.pt/2026/10/30/governo-quer-aplicar-na-serra-da-estrela-parte-das-receitas-das-concessoes-das-hidroeletricas/"
+     ],
+     [
+      "2026-10-29 09:20",
+      "Agroportal",
+      "OMV entrega petição na Assembleia da República para descida do IVA nos cuidados médico-veterinários para os animais de companhia",
+      "https://www.agroportal.pt/omv-entrega-peticao-na-assembleia-da-republica-para-descida-do-iva-nos-cuidados-medico-veterinarios-para-os-animais-de-companhia/"
+     ],
+     [
+      "2026-10-29 08:27",
+      "Diário de Notícias",
+      "Veterinários entregam petição na AR para baixar IVA dos cuidados com animais de companhia",
+      "https://www.dn.pt/economia/veterinrios-entregam-petio-na-ar-para-baixar-iva-dos-cuidados-com-animais-de-companhia"
+     ],
+     [
+      "2026-10-29 08:23",
+      "Observador",
+      "Veterinários entregam petição para baixar IVA",
+      "https://observador.pt/2026/10/29/veterinarios-entregam-peticao-na-assembleia-da-republica-para-baixar-iva-dos-cuidados-com-animais-de-companhia/"
+     ],
+     [
+      "2026-10-29 07:23",
+      "Observador",
+      "Veterinários entregam petição na Assembleia da República para baixar IVA dos cuidados com animais de companhia",
+      "https://observador.pt/2026/10/29/veterinarios-entregam-peticao-na-assembleia-da-republica-para-baixar-iva-dos-cuidados-com-animais-de-companhia/"
+     ],
+     [
+      "2026-10-29 06:45",
+      "RTP Notícias",
+      "Veterinários entregam petição na AR para baixar IVA dos cuidados com animais de companhia",
+      "https://www.rtp.pt/noticias/pais/veterinarios-entregam-peticao-na-ar-para-baixar-iva-dos-cuidados-com-animais-de-companhia_n1775214"
+     ],
+     [
+      "2026-10-27 15:53",
+      "Notícias ao Minuto",
+      "Ministro da Agricultura saúda posição da UE para futura PAC",
+      "https://www.noticiasaominuto.com/politica/3073819/ministro-da-agricultura-sauda-posicao-da-ue-para-futura-pac-e-rejeita-cortes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-10-27 14:31",
+      "Agroportal",
+      "Ministro da Agricultura saúda posição da UE para futura PAC e rejeita cortes",
+      "https://www.agroportal.pt/ministro-da-agricultura-sauda-posicao-da-ue-para-futura-pac-e-rejeita-cortes/"
+     ],
+     [
+      "2026-10-23 15:02",
+      "Diário de Notícias",
+      "Ministro da Agricultura anuncia linha de apoio de 35 milhões para jovens agricultores",
+      "https://www.dn.pt/economia/ministro-da-agricultura-anuncia-linha-de-apoio-de-35-milhes-para-jovens-agricultores"
+     ],
+     [
+      "2026-10-23 14:51",
+      "Notícias ao Minuto",
+      "Ministro da Agricultura anuncia linha de apoio de 35 milhões para jovens",
+      "https://www.noticiasaominuto.com/economia/3071863/ministro-da-agricultura-anuncia-linha-de-apoio-de-35-milhoes-para-jovens#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-10-23 13:40",
+      "ECO",
+      "Ministro da Agricultura anuncia linha de apoio de 35 milhões de euros para jovens agricultores",
+      "https://eco.sapo.pt/2026/10/23/ministro-da-agricultura-anuncia-linha-de-apoio-de-35-milhoes-de-euros-para-jovens-agricultores/"
+     ],
+     [
+      "2026-10-23 13:36",
+      "Agroportal",
+      "Ministro da Agricultura anuncia linha de apoio de 35 ME para jovens agricultores",
+      "https://www.agroportal.pt/ministro-da-agricultura-anuncia-linha-de-apoio-de-35-me-para-jovens-agricultores/"
+     ],
+     [
+      "2026-10-20 17:37",
+      "Observador",
+      "Açores aprovam reforço da proteção animal",
+      "https://observador.pt/2026/10/20/publicada-recomendacao-do-parlamento-acoriano-para-reforco-da-protecao-animal/"
+     ],
+     [
+      "2026-10-20 16:04",
+      "Jornal de Negócios",
+      "Projeto que usa drones no combate inicial a incêndios visa chegar a fogos em 10 minutos",
+      "https://www.jornaldenegocios.pt/economia/detalhe/projeto-que-usa-drones-no-combate-inicial-a-incendios-visa-chegar-a-fogos-em-10-minutos"
+     ],
+     [
+      "2026-10-20 16:01",
+      "Açoriano Oriental",
+      "Publicada recomendação do parlamento açoriano para reforço da proteção animal",
+      "https://www.acorianooriental.pt/noticia/publicada-recomendacao-do-parlamento-acoriano-para-reforco-da-protecao-animal-381287"
+     ],
+     [
+      "2026-10-20 15:22",
+      "Observador",
+      "Projeto prevê que drones chegam a fogos em 10 minutos",
+      "https://observador.pt/2026/10/20/incendios-projeto-que-usa-drones-no-combate-inicial-visa-chegar-a-fogos-em-10-minutos/"
+     ],
+     [
+      "2026-10-16 15:45",
+      "Agroportal",
+      "Relatório de 2025 do Programa de Apoios Financeiros para o Bem-Estar dos Animais de Companhia",
+      "https://www.agroportal.pt/relatorio-de-2025-do-programa-de-apoios-financeiros-para-o-bem-estar-dos-animais-de-companhia/"
+     ],
+     [
+      "2026-10-16 09:51",
+      "RTP Notícias",
+      "Moçambique alerta para inundações com descargas programadas em barragem sul-africana",
+      "https://www.rtp.pt/noticias/mundo/mocambique-alerta-para-inundacoes-com-descargas-programadas-em-barragem-sul-africana_n1772033"
+     ],
+     [
+      "2026-10-15 14:35",
+      "Notícias ao Minuto",
+      "Ministro da Agricultura defende mais fundos europeus para o setor",
+      "https://www.noticiasaominuto.com/pais/3067415/ministro-da-agricultura-defende-mais-fundos-europeus-para-o-setor#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-10-15 13:18",
+      "Agroportal",
+      "Ministro da Agricultura quer mais fundos dos programas regionais a apoiar setor",
+      "https://www.agroportal.pt/ministro-da-agricultura-quer-mais-fundos-dos-programas-regionais-a-apoiar-setor/"
+     ],
+     [
+      "2026-10-15 09:35",
+      "Agroportal",
+      "Agricultores de Serpa respondem ao Ministro da Agricultura: «Venha a Serpa, olhos nos olhos",
+      "https://www.agroportal.pt/agricultores-de-serpa-respondem-ao-ministro-da-agricultura-venha-a-serpa-olhos-nos-olhos/"
+     ],
+     [
+      "2026-10-13 17:58",
+      "ECO",
+      "Ministro da Agricultura e Mar defende mecanismo europeu de resseguros perante falha no mercado",
+      "https://eco.sapo.pt/2026/10/13/ministro-da-agricultura-e-mar-defende-mecanismo-europeu-de-resseguros-perante-falha-no-mercado/"
+     ],
+     [
+      "2026-10-13 17:08",
+      "Observador",
+      "Mina de caulino para Peniche com parecer desforável",
+      "https://observador.pt/2026/10/13/mina-de-caulino-em-peniche-com-parecer-ambiental-desfavoravel-devido-ao-impacto-nos-recursos-hidricos/"
+     ],
+     [
+      "2026-10-13 17:05",
+      "RTP Notícias",
+      "Mau tempo. Ministro garante que foram já apoiados 6.000 pequenos agricultores",
+      "https://www.rtp.pt/noticias/economia/mau-tempo-ministro-garante-que-foram-ja-apoiados-6000-pequenos-agricultores_n1771433"
+     ],
+     [
+      "2026-10-13 16:17",
+      "Observador",
+      "Quase 6.000 agricultores apoiados após tempestades",
+      "https://observador.pt/2026/10/13/mau-tempo-quase-6-000-pequenos-agricultores-ja-foram-apoiados/"
+     ],
+     [
+      "2026-10-13 11:38",
+      "Ambiente Magazine",
+      "Tejo Ambiente investe 5,2M€ na ETAR do Alto Nabão para reforçar proteção ambiental do rio",
+      "https://www.ambientemagazine.com/tejo-ambiente-investe-52me-na-etar-do-alto-nabao-para-reforcar-protecao-ambiental-do-rio/"
+     ],
+     [
+      "2026-10-13 10:51",
+      "Açoriano Oriental",
+      "Provedora do Animal pede licenciamento único para cães",
+      "https://www.acorianooriental.pt/noticia/provedora-do-animal-pede-licenciamento-unico-para-caes-381062"
+     ],
+     [
+      "2026-10-13 10:49",
+      "Açoriano Oriental",
+      "OMV discorda da dispensa de uso de coleira em animais de companhia",
+      "https://www.acorianooriental.pt/noticia/omv-discorda-da-dispensa-de-uso-de-coleira-em-animais-de-companhia-381061"
+     ],
+     [
+      "2026-10-12 16:32",
+      "SIC Notícias",
+      "Ministro da Agricultura diz que só em 2027 é que haverá 162 milhões de euros em apoios",
+      "https://sicnoticias.pt/pais/2026-10-12-ministro-da-agricultura-diz-que-so-em-2027-e-que-havera-162-milhoes-de-euros-em-apoios-344f8f29"
+     ],
+     [
+      "2026-10-12 16:26",
+      "Observador",
+      "Governo promete 162 milhões aos agricultores em 2027",
+      "https://observador.pt/2026/10/12/ministro-da-agricultura-diz-que-so-em-2027-e-que-havera-162-milhoes-de-euros-para-a-competitividade/"
+     ],
+     [
+      "2026-10-12 16:11",
+      "Notícias ao Minuto",
+      "Ministro da Agricultura diz que pastores têm razão sobre ataques do lobo",
+      "https://www.noticiasaominuto.com/pais/3065622/ministro-da-agricultura-diz-que-pastores-tem-razao-sobre-ataques-do-lobo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-10-12 15:08",
+      "Diário de Notícias",
+      "Ministro da Agricultura diz que só em 2027 é que haverá 162 milhões para a competitividade",
+      "https://www.dn.pt/economia/ministro-da-agricultura-diz-que-s-em-2027-que-haver-162-milhes-para-a-competitividade"
+     ],
+     [
+      "2026-10-12 15:03",
+      "Agroportal",
+      "Ministro da Agricultura diz que pastores têm toda a razão sobre ataques do lobo",
+      "https://www.agroportal.pt/ministro-da-agricultura-diz-que-pastores-tem-toda-a-razao-sobre-ataques-do-lobo/"
+     ],
+     [
+      "2026-10-12 14:38",
+      "Notícias ao Minuto",
+      "Ministro da Agricultura diz que apoios de 162 milhões só em 2027",
+      "https://www.noticiasaominuto.com/economia/3065579/ministro-da-agricultura-diz-que-apoios-de-162-milhoes-so-em-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-10-12 13:27",
+      "Agroportal",
+      "Ministro da Agricultura diz que só em 2027 é que haverá 162 ME para a competitividade",
+      "https://www.agroportal.pt/ministro-da-agricultura-diz-que-so-em-2027-e-que-havera-162-me-para-a-competitividade/"
+     ],
+     [
+      "2026-10-08 16:17",
+      "TSF",
+      "Um Dia no Município - Vila Verde - Terra natal do Ministro da Agricultura e Pescas José Manuel Fernandes",
+      "https://www.tsf.pt/programa/um-dia-no-municipio?ep=18134716"
+     ],
+     [
+      "2026-10-07 18:30",
+      "Açoriano Oriental",
+      "Açores acolhe projeto europeu para recuperação de água potável",
+      "https://www.acorianooriental.pt/noticia/acores-acolhe-projeto-europeu-para-recuperacao-de-agua-potavel-380902"
+     ],
+     [
+      "2026-10-06 19:03",
+      "CNN Portugal",
+      "Animais de companhia estão a ser vendidos online com chip e número de criador falsos",
+      "https://cnnportugal.iol.pt/animais/chip/animais-de-companhia-estao-a-ser-vendidos-online-com-chip-e-numero-de-criador-falsos/20261006/6ac5324ed34e53c759c752fe"
+     ],
+     [
+      "2026-10-06 00:04",
+      "Observador",
+      "Amar a 6%",
+      "https://observador.pt/opiniao/amar-a-6/"
+     ],
+     [
+      "2026-10-04 10:00",
+      "Jornal Económico",
+      "“Canis podem custar mil milhões de euros ao Estado numa década”, aponta a provedora do animal",
+      "https://jornaleconomico.sapo.pt/noticias/canis-podem-custar-mil-milhoes-de-euros-ao-estado-numa-decada-aponta-a-provedora-do-animal/"
+     ],
+     [
+      "2026-10-03 07:13",
+      "Agroportal",
+      "Ministro da Agricultura assinala em Lousada 20 anos da ALIP",
+      "https://www.agroportal.pt/ministro-da-agricultura-assinala-em-lousada-20-anos-da-alip/"
+     ],
+     [
+      "2026-10-01 14:35",
+      "Agroportal",
+      "Universidade Lusófona reforça ensino e investigação em medicina veterinária com dois novos polos dedicados a animais de companhia e espécies pecuárias",
+      "https://www.agroportal.pt/universidade-lusofona-reforca-ensino-e-investigacao-em-medicina-veterinaria-com-dois-novos-polos-dedicados-a-animais-de-companhia-e-especies-pecuarias/"
+     ],
+     [
+      "2026-10-01 14:18",
+      "Observador",
+      "Seguro quer políticas públicas de acesso à água potável",
+      "https://observador.pt/2026/10/01/presidente-da-repubica-realca-importancia-de-politicas-publicas-que-garantam-acesso-a-agua-potavel/"
+     ],
+     [
+      "2026-10-01 13:11",
+      "Agroportal",
+      "PS quer ouvir com urgência Ministro da Agricultura e confederações agrícolas sobre gravidade da situação do setor",
+      "https://www.agroportal.pt/ps-quer-ouvir-com-urgencia-ministro-da-agricultura-e-confederacoes-agricolas-sobre-gravidade-da-situacao-do-setor/"
+     ],
+     [
+      "2026-10-01 10:37",
+      "Agroportal",
+      "Ministro da Agricultura e Mar visita Laboratório Interprofissional do Leite e Laticínios",
+      "https://www.agroportal.pt/ministro-da-agricultura-e-mar-visita-laboratorio-interprofissional-do-leite-e-laticinios/"
+     ],
+     [
+      "2026-10-01 10:27",
+      "Observador",
+      "PS pede audição urgente do ministro da Agricultura",
+      "https://observador.pt/2026/10/01/ps-pede-audicao-urgente-do-ministro-da-agricultura-sobre-gravidade-da-situacao-do-setor/"
+     ],
+     [
+      "2026-10-01 10:27",
+      "Observador",
+      "PS pede audição urgente do ministro da Agricultura sobre \"gravidade da situação\" do setor",
+      "https://observador.pt/2026/10/01/ps-pede-audicao-urgente-do-ministro-da-agricultura-sobre-gravidade-da-situacao-do-setor/"
+     ],
+     [
+      "2026-10-01 07:14",
+      "Notícias ao Minuto",
+      "\"Gravidade\". PS pede audição urgente do ministro da Agricultura",
+      "https://www.noticiasaominuto.com/politica/3060017/gravidade-ps-pede-audicao-urgente-do-ministro-da-agricultura#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ]
+    ]
+   },
+   "alterado": "2026-11-27",
+   "expressoes": [
+    "animais de companhia",
+    "coleiras de choque",
+    "acorrentamento",
+    "Centros de Recolha Oficial",
+    "recursos hídricos",
+    "Ministro da Agricultura"
+   ],
+   "expressoesFixas": true,
+   "expressoesRevistas": true,
+   "varrimento": "2026-12-02-48786-comiss-o-de-agricultura-e-pescas"
+  },
+  {
    "tema": "Regime fiscal para pensionistas emigrantes",
    "data": "2026-12-02",
    "hora": "10h00",
    "interveniente": "",
-   "tipoLabel": "Comissão de Orçamento, Finanças e Administração Pública · Reunião n.º 149",
+   "tipoLabel": "Comissão de Orçamento, Finanças e Administração Pública · Reunião n.º 149 · Sala 10",
    "resumo": "Discussão de projetos de lei que alteram o IRS para apoiar pensionistas emigrantes que regressam a Portugal.",
-   "ordemTrabalhos": "Discussão e votação do Projeto de Lei n.º 295/XVII/1.ª (PS) – Estabelece um regime fiscal de apoio ao regresso de pensionistas emigrantes, alterando o Código do IRS ;\n Discussão e votação do Projeto de Lei n.º 681/XVII/1.ª (CH) – Prevê a isenção de 50% dos rendimentos em sede de IRS sobre os rendimentos da Categoria A, B e H, referentes a emigrantes portugueses que regressem e se tornem residentes em Portugal;\n Discussão e votação de eventuais propostas de diligência apresentadas no âmbito da apreciação, na especialidade, do Projeto de Lei 712/XVII/1.ª (IL) – Procede à interpretação autêntica da isenção de mais-valias no reinvestimento imobiliário para habitação própria e permanente;\n Definição de metodologia de apreciação, na especialidade, do Projeto de Lei 793/XVII/2.ª (L) – Isenta de mais valia o investimento em habitação em cooperativa de propriedade coletiva;\n Discussão e votação do requerimento apresentado pelo GP IL, no âmbito da avaliação de impacto orçamental das propostas de alteração aprovadas no Orçamento do Estado 2027;\n Outros assuntos.",
+   "ordemTrabalhos": "Discussão e votação do Projeto de Lei n.º 295/XVII/1.ª (PS) – Estabelece um regime fiscal de apoio ao regresso de pensionistas emigrantes, alterando o Código do IRS ;\n Discussão e votação do Projeto de Lei n.º 681/XVII/1.ª (CH) – Prevê a isenção de 50% dos rendimentos em sede de IRS sobre os rendimentos da Categoria A, B e H, referentes a emigrantes portugueses que regressem e se tornem residentes em Portugal;\n Discussão e votação de eventuais propostas de diligência apresentadas no âmbito da apreciação, na especialidade, do Projeto de Lei 712/XVII/1.ª (IL) – Procede à interpretação autêntica da isenção de mais-valias no reinvestimento imobiliário para habitação própria e permanente;\n Definição de metodologia de apreciação, na especialidade, do Projeto de Lei 793/XVII/2.ª (L) – Isenta de mais valia o investimento em habitação em cooperativa de propriedade coletiva;\n Discussão e votação do requerimento apresentado pelo GP IL, no âmbito da avaliação de impacto orçamental das propostas de alteração aprovadas no Orçamento do Estado 2027;\n Definição de prazo para apresentação de propostas de alteração e data de discussão e votação na especialidade da Proposta de Lei n.º 90/XVII/1 (GOV) - Autoriza o Governo a alterar o artigo 63.º D da Lei Geral Tributária;\n Discussão e votação do requerimento apresentado pelo GP PS para Pedido ao Governo da lista de bens alimentares considerada na estimativa de impacto orçamental da aplicação do IVA Zero;\n Discussão e votação do requerimento apresentado pelo GP PS Pedido de análise à UTAO da atualização dos quadros do Relatório do Orçamento do Estado para 2027 após a especialidade;\n Outros assuntos.",
    "orgao": "Comissão de Orçamento, Finanças e Administração Pública",
    "id_ar": 48801,
    "chave": "ar-48801",
@@ -2574,10 +3250,12 @@
     "Comissões Parlamentares"
    ],
    "uo": [
+    "DAPL",
     "Transversal"
    ],
    "pertinencia": "Imediato",
    "criterio": [
+    "«proposta de lei» (DAPL)",
     "«orçamento do estado» (transversal)",
     "assunto acompanhado pela área: Orçamento do Estado para 2027 — levantamento das propostas de alteração (DACDP, com apoio da UPE) → Imediato",
     "expressões de pesquisa revistas pela UPE"
@@ -2705,7 +3383,8 @@
    },
    "expressoesFixas": true,
    "expressoesRevistas": true,
-   "varrimento": "2026-12-02-48801-regime-fiscal-para-pensionistas-emigrantes"
+   "varrimento": "2026-12-02-48801-regime-fiscal-para-pensionistas-emigrantes",
+   "alterado": "2026-11-30"
   },
   {
    "tema": "Recuperação pós-cheias e atribuição de apoios",
@@ -6507,52 +7186,6 @@
    "expressoesFixas": true,
    "expressoesRevistas": true,
    "varrimento": "2026-12-02-48749-ministra-da-cultura-juventude-e-desporto-au"
-  },
-  {
-   "tema": "Comissão de Agricultura e Pescas",
-   "data": "2026-12-02",
-   "hora": "10h00",
-   "interveniente": "",
-   "tipoLabel": "Comissão de Agricultura e Pescas · Reunião n.º 74",
-   "resumo": "Informações.\n Votação do Plano de Atividades para a 2.ª Sessão Legislativa com as propostas apresentadas pelos grupos parlamentares.\n Discussão e votação do relatório referente à Proposta de Lei n.º 93/XVII/1.ª (ALRAM) – Quinta alteração à Lei n.º 54/2005, de 15 de novembro, que estabelece a titular",
-   "ordemTrabalhos": "Informações.\n Votação do Plano de Atividades para a 2.ª Sessão Legislativa com as propostas apresentadas pelos grupos parlamentares.\n Discussão e votação do relatório referente à Proposta de Lei n.º 93/XVII/1.ª (ALRAM) – Quinta alteração à Lei n.º 54/2005, de 15 de novembro, que estabelece a titularidade dos recursos hídricos. Relator: Deputado Filipe Sousa (JPP).\n Fixação da redação final do texto relativo ao Projeto de Resolução n.º 1184/XVII/1.ª (CH) – Pela atualização do diagnóstico e reforço da rede de Centros de Recolha Oficial de animais de companhia.\n Fixação da redação final:\n relativa à fusão entre o texto de substituição do Projeto de Lei n.º 528/XVII/1.ª (PAN) – Regula a contenção e treino de animais de companhia, vedando a comercialização e utilização de “coleiras de choque” e de “coleiras estranguladoras'', procedendo à décima alteração ao Decreto-Lei n.º 276/2001, de 17 de outubro e o texto de substituição do Projeto de Lei n.º 581/XVII/1.ª (PAN) – Regula o acorrentamento e o alojamento permanente em varandas e espaços afins, e prevê a implementação do Plano Nacional de Desacorrentamento.\n Ou\n relativa ao texto de substituição do Projeto de Lei n.º 528/XVII/1.ª (PAN) – Regula a contenção e treino de animais de companhia, vedando a comercialização e utilização de “coleiras de choque” e de “coleiras estranguladoras'', procedendo à décima alteração ao Decreto-Lei n.º 276/2001, de 17 de outubro.\n relativa ao texto de substituição do Projeto de Lei n.º 581/XVII/1.ª (PAN) – Regula o acorrentamento e o alojamento permanente em varandas e espaços afins, e prevê a implementação do Plano Nacional de Desacorrentamento.\n Discussão e votação do Projeto de Voto n.º 794/XVII/2.ª (PSD) – De saudação pelo Dia Mundial da Alimentação.\n Apreciação da nota de admissibilidade da Petição n.º 245/XVII/2.ª – Controle ÉTICO de javalis; 5082 assinaturas; Cabe ao GP do CH.\n Discussão e votação na especialidade do Projeto de Lei n.º 236/XVII/1.ª (JPP) – Uso exclusivo de aguardente vínica com origem e produção na RDD na beneficiação do Vinho do Porto e do Moscatel do Douro, alterando o Decreto-Lei n.º 106/2025, de 15 de setembro (e propostas de alteração apresentadas pelo GP do PSD).\n Petição para conhecimento:\n– Petição n.º 260/XVII/2.ª – Redução do IVA dos Serviços Médico Veterinários para 6%: por cuidados de saúde veterinários acessíveis para todos – 8042 assinaturas (Baixou à Comissão de Orçamento, Finanças e Administração Pública, com conhecimento à Comissão de Agricultura e Pescas).\n Informação sobre iniciativas europeias:\n– COM/2026/0960 – CARTA RETIFICATIVA N.º 1 AO PROJETO DE ORÇAMENTO GERAL PARA O EXERCÍCIO DE 2027 Ajustamentos das necessidades estimadas para as despesas agrícolas. Outros ajustamentos e atualizações técnicas;\n– COM/2026/0547 – Proposta de REGULAMENTO DO CONSELHO relativo à repartição das possibilidades de pesca previstas no Protocolo de Aplicação do Acordo de Parceria no domínio da Pesca Sustentável entre a União Europeia e a República da Maurícia (2026-2030);\n– COM/2026/0545 – Proposta de DECISÃO DO CONSELHO relativa à celebração do Acordo de Parceria no domínio da Pesca Sustentável entre a União Europeia e a República da Maurícia e do seu protocolo de aplicação (2026-2030);\n– COM/2026/0589 – RELATÓRIO DA COMISSÃO AO PARLAMENTO EUROPEU E AO CONSELHO sobre o exercício da delegação de poderes conferida à Comissão nos termos do Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho, de 22 de maio de 2012, relativo à disponibilização no mercado e à utilização de produtos biocidas, em conformidade com o artigo 83.º, n.º 2, do mesmo regulamento;\n– COM/2026/0562 – Proposta de DECISÃO DO CONSELHO relativa à posição a tomar em nome da União Europeia no âmbito do Conselho dos Membros do Conselho Oleícola Internacional no respeitante à norma comercial aplicável aos azeites e aos óleos de bagaço de azeitona e a dois métodos de análise;\n– COM/2026/0537 – Proposta de DECISÃO DO CONSELHO relativa à posição a adotar, em nome da União Europeia, no âmbito do Comité Misto do EEE, sobre a alteração do anexo II (Regulamentação técnica, normas, ensaios e certificação) e do Protocolo n.º 37 (que contém a lista prevista no artigo 101.º) do Acordo EEE (Diretiva Mel);\n– COM/2026/0715 – RELATÓRIO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES sobre a simplificação, a aplicação e a execução;\n– COM/2026/0613 – Proposta de REGULAMENTO DO CONSELHO que altera o Regulamento (UE) 2021/2283 relativo à abertura e ao modo de gestão de contingentes pautais autónomos da União para determinados produtos agrícolas e industriais;\n– COM/2026/0612 – Proposta de REGULAMENTO DO CONSELHO que altera o Regulamento (UE) 2021/2278 que suspende os direitos da pauta aduaneira comum referidos no artigo 56.º, n.º 2, alínea c), do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho para certos produtos agrícolas e industriais.\n 11. Outros assuntos.",
-   "orgao": "Comissão de Agricultura e Pescas",
-   "id_ar": 48786,
-   "chave": "ar-48786",
-   "dataLabel": "quarta, 2 dez",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "uo": [
-    "DAPL",
-    "DCIRI"
-   ],
-   "pertinencia": "Registo",
-   "criterio": [
-    "«proposta de lei» (DAPL)",
-    "«diretiva» (DAPL)",
-    "«união europeia» (DCIRI)",
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "periodo": "Manhã",
-   "ligacoes": [
-    {
-     "titulo": "Agenda parlamentar",
-     "url": "https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.aspx"
-    }
-   ],
-   "cobertura": {
-    "n": 0,
-    "n7": 0,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-11-30",
-    "metodo": "palavras",
-    "ultima": "",
-    "ultimas": [],
-    "todas": []
-   },
-   "alterado": "2026-11-27"
   },
   {
    "tema": "Ministra da Saúde «sobre a situação dos serviços de urgência na Unidade Local de Saúde do Algarve, em particular das mortes ocorridas no Hospital de Portimão»: Procriação Medicamente Assistida e Nutrição Infantil",

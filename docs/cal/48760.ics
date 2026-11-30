@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48760@ar-preview
-DTSTAMP:20261130T122051Z
+DTSTAMP:20261130T124829Z
 DTSTART:20261211T090000Z
 DTEND:20261211T110000Z
 SUMMARY:AR · Grupo de Trabalho - Audição de Peticionários e Audiência
@@ -14,10 +14,11 @@ SUMMARY:AR · Grupo de Trabalho - Audição de Peticionários e Audiência
 LOCATION:Assembleia da República
 DESCRIPTION:Grupo de Trabalho · Reunião n.º 25\nSíntese: Audição dos
   primeiros subscritores da Petição n.º 129/XVII/1 – Contra a violên
- cia sobre as mulheres\nEmissões em direto (quando houver): https://canal
- .parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHor
- a de fim indicativa\; a agenda da AR pode mudar.
-URL:https://canal.parlamento.pt/
+ cia sobre as mulheres\nPágina na AR: https://agenda.parlamento.pt/?conte
+ ntAnchor=48760\nEmissões em direto (quando houver): https://canal.parlam
+ ento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fi
+ m indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48760
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48778@ar-preview
-DTSTAMP:20261130T122051Z
+DTSTAMP:20261130T124829Z
 DTSTART:20261202T140000Z
 DTEND:20261202T160000Z
 SUMMARY:AR · Grupo de Trabalho - Inclusão e Direitos das Pessoas com Def
@@ -14,11 +14,12 @@ SUMMARY:AR · Grupo de Trabalho - Inclusão e Direitos das Pessoas com Def
 LOCATION:Assembleia da República
 DESCRIPTION:Grupo de Trabalho · Reunião n.º 17\nSíntese: Audiência do
   Movimento Cidadão Diferente (MCD) \, para apresentação de duas propos
- tas legislativas: revisão da comparticipação das famílias…\nEmissõ
- es em direto (quando houver): https://canal.parlamento.pt/\nAR Preview: h
- ttps://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda
-  da AR pode mudar.
-URL:https://canal.parlamento.pt/
+ tas legislativas: revisão da comparticipação das famílias…\nPágina
+  na AR: https://agenda.parlamento.pt/?contentAnchor=48778\nEmissões em d
+ ireto (quando houver): https://canal.parlamento.pt/\nAR Preview: https://
+ upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR 
+ pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48778
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

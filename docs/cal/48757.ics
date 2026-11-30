@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48757@ar-preview
-DTSTAMP:20261130T122051Z
+DTSTAMP:20261130T124829Z
 DTSTART:20261203T140000Z
 DTEND:20261203T160000Z
 SUMMARY:AR · Grupo de Trabalho - Audição de Peticionários e Audiência
@@ -15,10 +15,11 @@ LOCATION:Assembleia da República · Sala 6
 DESCRIPTION:Grupo de Trabalho · Reunião n.º 23 · Sala 6\nSíntese: Aud
  ição dos primeiros subscritores da Petição n.º 205/XVII/1.ª – Pel
  a obrigação do cumprimento dos prazos legais para decisão dos processo
- s…\nEmissões em direto (quando houver): https://canal.parlamento.pt/\n
- AR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim indicati
- va\; a agenda da AR pode mudar.
-URL:https://canal.parlamento.pt/
+ s…\nPágina na AR: https://agenda.parlamento.pt/?contentAnchor=48757\nE
+ missões em direto (quando houver): https://canal.parlamento.pt/\nAR Prev
+ iew: https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a 
+ agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48757
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

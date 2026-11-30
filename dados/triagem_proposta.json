@@ -1,7 +1,7 @@
 {
  "inicio": "2026-11-30",
  "fim": "2026-12-06",
- "recolha": "2026-11-30T12:15",
+ "recolha": "2026-11-30T12:41",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [
   {
@@ -113,12 +113,12 @@
     "DAPL",
     "DCIRI"
    ],
-   "pertinencia": "Registo",
+   "pertinencia": "Imediato",
    "criterio": [
     "«proposta de lei» (DAPL)",
     "«diretiva» (DAPL)",
     "«união europeia» (DCIRI)",
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+    "comissão acompanhada pela área (Ministro da Agricultura e Mar — gabinete com quem a área já trabalhou) → Imediato"
    ],
    "validado": false
   },
@@ -158,15 +158,17 @@
    "tipo": [
     "Comissões Parlamentares"
    ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 149",
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 149 · Sala 10",
    "resumo": "Discussão e votação do Projeto de Lei n.º 295/XVII/1.ª (PS) – Estabelece um regime fiscal de apoio ao regresso de pensionistas emigrantes, alterando o Código do IRS ;\n Discussão e votação do Projeto de Lei n.º 681/XVII/1.ª (CH) – Prevê a isenção de 50% dos rendimentos em sede de IRS sobre os rendime",
-   "ordemTrabalhos": "Discussão e votação do Projeto de Lei n.º 295/XVII/1.ª (PS) – Estabelece um regime fiscal de apoio ao regresso de pensionistas emigrantes, alterando o Código do IRS ;\n Discussão e votação do Projeto de Lei n.º 681/XVII/1.ª (CH) – Prevê a isenção de 50% dos rendimentos em sede de IRS sobre os rendimentos da Categoria A, B e H, referentes a emigrantes portugueses que regressem e se tornem residentes em Portugal;\n Discussão e votação de eventuais propostas de diligência apresentadas no âmbito da apreciação, na especialidade, do Projeto de Lei 712/XVII/1.ª (IL) – Procede à interpretação autêntica da isenção de mais-valias no reinvestimento imobiliário para habitação própria e permanente;\n Definição de metodologia de apreciação, na especialidade, do Projeto de Lei 793/XVII/2.ª (L) – Isenta de mais valia o investimento em habitação em cooperativa de propriedade coletiva;\n Discussão e votação do requerimento apresentado pelo GP IL, no âmbito da avaliação de impacto orçamental das propostas de alteração aprovadas no Orçamento do Estado 2027;\n Outros assuntos.",
+   "ordemTrabalhos": "Discussão e votação do Projeto de Lei n.º 295/XVII/1.ª (PS) – Estabelece um regime fiscal de apoio ao regresso de pensionistas emigrantes, alterando o Código do IRS ;\n Discussão e votação do Projeto de Lei n.º 681/XVII/1.ª (CH) – Prevê a isenção de 50% dos rendimentos em sede de IRS sobre os rendimentos da Categoria A, B e H, referentes a emigrantes portugueses que regressem e se tornem residentes em Portugal;\n Discussão e votação de eventuais propostas de diligência apresentadas no âmbito da apreciação, na especialidade, do Projeto de Lei 712/XVII/1.ª (IL) – Procede à interpretação autêntica da isenção de mais-valias no reinvestimento imobiliário para habitação própria e permanente;\n Definição de metodologia de apreciação, na especialidade, do Projeto de Lei 793/XVII/2.ª (L) – Isenta de mais valia o investimento em habitação em cooperativa de propriedade coletiva;\n Discussão e votação do requerimento apresentado pelo GP IL, no âmbito da avaliação de impacto orçamental das propostas de alteração aprovadas no Orçamento do Estado 2027;\n Definição de prazo para apresentação de propostas de alteração e data de discussão e votação na especialidade da Proposta de Lei n.º 90/XVII/1 (GOV) - Autoriza o Governo a alterar o artigo 63.º D da Lei Geral Tributária;\n Discussão e votação do requerimento apresentado pelo GP PS para Pedido ao Governo da lista de bens alimentares considerada na estimativa de impacto orçamental da aplicação do IVA Zero;\n Discussão e votação do requerimento apresentado pelo GP PS Pedido de análise à UTAO da atualização dos quadros do Relatório do Orçamento do Estado para 2027 após a especialidade;\n Outros assuntos.",
    "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/5COFAP/Paginas/default.aspx",
    "uo": [
+    "DAPL",
     "Transversal"
    ],
    "pertinencia": "Imediato",
    "criterio": [
+    "«proposta de lei» (DAPL)",
     "«orçamento do estado» (transversal)",
     "assunto acompanhado pela área: Orçamento do Estado para 2027 — levantamento das propostas de alteração (DACDP, com apoio da UPE) → Imediato"
    ],

@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48781@ar-preview
-DTSTAMP:20261130T122051Z
+DTSTAMP:20261130T124829Z
 DTSTART:20261203T170000Z
 DTEND:20261203T190000Z
 SUMMARY:AR · Ministra da Saúde: Instituto Nacional de Emergência Médic
@@ -15,11 +15,12 @@ LOCATION:Assembleia da República · Sala 6
 DESCRIPTION:Comissão Parlamentar de Inquérito ao Instituto Nacional de E
  mergência Médica\, I.P. · Reunião n.º 43 · Sala 6\nGoverno: Ministr
  a da Saúde\nSíntese: Discussão e votação do requerimento apresentado
-  pelos Deputados do grupo parlamentar do PS para audição\nEmissões em 
- direto (quando houver): https://canal.parlamento.pt/\nAR Preview: https:/
- /upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR
-  pode mudar.
-URL:https://canal.parlamento.pt/
+  pelos Deputados do grupo parlamentar do PS para audição\nPágina na AR
+ : https://agenda.parlamento.pt/?contentAnchor=48781\nEmissões em direto 
+ (quando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sg
+ gov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode m
+ udar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48781
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

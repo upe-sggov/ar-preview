@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48732@ar-preview
-DTSTAMP:20261130T122051Z
+DTSTAMP:20261130T124829Z
 DTSTART:20261203T150000Z
 DTEND:20261203T170000Z
 SUMMARY:AR · IVA dos alimentos e pensões
@@ -14,10 +14,11 @@ LOCATION:Assembleia da República · Sala das Sessões
 DESCRIPTION:Plenário · Reunião n.º 24 · Plenário\nGoverno: Governo (
  intervenção prevista)\nSíntese: Debate de Urgência a pedido do GP do 
  CH\, incidindo sobre o tema\, “O incumprimento gravíssimo do governo\,
-  anunciado pelo Sr.…\nEmissões em direto (quando houver): https://cana
- l.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHo
- ra de fim indicativa\; a agenda da AR pode mudar.
-URL:https://canal.parlamento.pt/
+  anunciado pelo Sr.…\nPágina na AR: https://agenda.parlamento.pt/?cont
+ entAnchor=48732\nEmissões em direto (quando houver): https://canal.parla
+ mento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de f
+ im indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48732
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

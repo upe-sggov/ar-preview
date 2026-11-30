@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48679@ar-preview
-DTSTAMP:20261130T122051Z
+DTSTAMP:20261130T124829Z
 DTSTART:20261211T100000Z
 DTEND:20261211T120000Z
 SUMMARY:AR · Plenário — 10:00 Sessão Plenária alusiva às Comemoraç
  ões dos 50 anos das Primeiras Eleições Autárquicas
 LOCATION:Assembleia da República · Sala das Sessões
-DESCRIPTION:Plenário · Reunião n.º 28 · Plenário\nEmissões em diret
- o (quando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-
- sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode
-  mudar.
-URL:https://canal.parlamento.pt/
+DESCRIPTION:Plenário · Reunião n.º 28 · Plenário\nPágina na AR: htt
+ ps://agenda.parlamento.pt/?contentAnchor=48679\nEmissões em direto (quan
+ do houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.g
+ ithub.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48679
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

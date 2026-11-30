@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48761@ar-preview
-DTSTAMP:20261130T122051Z
+DTSTAMP:20261130T124829Z
 DTSTART:20261202T140000Z
 DTEND:20261202T160000Z
 SUMMARY:AR · Grupo de Trabalho para a Implementação da Lei n.º 5-A 202
@@ -14,10 +14,11 @@ SUMMARY:AR · Grupo de Trabalho para a Implementação da Lei n.º 5-A 202
 LOCATION:Assembleia da República · Sala 6
 DESCRIPTION:Grupo de Trabalho · Reunião n.º 17 · Sala 6\nSíntese: Pon
  to da situação da atualização da plataforma\; Identificação da list
- a de entidades a inscrever oficiosamente\nEmissões em direto (quando hou
- ver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.
- io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://canal.parlamento.pt/
+ a de entidades a inscrever oficiosamente\nPágina na AR: https://agenda.p
+ arlamento.pt/?contentAnchor=48761\nEmissões em direto (quando houver): h
+ ttps://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-p
+ review/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48761
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

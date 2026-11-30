@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48821@ar-preview
-DTSTAMP:20261130T122051Z
+DTSTAMP:20261130T124829Z
 DTSTART:20261203T170000Z
 DTEND:20261203T190000Z
 SUMMARY:AR · Incêndios Rurais
@@ -14,10 +14,11 @@ LOCATION:Assembleia da República
 DESCRIPTION:Comissão Parlamentar de Inquérito aos Negócios dos Incêndi
  os Rurais · Reunião n.º 54\nSíntese: Audição\, ao abrigo do artigo 
  16.º do Regime Jurídico dos Inquéritos Parlamentares\, do Tenente-Gene
- ral Piloto-Aviador António Carlos da…\nEmissões em direto (quando hou
- ver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.
- io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://canal.parlamento.pt/
+ ral Piloto-Aviador António Carlos da…\nPágina na AR: https://agenda.p
+ arlamento.pt/?contentAnchor=48821\nEmissões em direto (quando houver): h
+ ttps://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-p
+ review/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48821
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

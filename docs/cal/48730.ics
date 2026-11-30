@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48730@ar-preview
-DTSTAMP:20261130T122051Z
+DTSTAMP:20261130T124829Z
 DTSTART:20261204T100000Z
 DTEND:20261204T120000Z
 SUMMARY:AR · Equilíbrio de género em cargos dirigentes
@@ -14,10 +14,11 @@ LOCATION:Assembleia da República · Sala das Sessões
 DESCRIPTION:Plenário · Reunião n.º 25 · Plenário\nGoverno: Governo (
  intervenção prevista)\nSíntese: Proposta de Lei n.º 87/XVII/1.ª (GOV
  )\; Transpõe a Diretiva (UE) 2022/2381\, relativa à melhoria do equilí
- brio de género nos cargos…\nEmissões em direto (quando houver): https
- ://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-previ
- ew/\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://canal.parlamento.pt/
+ brio de género nos cargos…\nPágina na AR: https://agenda.parlamento.p
+ t/?contentAnchor=48730\nEmissões em direto (quando houver): https://cana
+ l.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHo
+ ra de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48730
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

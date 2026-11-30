@@ -6,18 +6,19 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48731@ar-preview
-DTSTAMP:20261130T122051Z
+DTSTAMP:20261130T124829Z
 DTSTART:20261217T150000Z
 DTEND:20261217T170000Z
 SUMMARY:AR · Plenário — 15:00
 LOCATION:Assembleia da República · Sala das Sessões
 DESCRIPTION:Plenário · Reunião n.º 30 · Plenário\nGoverno: Governo (
  intervenção prevista)\nSíntese: Interpelação ao Governo requerida pe
- lo GP do L\, incidindo sobre temática a indicar oportunamente\nEmissões
-  em direto (quando houver): https://canal.parlamento.pt/\nAR Preview: htt
- ps://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda d
- a AR pode mudar.
-URL:https://canal.parlamento.pt/
+ lo GP do L\, incidindo sobre temática a indicar oportunamente\nPágina n
+ a AR: https://agenda.parlamento.pt/?contentAnchor=48731\nEmissões em dir
+ eto (quando houver): https://canal.parlamento.pt/\nAR Preview: https://up
+ e-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR po
+ de mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48731
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -6,15 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48813@ar-preview
-DTSTAMP:20261130T122051Z
+DTSTAMP:20261130T124829Z
 DTSTART:20261202T103000Z
 DTEND:20261202T123000Z
 SUMMARY:AR · Visitas guiadas ao Palácio de São Bento
 LOCATION:Assembleia da República
-DESCRIPTION:Visitas ao Palácio de S. Bento\nEmissões em direto (quando h
- ouver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.githu
- b.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://canal.parlamento.pt/
+DESCRIPTION:Visitas ao Palácio de S. Bento\nPágina na AR: https://agenda
+ .parlamento.pt/?contentAnchor=48813\nEmissões em direto (quando houver):
+  https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar
+ -preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48813
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

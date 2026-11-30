@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48793@ar-preview
-DTSTAMP:20261130T122051Z
+DTSTAMP:20261130T124829Z
 DTSTART:20261203T133000Z
 DTEND:20261203T153000Z
 SUMMARY:AR · Comissão Eventual para a Resiliência Nacional\, Prevençã
@@ -16,11 +16,12 @@ LOCATION:Assembleia da República
 DESCRIPTION:Comissão Eventual para a Resiliência Nacional\, Prevenção 
  de Catástrofes Naturais e Acompanhamento do Portugal Transformação\, R
  ecuperação e Resiliência (PTRR) · Reunião n.º 18\nSíntese: I Parte
-  - 13h30\; Apreciação e votação das atas n.os 7\, 11\, 16 e 17\nEmiss
- ões em direto (quando houver): https://canal.parlamento.pt/\nAR Preview:
-  https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agen
- da da AR pode mudar.
-URL:https://canal.parlamento.pt/
+  - 13h30\; Apreciação e votação das atas n.os 7\, 11\, 16 e 17\nPági
+ na na AR: https://agenda.parlamento.pt/?contentAnchor=48793\nEmissões em
+  direto (quando houver): https://canal.parlamento.pt/\nAR Preview: https:
+ //upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da A
+ R pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48793
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
