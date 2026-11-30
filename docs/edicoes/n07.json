@@ -851,8 +851,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-11-30T14:20+00:00",
-  "atualizadoLabel": "30 de novembro, 14h20",
+  "atualizado": "2026-11-30T14:31+00:00",
+  "atualizadoLabel": "30 de novembro, 14h31",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "27 de novembro"
@@ -1272,7 +1272,7 @@
   "2026-12-03-48803-ministro-da-educa-o-ci-ncia-e-inova-o-ferna": {
    "titulo": "Requerimentos de audição do Ministro da Educação (PS, CH) e da Secretária de Estado da Ciência e Inovação (PS) — Programa FCT-Tenure e Aliança Ciência",
    "meta": "Comissão de Educação e Ciência · Reunião n.º 60 · Sala 5 · quinta, 3 dez, 14h00",
-   "nivel": "curta",
+   "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
    "atencao": [],
@@ -1280,50 +1280,10 @@
    "tabelas": [],
    "fundo": [
     {
-     "data": "2026-10-03",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/mercados/detalhe/fernando-alexandre-poupanca-da-maior-seguranca-e-um-futuro-melhor",
-     "sintese": "Fernando Alexandre, ministro da Educação, Ciência e Inovação, participou na Semana Mundial do Investidor, respondendo a uma pergunta sobre literacia financeira e dando conselhos financeiros a si próprio se voltasse aos 18 anos.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-06",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/pais/ministro-da-educacao-diz-que-falta-de-professores-e-um-problema_v1769971",
-     "sintese": "Fernando Alexandre anunciou que mais de 14 mil professores foram colocados desde setembro e que foram registadas sete mil baixas médicas.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-20",
-     "fonte": "SAPO Tek",
-     "url": "https://tek.sapo.pt/noticias/negocios/artigos/acordo-entre-portugal-e-china-define-5-areas-prioritarias-de-colaboracao-na-investigacao-e-inovacao/",
-     "sintese": "Foi assinado um acordo entre Portugal e a China, definindo cinco áreas prioritárias de colaboração na investigação e inovação. Fernando Alexandre e Yin Heju, Ministro da Ciência e Tecnologia da República Popular da China, foram os signatários.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-30",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/30/rankings-ministro-alerta-para-competicao-desigual-entre-escolas-publicas-e-privadas/",
-     "sintese": "Fernando Alexandre opôs-se a leituras simplistas do ranking das escolas, defendendo que existe uma competição desigual entre escolas públicas e privadas devido a condições de trabalho diferentes.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-04",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/04/oe2027-governo-vai-financiar-formacao-de-professores-em-41-milhoes-de-euros/",
-     "sintese": "O Governo quer tornar a Matemática obrigatória até ao 12.º ano em todos os cursos, independentemente da escolha dos alunos no ensino secundário.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-05",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/fernando-alexandre-quer-matematica-obrigatoria-ate-ao-12-o/",
-     "sintese": "O Governo anunciou que a nova matriz curricular com a obrigatoriedade da Matemática será submetida a consulta pública até ao final de 2026, entrando em vigor em 2028/2029.",
+     "data": "2026-11-17",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/11/17/ps-pede-audicao-do-ministro-da-educacao-sobre-programas-de-apoio-ao-emprego-cientifico/",
+     "sintese": "O PS solicitou ao Ministro da Educação que apresentasse relatórios de avaliação, documentação e fundamentação das decisões sobre o cancelamento dos programas FCT-Tenure e Aliança Ciência.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -1331,29 +1291,61 @@
      "data": "2026-11-17",
      "fonte": "Público",
      "url": "https://www.publico.pt/2026/11/17/ciencia/noticia/ps-pede-audicao-fernando-alexandre-fim-programas-emprego-cientifico-2195280",
-     "sintese": "O PS pediu uma audição de Fernando Alexandre sobre o fim dos programas FCT-Tenure e Aliança Ciência, solicitando uma justificação para a medida e os encargos previstos para as instituições.",
+     "sintese": "O PS solicitou a audição do Ministro da Educação para questionar o fim do apoio ao emprego científico, solicitando fundamentação e encargos previstos para as instituições.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-18",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/11/18/fenprof-acusa-governo-de-trair-investigadores-e-o-futuro-da-ciencia-em-portugal/",
+     "sintese": "O PS e a Fenprof acusaram o Governo de trair o futuro da ciência ao cancelar o FCT-Tenure e o Aliança Ciência, sem apresentar alternativas.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     },
     {
-     "data": "2026-11-27",
+     "data": "2026-11-24",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/11/24/ciencia/noticia/sairam-precariedade-ha-temem-retrocesso-2195937",
+     "sintese": "Investigadores e reitores expressaram receios de um retrocesso no emprego científico, após o fim do FCT-Tenure e do Aliança Ciência.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-11-24",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/11/24/ciencia/noticia/parlamento-chumba-proposta-pcp-financiar-apoios-emprego-cientifico-2196082",
+     "sintese": "O Parlamento chumbou a proposta do PCP para financiar apoios ao emprego científico, com votos contra de PSD e CDS e abstenção de PS, Chega e IL.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-24",
      "fonte": "Observador",
-     "url": "https://observador.pt/2026/11/27/universidades-perdem-dezenas-de-milhoes-de-euros-com-congelamento-das-propinas-diz-o-ministro-da-educacao-ciencia-e-inovacao/",
-     "sintese": "Fernando Alexandre criticou a decisão do parlamento de acabar com os programas FCT-Tenure e Aliança Ciência, desafiando o PS e o Chega a explicarem se consideram justo que todos os portugueses paguem a educação de uma parte da população.",
+     "url": "https://observador.pt/2026/11/24/governo-vai-lancar-novos-programas-de-apoio-ao-emprego-cientifico-ate-marco/",
+     "sintese": "O Governo anunciou que iria lançar novos programas de apoio a investigadores, baseados no mérito, com propostas a chegar em dezembro e discussão com cientistas em janeiro.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
+    },
+    {
+     "data": "2026-11-25",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/11/25/sindicato-alerta-para-ausencia-de-um-plano-para-emprego-cientifico/",
+     "sintese": "O SNESup criticou a falta de estratégia para a ciência, deixando investigadores em incerteza, enquanto o Ministro garantiu que o compromisso com o emprego científico se mantém.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     }
    ],
    "amostra": {
-    "analisadas": 8,
-    "encontradas": 8
+    "analisadas": 7,
+    "encontradas": 7
    },
    "base": {
-    "ultima": "2026-11-27 15:33",
-    "em": "2026-11-27"
+    "ultima": "2026-11-25 00:15",
+    "em": "2026-11-30"
    },
    "novas": 0,
-   "enquadramento": "A Comissão de Educação e Ciência discute o cancelamento de programas de financiamento científico e as implicações para a investigação, com o Ministro da Educação, Ciência e Inovação, Fernando Alexandre, a apresentar o Programa FCT-Tenure e a Aliança Ciência. Deputados questionam o Governo sobre o futuro do emprego científico e a integridade dos dados escolares."
+   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se no cancelamento de programas de financiamento científico, nomeadamente o FCT-Tenure e o Aliança Ciência, com o PS a solicitar audições do Ministro da Educação e da Secretária de Estado da Ciência e Inovação para questionar o Governo sobre as implicações para a investigação e o emprego científico. Inicialmente, o PS solicitou relatórios de avaliação e fundamentação das decisões, evoluindo para críticas mais diretas ao Governo, acusando-o de trair o futuro da ciência. Apesar de algumas iniciativas governamentais para lançar novos programas, a cobertura manteve-se maioritariamente crítica, com reitores, antigos ministros e investigadores a expressarem preocupações sobre a precariedade e a incerteza no emprego científico. A oposição parlamentar também se manifestou contra o fim destes programas, enquanto o Governo reafirmava o seu compromisso com o emprego científico."
   },
   "2026-12-02-48801-regime-fiscal-para-pensionistas-emigrantes": {
    "titulo": "Regime fiscal para pensionistas emigrantes",
@@ -2594,9 +2586,528 @@
    },
    "novas": 0,
    "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em questões relacionadas com a agricultura e o setor animal, com um número significativo de notícias a destacar desafios e propostas de apoio. O PS criticou o Governo por não responder adequadamente aos pedidos do setor agrícola, levantando preocupações sobre a perda de relevância nas negociações dos Fundos Agrícolas Europeus. Foram anunciados vários apoios financeiros, como uma linha de 35 milhões de euros para jovens agricultores e um reforço financeiro para o programa LEADER, demonstrando uma resposta positiva a algumas das necessidades do setor. O Ministro da Agricultura e Mar defendeu a necessidade de um mecanismo europeu de resseguros para mitigar os riscos associados às alterações climáticas e às pragas, evidenciando a importância da resiliência do setor. Embora algumas notícias tenham abordado questões ambientais e de bem-estar animal, estas não estão diretamente relacionadas com a agenda da Comissão de Agricultura e Pescas."
+  },
+  "2026-12-02-48800-comiss-o-de-infraestruturas-mobilidade-e-ha": {
+   "titulo": "Comissão de Infraestruturas, Mobilidade e Habitação",
+   "meta": "Comissão de Infraestruturas, Mobilidade e Habitação · Reunião n.º 72 · Sala 3 · quarta, 2 dez, 09h00",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [
+    {
+     "data": "2026-10-08",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/10/08/ihru-pode-transferir-propriedade-de-predios-na-pontinha-para-aumentar-habitacao-acessivel/",
+     "sintese": "O Governo aprovou legislação para alterar as regras dos terminais rodoviários, visando evitar conflitos de interesses e garantir condições equitativas para os operadores, conforme noticiado pelo ECO e RTP Notícias.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-14",
+     "fonte": "SIC Notícias",
+     "url": "https://sicnoticias.pt/programas/economia-expresso/2026-10-14-video-governo-quer-alterar-regras-dos-terminais-rodoviarios-para-evitar-conflitos-de-interesses-889bfc39",
+     "sintese": "O Governo aprovou legislação para alterar as regras dos terminais rodoviários, visando evitar conflitos de interesses e garantir condições equitativas para os operadores, conforme noticiado pelo ECO.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-15",
+     "fonte": "JM Madeira",
+     "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30007127/santa-cruz-debate-hoje-carta-municipal-de-habitacao-e-revisao-da-ecotaxa-turistica.html",
+     "sintese": "Santa Cruz debate hoje Carta Municipal de Habitação e revisão da Ecotaxa Turística, conforme noticiado pela JM Madeira.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-10-22",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/10/22/governo-aprova-separacao-entre-gestores-e-operadores-de-terminais-rodoviarios/",
+     "sintese": "O Governo quer alterar regras dos terminais rodoviários para evitar conflitos de interesses, conforme noticiado pela SIC Notícias.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-22",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/pais/presidente-do-ihru-duvida-se-jovens-estao-dispostos-ao-sacrificio-das-geracoes-anteriores_e1773417",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pela RTP Notícias.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-22",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/10/22/sociedade/noticia/ps-be-condenam-declaracoes-presidente-ihru-disponibilidade-jovens-sacrificio-2192282",
+     "sintese": "O Governo aprovou legislação para evitar conflitos de interesses nos terminais rodoviários, conforme noticiado pelo Público.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-22",
+     "fonte": "Jornal Económico",
+     "url": "https://jornaleconomico.sapo.pt/noticias/governo-aprova-novo-regime-juridico-para-terminais-rodoviarios/",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pelo Jornal Económico.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-22",
+     "fonte": "Renascença",
+     "url": "https://rr.pt/noticia/amp/pais/2026/10/22/governo-aprova-novas-regras-para-garantir-acesso-equitativo-a-terminais-rodoviarios/490332/",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pela Renascença.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-22",
+     "fonte": "Jornal de Negócios",
+     "url": "https://www.jornaldenegocios.pt/economia/detalhe/nao-sei-se-sociedade-atual-esta-disponivel-para-nivel-de-sacrificio-da-anterior-diz-presidente-do-ihru",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pelo Jornal de Negócios.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-22",
+     "fonte": "Jornal Económico",
+     "url": "https://jornaleconomico.sapo.pt/noticias/habitacao-be-requer-audicao-urgente-do-presidente-do-ihru-no-parlamento/",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pelo Jornal Económico.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-23",
+     "fonte": "Expresso",
+     "url": "https://expresso.pt/governo/2026-10-23-benjamim-pereira-quem-e-a-escolha-de-montenegro-para-o-ihru-que-criou-uma-polemica-sobre-sacrificios-na-habitacao--37449b68",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pelo Jornal Económico.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-23",
+     "fonte": "Expresso",
+     "url": "https://expresso.pt/governo/2026-10-23-benjamim-pereira-quem-e-a-escolha-de-montenegro-para-a-habitacao-que-criou-uma-polemica-sobre-sacrificios--37449b68",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pelo Jornal de Negócios.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-23",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/politica/ministro-da-habitacao-considera-suficientes-explicacoes-do-presidente-do-ihru_n1773807",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pelo Jornal de Negócios.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-23",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/10/23/habitacao-pcp-livre-e-pan-pedem-audicao-do-presidente-do-ihru-no-parlamento/",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pelo Observador.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-23",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/noticiario-antena1/15h-pinto-luz-segura-benjamim-pereira-no-ihru-apos-polemica_a1_1773814",
+     "sintese": "O Ministro da Habitação considera 'suficientes' explicações do presidente do IHRU sobre declarações polémicas, conforme noticiado pela RTP Notícias.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-23",
+     "fonte": "Jornal de Negócios",
+     "url": "https://www.jornaldenegocios.pt/economia/detalhe/pinto-luz-considera-suficientes-esclarecimentos-do-presidente-do-ihru-sobre-declaracoes-polemicas",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pelo Jornal de Negócios.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-23",
+     "fonte": "Observador",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-das-23h-2200/",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pelo Observador.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-23",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/10/23/habitacao-lider-do-ps-diz-que-presidente-do-ihru-foi-infeliz-mas-nao-pede-demissao/",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pelo Observador.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-24",
+     "fonte": "Jornal Económico",
+     "url": "https://jornaleconomico.sapo.pt/noticias/habitacao-o-que-e-que-o-ihru-esta-a-fazer-para-ser-parte-da-solucao-questiona-il/",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pelo Observador.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-05",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/11/05/ataque-informatico-coloca-panda-numa-tenda-no-site-do-instituto-da-habitacao-e-da-reabilitacao-urbana/",
+     "sintese": "O Governo aprovou legislação para garantir acesso equitativo aos terminais rodoviários, conforme noticiado pelo ECO.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    }
+   ],
+   "amostra": {
+    "analisadas": 20,
+    "encontradas": 44
+   },
+   "base": {
+    "ultima": "2026-11-05 12:31",
+    "em": "2026-11-30"
+   },
+   "novas": 0,
+   "enquadramento": "Nos últimos dias, o Governo aprovou legislação para alterar as regras dos terminais rodoviários, visando evitar conflitos de interesses e garantir condições equitativas para os operadores, conforme noticiado pelo ECO e RTP Notícias. Esta medida surge após declarações polémicas do presidente do IHRU, Benjamim Pereira, que questionou a disponibilidade da sociedade atual para sacrifícios na habitação, gerando críticas e pedidos de audição por parte de partidos como o BE e PCP, conforme reportado pelo Observador e Jornal de Negócios. Apesar da polémica, o Ministro da Habitação, Miguel Pinto Luz, assegurou que as explicações de Pereira foram suficientes para contextualizar as suas afirmações, mantendo-o no cargo, conforme noticiado pela RTP Notícias. A cobertura mediática evoluiu de declarações controversas para a aprovação de novas regras para os terminais rodoviários, com foco na transparência e equidade, conforme detalhado pelo ECO e Jornal Económico. O incidente de ataque informático ao site do IHRU, embora não relacionado com a matéria em discussão, demonstra a vulnerabilidade digital de instituições governamentais, conforme reportado pelo ECO."
   }
  },
  "destaques": [
+  {
+   "tema": "Comissão de Infraestruturas, Mobilidade e Habitação",
+   "data": "2026-12-02",
+   "hora": "09h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Infraestruturas, Mobilidade e Habitação · Reunião n.º 72 · Sala 3",
+   "resumo": "09h00 – Audição da ANACOM – Autoridade Nacional de Comunicações, a requerimento do PSD, sobre «Recusa de entrega de encomendas, a aplicação de custos de envio desproporcionados e a limitação do acesso a condições comerciais equivalentes às do território continental»\n 10h00 – Audição da Transportes M",
+   "ordemTrabalhos": "09h00 – Audição da ANACOM – Autoridade Nacional de Comunicações, a requerimento do PSD, sobre «Recusa de entrega de encomendas, a aplicação de custos de envio desproporcionados e a limitação do acesso a condições comerciais equivalentes às do território continental»\n 10h00 – Audição da Transportes Metropolitanos de Lisboa, no âmbito da apreciação em especialidade, do Projeto de Lei n.º 501/XVII/1.ª (IL) - «Promove a concorrência no transporte rodoviário através do acesso aberto a terminais e interfaces»\n 11h00 – Audição da CIM Médio Tejo, no âmbito da apreciação em especialidade, do Projeto de Lei n.º 501/XVII/1.ª (IL) - «Promove a concorrência no transporte rodoviário através do acesso aberto a terminais e interfaces» - a confirmar \n Reunião Ordinária \n 1. Informações Gerais\n 2. Apreciação e votação das atas n.º 67, 68 e 69, 70 e 71, referentes às reuniões dos dias 20, 21, 22, 26 de outubro e 2 de novembro de 2026\n 3. Apreciação e votação do relatório relativo à visita de trabalho da Comissão aos Portos da Europa\n 4. Apreciação e votação do relatório relativo à visita de trabalho da Comissão aos projetos de construção de casas com impressora 3D da CIMPOR\n 5. Apreciação e votação do requerimento, apresentado pelo GP BE, para «audição, com carácter de urgência, do presidente do conselho diretivo do Instituto da Habitação e da Reabilitação Urbana, I. P., sobre as declarações acerca do “sacrifício” dos jovens e as condições para o exercício do cargo»\n 6. Apreciação e votação do requerimento, apresentado pelo GP PCP, para «audição, com carácter de urgência, do presidente do conselho diretivo do Instituto da Habitação e da Reabilitação Urbana, I. P., sobre as declarações acerca do “sacrifício” dos jovens e as condições para o exercício do cargo»\n 7. Apreciação e votação do requerimento, apresentado pelo GP L, para «audição, com carácter de urgência, do Presidente do Instituto da Habitação e da Reabilitação Urbana, I.P., Benjamim Pereira»\n 8. Apreciação e votação do requerimento, apresentado pelo GP IL, para «audição com carácter de urgência do Presidente do Conselho de Administração da CP - Comboios de Portugal, E. P., Eng. Pedro Miguel Sousa Pereira Guedes Moreira»\n 9. Apreciação e votação do relatório do Projeto de Lei n.º 808/XVII/2.ª (PCP) - «Aprova o desenvolvimento conceptual e normativo da Carta Municipal de Habitação»\n 10. Baixa à Comissão, em conexão, do Projeto de Lei n.º 811/XVII/2.ª (PAN) - «Prevê a inibição de conduzir e a subtração de pontos por abandono de animais mediante utilização de veículo» - Comissão competente: Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias\n 11. Fixação da redação final dos Projetos de Resolução:\n Projeto de Resolução n.º 314/XVII/1.ª (PAN) - «Recomenda ao Governo a criação do Programa Nacional de Resiliência Sísmica e o reforço da fiscalização e da prevenção sísmica na construção e reabilitação urbana»\n Projeto de Resolução n.º 315/XVII/1.ª (PAN) - «Pela utilização de dispositivo de bloqueio da ignição sensível ao álcool por veículos utilizados para transporte coletivo de passageiros e em especial de crianças e jovens»\n Projeto de Resolução n.º 359/XVII/1.ª (PAN) - «Pelo reforço dos padrões de segurança e garantia de supervisão independente dos funiculares e dos carros elétricos sobre carris»\n Projeto de Resolução n.º 439/XVII/1.ª (CH) - «Recomenda ao Governo a realização de um levantamento nacional dos terminais rodoviários e a definição de um programa de requalificação para garantir padrões de qualidade, segurança e equidade territorial na mobilidade»\n Projeto de Resolução n.º 947/XVII/1.ª (CH) – «Recomenda ao Governo a adoção das medidas necessárias à qualificação e atribuição de um posto de fronteira marítimo sazonal ou condicionado na Ilha das Flores, na Região Autónoma dos Açores»\n Projeto de Resolução n.º 1131/XVII/1.ª (CH ) - «Recomenda ao Governo que garanta a estabilidade operacional e a segurança dos aeroportos portugueses, que depende diretamente da estabilidade laboral dos profissionais, que asseguram os serviços de assistência em escala»\n Projeto de Resolução n.º 1152/XVII/1.ª (CH) - «Recomenda ao Governo o reforço da segurança e proteção de mulheres e outros utilizadores vulneráveis nos transportes públicos»\n 12. Definição de metodologia para apreciação na especialidade das seguintes iniciativas:\n Projeto de Resolução n.º 987/XVII/1.ª (IL) - «Recomenda a criação de um regime de cedência de imóveis devolutos do Estado para valorização e arrendamento»\n Projeto de Resolução n.º 988/XVII/1.ª (CH) - «Recomenda ao Governo a criação de um programa nacional de levantamento, transferência e reabilitação de património público habitacional devoluto, com prioridade aos bairros do Estado abandonados»\n Projeto de Resolução n.º 990/XVII/1.ª (PAN) - «Recomenda ao Governo a adoção de medidas urgentes para garantir o direito à habitação e a disponibilização do património público devoluto para fins habitacionais»\n 13. Definição de metodologia para apreciação na especialidade das seguintes iniciativas:\n Projeto de Resolução n.º 737/XVII/1.ª (L) -  «Recomenda ao Governo a criação do Passe de Mobilidade Nacional» \n Projeto de Resolução n.º 851/XVII/1.ª (PS) - «Recomenda ao Governo a adoção de medidas de simplificação tarifária, integração da bilhética e a revisão dos mecanismos de financiamento aos serviços de transporte público de passageiros»\n Projeto de Resolução n.º 852/XVII/1.ª (CH) - «Recomenda ao Governo a implementação do Sistema Nacional Único de Bilhética Integrada, com base na plataforma 1bilhete.pt, garantindo a interoperabilidade total dos transportes públicos»\n Projeto de Resolução n.º 855/XVII/1.ª (PAN) - «Pela criação de um passe nacional multimodal»\n 14. Definição de metodologia para apreciação na especialidade das seguintes iniciativas:\n Projeto de Resolução n.º 526/XVII/1.ª (CH) - «Recomenda ao governo a concretização da ligação marítima regular de passageiros e carga rodada entre a Região Autónoma da Madeira e o continente»\n Projeto de Resolução n.º 534/XVII/1.ª (JPP) - «Recomenda ao Governo medidas urgentes para assegurar uma ligação marítima regular ferry entre a Madeira e o Continente»\n 15. Definição de metodologia para apreciação na especialidade das seguintes iniciativas:\n Projeto de Resolução n.º 745/XVII/1.ª (CH) - «Recomenda ao Governo a reabertura integral da Linha Ferroviária do Corgo, entre Peso da Régua e Chaves»\n Projeto de Resolução n.º 1077/XVII/ ª (BE) - «Recomenda ao Governo a reabertura da Linha Ferroviária do Corgo e a sua integração na Rede Ferroviária Nacional»\n Projeto de Resolução n.º 1081/XVII/1.ª (PCP) - «Pela reativação e modernização da linha ferroviária do Corgo»\n 16. Definição de metodologia para apreciação na especialidade do Projeto de Resolução n.º 272/XVII/1.ª (CH) - «Recomenda ao Governo a inclusão da travessia fluvial Setúbal-Tróia no sistema tarifário da Área Metropolitana de Lisboa/Passe Navegante»\n 17. Baixa inicial do Projeto de Resolução n.º 1337/XVII/2.ª (PCP) - «Regulação e qualificação da atividade de angariação imobiliária e criação de Registo Nacional de Consultores Imobiliários»\n 18. Apreciação e votação da admissibilidade das seguintes Petições:\n Petição n.º 244/XVII/2.ª - «Rede de alta velocidade ferroviária» (51 assinaturas)\n Petição n.º 251/XVII/2.ª - «Pela revogação do regime que associa a validade da carta de condução de cidadãos estrangeiros ao título de residência (Decreto-Lei n.º 114/2026, de 8 de junho)» (3062 assinaturas)\n Petição n.º 253/XVII/2.ª - «Direito à Habitação» (20 assinaturas)\n Petição n.º 262/XVII/2.ª - «Constituição de uma Comissão Eventual para responder à Crise da Habitação» (1 assinatura)\n Petição n.º 264/XVII/2.ª - «Petição sobre habitação digna e fiscalização das responsabilidades públicas» (1 assinatura)\n 19. Outros assuntos",
+   "orgao": "Comissão de Infraestruturas, Mobilidade e Habitação",
+   "id_ar": 48800,
+   "chave": "ar-48800",
+   "dataLabel": "quarta, 2 dez",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "comissão acompanhada pela área (iniciativas legislativas de habitação trabalhadas pela área) → Imediato",
+    "expressões de pesquisa revistas pela UPE"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-11-27",
+   "cobertura": {
+    "n": 44,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-11-30",
+    "metodo": "expressoes",
+    "ultima": "2026-11-05 12:31",
+    "ultimas": [
+     {
+      "data": "2026-11-05",
+      "fonte": "ECO",
+      "titulo": "Ataque informático coloca panda numa tenda no site do Instituto da Habitação e da Reabilitação Urbana",
+      "url": "https://eco.sapo.pt/2026/11/05/ataque-informatico-coloca-panda-numa-tenda-no-site-do-instituto-da-habitacao-e-da-reabilitacao-urbana/"
+     },
+     {
+      "data": "2026-10-24",
+      "fonte": "Jornal Económico",
+      "titulo": "Habitação: “O que é que o IHRU está a fazer para ser parte da solução?”, questiona IL",
+      "url": "https://jornaleconomico.sapo.pt/noticias/habitacao-o-que-e-que-o-ihru-esta-a-fazer-para-ser-parte-da-solucao-questiona-il/"
+     },
+     {
+      "data": "2026-10-24",
+      "fonte": "Observador",
+      "titulo": "8h. Está marcada uma nova ronda de protestos em França",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2556/"
+     }
+    ],
+    "todas": [
+     [
+      "2026-11-05 12:31",
+      "ECO",
+      "Ataque informático coloca panda numa tenda no site do Instituto da Habitação e da Reabilitação Urbana",
+      "https://eco.sapo.pt/2026/11/05/ataque-informatico-coloca-panda-numa-tenda-no-site-do-instituto-da-habitacao-e-da-reabilitacao-urbana/"
+     ],
+     [
+      "2026-10-24 13:09",
+      "Jornal Económico",
+      "Habitação: “O que é que o IHRU está a fazer para ser parte da solução?”, questiona IL",
+      "https://jornaleconomico.sapo.pt/noticias/habitacao-o-que-e-que-o-ihru-esta-a-fazer-para-ser-parte-da-solucao-questiona-il/"
+     ],
+     [
+      "2026-10-24 08:14",
+      "Observador",
+      "8h. Está marcada uma nova ronda de protestos em França",
+      "https://observador.pt/programas/noticiario/as-noticias-das-8h-2556/"
+     ],
+     [
+      "2026-10-23 23:18",
+      "Observador",
+      "PS não pede demissão do presidente do IHRU",
+      "https://observador.pt/2026/10/23/habitacao-lider-do-ps-diz-que-presidente-do-ihru-foi-infeliz-mas-nao-pede-demissao/"
+     ],
+     [
+      "2026-10-23 23:16",
+      "Observador",
+      "23h. Presidente do IHRU. Líder do PS diz que é decisão do PM",
+      "https://observador.pt/programas/noticiario/as-noticias-das-23h-2200/"
+     ],
+     [
+      "2026-10-23 17:17",
+      "Jornal de Negócios",
+      "Pinto Luz considera \"suficientes\" esclarecimentos do presidente do IHRU sobre declarações polémicas",
+      "https://www.jornaldenegocios.pt/economia/detalhe/pinto-luz-considera-suficientes-esclarecimentos-do-presidente-do-ihru-sobre-declaracoes-polemicas"
+     ],
+     [
+      "2026-10-23 16:26",
+      "RTP Notícias",
+      "15h Pinto Luz segura Benjamim Pereira no IHRU após polémica",
+      "https://www.rtp.pt/noticias/noticiario-antena1/15h-pinto-luz-segura-benjamim-pereira-no-ihru-apos-polemica_a1_1773814"
+     ],
+     [
+      "2026-10-23 16:23",
+      "Observador",
+      "PCP, Livre e PAN pedem audição do presidente do IHRU",
+      "https://observador.pt/2026/10/23/habitacao-pcp-livre-e-pan-pedem-audicao-do-presidente-do-ihru-no-parlamento/"
+     ],
+     [
+      "2026-10-23 16:14",
+      "RTP Notícias",
+      "Ministro da Habitação considera \"suficientes\" explicações do presidente do IHRU",
+      "https://www.rtp.pt/noticias/politica/ministro-da-habitacao-considera-suficientes-explicacoes-do-presidente-do-ihru_n1773807"
+     ],
+     [
+      "2026-10-23 15:50",
+      "Observador",
+      "Quem é Benjamim Pereira, que questionou sacrifício de jovens",
+      "https://observador.pt/2026/10/23/quem-e-benjamim-pereira-presidente-do-ihru-que-questionou-o-espirito-de-sacrificio-da-nova-geracao/"
+     ],
+     [
+      "2026-10-23 15:50",
+      "Observador",
+      "Quem é Benjamim Pereira, presidente do IHRU, que questionou o espírito de \"sacrifício\" da nova geração?",
+      "https://observador.pt/2026/10/23/quem-e-benjamim-pereira-presidente-do-ihru-que-questionou-o-espirito-de-sacrificio-da-nova-geracao/"
+     ],
+     [
+      "2026-10-23 15:50",
+      "Expresso",
+      "Benjamim Pereira: quem é a escolha de Montenegro para o IHRU que criou uma polémica sobre “sacrifícios” na habitação?",
+      "https://expresso.pt/governo/2026-10-23-benjamim-pereira-quem-e-a-escolha-de-montenegro-para-o-ihru-que-criou-uma-polemica-sobre-sacrificios-na-habitacao--37449b68"
+     ],
+     [
+      "2026-10-23 15:50",
+      "Expresso",
+      "Benjamim Pereira: quem é a escolha de Montenegro para a habitação que criou uma polémica sobre “sacrifícios”?",
+      "https://expresso.pt/governo/2026-10-23-benjamim-pereira-quem-e-a-escolha-de-montenegro-para-a-habitacao-que-criou-uma-polemica-sobre-sacrificios--37449b68"
+     ],
+     [
+      "2026-10-23 15:15",
+      "Observador",
+      "15h. Pinto Luz aceita as justificações do presidente do IHRU",
+      "https://observador.pt/programas/noticiario/as-noticias-das-15h-2494/"
+     ],
+     [
+      "2026-10-23 11:56",
+      "RTP Notícias",
+      "\"Nunca disse isso\". Presidente do IHRU nega ter mandado jovens emigrar mas reconhece declarações infelizes",
+      "https://www.rtp.pt/noticias/politica/nunca-disse-isso-presidente-do-ihru-nega-ter-mandado-jovens-emigrar-mas-reconhece-declaracoes-infelizes_n1773699"
+     ],
+     [
+      "2026-10-23 11:21",
+      "Observador",
+      "\"Aceito não ter sido feliz\", diz presidente do IHRU",
+      "https://observador.pt/2026/10/23/aceito-nao-ter-sido-feliz-em-todas-as-expressoes-que-utilizei-diz-presidente-do-ihru-apos-polemica/"
+     ],
+     [
+      "2026-10-23 11:17",
+      "ECO",
+      "Presidente do IHRU admite que não foi “feliz” nas suas declarações sobre habitação. Jovens “fazem-nos muita falta”",
+      "https://eco.sapo.pt/2026/10/23/presidente-do-ihru-admite-que-nao-foi-feliz-nas-suas-declaracoes-sobre-habitacao-jovens-fazem-nos-muita-falta/"
+     ],
+     [
+      "2026-10-23 11:11",
+      "Jornal de Negócios",
+      "Presidente do IHRU rejeita críticas, mas admite que não foi feliz nas declarações sobre habitação",
+      "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/presidente-do-ihru-rejeita-criticas-mas-admite-que-nao-foi-feliz-nas-declaracoes-sobre-habitacao"
+     ],
+     [
+      "2026-10-23 10:17",
+      "Observador",
+      "10h. Netanyahu fechou a Cisjordânia após ataque em Hebron",
+      "https://observador.pt/programas/noticiario/as-noticias-das-10h-2503/"
+     ],
+     [
+      "2026-10-23 07:27",
+      "RTP Notícias",
+      "6h Governo impõe abertura de terminais rodoviários a todos os operadores",
+      "https://www.rtp.pt/noticias/noticiario-antena1/6h-governo-impoe-abertura-de-terminais-rodoviarios-a-todos-os-operadores_a1_1773649"
+     ],
+     [
+      "2026-10-23 07:19",
+      "Observador",
+      "7h. Acampada. Noite calma, mas há nova vigília marcada hoje",
+      "https://observador.pt/programas/noticiario/as-noticias-das-7h-2541/"
+     ],
+     [
+      "2026-10-23 06:10",
+      "Observador",
+      "Federação Académica de Lisboa critica presidente do IHRU",
+      "https://observador.pt/2026/10/23/federacao-academica-de-lisboa-critica-presidente-do-instituto-da-habitacao/"
+     ],
+     [
+      "2026-10-23 01:29",
+      "RTP Notícias",
+      "0h Miguel Pinto Luz já pediu esclarecimentos ao presidente do Instituto da Habitação e da Reabilitação Urbana",
+      "https://www.rtp.pt/noticias/noticiario-antena1/0h-miguel-pinto-luz-ja-pediu-esclarecimentos-ao-presidente-do-instituto-da-habitacao-e-da-reabilitacao-urbana_a1_1773627"
+     ],
+     [
+      "2026-10-23 01:14",
+      "Observador",
+      "1h. Pinto Luz lamenta declarações do presidente do IHRU",
+      "https://observador.pt/programas/noticiario/as-noticias-da-1h-2423/"
+     ],
+     [
+      "2026-10-23 00:12",
+      "Jornal de Negócios",
+      "Declarações de presidente do IHRU são \"absolutamente infelizes\", diz Pinto Luz",
+      "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/declaracoes-de-presidente-do-ihru-sao-absolutamente-infelizes-diz-pinto-luz"
+     ],
+     [
+      "2026-10-22 21:13",
+      "Jornal Económico",
+      "Habitação: BE requer audição urgente do presidente do IHRU no Parlamento",
+      "https://jornaleconomico.sapo.pt/noticias/habitacao-be-requer-audicao-urgente-do-presidente-do-ihru-no-parlamento/"
+     ],
+     [
+      "2026-10-22 20:22",
+      "Observador",
+      "IHRU acusa Luísa Salgueiro de \"declarações incendiárias\"",
+      "https://observador.pt/2026/10/22/ihru-diz-que-luisa-salgueiro-nao-tem-razao-sobre-as-204-casas-em-matosinhos-e-critica-declaracoes-incendiarias/"
+     ],
+     [
+      "2026-10-22 19:47",
+      "Jornal de Negócios",
+      "\"Não sei se sociedade atual está disponível para nível de sacrifício\" da anterior, diz presidente do IHRU",
+      "https://www.jornaldenegocios.pt/economia/detalhe/nao-sei-se-sociedade-atual-esta-disponivel-para-nivel-de-sacrificio-da-anterior-diz-presidente-do-ihru"
+     ],
+     [
+      "2026-10-22 19:36",
+      "Renascença",
+      "Governo aprova novas regras para garantir acesso equitativo a terminais rodoviários",
+      "https://rr.pt/noticia/amp/pais/2026/10/22/governo-aprova-novas-regras-para-garantir-acesso-equitativo-a-terminais-rodoviarios/490332/"
+     ],
+     [
+      "2026-10-22 19:27",
+      "Jornal Económico",
+      "Governo aprova novo regime jurídico para terminais rodoviários",
+      "https://jornaleconomico.sapo.pt/noticias/governo-aprova-novo-regime-juridico-para-terminais-rodoviarios/"
+     ],
+     [
+      "2026-10-22 19:22",
+      "Público",
+      "PS e BE condenam declarações de presidente do IHRU sobre disponibilidade dos jovens para o “sacrifício”",
+      "https://www.publico.pt/2026/10/22/sociedade/noticia/ps-be-condenam-declaracoes-presidente-ihru-disponibilidade-jovens-sacrificio-2192282"
+     ],
+     [
+      "2026-10-22 18:04",
+      "RTP Notícias",
+      "Presidente do IHRU duvida se jovens estão dispostos ao sacrifício das gerações anteriores",
+      "https://www.rtp.pt/noticias/pais/presidente-do-ihru-duvida-se-jovens-estao-dispostos-ao-sacrificio-das-geracoes-anteriores_e1773417"
+     ],
+     [
+      "2026-10-22 17:44",
+      "RTP Notícias",
+      "Presidente do IHRU questiona capacidade de sacrifício dos jovens",
+      "https://www.rtp.pt/noticias/politica/presidente-do-ihru-questiona-capacidade-de-sacrificio-dos-jovens_v1773554"
+     ],
+     [
+      "2026-10-22 17:25",
+      "ECO",
+      "Governo aprova separação entre gestores e operadores de terminais rodoviários",
+      "https://eco.sapo.pt/2026/10/22/governo-aprova-separacao-entre-gestores-e-operadores-de-terminais-rodoviarios/"
+     ],
+     [
+      "2026-10-22 16:57",
+      "Observador",
+      "IHRU diz não saber se jovens aceitam \"sacrifício\" pela casa",
+      "https://observador.pt/2026/10/22/nao-sei-se-sociedade-atual-esta-disponivel-para-nivel-de-sacrificio-da-anterior-diz-instituto-da-habitacao-e-reabilitacao-urbanizacao/"
+     ],
+     [
+      "2026-10-22 16:54",
+      "Jornal de Negócios",
+      "Governo aprova separação da gestão dos terminais rodoviários dos operadores de transportes",
+      "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/governo-aprova-separacao-da-gestao-dos-terminais-rodoviarios-dos-operadores-de-transportes"
+     ],
+     [
+      "2026-10-22 15:45",
+      "ECO",
+      "Governo aprova diploma para reforçar concorrência nos terminais rodoviários",
+      "https://eco.sapo.pt/2026/10/22/governo-aprova-separacao-entre-gestores-e-operadores-de-terminais-rodoviarios/"
+     ],
+     [
+      "2026-10-15 22:17",
+      "RTP Notícias",
+      "Carris Metropolitana reforça frota na AML com 37 autocarros elétricos",
+      "https://www.rtp.pt/noticias/economia/carris-metropolitana-reforca-frota-na-aml-com-37-autocarros-eletricos_n1771948"
+     ],
+     [
+      "2026-10-15 11:21",
+      "JM Madeira",
+      "Santa Cruz debate hoje Carta Municipal de Habitação e revisão da Ecotaxa Turística",
+      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30007127/santa-cruz-debate-hoje-carta-municipal-de-habitacao-e-revisao-da-ecotaxa-turistica.html"
+     ],
+     [
+      "2026-10-14 19:53",
+      "SIC Notícias",
+      "Governo quer alterar regras dos terminais rodoviários para evitar conflitos de interesses",
+      "https://sicnoticias.pt/programas/economia-expresso/2026-10-14-video-governo-quer-alterar-regras-dos-terminais-rodoviarios-para-evitar-conflitos-de-interesses-889bfc39"
+     ],
+     [
+      "2026-10-14 07:54",
+      "ECO",
+      "Governo quer separar gestão de terminais rodoviários dos operadores de transportes",
+      "https://eco.sapo.pt/2026/10/14/governo-quer-separar-gestao-de-terminais-rodoviarios-dos-operadores-de-transportes/"
+     ],
+     [
+      "2026-10-12 13:38",
+      "Jornal Económico",
+      "Inquilinos do bairro lisboeta dos Lóios apresentam queixa contra IHRU por “abuso de poder”",
+      "https://jornaleconomico.sapo.pt/noticias/inquilinos-do-bairro-lisboeta-dos-loios-apresentam-queixa-contra-ihru-por-abuso-de-poder/"
+     ],
+     [
+      "2026-10-08 20:57",
+      "Jornal Económico",
+      "OE2027: Governo anuncia 2.003 milhões para habitação pública e acessível",
+      "https://jornaleconomico.sapo.pt/noticias/oe2027-governo-anuncia-2-003-milhoes-para-habitacao-publica-e-acessivel/"
+     ],
+     [
+      "2026-10-08 17:35",
+      "ECO",
+      "IHRU pode transferir propriedade de prédios na Pontinha para aumentar habitação acessível",
+      "https://eco.sapo.pt/2026/10/08/ihru-pode-transferir-propriedade-de-predios-na-pontinha-para-aumentar-habitacao-acessivel/"
+     ]
+    ]
+   },
+   "expressoes": [
+    "IHRU",
+    "Instituto da Habitação e da Reabilitação Urbana",
+    "Benjamim Pereira",
+    "Carta Municipal de Habitação",
+    "entrega de encomendas",
+    "Transportes Metropolitanos de Lisboa",
+    "terminais rodoviários"
+   ],
+   "expressoesFixas": true,
+   "expressoesRevistas": true,
+   "varrimento": "2026-12-02-48800-comiss-o-de-infraestruturas-mobilidade-e-ha"
+  },
   {
    "tema": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
    "data": "2026-12-02",
@@ -4367,2466 +4878,6 @@
     "ultima": "",
     "ultimas": [],
     "todas": []
-   }
-  },
-  {
-   "tema": "Comissão de Infraestruturas, Mobilidade e Habitação",
-   "data": "2026-12-02",
-   "hora": "09h00",
-   "interveniente": "",
-   "tipoLabel": "Comissão de Infraestruturas, Mobilidade e Habitação · Reunião n.º 72 · Sala 3",
-   "resumo": "09h00 – Audição da ANACOM – Autoridade Nacional de Comunicações, a requerimento do PSD, sobre «Recusa de entrega de encomendas, a aplicação de custos de envio desproporcionados e a limitação do acesso a condições comerciais equivalentes às do território continental»\n 10h00 – Audição da Transportes M",
-   "ordemTrabalhos": "09h00 – Audição da ANACOM – Autoridade Nacional de Comunicações, a requerimento do PSD, sobre «Recusa de entrega de encomendas, a aplicação de custos de envio desproporcionados e a limitação do acesso a condições comerciais equivalentes às do território continental»\n 10h00 – Audição da Transportes Metropolitanos de Lisboa, no âmbito da apreciação em especialidade, do Projeto de Lei n.º 501/XVII/1.ª (IL) - «Promove a concorrência no transporte rodoviário através do acesso aberto a terminais e interfaces»\n 11h00 – Audição da CIM Médio Tejo, no âmbito da apreciação em especialidade, do Projeto de Lei n.º 501/XVII/1.ª (IL) - «Promove a concorrência no transporte rodoviário através do acesso aberto a terminais e interfaces» - a confirmar \n Reunião Ordinária \n 1. Informações Gerais\n 2. Apreciação e votação das atas n.º 67, 68 e 69, 70 e 71, referentes às reuniões dos dias 20, 21, 22, 26 de outubro e 2 de novembro de 2026\n 3. Apreciação e votação do relatório relativo à visita de trabalho da Comissão aos Portos da Europa\n 4. Apreciação e votação do relatório relativo à visita de trabalho da Comissão aos projetos de construção de casas com impressora 3D da CIMPOR\n 5. Apreciação e votação do requerimento, apresentado pelo GP BE, para «audição, com carácter de urgência, do presidente do conselho diretivo do Instituto da Habitação e da Reabilitação Urbana, I. P., sobre as declarações acerca do “sacrifício” dos jovens e as condições para o exercício do cargo»\n 6. Apreciação e votação do requerimento, apresentado pelo GP PCP, para «audição, com carácter de urgência, do presidente do conselho diretivo do Instituto da Habitação e da Reabilitação Urbana, I. P., sobre as declarações acerca do “sacrifício” dos jovens e as condições para o exercício do cargo»\n 7. Apreciação e votação do requerimento, apresentado pelo GP L, para «audição, com carácter de urgência, do Presidente do Instituto da Habitação e da Reabilitação Urbana, I.P., Benjamim Pereira»\n 8. Apreciação e votação do requerimento, apresentado pelo GP IL, para «audição com carácter de urgência do Presidente do Conselho de Administração da CP - Comboios de Portugal, E. P., Eng. Pedro Miguel Sousa Pereira Guedes Moreira»\n 9. Apreciação e votação do relatório do Projeto de Lei n.º 808/XVII/2.ª (PCP) - «Aprova o desenvolvimento conceptual e normativo da Carta Municipal de Habitação»\n 10. Baixa à Comissão, em conexão, do Projeto de Lei n.º 811/XVII/2.ª (PAN) - «Prevê a inibição de conduzir e a subtração de pontos por abandono de animais mediante utilização de veículo» - Comissão competente: Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias\n 11. Fixação da redação final dos Projetos de Resolução:\n Projeto de Resolução n.º 314/XVII/1.ª (PAN) - «Recomenda ao Governo a criação do Programa Nacional de Resiliência Sísmica e o reforço da fiscalização e da prevenção sísmica na construção e reabilitação urbana»\n Projeto de Resolução n.º 315/XVII/1.ª (PAN) - «Pela utilização de dispositivo de bloqueio da ignição sensível ao álcool por veículos utilizados para transporte coletivo de passageiros e em especial de crianças e jovens»\n Projeto de Resolução n.º 359/XVII/1.ª (PAN) - «Pelo reforço dos padrões de segurança e garantia de supervisão independente dos funiculares e dos carros elétricos sobre carris»\n Projeto de Resolução n.º 439/XVII/1.ª (CH) - «Recomenda ao Governo a realização de um levantamento nacional dos terminais rodoviários e a definição de um programa de requalificação para garantir padrões de qualidade, segurança e equidade territorial na mobilidade»\n Projeto de Resolução n.º 947/XVII/1.ª (CH) – «Recomenda ao Governo a adoção das medidas necessárias à qualificação e atribuição de um posto de fronteira marítimo sazonal ou condicionado na Ilha das Flores, na Região Autónoma dos Açores»\n Projeto de Resolução n.º 1131/XVII/1.ª (CH ) - «Recomenda ao Governo que garanta a estabilidade operacional e a segurança dos aeroportos portugueses, que depende diretamente da estabilidade laboral dos profissionais, que asseguram os serviços de assistência em escala»\n Projeto de Resolução n.º 1152/XVII/1.ª (CH) - «Recomenda ao Governo o reforço da segurança e proteção de mulheres e outros utilizadores vulneráveis nos transportes públicos»\n 12. Definição de metodologia para apreciação na especialidade das seguintes iniciativas:\n Projeto de Resolução n.º 987/XVII/1.ª (IL) - «Recomenda a criação de um regime de cedência de imóveis devolutos do Estado para valorização e arrendamento»\n Projeto de Resolução n.º 988/XVII/1.ª (CH) - «Recomenda ao Governo a criação de um programa nacional de levantamento, transferência e reabilitação de património público habitacional devoluto, com prioridade aos bairros do Estado abandonados»\n Projeto de Resolução n.º 990/XVII/1.ª (PAN) - «Recomenda ao Governo a adoção de medidas urgentes para garantir o direito à habitação e a disponibilização do património público devoluto para fins habitacionais»\n 13. Definição de metodologia para apreciação na especialidade das seguintes iniciativas:\n Projeto de Resolução n.º 737/XVII/1.ª (L) -  «Recomenda ao Governo a criação do Passe de Mobilidade Nacional» \n Projeto de Resolução n.º 851/XVII/1.ª (PS) - «Recomenda ao Governo a adoção de medidas de simplificação tarifária, integração da bilhética e a revisão dos mecanismos de financiamento aos serviços de transporte público de passageiros»\n Projeto de Resolução n.º 852/XVII/1.ª (CH) - «Recomenda ao Governo a implementação do Sistema Nacional Único de Bilhética Integrada, com base na plataforma 1bilhete.pt, garantindo a interoperabilidade total dos transportes públicos»\n Projeto de Resolução n.º 855/XVII/1.ª (PAN) - «Pela criação de um passe nacional multimodal»\n 14. Definição de metodologia para apreciação na especialidade das seguintes iniciativas:\n Projeto de Resolução n.º 526/XVII/1.ª (CH) - «Recomenda ao governo a concretização da ligação marítima regular de passageiros e carga rodada entre a Região Autónoma da Madeira e o continente»\n Projeto de Resolução n.º 534/XVII/1.ª (JPP) - «Recomenda ao Governo medidas urgentes para assegurar uma ligação marítima regular ferry entre a Madeira e o Continente»\n 15. Definição de metodologia para apreciação na especialidade das seguintes iniciativas:\n Projeto de Resolução n.º 745/XVII/1.ª (CH) - «Recomenda ao Governo a reabertura integral da Linha Ferroviária do Corgo, entre Peso da Régua e Chaves»\n Projeto de Resolução n.º 1077/XVII/ ª (BE) - «Recomenda ao Governo a reabertura da Linha Ferroviária do Corgo e a sua integração na Rede Ferroviária Nacional»\n Projeto de Resolução n.º 1081/XVII/1.ª (PCP) - «Pela reativação e modernização da linha ferroviária do Corgo»\n 16. Definição de metodologia para apreciação na especialidade do Projeto de Resolução n.º 272/XVII/1.ª (CH) - «Recomenda ao Governo a inclusão da travessia fluvial Setúbal-Tróia no sistema tarifário da Área Metropolitana de Lisboa/Passe Navegante»\n 17. Baixa inicial do Projeto de Resolução n.º 1337/XVII/2.ª (PCP) - «Regulação e qualificação da atividade de angariação imobiliária e criação de Registo Nacional de Consultores Imobiliários»\n 18. Apreciação e votação da admissibilidade das seguintes Petições:\n Petição n.º 244/XVII/2.ª - «Rede de alta velocidade ferroviária» (51 assinaturas)\n Petição n.º 251/XVII/2.ª - «Pela revogação do regime que associa a validade da carta de condução de cidadãos estrangeiros ao título de residência (Decreto-Lei n.º 114/2026, de 8 de junho)» (3062 assinaturas)\n Petição n.º 253/XVII/2.ª - «Direito à Habitação» (20 assinaturas)\n Petição n.º 262/XVII/2.ª - «Constituição de uma Comissão Eventual para responder à Crise da Habitação» (1 assinatura)\n Petição n.º 264/XVII/2.ª - «Petição sobre habitação digna e fiscalização das responsabilidades públicas» (1 assinatura)\n 19. Outros assuntos",
-   "orgao": "Comissão de Infraestruturas, Mobilidade e Habitação",
-   "id_ar": 48800,
-   "chave": "ar-48800",
-   "dataLabel": "quarta, 2 dez",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "periodo": "Manhã",
-   "ligacoes": [
-    {
-     "titulo": "Agenda parlamentar",
-     "url": "https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.aspx"
-    }
-   ],
-   "novo": "2026-11-27",
-   "cobertura": {
-    "n": 1158,
-    "n7": 113,
-    "n7ant": 193,
-    "dias": 60,
-    "ref": "2026-11-30",
-    "metodo": "palavras",
-    "ultima": "2026-11-29 23:52",
-    "ultimas": [
-     {
-      "data": "2026-11-29",
-      "fonte": "CNN Portugal",
-      "titulo": "\"Tese da aliança com o Chega vai estar em cima do PSD até às próximas legislativas\"",
-      "url": "https://cnnportugal.iol.pt/videos/tese-da-alianca-com-o-chega-vai-estar-em-cima-do-psd-ate-as-proximas-legislativas/6b0cbad40cf294b9345ec335"
-     },
-     {
-      "data": "2026-11-29",
-      "fonte": "SIC Notícias",
-      "titulo": "Se de facto PS, PSD e Chega estão na cama uns com os outros, uma coisa é certa: vão todos apanhar chatos",
-      "url": "https://sicnoticias.pt/podcasts/isto-e-gozar-com-quem-trabalha/2026-11-29-se-de-facto-ps-psd-e-chega-estao-na-cama-uns-com-os-outros-uma-coisa-e-certa-vao-todos-apanhar-chatos-22c41d6e"
-     },
-     {
-      "data": "2026-11-29",
-      "fonte": "Jornal Económico",
-      "titulo": "Chega faz aditamento ao seu projeto de revisão constitucional sobre acesso à reforma",
-      "url": "https://jornaleconomico.sapo.pt/noticias/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/"
-     }
-    ],
-    "todas": [
-     [
-      "2026-11-29 23:52",
-      "CNN Portugal",
-      "\"Tese da aliança com o Chega vai estar em cima do PSD até às próximas legislativas\"",
-      "https://cnnportugal.iol.pt/videos/tese-da-alianca-com-o-chega-vai-estar-em-cima-do-psd-ate-as-proximas-legislativas/6b0cbad40cf294b9345ec335"
-     ],
-     [
-      "2026-11-29 23:35",
-      "SIC Notícias",
-      "Se de facto PS, PSD e Chega estão na cama uns com os outros, uma coisa é certa: vão todos apanhar chatos",
-      "https://sicnoticias.pt/podcasts/isto-e-gozar-com-quem-trabalha/2026-11-29-se-de-facto-ps-psd-e-chega-estao-na-cama-uns-com-os-outros-uma-coisa-e-certa-vao-todos-apanhar-chatos-22c41d6e"
-     ],
-     [
-      "2026-11-29 18:02",
-      "Jornal Económico",
-      "Chega faz aditamento ao seu projeto de revisão constitucional sobre acesso à reforma",
-      "https://jornaleconomico.sapo.pt/noticias/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/"
-     ],
-     [
-      "2026-11-29 14:14",
-      "JM Madeira",
-      "PSD enaltece descida de IRC prevista no ORAM 2027",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010366/psd-enaltece-descida-de-irc-prevista-no-oram-2027.html"
-     ],
-     [
-      "2026-11-29 13:53",
-      "Diário de Notícias da Madeira",
-      "PSD destaca nova descida do IRC para 12,6% em 2027",
-      "https://www.dnoticias.pt/2026/11/29/514681-psd-destaca-nova-descida-do-irc-para-126-em-2027/"
-     ],
-     [
-      "2026-11-29 10:05",
-      "Executive Digest",
-      "Ferro Rodrigues admite regresso do Bloco Central e aponta Mário Centeno como alternativa em caso de impasse entre PS e PSD",
-      "https://executivedigest.sapo.pt/ferro-rodrigues-admite-regresso-do-bloco-central-e-aponta-mario-centeno-como-alternativa-em-caso-de-impasse-entre-ps-e-psd/"
-     ],
-     [
-      "2026-11-28 20:28",
-      "Jornal de Notícias",
-      "Médio Tejo prepara 1084 hectares para atrair indústria",
-      "https://www.jn.pt/economia/artigo/medio-tejo-prepara-1084-hectares-para-atrair-industria/18153396"
-     ],
-     [
-      "2026-11-28 14:54",
-      "Diário de Notícias da Madeira",
-      "PSD defende IRS mínimo para reforçar rendimento disponível das famílias",
-      "https://www.dnoticias.pt/2026/11/28/514610-psd-defende-irs-minimo-para-reforcar-rendimento-disponivel-das-familias/"
-     ],
-     [
-      "2026-11-28 14:45",
-      "JM Madeira",
-      "PSD sublinha IRS mínimo para aumentar rendimentos",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010332/psd-sublinha-irs-minimo-para-aumentar-rendimentos.html"
-     ],
-     [
-      "2026-11-28 14:19",
-      "JM Madeira",
-      "Francisco Gomes acusa PS e PSD de \"destruírem a habitação\"",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010331/francisco-gomes-acusa-ps-e-psd-de-destruirem-a-habitacao.html"
-     ],
-     [
-      "2026-11-28 13:02",
-      "JM Madeira",
-      "Mobilidade Aérea: JPP vai confrontar primeiro-ministro após chumbo do PSD/CDS e abstenção do PS",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010325/mobilidade-aerea-jpp-vai-confrontar-primeiro-ministro-apos-chumbo-do-psd-cds-e-abstencao-do-ps.html"
-     ],
-     [
-      "2026-11-28 12:32",
-      "Observador",
-      "Eleições Espanha. \"Viragem à direita dará mais estabilidade\"",
-      "https://observador.pt/programas/explicador/eleicoes-espanha-viragem-a-direita-dara-mais-estabilidade/"
-     ],
-     [
-      "2026-11-28 09:54",
-      "Diário de Notícias da Madeira",
-      "Francisco Gomes acusa PSD e PS de serem responsáveis pela crise habitacional e critica Montenegro por copiar propostas do CHEGA",
-      "https://www.dnoticias.pt/2026/11/28/514591-francisco-gomes-acusa-psd-e-ps-de-serem-responsaveis-pela-crise-habitacional-e-critica-montenegro-por-copiar-propostas-do-chega/"
-     ],
-     [
-      "2026-11-28 09:13",
-      "Observador",
-      "9h.Hugo Soares acusa Ventura de lançar \"truque\" das reformas",
-      "https://observador.pt/programas/noticiario/as-noticias-das-9h-2545/"
-     ],
-     [
-      "2026-11-28 07:12",
-      "Observador",
-      "7h. Líder parlamentar do PSD volta a afastar crise política",
-      "https://observador.pt/programas/noticiario/as-noticias-das-7h-2577/"
-     ],
-     [
-      "2026-11-28 07:00",
-      "SIC Notícias",
-      "Henrique Raposo: \"PSD e PS acham que para conterem o Chega têm que imitá-lo\"",
-      "https://sicnoticias.pt/curtas/2026-11-28-video-henrique-raposo-psd-e-ps-acham-que-para-conterem-o-chega-tem-que-imita-lo-40d368c0"
-     ],
-     [
-      "2026-11-28 03:25",
-      "RTP Notícias",
-      "3h IVA Zero: PSD desdramatiza impasse entre parlamento e Governo",
-      "https://www.rtp.pt/noticias/noticiario-antena1/3h-iva-zero-psd-desdramatiza-impasse-entre-parlamento-e-governo_a1_1782187"
-     ],
-     [
-      "2026-11-28 03:12",
-      "Observador",
-      "3h. Hugo Soares diz que Ventura quer esconder \"trapalhada\"",
-      "https://observador.pt/programas/noticiario/as-noticias-das-3h-2509/"
-     ],
-     [
-      "2026-11-28 01:20",
-      "RTP Notícias",
-      "01h PSD nega crise: instituições a funcionar,\"governo a governar\"",
-      "https://www.rtp.pt/noticias/noticiario-antena1/01h-psd-nega-crise-instituicoes-a-funcionargoverno-a-governar_a1_1782177"
-     ],
-     [
-      "2026-11-27 23:25",
-      "Observador",
-      "PSD acusa Chega de \"truque\" para tapar erros no OE",
-      "https://observador.pt/2026/11/27/oe2027-hugo-soares-acusa-andre-ventura-de-criar-truques-para-esconder-trapalhadas-do-orcamento-do-estado/"
-     ],
-     [
-      "2026-11-27 23:19",
-      "TSF",
-      "Prémios Inova Mais - Edição 2026 - MeioB — CIM Médio Tejo",
-      "https://www.tsf.pt/programa/especiais?ep=18144634&page=5"
-     ],
-     [
-      "2026-11-27 22:58",
-      "CNN Portugal",
-      "PSD acusa André Ventura de criar \"truques\" para esconder “trapalhadas\" do Orçamento de Estado",
-      "https://cnnportugal.iol.pt/psd/hugo-soares/psd-acusa-andre-ventura-de-criar-truques-para-esconder-trapalhadas-do-orcamento-de-estado/20261127/6b0a0b1b0cf2c0fc744b7ebe"
-     ],
-     [
-      "2026-11-27 22:57",
-      "Jornal Económico",
-      "Viseu Dão Lafões abre representação permanente em Bruxelas para acompanhar decisões europeias",
-      "https://jornaleconomico.sapo.pt/noticias/viseu-dao-lafoes-abre-representacao-permanente-em-bruxelas-para-acompanhar-decisoes-europeias/"
-     ],
-     [
-      "2026-11-27 21:57",
-      "Observador",
-      "OE. Propostas aprovadas respondem a exigências de paliativos",
-      "https://observador.pt/2026/11/27/oe2027-propostas-aprovadas-respondem-a-reivindicacoes-antigas-dos-cuidados-paliativos/"
-     ],
-     [
-      "2026-11-27 21:12",
-      "Notícias ao Minuto",
-      "Marco de Canaveses aprova orçamento de 67,7 milhões. PSD votou contra",
-      "https://www.noticiasaominuto.com/pais/3091564/marco-de-canaveses-aprova-orcamento-de-67-7-milhoes-com-voto-contra-do-psd#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-27 20:08",
-      "Jornal Económico",
-      "Câmara de Famalicão aprova por maioria orçamento de 224 milhões para 2027",
-      "https://jornaleconomico.sapo.pt/noticias/camara-de-famalicao-aprova-por-maioria-orcamento-de-224-milhoes-para-2027/"
-     ],
-     [
-      "2026-11-27 19:47",
-      "Notícias ao Minuto",
-      "Câmara de Esposende aprova orçamento de 63 milhões com abstenção do PSD",
-      "https://www.noticiasaominuto.com/pais/3091525/camara-de-esposende-aprova-orcamento-de-63-milhoes-com-abstencao-do-psd#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-27 16:20",
-      "JM Madeira",
-      "PSD destaca contributo do 25 de Novembro para a consolidação da democracia",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010287/psd-destaca-contributo-do-25-de-novembro-para-a-consolidacao-da-democracia.html"
-     ],
-     [
-      "2026-11-27 16:12",
-      "Diário de Notícias da Madeira",
-      "Deputados do PSD visitam museu de militar madeirense que integrou coluna de Salgueiro Maia",
-      "https://www.dnoticias.pt/2026/11/27/514535-deputados-do-psd-visitam-museu-de-militar-madeirense-que-integrou-coluna-de-salgueiro-maia/"
-     ],
-     [
-      "2026-11-27 12:38",
-      "JM Madeira",
-      "Chega acusa PSD de tratar a Região como uma “monarquia”",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010257/chega-acusa-psd-de-tratar-a-regiao-como-uma-monarquia.html"
-     ],
-     [
-      "2026-11-27 12:25",
-      "Observador",
-      "Arouca diminui orçamento municipal com vista a \"equilíbrio\"",
-      "https://observador.pt/2026/11/27/arouca-diminui-orcamento-municipal-para-396-milhoes-de-euros-com-vista-a-equilibrio/"
-     ],
-     [
-      "2026-11-27 09:13",
-      "Observador",
-      "Luís Montenegro revela \"tiques totalitários\"?",
-      "https://observador.pt/programas/explicador/luis-montenegro-revela-tiques-totalitarios/"
-     ],
-     [
-      "2026-11-27 08:43",
-      "Diário de Notícias da Madeira",
-      "Francisco Gomes diz que PSD prepara sucessão de Albuquerque por Calado",
-      "https://www.dnoticias.pt/2026/11/27/514483-francisco-gomes-diz-psd-prepara-sucessao-de-albuquerque-por-calado/"
-     ],
-     [
-      "2026-11-27 08:00",
-      "SIC Notícias",
-      "Chega ajudou a aprovar benefício fiscal para rendas \"moderadas\" com PSD e CDS e agora reverte, ao lado do PS?",
-      "https://sicnoticias.pt/sicverifica/2026-11-27-chega-ajudou-a-aprovar-beneficio-fiscal-para-rendas-moderadas-com-psd-e-cds-e-agora-reverte-ao-lado-do-ps--af18a3b8"
-     ],
-     [
-      "2026-11-27 07:31",
-      "Jornal de Negócios",
-      "Câmara de Lisboa discute orçamento para 2027. Proposta pode chumbar na Assembleia Municipal",
-      "https://www.jornaldenegocios.pt/economia/autarquias/detalhe/camara-de-lisboa-discute-orcamento-para-2027-proposta-pode-chumbar-na-assembleia-municipal"
-     ],
-     [
-      "2026-11-27 04:13",
-      "Observador",
-      "4h. Acampada vai retirar tendas dos Restauradores e AR",
-      "https://observador.pt/programas/noticiario/as-noticias-das-4h-2471/"
-     ],
-     [
-      "2026-11-27 01:14",
-      "Observador",
-      "1h. Orçamento dos Açores para 2027 foi aprovado",
-      "https://observador.pt/programas/noticiario/as-noticias-da-1h-2458/"
-     ],
-     [
-      "2026-11-27 00:04",
-      "RTP Notícias",
-      "Bolieiro diz que houve \"sentido de responsabilidade\" na aprovação do Orçamento dos Açores",
-      "https://www.rtp.pt/noticias/economia/bolieiro-diz-que-houve-sentido-de-responsabilidade-na-aprovacao-do-orcamento-dos-acores_n1781934"
-     ],
-     [
-      "2026-11-26 21:15",
-      "Diário de Notícias da Madeira",
-      "Livre queria antecipar debate quinzenal mas diz que PSD se opôs",
-      "https://www.dnoticias.pt/2026/11/26/514447-livre-queria-antecipar-debate-quinzenal-mas-diz-que-psd-se-opos/"
-     ],
-     [
-      "2026-11-26 19:32",
-      "Notícias ao Minuto",
-      "OE2027: Livre queria antecipar debate quinzenal mas diz que PSD se opôs",
-      "https://www.noticiasaominuto.com/pais/3090922/oe2027-livre-queria-antecipar-debate-quinzenal-mas-diz-que-psd-se-opos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-26 18:59",
-      "Notícias ao Minuto",
-      "Orçamento dos Açores para 2027 aprovado na generalidade",
-      "https://www.noticiasaominuto.com/politica/3090899/orcamento-dos-acores-para-2027-aprovado-na-generalidade#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-26 18:55",
-      "Notícias ao Minuto",
-      "Chega quer travar redação final do OE. PSD diz que \"deu razão\" ao Governo",
-      "https://www.noticiasaominuto.com/politica/3090898/chega-quer-travar-redacao-final-do-oe-psd-diz-que-deu-razao-ao-governo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-26 18:13",
-      "Açoriano Oriental",
-      "Plano de investimentos dos Açores para 2027 aprovado em votação final global",
-      "https://www.acorianooriental.pt/noticia/plano-de-investimentos-dos-acores-para-2027-aprovado-em-votacao-final-global-382446"
-     ],
-     [
-      "2026-11-26 17:51",
-      "SIC Notícias",
-      "\"O país não é um jogo político\": PSD responde a Ventura e rejeita moção de confiança",
-      "https://sicnoticias.pt/pais/politica/2026-11-26-psd-descarta-mocao-de-confianca-e-diz-que-oposicao-esta-perdida-e-atrapalhada-cdf807be"
-     ],
-     [
-      "2026-11-26 17:40",
-      "Notícias ao Minuto",
-      "PSD rejeita que Chega possa bloquear OE2027 na redação final",
-      "https://www.noticiasaominuto.com/politica/3090838/oe2027-psd-e-governo-sem-duvidas-de-constitucionalidade-sobre-nao-aplicacao-de-normas-c-audio#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-26 17:35",
-      "Jornal de Negócios",
-      "Hugo Soares afasta moção de confiança e diz que oposição \"deu razão\" a Montenegro",
-      "https://www.jornaldenegocios.pt/economia/detalhe/hugo-soares-afasta-mocao-de-confianca-e-diz-que-oposicao-deu-razao-a-montenegro"
-     ],
-     [
-      "2026-11-26 17:20",
-      "Observador",
-      "17h. PSD rejeita desafio de Ventura sobre moção de confiança",
-      "https://observador.pt/programas/noticiario/as-noticias-das-17h-2345/"
-     ],
-     [
-      "2026-11-26 17:03",
-      "TSF",
-      "PSD afasta moção de confiança e diz que oposição \"deu razão\" a argumentos de Montenegro",
-      "https://www.tsf.pt/amp/18152640/psd-afasta-mocao-de-confianca-e-diz-que-oposicao-deu-razao-a-argumentos-de-montenegro"
-     ],
-     [
-      "2026-11-26 16:45",
-      "Jornal Económico",
-      "“Alcanena e Torres Novas partem de uma base económica altamente consolidada”, defendem autarcas",
-      "https://jornaleconomico.sapo.pt/noticias/alcanena-e-torres-novas-partem-de-uma-base-economica-altamente-consolidada-defendem-autarcas/"
-     ],
-     [
-      "2026-11-26 15:08",
-      "Jornal Económico",
-      "Câmara do Funchal aplica taxa turística no valor de quatro euros a partir de janeiro",
-      "https://jornaleconomico.sapo.pt/noticias/camara-do-funchal-aplica-taxa-turistica-no-valor-de-quatro-euros-a-partir-de-janeiro/"
-     ],
-     [
-      "2026-11-26 14:14",
-      "JM Madeira",
-      "PSD lamenta que executivo não dê prioridade àquilo que é prioritário",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010183/psd-lamenta-que-executivo-nao-de-prioridade-aquilo-que-e-prioritario.html"
-     ],
-     [
-      "2026-11-26 13:56",
-      "Diário de Notícias da Madeira",
-      "PSD acusa executivo de São Vicente de não dar prioridade à água",
-      "https://www.dnoticias.pt/2026/11/26/514396-psd-acusa-executivo-de-sao-vicente-de-nao-dar-prioridade-a-agua/"
-     ],
-     [
-      "2026-11-26 12:53",
-      "Renascença",
-      "\"Se fosse parlamentar do PSD, eu votava contra o orçamento\"",
-      "https://rr.pt/artigo/joao-duque-nas-tres-da-manha/2026/11/26/se-fosse-parlamentar-do-psd-eu-votava-contra-o-orcamento/495191/"
-     ],
-     [
-      "2026-11-26 12:50",
-      "Renascença",
-      "Crise política? PSD aposta em “crise institucional” e não esconde irritação com Seguro",
-      "https://rr.pt/noticia/politica/2026/11/26/crise-politica-psd-aposta-em-crise-institucional-e-nao-esconde-irritacao-com-seguro/495219/"
-     ],
-     [
-      "2026-11-26 12:27",
-      "Notícias ao Minuto",
-      "Plano Regional dos Açores para 2027 aprovado na generalidade",
-      "https://www.noticiasaominuto.com/politica/3090604/plano-regional-dos-acores-para-2027-aprovado-na-generalidade#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-26 11:49",
-      "RTP Notícias",
-      "Plano Regional dos Açores para 2027 aprovado na generalidade",
-      "https://www.rtp.pt/noticias/politica/plano-regional-dos-acores-para-2027-aprovado-na-generalidade_n1781767"
-     ],
-     [
-      "2026-11-26 11:12",
-      "Açoriano Oriental",
-      "PSD/Açores diz que Plano e Orçamento para 2027 “não deixa ninguém para trás”",
-      "https://www.acorianooriental.pt/noticia/psd-acores-diz-que-plano-e-orcamento-para-2027-nao-deixa-ninguem-para-tras-382425"
-     ],
-     [
-      "2026-11-26 10:18",
-      "Observador",
-      "Montenegro está a aproveitar para criar nova crise política?",
-      "https://observador.pt/programas/explicador/luis-montenegro-esta-a-aproveitar-se-para-criar-nova-crise-politica/"
-     ],
-     [
-      "2026-11-26 09:30",
-      "Visão",
-      "O Orçamento do Estado e o nó górdio",
-      "https://visao.pt/opiniao/politicamente-correto/2026-11-26-o-orcamento-do-estado-e-o-no-gordio-opiniao-de-pedro-marques-lopes/?utm_source=rss&utm_medium=rss&utm_campaign=o-orcamento-do-estado-e-o-no-gordio-opiniao-de-pedro-marques-lopes"
-     ],
-     [
-      "2026-11-26 03:17",
-      "Observador",
-      "3h. Acampada de Lisboa vai deixar praça dos Restauradores",
-      "https://observador.pt/programas/noticiario/as-noticias-das-3h-2507/"
-     ],
-     [
-      "2026-11-25 23:59",
-      "Público",
-      "O problema dos três corpos aplicado ao Parlamento português",
-      "https://www.publico.pt/2026/11/26/opiniao/opiniao/problema-tres-corpos-aplicado-parlamento-portugues-2196256?ref=opiniao"
-     ],
-     [
-      "2026-11-25 21:30",
-      "Jornal de Negócios",
-      "Não é nada inteligente",
-      "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/nao-e-nada-inteligente"
-     ],
-     [
-      "2026-11-25 19:27",
-      "Diário de Notícias da Madeira",
-      "PSD/Açores diz que Plano e Orçamento para 2027 \"não deixa ninguém para trás\"",
-      "https://www.dnoticias.pt/2026/11/25/514306-psdacores-diz-que-plano-e-orcamento-para-2027-nao-deixa-ninguem-para-tras/"
-     ],
-     [
-      "2026-11-25 19:22",
-      "Notícias ao Minuto",
-      "PSD/Açores diz que Plano e Orçamento \"não deixa ninguém para trás\"",
-      "https://www.noticiasaominuto.com/politica/3090286/psdacores-diz-que-plano-e-orcamento-para-2027-nao-deixa-ninguem-para-tras#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-25 18:50",
-      "Açoriano Oriental",
-      "Chega/Açores diz que Orçamento de 2027 é “do maior descaramento”",
-      "https://www.acorianooriental.pt/noticia/chega-acores-diz-que-orcamento-de-2027-e-do-maior-descaramento-382413"
-     ],
-     [
-      "2026-11-25 18:45",
-      "Açoriano Oriental",
-      "BE/Açores diz que Orçamento 2027 é reflexo do esgotamento do Governo Regional",
-      "https://www.acorianooriental.pt/noticia/be-acores-diz-que-orcamento-2027-e-reflexo-do-esgotamento-do-governo-regional-382409"
-     ],
-     [
-      "2026-11-25 17:37",
-      "Jornal de Notícias",
-      "PSD e Chega unem-se para aprovar Orçamento da Câmara da Póvoa de Varzim",
-      "https://www.jn.pt/pais/artigo/psd-e-chega-unem-se-para-aprovar-orcamento-da-camara-da-povoa-de-varzim/18152242"
-     ],
-     [
-      "2026-11-25 17:37",
-      "JM Madeira",
-      "PSD vota contra Orçamento da Câmara para 2027",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010126/psd-vota-contra-orcamento-da-camara-para-2027.html"
-     ],
-     [
-      "2026-11-25 17:32",
-      "Diário de Notícias da Madeira",
-      "PSD vota contra o Orçamento de Machico para 2027",
-      "https://www.dnoticias.pt/2026/11/25/514295-psd-vota-contra-o-orcamento-de-machico-para-2027/"
-     ],
-     [
-      "2026-11-25 15:16",
-      "Observador",
-      "Médio Tejo saúda proposta de reforço dos apoios",
-      "https://observador.pt/2026/11/25/medio-tejo-sauda-proposta-de-reforco-dos-apoios-a-reconstrucao/"
-     ],
-     [
-      "2026-11-25 14:12",
-      "Notícias ao Minuto",
-      "Médio Tejo saúda proposta de reforço dos apoios à reconstrução",
-      "https://www.noticiasaominuto.com/pais/3090010/medio-tejo-sauda-proposta-de-reforco-dos-apoios-a-reconstrucao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-25 13:20",
-      "CNN Portugal",
-      "PSD desafia PS sobre continuidade da sessão solene e Chega quer revisão constitucional aprovada no 25 de Novembro de 2027",
-      "https://cnnportugal.iol.pt/25-de-novembro/revisao-constitucional/25-de-novembro-psd-desafia-ps-sobre-continuidade-da-sessao-solene-e-chega-quer-revisao-constitucional-aprovada-na-data-em-2027/20261125/6b06de9b0cf294b9345eba72"
-     ],
-     [
-      "2026-11-25 13:05",
-      "Notícias ao Minuto",
-      "PSD desafia PS sobre 25 de Novembro e Chega quer revisão constitucional",
-      "https://www.noticiasaominuto.com/politica/3089993/25-novembro-psd-pergunta-se-ps-mantera-sessao-e-chega-quer-celebrar-em-2027-revisao-da-constituicao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-25 12:52",
-      "TSF",
-      "PSD pergunta se PS manterá sessão e Chega quer celebrar em 2027 revisão da Constituição",
-      "https://www.tsf.pt/politica/artigo/psd-pergunta-se-ps-mantera-sessao-e-chega-quer-celebrar-em-2027-revisao-da-constituicao/18152117"
-     ],
-     [
-      "2026-11-25 11:44",
-      "Executive Digest",
-      "25 Novembro: PSD pergunta se PS manterá sessão e Chega quer celebrar em 2027 revisão da Constituição",
-      "https://executivedigest.sapo.pt/25-novembro-psd-pergunta-se-ps-mantera-sessao-e-chega-quer-celebrar-em-2027-revisao-da-constituicao/"
-     ],
-     [
-      "2026-11-25 11:30",
-      "JM Madeira",
-      "PSD homenageia os militares do 25 de Novembro e acusa PS de responsabilidade na crise da habitação",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010089/psd-homenageia-os-militares-do-25-de-novembro-e-acusa-ps-de-responsabilidade-na-crise-da-habitacao.html"
-     ],
-     [
-      "2026-11-25 10:45",
-      "Ambiente Magazine",
-      "CIM Região de Leiria exige inclusão no financiamento de 126M€ para mobilidade elétrica",
-      "https://www.ambientemagazine.com/cim-regiao-de-leiria-exige-inclusao-no-financiamento-de-126me-para-mobilidade-eletrica/"
-     ],
-     [
-      "2026-11-25 10:21",
-      "JM Madeira",
-      "PSD de Santana defende construção de habitação pública e incentivos à recuperação de imóveis",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010068/psd-de-santana-defende-construcao-de-habitacao-publica-e-incentivos-a-recuperacao-de-imoveis.html"
-     ],
-     [
-      "2026-11-25 10:14",
-      "Observador",
-      "10h. OE. Álvaro Beleza rejeita cenário de crise política",
-      "https://observador.pt/programas/noticiario/as-noticias-das-10h-2536/"
-     ],
-     [
-      "2026-11-25 09:58",
-      "Diário de Notícias da Madeira",
-      "PSD de Santana quer soluções para aumentar oferta de habitação",
-      "https://www.dnoticias.pt/2026/11/25/514237-psd-de-santana-quer-solucoes-para-aumentar-oferta-de-habitacao/"
-     ],
-     [
-      "2026-11-25 08:47",
-      "Diário de Notícias da Madeira",
-      "PSD apresenta voto de solidariedade com vítimas de violência doméstica",
-      "https://www.dnoticias.pt/2026/11/25/514225-psd-apresenta-voto-de-solidariedade-com-vitimas-de-violencia-domestica/"
-     ],
-     [
-      "2026-11-25 00:11",
-      "Observador",
-      "Habitação. Direita rejeita reverter hasta pública",
-      "https://observador.pt/2026/11/25/habitacao-direita-na-assembleia-municipal-lisboa-rejeita-reverter-hasta-publica/"
-     ],
-     [
-      "2026-11-24 23:07",
-      "Observador",
-      "Passos Coelho",
-      "https://observador.pt/opiniao/passos-coelho/"
-     ],
-     [
-      "2026-11-24 22:52",
-      "CNN Portugal",
-      "\"Aquilo que o PS fez nesta negociação orçamental será devolvido em dobro pelo PSD e pelo Chega\"",
-      "https://cnnportugal.iol.pt/videos/aquilo-que-o-ps-fez-nesta-negociacao-orcamental-sera-devolvido-em-dobro-pelo-psd-e-pelo-chega/6b060bdb0cf294b9345eb97a"
-     ],
-     [
-      "2026-11-24 21:07",
-      "Jornal de Negócios",
-      "Direita na Assembleia Municipal Lisboa rejeita reverter hasta pública de 10 terrenos",
-      "https://www.jornaldenegocios.pt/economia/amp/direita-na-assembleia-municipal-lisboa-rejeita-reverter-hasta-publica-de-10-terrenos"
-     ],
-     [
-      "2026-11-24 20:22",
-      "ECO",
-      "Orçamento do Estado para 2027 aprovado em votação final graças à abstenção do PS",
-      "https://eco.sapo.pt/2026/11/24/orcamento-do-estado-para-2027-aprovado-em-votacao-final-gracas-a-abstencao-do-ps/"
-     ],
-     [
-      "2026-11-24 18:43",
-      "Diário de Notícias da Madeira",
-      "Proposta aprovada por PSD e CDS-PP com abstenção do PS",
-      "https://www.dnoticias.pt/2026/11/24/514178-proposta-aprovada-por-psd-e-cds-pp-com-abstencao-do-ps/"
-     ],
-     [
-      "2026-11-24 18:43",
-      "RTP Notícias",
-      "Proposta de Orçamento do Estado para 2027 aprovada em votação final global",
-      "https://www.rtp.pt/noticias/economia/proposta-de-orcamento-do-estado-para-2027-aprovada-em-votacao-final-global_e1781227"
-     ],
-     [
-      "2026-11-24 18:41",
-      "Notícias ao Minuto",
-      "Orçamento do Estado 2027 aprovado com apoio de PSD e CDS-PP",
-      "https://www.noticiasaominuto.com/politica/3089597/orcamento-do-estado-2027-aprovado-com-apoio-de-psd-e-cds-pp#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-24 18:40",
-      "Açoriano Oriental",
-      "Proposta aprovada por PSD e CDS-PP com abstenção do PS",
-      "https://www.acorianooriental.pt/noticia/proposta-aprovada-por-psd-e-cds-pp-com-abstencao-do-ps-382384"
-     ],
-     [
-      "2026-11-24 18:29",
-      "TSF",
-      "Líder parlamentar do PSD garante que Luís Montenegro \"não abandona os portugueses\"",
-      "https://www.tsf.pt/politica/artigo/lider-parlamentar-do-psd-garante-que-luis-montenegro-nao-abandona-os-portugueses/18151851"
-     ],
-     [
-      "2026-11-24 18:29",
-      "TSF",
-      "Líder parlamentar do PSD garante que Luís Montenegro \\\"não abandona os portugueses\\\"",
-      "https://www.tsf.pt/amp/18151851/lider-parlamentar-do-psd-garante-que-luis-montenegro-nao-abandona-os-portugueses"
-     ],
-     [
-      "2026-11-24 18:05",
-      "Renascença",
-      "\"A proposta de Orçamento foi aprovada\" por PSD e CDS, com abstenção do PS",
-      "https://rr.pt/video/actualidade/2026/11/24/a-proposta-de-orcamento-foi-aprovada-por-psd-e-cds-com-abstencao-do-ps/498539/?utm_source=cxultimas"
-     ],
-     [
-      "2026-11-24 18:05",
-      "TSF",
-      "PSD acusa PS de se ter unido à \\\"esquerda populista\\\" do Chega",
-      "https://www.tsf.pt/amp/18151836/psd-acusa-o-ps-de-se-ter-unido-a-esquerda-populista-do-chega"
-     ],
-     [
-      "2026-11-24 18:02",
-      "Notícias ao Minuto",
-      "PSD acusa PS de se unir à \"esquerda populista\" do Chega",
-      "https://www.noticiasaominuto.com/pais/3089572/psd-acusa-ps-de-se-unir-a-esquerda-populista-do-chega#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-24 17:13",
-      "Correio da Manhã",
-      "PSD acusa o PS de se ter unido à \"esquerda populista\" do Chega",
-      "https://www.cmjornal.pt/politica/amp/psd-acusa-o-ps-de-se-ter-unido-a-esquerda-populista-do-chega"
-     ],
-     [
-      "2026-11-24 17:12",
-      "Executive Digest",
-      "OE2027: O primeiro-ministro não abandona os portugueses, garante líder parlamentar do PSD",
-      "https://executivedigest.sapo.pt/oe2027-o-primeiro-ministro-nao-abandona-os-portugueses-lider-parlamentar-psd/"
-     ],
-     [
-      "2026-11-24 16:59",
-      "Notícias ao Minuto",
-      "PAN acusa PSD, CDS e Chega de preferirem \"brincar às touradas\"",
-      "https://www.noticiasaominuto.com/politica/3089500/oe2027-pan-acusa-chega-e-ad-de-preferirem-brincar-as-touradas-a-resolver-problemas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-24 16:32",
-      "Público",
-      "Sintra vai apostar nos espaços verdes e na reabilitação urbana em 2027",
-      "https://www.publico.pt/2026/11/24/local/noticia/sintra-vai-apostar-espacos-verdes-reabilitacao-urbana-2027-2196151"
-     ],
-     [
-      "2026-11-24 12:46",
-      "Notícias ao Minuto",
-      "CIM Alto Minho aprova orçamento de 23,69 milhões de euros para 2027",
-      "https://www.noticiasaominuto.com/pais/3089297/cim-alto-minho-aprova-orcamento-de-23-69-milhoes-de-euros-para-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-24 11:41",
-      "JM Madeira",
-      "\"Quem precisa do PS é o PSD para aprovar o Orçamento de Estado”",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010013/quem-precisa-do-ps-e-o-psd-para-aprovar-o-orcamento-de-estado.html"
-     ],
-     [
-      "2026-11-24 11:15",
-      "Notícias ao Minuto",
-      "CIM Douro aprovou estratégia de desenvolvimento para 2035",
-      "https://www.noticiasaominuto.com/pais/3089241/cim-douro-aprovou-estrategia-de-desenvolvimento-2035#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-24 11:05",
-      "Público",
-      "Alterações do PSD e CDS aos “vistos gold” aprovadas com abstenção do Chega | Orçamento do Estado 2027",
-      "https://www.publico.pt/2026/11/23/economia/noticia/alteracoes-psd-cds-vistos-gold-aprovadas-abstencao-chega-2196008"
-     ],
-     [
-      "2026-11-24 10:58",
-      "Público",
-      "Parlamento chumba proposta do PCP para financiar apoios ao emprego científico",
-      "https://www.publico.pt/2026/11/24/ciencia/noticia/parlamento-chumba-proposta-pcp-financiar-apoios-emprego-cientifico-2196082"
-     ],
-     [
-      "2026-11-24 10:29",
-      "Observador",
-      "\"O Orçamento do Estado sai pior do que entrou\"",
-      "https://observador.pt/programas/comissao-de-inquerito/alexandre-poco-psd-o-orcamento-do-estado-sai-pior-do-que-entrou/"
-     ],
-     [
-      "2026-11-24 10:13",
-      "Agroportal",
-      "Douro quer atrair visitantes mas \"acima de tudo\" fixar jovens – CIM",
-      "https://www.agroportal.pt/douro-quer-atrair-visitantes-mas-acima-de-tudo-fixar-jovens-cim/"
-     ],
-     [
-      "2026-11-24 10:05",
-      "Agroportal",
-      "CIM Douro aprovou estratégia de desenvolvimento 2035",
-      "https://www.agroportal.pt/cim-douro-aprovou-estrategia-de-desenvolvimento-2035/"
-     ],
-     [
-      "2026-11-24 09:45",
-      "Correio da Manhã",
-      "Chega gera dúvidas com ideia de \"baixar imposto sobre rendas\" fora do OE. PSD demarca-se",
-      "https://www.cmjornal.pt/politica/amp/chega-gera-duvidas-com-ideia-de-baixar-imposto-sobre-rendas-fora-do-oe-psd-demarca-se"
-     ],
-     [
-      "2026-11-24 09:29",
-      "Observador",
-      "Alexandre Poço (PSD): \"O Orçamento do Estado sai pior do que entrou\"",
-      "https://observador.pt/programas/comissao-de-inquerito/alexandre-poco-psd-o-orcamento-do-estado-sai-pior-do-que-entrou/"
-     ],
-     [
-      "2026-11-24 02:44",
-      "Observador",
-      "Quem vandalizar monumentos tem de pagar limpeza",
-      "https://observador.pt/2026/11/24/quem-vandalizar-monumentos-tem-de-pagar-limpeza-sob-pena-de-ter-cobranca-coerciva/"
-     ],
-     [
-      "2026-11-24 01:15",
-      "Observador",
-      "1h. OE 2027. Vistos Gold alargados a investimentos sociais",
-      "https://observador.pt/programas/noticiario/as-noticias-da-1h-2455/"
-     ],
-     [
-      "2026-11-24 00:25",
-      "Observador",
-      "A política de terra queimada",
-      "https://observador.pt/opiniao/a-politica-de-terra-queimada/"
-     ],
-     [
-      "2026-11-24 00:24",
-      "Observador",
-      "Que assim seja",
-      "https://observador.pt/opiniao/que-assim-seja/"
-     ],
-     [
-      "2026-11-23 22:54",
-      "RTP Notícias",
-      "Investimento mínimo em investigação científica para `vistos gold` baixa para 250 mil euros",
-      "https://www.rtp.pt/noticias/economia/investimento-minimo-em-investigacao-cientifica-para-vistos-gold-baixa-para-250-mil-euros_n1781182"
-     ],
-     [
-      "2026-11-23 22:35",
-      "ECO",
-      "Investimento mínimo em investigação científica para ‘vistos gold’ baixa para 250 mil euros",
-      "https://eco.sapo.pt/2026/11/23/investimento-minimo-em-investigacao-cientifica-para-vistos-gold-baixa-para-250-mil-euros/"
-     ],
-     [
-      "2026-11-23 22:26",
-      "Jornal de Negócios",
-      "Chega vai votar contra proposta de OE 2027 na votação final global",
-      "https://www.jornaldenegocios.pt/economia/detalhe/chega-vai-votar-contra-proposta-de-oe-2027-na-votacao-final-global"
-     ],
-     [
-      "2026-11-23 21:51",
-      "Expresso",
-      "Quem vandalizar monumentos passa a pagar os estragos. Aprovada proposta do PSD e do CDS que prevê cobrança pelas Finanças",
-      "https://expresso.pt/orcamento-do-estado/orcamento-do-estado-2027/2026-11-23-quem-vandalizar-monumentos-passa-a-pagar-os-estragos.-aprovada-proposta-do-psd-e-do-cds-que-preve-cobranca-pelas-financas-d9a86299"
-     ],
-     [
-      "2026-11-23 21:04",
-      "Jornal de Negócios",
-      "Passos diz que \"crise está cá\" e sugere que Parlamento pode escolher outro Governo",
-      "https://www.jornaldenegocios.pt/economia/detalhe/passos-diz-que-crise-esta-ca-e-sugere-que-parlamento-pode-escolher-outro-governo"
-     ],
-     [
-      "2026-11-23 20:06",
-      "CNN Portugal",
-      "\"Face àquilo que se passou com o Orçamento, o PSD estava em condições de na votação final votar contra\"",
-      "https://cnnportugal.iol.pt/videos/face-aquilo-que-se-passou-com-o-orcamento-o-psd-estava-em-condicoes-de-na-votacao-final-votar-contra/6b04930d0cf29f111c0f45e9"
-     ],
-     [
-      "2026-11-23 19:40",
-      "Jornal de Negócios",
-      "Chega gera dúvidas com ideia de \"baixar imposto sobre rendas\" fora do OE. PSD demarca-se",
-      "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/chega-gera-duvidas-com-ideia-de-baixar-imposto-sobre-rendas-fora-do-oe-psd-demarca-se"
-     ],
-     [
-      "2026-11-23 18:58",
-      "Diário de Notícias da Madeira",
-      "Passos diz que \"crise está cá\" e sugere que Parlamento pode escolher outro Governo",
-      "https://www.dnoticias.pt/2026/11/23/514077-passos-diz-que-crise-esta-ca-e-sugere-que-parlamento-pode-escolher-outro-governo/"
-     ],
-     [
-      "2026-11-23 18:38",
-      "JM Madeira",
-      "Deputado do PSD destaca apoio que os governos da República e Regional têm dado às comunidades",
-      "https://www.jm-madeira.pt/not%C3%ADcias/di-spora/30009975/deputado-do-psd-destaca-apoio-que-os-governos-da-republica-e-regional-tem-dado-as-comunidades.html"
-     ],
-     [
-      "2026-11-23 15:59",
-      "JM Madeira",
-      "PSD apresentou solução para desbloquear a habitação e o investimento em Machico, mas PS rejeitou",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009953/psd-apresentou-solucao-para-desbloquear-a-habitacao-e-o-investimento-em-machico-mas-ps-rejeitou.html"
-     ],
-     [
-      "2026-11-23 15:37",
-      "Diário de Notícias da Madeira",
-      "PSD acusa Executivo de Machico de deixar habitação de fora da suspensão do PDM",
-      "https://www.dnoticias.pt/2026/11/23/514041-psd-acusa-executivo-de-machico-de-deixar-habitacao-de-fora-da-suspensao-do-pdm/"
-     ],
-     [
-      "2026-11-23 15:34",
-      "Açoriano Oriental",
-      "CDS-PP/Açores diz que Orçamento 2027 define prioridades e mantém compromissos",
-      "https://www.acorianooriental.pt/noticia/cds-pp-acores-diz-que-orcamento-2027-define-prioridades-e-mantem-compromissos-382349"
-     ],
-     [
-      "2026-11-23 15:18",
-      "CNN Portugal",
-      "PSD acusa PS e Chega de desvirtuarem proposta de OE2027 e de quererem “Governo em gestão”",
-      "https://cnnportugal.iol.pt/oe2027/orcamento-do-estado/psd-acusa-ps-e-chega-de-desvirtuarem-proposta-de-oe2027-e-de-quererem-governo-em-gestao/20261123/6b0445200cf294b9345eb5c3"
-     ],
-     [
-      "2026-11-23 13:59",
-      "Notícias ao Minuto",
-      "PSD/Açores rejeita cortes e defende rigor no Orçamento para 2027",
-      "https://www.noticiasaominuto.com/politica/3088665/psdacores-rejeita-que-orcamento-para-2027-seja-de-retracao-e-defende-rigor-orcamental#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-23 13:46",
-      "Renascença",
-      "\"Gerinsonsa\" no Orçamento? Números mostram PSD mais alinhado com o Chega do que o PS",
-      "https://rr.pt/especial/politica/2026/11/23/gerinsonsa-no-orcamento-numeros-mostram-psd-mais-alinhado-com-o-chega-do-que-o-ps/494742/"
-     ],
-     [
-      "2026-11-23 13:46",
-      "Renascença",
-      "\"Gerisonsa\" no Orçamento? Números mostram PSD mais alinhado com o Chega do que o PS",
-      "https://rr.pt/noticia/amp/politica/2026/11/23/gerisonsa-no-orcamento-numeros-mostram-psd-mais-alinhado-com-o-chega-do-que-o-ps/494742/"
-     ],
-     [
-      "2026-11-23 13:19",
-      "RTP Notícias",
-      "PSD acusa PS e Chega de desvirtuarem proposta e de quererem \"Governo em gestão\"",
-      "https://www.rtp.pt/noticias/economia/psd-acusa-ps-e-chega-de-desvirtuarem-proposta-e-de-quererem-governo-em-gestao_n1781078"
-     ],
-     [
-      "2026-11-23 13:14",
-      "Notícias ao Minuto",
-      "PSD acusa PS e Chega de quererem pôr Governo \"em gestão\"",
-      "https://www.noticiasaominuto.com/politica/3088676/oe2027-psd-acusa-ps-e-chega-de-desvirtuarem-proposta-e-de-quererem-governo-em-gestao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-23 13:06",
-      "TSF",
-      "PSD acusa PS e Chega de desvirtuarem OE e de quererem \"Governo em gestão\"",
-      "https://www.tsf.pt/politica/artigo/oe2027-psd-acusa-ps-e-chega-de-desvirtuarem-proposta-e-de-quererem-governo-em-gestao/18151295"
-     ],
-     [
-      "2026-11-23 13:06",
-      "TSF",
-      "OE2027: PSD acusa PS e Chega de desvirtuarem proposta e de quererem \"Governo em gestão\"",
-      "https://www.tsf.pt/amp/18151295/oe2027-psd-acusa-ps-e-chega-de-desvirtuarem-proposta-e-de-quererem-governo-em-gestao"
-     ],
-     [
-      "2026-11-23 13:00",
-      "Observador",
-      "\"Talvez o Chega e o PS estejam a tentar forçar eleições\"",
-      "https://observador.pt/especiais/talvez-o-chega-e-o-ps-estejam-a-tentar-forcar-eleicoes-mas-nos-nao-fazemos-birras/"
-     ],
-     [
-      "2026-11-23 12:58",
-      "Açoriano Oriental",
-      "BE/Açores considera Orçamento 2027 continuidade da crise da habitação e do custo de vida",
-      "https://www.acorianooriental.pt/noticia/be-acores-considera-orcamento-2027-continuidade-da-crise-da-habitacao-e-do-custo-de-vida-382336"
-     ],
-     [
-      "2026-11-23 12:56",
-      "Açoriano Oriental",
-      "PSD/Açores rejeita que Orçamento para 2027 seja de “retração” e defende “rigor orçamental”",
-      "https://www.acorianooriental.pt/noticia/psd-acores-rejeita-que-orcamento-para-2027-seja-de-retracao-e-defende-rigor-orcamental-382335"
-     ],
-     [
-      "2026-11-23 12:53",
-      "Açoriano Oriental",
-      "Chega/Açores diz que Orçamento Regional para 2027 é de austeridade e “corta no essencial”",
-      "https://www.acorianooriental.pt/noticia/chega-acores-diz-que-orcamento-regional-para-2027-e-de-austeridade-e-corta-no-essencial-382334"
-     ],
-     [
-      "2026-11-23 12:51",
-      "Correio da Manhã",
-      "PSD acusa PS e Chega de desvirtuarem proposta e de quererem \"Governo em gestão\"",
-      "https://www.cmjornal.pt/politica/detalhe/psd-acusa-ps-e-chega-de-desvirtuarem-proposta-e-de-quererem-governo-em-gestao"
-     ],
-     [
-      "2026-11-23 12:43",
-      "Jornal de Notícias",
-      "PSD acusa PS de ter reciprocidade com Chega e mentir sobre neutralidade orçamental",
-      "https://www.jn.pt/nacional/artigo/psd-acusa-ps-de-ter-reciprocidade-com-chega-e-mentir-sobre-neutralidade-orcamental/18151286"
-     ],
-     [
-      "2026-11-23 12:40",
-      "RTP Notícias",
-      "12h PSD critica alegada aliança entre PS e Chega no tema das propinas",
-      "https://www.rtp.pt/noticias/noticiario-antena1/12h-psd-critica-alegada-alianca-entre-ps-e-chega-no-tema-das-propinas_a1_1781074"
-     ],
-     [
-      "2026-11-23 12:12",
-      "Notícias ao Minuto",
-      "CIM Douro avança com agência de atração de investimento em 2027",
-      "https://www.noticiasaominuto.com/pais/3088616/cim-douro-avanca-com-agencia-de-atracao-de-investimento-em-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-23 11:56",
-      "Notícias ao Minuto",
-      "Metro? PSD/Matosinhos acusa autarca socialista de \"hipocrisia política\"",
-      "https://www.noticiasaominuto.com/politica/3088636/psdmatosinhos-acusa-autarca-socialista-de-hipocrisia-sobre-expansao-da-rede-de-metro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-23 11:54",
-      "Executive Digest",
-      "OE2027: PSD acusa PS e Chega de desvirtuarem proposta e de quererem \"Governo em gestão\"",
-      "https://executivedigest.sapo.pt/oe2027-psd-acusa-ps-e-chega-de-desvirtuarem-proposta-e-de-quererem-governo-em-gestao/"
-     ],
-     [
-      "2026-11-23 11:25",
-      "Notícias ao Minuto",
-      "PSD acusa PS de mentir sobre Orçamento e \"reciprocidade\" com Chega",
-      "https://www.noticiasaominuto.com/politica/3088612/psd-acusa-ps-de-mentir-sobre-orcamento-e-reciprocidade-com-chega#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-23 11:22",
-      "TSF",
-      "PSD acusa PS de ter \"reciprocidade\" com Chega e \"mentir\" sobre neutralidade orçamental",
-      "https://www.tsf.pt/politica/artigo/psd-acusa-ps-de-ter-reciprocidade-com-chega-e-mentir-sobre-neutralidade-orcamental/18151263"
-     ],
-     [
-      "2026-11-23 10:43",
-      "Açoriano Oriental",
-      "Aprovadas auditorias à gestão do património imobiliário propostas pelo Chega",
-      "https://www.acorianooriental.pt/noticia/aprovadas-auditorias-a-gestao-do-patrimonio-imobiliario-propostas-pelo-chega-382321"
-     ],
-     [
-      "2026-11-23 10:26",
-      "Executive Digest",
-      "CIM Douro avança com agência para atrair investimento nacional e internacional",
-      "https://executivedigest.sapo.pt/cim-douro-avanca-com-agencia-para-atrair-investimento-nacional-e-internacional/"
-     ],
-     [
-      "2026-11-23 10:17",
-      "Executive Digest",
-      "OE2027: PSD acusa PS de ter reciprocidade com Chega e mentir sobre neutralidade orçamental",
-      "https://executivedigest.sapo.pt/oe2027-psd-acusa-ps-de-ter-reciprocidade-com-chega-e-mentir-sobre-neutralidade-orcamental/"
-     ],
-     [
-      "2026-11-23 09:00",
-      "Renascença",
-      "Coligação entre PSD e Chega seria tão impossível como uma aliança entre Soares e Cunhal",
-      "https://rr.pt/noticia/amp/henrique-raposo-nas-tres-da-manha/2026/11/23/coligacao-entre-psd-e-chega-seria-tao-impossivel-como-uma-alianca-entre-soares-e-cunhal/494718/"
-     ],
-     [
-      "2026-11-23 07:18",
-      "Observador",
-      "7h. Porta-voz do PSD rejeita cenário de crise política",
-      "https://observador.pt/programas/noticiario/as-noticias-das-7h-2572/"
-     ],
-     [
-      "2026-11-23 06:18",
-      "Observador",
-      "7h. Porta-voz do PSD acusa Chega e PS de irresponsabilidade, mas rejeita cenário de crise política",
-      "https://observador.pt/programas/noticiario/as-noticias-das-7h-2572/"
-     ],
-     [
-      "2026-11-23 05:30",
-      "Renascença",
-      "Pacheco de Amorim: \"Se o Chega vencer eleições, o parceiro natural será o PSD\"",
-      "https://rr.pt/noticia/amp/politica/2026/11/23/pacheco-de-amorim-se-o-chega-vencer-eleicoes-o-parceiro-natural-sera-o-psd/494669/"
-     ],
-     [
-      "2026-11-23 05:14",
-      "Observador",
-      "5h. Sebastião Bugalho acusa PS de não ser sério",
-      "https://observador.pt/programas/noticiario/as-noticias-das-5h-1585/"
-     ],
-     [
-      "2026-11-23 04:14",
-      "Observador",
-      "5h. OE. Porta voz do PSD, Sebastião Bugalho, acusa PS de não ser sério",
-      "https://observador.pt/programas/noticiario/as-noticias-das-5h-1585/"
-     ],
-     [
-      "2026-11-23 03:16",
-      "Observador",
-      "3h. OE. Porta-voz do PSD critica posições do PS e do Chega",
-      "https://observador.pt/programas/noticiario/as-noticias-das-3h-2504/"
-     ],
-     [
-      "2026-11-22 23:31",
-      "CNN Portugal",
-      "\"O Governo e o PSD estão a cometer erros gigantescos. O Chega é o pior dos parceiros na Assembleia\"",
-      "https://cnnportugal.iol.pt/videos/o-governo-e-o-psd-estao-a-cometer-erros-gigantescos-o-chega-e-o-pior-dos-parceiros-na-assembleia/6b0378c20cf2c0fc744b72c6"
-     ],
-     [
-      "2026-11-22 23:30",
-      "SIC Notícias",
-      "“O estudo que Passos fez foi saber o melhor momento para substituir Ferreira Leite como líder do PSD. Agora está a tentar fazer o mesmo”",
-      "https://sicnoticias.pt/podcasts/isto-e-gozar-com-quem-trabalha/2026-11-22-o-estudo-que-passos-fez-foi-saber-o-melhor-momento-para-substituir-ferreira-leite-como-lider-do-psd.-agora-esta-a-tentar-fazer-o-mesmo-682c672a"
-     ],
-     [
-      "2026-11-22 20:21",
-      "ECO",
-      "Carneiro recusa “jogos políticos” e tenta segurar senhorios",
-      "https://eco.sapo.pt/2026/11/22/carneiro-recusa-jogos-politicos-e-tenta-segurar-senhorios/"
-     ],
-     [
-      "2026-11-22 18:14",
-      "Observador",
-      "19h. Líder parlamentar do PSD acusa PS e Chega de aumento brutal de impostos sobre as rendas",
-      "https://observador.pt/programas/noticiario/as-noticias-das-19h-2228/"
-     ],
-     [
-      "2026-11-22 15:33",
-      "RTP Notícias",
-      "Convenção Nacional do Chega termina este domingo",
-      "https://www.rtp.pt/noticias/politica/convencao-nacional-do-chega-termina-este-domingo_v1780924"
-     ],
-     [
-      "2026-11-22 14:58",
-      "JM Madeira",
-      "Deputados do PSD Madeira prestam homenagem a Rosa Oliveira",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009871/deputados-do-psd-madeira-prestam-homenagem-a-rosa-oliveira.html"
-     ],
-     [
-      "2026-11-22 14:57",
-      "Expresso",
-      "Guerra a três no OE: PSD atira-se à \"gerinsonsa\", Chega e PS respondem que Montenegro tem de se deixar de \"dramatismos\"",
-      "https://expresso.pt/orcamento-do-estado/orcamento-do-estado-2027/2026-11-22-guerra-a-tres-no-oe-psd-atira-se-a-gerinsonsa-chega-e-ps-respondem-que-montenegro-tem-de-se-deixar-de-dramatismos-cde16e8e"
-     ],
-     [
-      "2026-11-22 14:21",
-      "ECO",
-      "PS quer acelerar Fundo Catastrófico, PSD e CDS votaram contra",
-      "https://eco.sapo.pt/2026/11/22/ps-quer-acelerar-fundo-catastrofico-psd-e-cds-votaram-contra/"
-     ],
-     [
-      "2026-11-22 13:50",
-      "Jornal Económico",
-      "Chega/Convenção: Ventura responsabiliza PM que “não fez o seu trabalho” pelas coligações com PS",
-      "https://jornaleconomico.sapo.pt/noticias/chega-convencao-ventura-responsabiliza-pm-que-nao-fez-o-seu-trabalho-pelas-coligacoes-com-ps/"
-     ],
-     [
-      "2026-11-22 13:48",
-      "Diário de Notícias",
-      "PSD ataca PS e Chega por afetarem \"700 mil arrendatários\". Socialistas criticam vitimização do Governo e números nos combustíveis",
-      "https://www.dn.pt/pol%C3%ADtica/psd-ataca-ps-e-chega-por-afetarem-700-mil-arrendatrios-socialistas-criticam-vitimizao-do-governo-e-nmeros-nos-combustveis"
-     ],
-     [
-      "2026-11-22 13:43",
-      "Jornal de Notícias",
-      "PSD acusa PS e Chega de formarem \"gerinsonsa\" e aumentarem impostos sobre rendas",
-      "https://www.jn.pt/nacional/artigo/hugo-soares-acusa-ventura-de-estar-a-preparar-se-para-liderar-a-esquerda/18150975"
-     ],
-     [
-      "2026-11-22 13:40",
-      "Jornal Económico",
-      "PSD acusa PS e Chega de formarem uma “gerinsonsa” e aumentarem impostos sobre rendas",
-      "https://jornaleconomico.sapo.pt/noticias/psd-acusa-ps-e-chega-de-formarem-uma-gerinsonsa-e-aumentarem-impostos-sobre-rendas/"
-     ],
-     [
-      "2026-11-22 13:39",
-      "Notícias ao Minuto",
-      "\"PSD viciado em sacar com impostos. Não tem medidas para baixar custos\"",
-      "https://www.noticiasaominuto.com/politica/3088320/chegaconvencao-ventura-responsabiliza-pm-que-nao-fez-o-seu-trabalho-pelas-coligacoes-com-ps#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-22 13:36",
-      "Público",
-      "PSD, PS e Chega trocam acusações sobre responsabilidade e preocupação social | Orçamento do Estado 2027",
-      "https://www.publico.pt/2026/11/22/politica/noticia/hugo-soares-ps-viciado-impostos-chega-viciado-ps-2195878"
-     ],
-     [
-      "2026-11-22 13:32",
-      "Jornal de Notícias",
-      "Ventura responde ao PSD: \"Está viciado em sacar impostos\"",
-      "https://www.jn.pt/nacional/artigo/ventura-responde-ao-psd-esta-viciado-em-sacar-impostos/18150972"
-     ],
-     [
-      "2026-11-22 13:17",
-      "Diário de Notícias da Madeira",
-      "PSD presta homenagem a antiga deputada Rosa Oliveira",
-      "https://www.dnoticias.pt/2026/11/22/513929-psd-presta-homenagem-a-antiga-deputada-rosa-oliveira/"
-     ],
-     [
-      "2026-11-22 13:14",
-      "Observador",
-      "PSD. \"Deixou de haver geringonça, para haver gerisonsa\"",
-      "https://observador.pt/2026/11/22/hugo-soares-deixou-de-haver-uma-geringonca-para-haver-uma-gerinsonsa/"
-     ],
-     [
-      "2026-11-22 13:00",
-      "ECO",
-      "PSD acusa PS e Chega de formarem uma “gerinsonsa” e aumentarem impostos sobre rendas",
-      "https://eco.sapo.pt/2026/11/22/psd-acusa-ps-e-chega-de-formarem-uma-gerinsonsa-e-aumentarem-impostos-sobre-rendas/"
-     ],
-     [
-      "2026-11-22 12:59",
-      "Expresso",
-      "PSD acusa PS e Chega de formarem uma \"gerinsonsa\" e aumentarem impostos sobre rendas",
-      "https://expresso.pt/orcamento-do-estado/orcamento-do-estado-2027/2026-11-22-psd-acusa-ps-e-chega-de-formarem-uma-gerinsonsa-e-aumentarem-impostos-sobre-rendas-c58093c7"
-     ],
-     [
-      "2026-11-22 12:57",
-      "Público",
-      "PSD, PS e Chega trocam acusações sobre responsabilidade orçamental e preocupação social",
-      "https://www.publico.pt/2026/11/22/politica/noticia/hugo-soares-ps-viciado-impostos-chega-viciado-ps-2195878"
-     ],
-     [
-      "2026-11-22 12:20",
-      "CNN Portugal",
-      "PSD diz que \"deixou de haver uma Geringonça para haver uma 'Gerinsonsa'\"",
-      "https://cnnportugal.iol.pt/videos/psd-diz-que-deixou-de-haver-uma-geringonca-para-haver-uma-gerinsonsa/6b02dc2d0cf2c0fc744b722e"
-     ],
-     [
-      "2026-11-22 12:16",
-      "RTP Notícias",
-      "OE2027. PSD acusa oposição de \"ingerência no poder executivo\" e rejeita postura de vitimização",
-      "https://www.rtp.pt/noticias/politica/oe2027-psd-acusa-oposicao-de-ingerencia-no-poder-executivo-e-rejeita-postura-de-vitimizacao_n1780893"
-     ],
-     [
-      "2026-11-22 12:01",
-      "Observador",
-      "12h. Rendas. PSD acusa PS e Chega de aumentar impostos",
-      "https://observador.pt/programas/noticiario/as-noticias-das-12h-2504/"
-     ],
-     [
-      "2026-11-22 11:22",
-      "Observador",
-      "Ventura atira o PSD para a bancada e quer duelo só com o PS",
-      "https://observador.pt/programas/e-o-vencedor-e/ventura-atira-o-psd-para-a-bancada-e-quer-duelo-so-com-o-ps/"
-     ],
-     [
-      "2026-11-22 09:00",
-      "Renascença",
-      "Chega em busca do eleitorado que \"ainda falha\". Bruno Nunes aponta à \"parte mais à direita do PSD\"",
-      "https://rr.pt/noticia/politica/2026/11/22/chega-em-busca-do-eleitorado-que-ainda-falha-bruno-nunes-aponta-a-parte-mais-a-direita-do-psd/494596/"
-     ],
-     [
-      "2026-11-22 03:16",
-      "Observador",
-      "4h. Congresso do Chega. Partido de André Ventura atira ao PSD com vista a liderar a direita",
-      "https://observador.pt/programas/noticiario/as-noticias-das-4h-2466/"
-     ],
-     [
-      "2026-11-22 00:24",
-      "Observador",
-      "Crise política",
-      "https://observador.pt/opiniao/crise-politica-outra-vez/"
-     ],
-     [
-      "2026-11-22 00:08",
-      "Observador",
-      "Chega aposta no tiro ao PSD à procura de liderar a direita",
-      "https://observador.pt/especiais/chega-aposta-no-tiro-ao-psd-a-procura-da-lideranca-da-direita/"
-     ],
-     [
-      "2026-11-21 19:00",
-      "Notícias ao Minuto",
-      "Chega. Tânger acusa Comissão Europeia de impedir acordo PSD-Chega",
-      "https://www.noticiasaominuto.com/pais/3088126/chegaconvencao-tanger-acusa-comissao-europeia-de-impedir-acordo-psd-chega#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-21 18:28",
-      "Observador",
-      "\"Se PSD não quer coligação à direita, é melhor desaparecer\"",
-      "https://observador.pt/2026/11/21/pacheco-de-amorim-se-psd-nao-quer-fazer-coligacao-a-direita-e-melhor-que-despareca/"
-     ],
-     [
-      "2026-11-21 18:04",
-      "Observador",
-      "Pedro Pinto:\"Eleições vão ser disputadas entre o PS e Chega\"",
-      "https://observador.pt/programas/atualidade/pedro-pinto-as-eleicoes-vao-ser-disputadas-entre-o-ps-e-o-chega/"
-     ],
-     [
-      "2026-11-21 18:04",
-      "Observador",
-      "Pacheco de Amorim: \"PSD teria lugar no Governo do Chega\"",
-      "https://observador.pt/programas/atualidade/pacheco-de-amorim-psd-teria-lugar-no-governo-do-chega/"
-     ],
-     [
-      "2026-11-21 17:43",
-      "Observador",
-      "Pacheco Amorim: \"PSD teria lugar no Governo do Chega\"",
-      "https://observador.pt/programas/emissao-especial/pacheco-amorim-psd-teria-lugar-no-governo-do-chega/"
-     ],
-     [
-      "2026-11-21 17:28",
-      "Observador",
-      "Pacheco de Amorim: \"Se PSD não quer fazer coligação à direita, é melhor que desapareça\"",
-      "https://observador.pt/2026/11/21/pacheco-de-amorim-se-psd-nao-quer-fazer-coligacao-a-direita-e-melhor-que-despareca/"
-     ],
-     [
-      "2026-11-21 16:59",
-      "Observador",
-      "\"PSD perdeu uma grande oportunidade. Agora, o tempo acabou\"",
-      "https://observador.pt/2026/11/21/bruno-nunes-psd-perdeu-uma-grande-oportunidade-agora-o-tempo-acabou/"
-     ],
-     [
-      "2026-11-21 16:54",
-      "RTP Notícias",
-      "Chega acusa PSD de sequestrar autonomia (áudio)",
-      "https://madeira.rtp.pt/politica/chega-acusa-psd-de-sequestrar-autonomia-audio/"
-     ],
-     [
-      "2026-11-21 16:31",
-      "Expresso",
-      "PSD acusa PS e Chega de \"desfigurarem\" Orçamento: resultado será \"pior ensino\" e mais impostos para 700 mil",
-      "https://expresso.pt/orcamento-do-estado/orcamento-do-estado-2027/2026-11-21-psd-acusa-ps-e-chega-de-desfigurarem-orcamento-resultado-sera-pior-ensino-e-mais-impostos-para-700-mil-a6e97d9d"
-     ],
-     [
-      "2026-11-21 16:23",
-      "Observador",
-      "Bruno Nunes: \"O PSD tem sido pouco de direita\"",
-      "https://observador.pt/programas/atualidade/bruno-nunes-o-psd-tem-sido-pouco-de-direita/"
-     ],
-     [
-      "2026-11-21 15:59",
-      "Observador",
-      "Bruno Nunes: \"PSD perdeu uma grande oportunidade. Agora, o tempo acabou\"",
-      "https://observador.pt/2026/11/21/bruno-nunes-psd-perdeu-uma-grande-oportunidade-agora-o-tempo-acabou/"
-     ],
-     [
-      "2026-11-21 14:35",
-      "JM Madeira",
-      "Hugo Nunes acusa PSD de ter “sequestrado” a Autonomia",
-      "https://www.jm-madeira.pt/not%C3%ADcias/in-cio/30009822/hugo-nunes-acusa-psd-de-ter-sequestrado-a-autonomia.html"
-     ],
-     [
-      "2026-11-21 14:23",
-      "Jornal de Notícias",
-      "PSD acusa PS e Chega de fomentarem ambiente de crise e defende estabilidade",
-      "https://www.jn.pt/nacional/artigo/psd-acusa-ps-e-chega-de-fomentarem-ambiente-de-crise-e-defende-estabilidade/18150697"
-     ],
-     [
-      "2026-11-21 13:55",
-      "Público",
-      "OE2027: Sebastião Bugalho acusa PS e Chega de fomentarem ambiente de crise e defende estabilidade",
-      "https://www.publico.pt/2026/11/21/politica/noticia/oe2027-sebastiao-bugalho-acusa-ps-chega-fomentarem-ambiente-crise-defende-estabilidade-2195828"
-     ],
-     [
-      "2026-11-21 13:42",
-      "CNN Portugal",
-      "\"Se houver\" uma crise política \"ela jamais se deverá a decisões deste Governo ou do PSD\"",
-      "https://cnnportugal.iol.pt/psd/sebastiao-bugalho/se-houver-uma-crise-politica-ela-jamais-se-devera-a-decisoes-deste-governo-ou-do-psd/20261121/6b019fb40cf294b9345eb3a3"
-     ],
-     [
-      "2026-11-21 13:25",
-      "Sábado",
-      "OE2027: PSD acusa PS e Chega de fomentarem ambiente de crise e defende estabilidade",
-      "https://www.sabado.pt/portugal/detalhe/oe2027-psd-acusa-ps-e-chega-de-fomentarem-ambiente-de-crise-e-defende-estabilidade"
-     ],
-     [
-      "2026-11-21 13:12",
-      "Observador",
-      "13h. Chuva. Santarém e Leiria também em aviso vermelho",
-      "https://observador.pt/programas/noticiario/as-noticias-das-13h-2512/"
-     ],
-     [
-      "2026-11-21 13:06",
-      "TSF",
-      "Da GALE do Médio Tejo à Rota da Bairrada",
-      "https://www.tsf.pt/programa/negocios-em-portugues?ep=18150210"
-     ],
-     [
-      "2026-11-21 12:39",
-      "Diário de Notícias",
-      "Revogação de benefícios fiscais: PSD alerta para aumento de impostos e impacto nas rendas em 2027",
-      "https://www.dn.pt/pol%C3%ADtica/revogao-de-benefcios-fiscais-para-proprietrios-resultar-em-primeiro-aumento-de-impostos-em-dois-anos-alega-psd"
-     ],
-     [
-      "2026-11-21 12:39",
-      "Dinheiro Vivo",
-      "Revogação de benefícios fiscais para proprietários resultará em \"primeiro aumento de impostos em dois anos\", alega PSD",
-      "https://www.dn.pt/pol%C3%ADtica/revogao-de-benefcios-fiscais-para-proprietrios-resultar-em-primeiro-aumento-de-impostos-em-dois-anos-alega-psd"
-     ],
-     [
-      "2026-11-21 00:08",
-      "Observador",
-      "O novo partido de Isaltino: muito barulho por nada",
-      "https://observador.pt/opiniao/o-novo-partido-de-isaltino-muito-barulho-por-nada/"
-     ],
-     [
-      "2026-11-20 19:45",
-      "CNN Portugal",
-      "“O que se passou cheira a uma crise artificial que o país não merece e ninguém quer\": Relvas critica Seguro e alerta PSD",
-      "https://cnnportugal.iol.pt/videos/o-que-se-passou-cheira-a-uma-crise-artificial-que-o-pais-nao-merece-e-ninguem-quer-relvas-critica-seguro-e-alerta-psd/6b009d8f0cf294b9345eb2b4"
-     ],
-     [
-      "2026-11-20 19:10",
-      "RTP Notícias",
-      "OE2027. Manuela Ferreira Leite considera que há um \"boicote\" à ação do Governo",
-      "https://www.rtp.pt/noticias/economia/oe2027-manuela-ferreira-leite-considera-que-ha-um-boicote-a-acao-do-governo_n1780616"
-     ],
-     [
-      "2026-11-20 19:06",
-      "Diário de Notícias da Madeira",
-      "PSD destaca redução de impostos e investimento na Saúde e Habitação",
-      "https://www.dnoticias.pt/2026/11/20/513753-psd-destaca-reducao-de-impostos-e-investimento-na-saude-e-habitacao/"
-     ],
-     [
-      "2026-11-20 19:05",
-      "Público",
-      "Aprovada proposta do PSD para incluir vacina contra a zona no Programa Nacional de Vacinação",
-      "https://www.publico.pt/2026/11/20/sociedade/noticia/aprovada-proposta-psd-incluir-vacina-zona-programa-nacional-vacinacao-2195730"
-     ],
-     [
-      "2026-11-20 18:56",
-      "Observador",
-      "Orçamento. PSD acusa PS e Chega de \"nova geringonça\"",
-      "https://observador.pt/programas/explicador/orcamento-psd-acusa-ps-e-chega-de-nova-geringonca/"
-     ],
-     [
-      "2026-11-20 18:32",
-      "Diário de Notícias da Madeira",
-      "Chega acusa PSD de “brincar com os madeirenses” nos impostos",
-      "https://www.dnoticias.pt/2026/11/20/513745-chega-acusa-psd-de-brincar-com-os-madeirenses-nos-impostos/"
-     ],
-     [
-      "2026-11-20 18:19",
-      "RTP Notícias",
-      "Ventura denuncia falta de condições no Parlamento para melhorar \"a vida das pessoas\"",
-      "https://www.rtp.pt/noticias/economia/ventura-denuncia-falta-de-condicoes-no-parlamento-para-melhorar-a-vida-das-pessoas_n1780605"
-     ],
-     [
-      "2026-11-20 17:44",
-      "RTP Notícias",
-      "Aprovada proposta da IL para programa único de apoio ao arrendamento",
-      "https://www.rtp.pt/noticias/economia/aprovada-proposta-da-il-para-programa-unico-de-apoio-ao-arrendamento_n1780598"
-     ],
-     [
-      "2026-11-20 16:46",
-      "TSF",
-      "\"Por ideologia\", parceiro do Chega \"será preferencialmente sempre o PSD\"",
-      "https://www.tsf.pt/politica/artigo/por-ideologia-parceiro-do-chega-sera-preferencialmente-sempre-o-psd/18150451"
-     ],
-     [
-      "2026-11-20 16:23",
-      "Diário de Notícias",
-      "Concelhia do PSD defende Carlos Moedas e descarta necessidade de reuniões de emergência",
-      "https://www.dn.pt/pol%C3%ADtica/concelhia-do-psd-defende-carlos-moedas-e-descarta-necessidade-de-reunies-de-emergncia"
-     ],
-     [
-      "2026-11-20 16:19",
-      "Diário de Notícias da Madeira",
-      "Filipe Sousa critica PSD e CDS por votarem contra IVA zero",
-      "https://www.dnoticias.pt/2026/11/20/513711-filipe-sousa-critica-psd-e-cds-por-votarem-contra-iva-zero/"
-     ],
-     [
-      "2026-11-20 13:08",
-      "Notícias ao Minuto",
-      "JPP critica deputados do PSD por voto contra aguardente da Madeira",
-      "https://www.noticiasaominuto.com/politica/3087430/oe2027-jpp-destaca-aprovacao-de-proposta-para-preservar-fabrico-domestico-de-aguardente#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-20 12:42",
-      "SIC Notícias",
-      "\"Aldrabões políticos\": PSD acusa Chega de hipocrisia após acordo com o PS para OE2027",
-      "https://sicnoticias.pt/pais/politica/2026-11-20-aldraboes-politicos-psd-acusa-chega-de-hipocrisia-apos-acordo-com-o-ps-para-oe2027-003e9de3"
-     ],
-     [
-      "2026-11-20 12:39",
-      "Jornal de Notícias",
-      "PSD acusa PS e Chega de serem \"aldrabões\" após confirmação do IVA zero",
-      "https://www.jn.pt/nacional/artigo/psd-acusa-ps-e-chega-de-serem-aldraboes-apos-confirmacao-do-iva-zero/18150330"
-     ],
-     [
-      "2026-11-20 11:52",
-      "Notícias ao Minuto",
-      "PSD acusa Ventura de se juntar a PS: \"Dar com uma mão e sacar com duas\"",
-      "https://www.noticiasaominuto.com/politica/3087399/oe2027-psd-acusa-ventura-de-se-juntar-ao-ps-para-dar-com-uma-mao-e-sacar-com-as-duas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-20 11:35",
-      "TSF",
-      "PSD acusa oposição de criar primeira subida de impostos",
-      "https://www.tsf.pt/politica/artigo/psd-acusa-oposicao-de-criar-primeira-subida-de-impostos-ps-e-chega-dizem-que-defice-tem-nome-de-miranda-sarmento/18150295"
-     ],
-     [
-      "2026-11-20 11:11",
-      "CNN Portugal",
-      "\"Houve excessos dos dois lados\": deputado do PSD reage ao relatório sobre a atuação da PSP",
-      "https://cnnportugal.iol.pt/videos/houve-excessos-dos-dois-lados-deputado-do-psd-reage-ao-relatorio-sobre-a-atuacao-da-psp/6b0020300cf294b9345eb0d6"
-     ],
-     [
-      "2026-11-20 11:07",
-      "Açoriano Oriental",
-      "Votações de madrugada terminam com PS e Chega juntos no IVA Zero e no fim das rendas moderadas",
-      "https://www.acorianooriental.pt/noticia/votacoes-de-madrugada-terminam-com-ps-e-chega-juntos-no-iva-zero-e-no-fim-das-rendas-moderadas-382252"
-     ],
-     [
-      "2026-11-20 10:31",
-      "Diário de Notícias",
-      "Isaltino Morais desafia o centrão. Há espaço para um novo partido ao lado de PSD e PS?",
-      "https://www.dn.pt/pol%C3%ADtica/isaltino-morais-desafia-o-centro-h-espao-para-um-novo-partido-ao-lado-de-psd-e-ps"
-     ],
-     [
-      "2026-11-20 10:21",
-      "JM Madeira",
-      "PSD/CDS votam contra proposta do JPP para preservar tradição da aguardente",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009736/psd-cds-votam-contra-proposta-do-jpp-para-preservar-tradicao-da-aguardente.html"
-     ],
-     [
-      "2026-11-20 07:52",
-      "Agroportal",
-      "Baladi contra alteração à Lei dos Baldios apela à rejeição da proposta do PSD e CDS",
-      "https://www.agroportal.pt/baladi-contra-alteracao-a-lei-dos-baldios-apela-a-rejeicao-da-proposta-do-psd-e-cds/"
-     ],
-     [
-      "2026-11-20 06:00",
-      "Renascença",
-      "Rita Matias e um futuro acordo com o PSD: \"Parece-me impossível com Montenegro\"",
-      "https://rr.pt/noticia/amp/sao-bento-a-sexta/2026/11/20/rita-matias-e-um-futuro-acordo-com-o-psd-parece-me-impossivel-com-montenegro/494289/"
-     ],
-     [
-      "2026-11-20 00:26",
-      "RTP Notícias",
-      "Governo avança com apoio ao saneamento em territórios com pouca população",
-      "https://www.rtp.pt/noticias/economia/governo-avanca-com-apoio-ao-saneamento-em-territorios-com-pouca-populacao_n1780368"
-     ],
-     [
-      "2026-11-19 23:54",
-      "Público",
-      "Carlos Moedas hipotecou a ambição de liderar o PSD?",
-      "https://www.publico.pt/2026/11/19/politica/noticia/carlos-moedas-hipotecou-ambicao-liderar-psd-2195621"
-     ],
-     [
-      "2026-11-19 23:54",
-      "Público",
-      "Carlos Moedas hipotecou a ambição de liderar o PSD? | Podcast Soundbite",
-      "https://www.publico.pt/2026/11/19/politica/noticia/carlos-moedas-hipotecou-ambicao-liderar-psd-2195621"
-     ],
-     [
-      "2026-11-19 22:57",
-      "Expresso",
-      "Chega em congresso: já ameaça PSD, falta aprender a governar",
-      "https://expresso.pt/politica/2026-11-19-chega-em-congresso-ja-ameaca-psd-falta-aprender-a-governar-56945412"
-     ],
-     [
-      "2026-11-19 22:54",
-      "RTP Notícias",
-      "Comparticipação aos Açores para operadores de transporte interilhas atualizada à inflação",
-      "https://www.rtp.pt/noticias/economia/comparticipacao-aos-acores-para-operadores-de-transporte-interilhas-atualizada-a-inflacao_n1780360"
-     ],
-     [
-      "2026-11-19 20:27",
-      "Notícias ao Minuto",
-      "PSD garante novas automotoras para Beja em janeiro",
-      "https://www.noticiasaominuto.com/pais/3087113/psd-garante-novas-automotoras-para-beja-em-janeiro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-19 20:26",
-      "TSF",
-      "PSD critica postura de Carneiro no OE e vai continuar a negociar lei das rendas com Chega",
-      "https://www.tsf.pt/politica/artigo/psd-critica-postura-de-carneiro-no-oe-e-vai-continuar-a-negociar-lei-das-rendas-com-chega/18150122"
-     ],
-     [
-      "2026-11-19 19:46",
-      "SAPO Tek",
-      "DIGI acusa ANACOM de falhar no seu papel e volta a defender um novo leilão de espectro",
-      "https://tek.sapo.pt/noticias/telecomunicacoes/artigos/digi-acusa-anacom-de-falhar-no-seu-papel-e-volta-a-defender-um-novo-leilao-de-espectro/"
-     ],
-     [
-      "2026-11-19 18:53",
-      "ECO",
-      "Jovens até aos 35 anos vão poder usar garantia pública para construir primeira casa",
-      "https://eco.sapo.pt/2026/11/19/jovens-ate-aos-35-anos-vao-poder-usar-garantia-publica-para-construir-primeira-casa/"
-     ],
-     [
-      "2026-11-19 18:13",
-      "ECO",
-      "Benefícios fiscais no arrendamento escapam a travão mínimo no IRC",
-      "https://eco.sapo.pt/2026/11/19/beneficios-fiscais-no-arrendamento-escapam-a-travao-minimo-no-irc/"
-     ],
-     [
-      "2026-11-19 15:09",
-      "TSF",
-      "PS diz que propostas mantêm equilíbrio e PSD acusa de \"dar com uma mão para tirar com a outra\"",
-      "https://www.tsf.pt/politica/artigo/ps-diz-que-propostas-mantem-equilibrio-e-psd-acusa-de-dar-com-uma-mao-para-tirar-com-a-outra/18149953"
-     ],
-     [
-      "2026-11-19 15:08",
-      "Notícias ao Minuto",
-      "PS diz que propostas mantêm equilíbrio orçamental. PSD acusa socialistas",
-      "https://www.noticiasaominuto.com/politica/3086876/oe2027-ps-diz-que-propostas-mantem-equilibrio-e-psd-acusa-de-dar-com-uma-mao-para-tirar-com-a-outra-atualizada#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-19 14:37",
-      "RTP Notícias",
-      "Parlamento obriga RTP a transmitir touradas",
-      "https://www.rtp.pt/noticias/pais/parlamento-obriga-rtp-a-transmitir-touradas_v1780248"
-     ],
-     [
-      "2026-11-19 14:15",
-      "Notícias ao Minuto",
-      "Médio Tejo investe 15,5 milhões na mobilidade e reforça transportes",
-      "https://www.noticiasaominuto.com/pais/3086833/cim-medio-tejo-aprova-orcamento-de-25-7-me-com-mobilidade-e-habitacao-em-destaque#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-19 14:13",
-      "CNN Portugal",
-      "Touradas vão mesmo voltar a ser emitidas na televisão pública após votos de PSD, CDS e Chega",
-      "https://cnnportugal.iol.pt/chega/touradas/parlamento-aprova-proposta-do-chega-para-transmitir-touradas-na-rtp-ps-mudou-o-voto/20261119/6aff029f0cf2e35d2614a197"
-     ],
-     [
-      "2026-11-19 13:54",
-      "RTP Notícias",
-      "PSD e PS trocam acusações sobre Orçamento. \"Sonsice\" e \"irresponsabilidade total\"",
-      "https://www.rtp.pt/noticias/entre-politicos/psd-e-ps-trocam-acusacoes-sobre-orcamento-sonsice-e-irresponsabilidade-total_a1780198"
-     ],
-     [
-      "2026-11-19 12:58",
-      "Renascença",
-      "“Estão a fazer uma maldade aos pensionistas”: PSD não consegue travar bónus permanente",
-      "https://rr.pt/noticia/politica/2026/11/19/estao-a-fazer-uma-maldade-aos-pensionistas-psd-nao-consegue-travar-bonus-permanente/494249/"
-     ],
-     [
-      "2026-11-19 12:25",
-      "Executive Digest",
-      "Touradas na RTP: Chega consegue aprovar proposta com apoio do PSD e CDS e gera polémica no Parlamento",
-      "https://executivedigest.sapo.pt/touradas-na-rtp-chega-consegue-aprovar-proposta-com-apoio-do-psd-e-cds-e-gera-polemica-no-parlamento/"
-     ],
-     [
-      "2026-11-19 12:10",
-      "JM Madeira",
-      "PSD chama a si \"visão\" que transforme Quinta da Piedade em equipamento cultural ou de serviços",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009683/psd-chama-a-si-visao-que-transforme-quinta-da-piedade-em-equipamento-cultural-ou-de-servicos.html"
-     ],
-     [
-      "2026-11-19 12:00",
-      "JM Madeira",
-      "Francisco Gomes avisa que \"Portugal não aguenta mais 52 anos do PSD e PS\"",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009681/francisco-gomes-avisa-que-portugal-nao-aguenta-mais-52-anos-do-psd-e-ps.html"
-     ],
-     [
-      "2026-11-19 08:00",
-      "Expresso",
-      "Carlos Guimarães Pinto sobre novo partido de Isaltino Morais: “Nasce pura e simplesmente de um ressentimento pessoal que o próprio Isaltino tem em relação ao PSD”",
-      "https://expresso.pt/podcasts/linhas-direitas/2026-11-19-novo-partido-de-isaltino-morais-nasce-pura-e-simplesmente-de-um-ressentimento-pessoal-que-o-proprio-isaltino-tem-em-relacao-ao-psd-854828d1"
-     ],
-     [
-      "2026-11-19 07:24",
-      "RTP Notícias",
-      "OE2027. Propostas de pensões e habitação à revelia do PSD e CDS marcam primeiro dia de votações",
-      "https://www.rtp.pt/noticias/economia/oe2027-propostas-de-pensoes-e-habitacao-a-revelia-do-psd-e-cds-marcam-primeiro-dia-de-votacoes_n1780145"
-     ],
-     [
-      "2026-11-19 06:15",
-      "Executive Digest",
-      "Montenegro reúne hoje deputados do PSD em pleno debate do OE2027: primeiro-ministro já avisou que não pode agradar a todos",
-      "https://executivedigest.sapo.pt/montenegro-reune-hoje-deputados-do-psd-em-pleno-debate-do-oe2027-primeiro-ministro-ja-avisou-que-nao-pode-agradar-a-todos/"
-     ],
-     [
-      "2026-11-19 01:25",
-      "Observador",
-      "PSD e CDS libertam FLAD de algumas regras orçamentais",
-      "https://observador.pt/2026/11/19/psd-e-cds-libertam-flad-de-algumas-regras-orcamentais/"
-     ],
-     [
-      "2026-11-19 00:04",
-      "Jornal Económico",
-      "OE2027. Governo sofreu vários golpes no primeiro dia de votações",
-      "https://jornaleconomico.sapo.pt/noticias/oe2027-governo-sofreu-varios-golpes-no-primeiro-dia-de-votacoes/"
-     ],
-     [
-      "2026-11-18 23:47",
-      "Diário de Notícias da Madeira",
-      "Propostas de pensões e habitação à revelia do PSD e CDS marcam 1.º dia de votações",
-      "https://www.dnoticias.pt/2026/11/18/513463-propostas-de-pensoes-e-habitacao-a-revelia-do-psd-e-cds-marcam-1o-dia-de-votacoes/"
-     ],
-     [
-      "2026-11-18 23:06",
-      "Público",
-      "PSD aprova apoio à renda para pensionistas de baixos rendimentos, garantia pública avança",
-      "https://www.publico.pt/2026/11/18/economia/noticia/psd-aprova-apoio-renda-pensionistas-baixos-rendimentos-garantia-publica-avanca-2195474"
-     ],
-     [
-      "2026-11-18 22:36",
-      "Diário de Notícias",
-      "OE2027: PSD altera voto e aprova propostas do Chega e do PAN sobre habitação",
-      "https://www.dn.pt/pol%C3%ADtica/oe2027-psd-altera-voto-e-aprova-propostas-do-chega-e-do-pan-sobre-habitao"
-     ],
-     [
-      "2026-11-18 22:28",
-      "Notícias ao Minuto",
-      "PSD muda voto em cinco propostas sobre habitação que passam a aprovadas",
-      "https://www.noticiasaominuto.com/politica/3086482/psd-muda-voto-em-cinco-propostas-sobre-habitacao-que-passam-a-aprovadas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-18 22:08",
-      "Jornal Económico",
-      "OE2027: Governo obrigado a criar garantia pública para pagamento de rendas proposta pelo PS",
-      "https://jornaleconomico.sapo.pt/noticias/oe2027-governo-obrigado-a-criar-garantia-publica-para-pagamento-de-rendas-proposta-pelo-ps/"
-     ],
-     [
-      "2026-11-18 22:08",
-      "Observador",
-      "PS e Chega tornam bónus de 2027 em aumento permanente",
-      "https://observador.pt/2026/11/18/chega-da-a-mao-ao-ps-para-converter-eventual-bonus-de-2027-nas-pensoes-em-aumento-permanente/"
-     ],
-     [
-      "2026-11-18 22:04",
-      "Público",
-      "OE2027: PS força conversão de eventual “bónus” nas pensões numa atualização permanente",
-      "https://www.publico.pt/2026/11/18/politica/noticia/oe2027-ps-forca-conversao-eventual-bonus-pensoes-atualizacao-permanente-2195469"
-     ],
-     [
-      "2026-11-18 22:00",
-      "Jornal Económico",
-      "Habitação. Governo obrigado a eliminar comissão de reembolso antecipado",
-      "https://jornaleconomico.sapo.pt/noticias/habitacao-governo-obrigado-a-eliminar-comissao-de-reembolso-antecipado/"
-     ],
-     [
-      "2026-11-18 21:33",
-      "ECO",
-      "Comissão de amortização antecipada do crédito à habitação chega ao fim",
-      "https://eco.sapo.pt/2026/11/18/credito-a-habitacao-sem-comissao-de-amortizacao-antecipada-ate-ao-fim-de-2027/"
-     ],
-     [
-      "2026-11-18 21:20",
-      "Executive Digest",
-      "OE2027: PSD muda voto em cinco propostas sobre habitação que passam a aprovadas",
-      "https://executivedigest.sapo.pt/oe2027-psd-muda-voto-em-cinco-propostas-sobre-habitacao-que-passam-a-aprovadas/"
-     ],
-     [
-      "2026-11-18 20:51",
-      "Jornal Económico",
-      "Proposta do PS para empresas afetadas pela tempestade Kristin poderem prolongar apoios ao emprego em 2027 aprovada",
-      "https://jornaleconomico.sapo.pt/noticias/proposta-do-ps-para-empresas-afetadas-pela-tempestade-kristin-poderem-prolongar-apoios-ao-emprego-em-2027-aprovada/"
-     ],
-     [
-      "2026-11-18 20:48",
-      "ECO",
-      "RTP vai ter de assegurar transmissão de touradas. Proposta do Chega teve abstenção do PS",
-      "https://eco.sapo.pt/2026/11/18/rtp-vai-ter-de-assegurar-transmissao-de-touradas-proposta-do-chega-teve-abstencao-do-ps/"
-     ],
-     [
-      "2026-11-18 20:06",
-      "Jornal Económico",
-      "OE2027: Aprovada proposta do Chega para RTP assegurar transmissão de touradas",
-      "https://jornaleconomico.sapo.pt/noticias/oe2027-aprovada-proposta-do-chega-para-rtp-assegurar-transmissao-de-touradas/"
-     ],
-     [
-      "2026-11-18 20:02",
-      "ECO",
-      "Pais de crianças com cancro passam a poder tirar licença em simultâneo nos momentos mais graves",
-      "https://eco.sapo.pt/2026/11/18/pais-de-criancas-com-cancro-passam-a-poder-tirar-licenca-em-simultaneo-nos-momentos-mais-graves/"
-     ],
-     [
-      "2026-11-18 19:46",
-      "Jornal de Negócios",
-      "BE/Lisboa exige demissão de Moedas por ocultar relatórios de segurança do acidente no elevador da Glória",
-      "https://www.jornaldenegocios.pt/economia/detalhe/be-lisboa-exige-demissao-de-moedas-por-ocultar-relatorios-de-seguranca-do-acidente-no-elevador-da-gloria"
-     ],
-     [
-      "2026-11-18 19:44",
-      "ECO",
-      "Governo autorizado a pagar bónus aos pensionistas em 2027 se contas públicas o permitirem",
-      "https://eco.sapo.pt/2026/11/18/governo-fica-autorizado-a-pagar-novo-bonus-aos-pensionistas-em-2027-se-contas-publicas-o-permitirem/"
-     ],
-     [
-      "2026-11-18 19:35",
-      "ECO",
-      "Freguesias abrangidas pela transferência de património edificado sem contrapartidas",
-      "https://eco.sapo.pt/2026/11/18/freguesias-abrangidas-pela-transferencia-de-patrimonio-edificado-sem-contrapartidas/"
-     ],
-     [
-      "2026-11-18 19:26",
-      "ECO",
-      "Municípios vão poder receber imóveis rústicos do Estado para reforçar habitação acessível",
-      "https://eco.sapo.pt/2026/11/18/municipios-vao-poder-receber-imoveis-rusticos-do-estado-para-reforcar-habitacao-acessivel/"
-     ],
-     [
-      "2026-11-18 18:50",
-      "Diário de Notícias da Madeira",
-      "Deputados do PSD-M conseguem aprovar majoração do financiamento da UMa",
-      "https://www.dnoticias.pt/2026/11/18/513426-deputados-do-psd-m-conseguem-aprovar-majoracao-do-financiamento-da-uma/"
-     ],
-     [
-      "2026-11-18 18:22",
-      "Jornal de Negócios",
-      "Auditorias confirmam desconformidades nos cabos do Elevador da Glória e outros funiculares",
-      "https://www.jornaldenegocios.pt/empresas/detalhe/auditorias-confirmam-desconformidades-nos-cabos-do-elevador-da-gloria-e-outros-funiculares"
-     ],
-     [
-      "2026-11-18 18:12",
-      "Renascença",
-      "Afinal, quem sai mais prejudicado com o partido de Isaltino? PSD, PS ou Chega?",
-      "https://rr.pt/video/casa-comum/2026/11/18/afinal-quem-sai-mais-prejudicado-com-o-partido-de-isaltino-psd-ps-ou-chega/497692/?utm_source=cxultimas"
-     ],
-     [
-      "2026-11-18 17:04",
-      "Observador",
-      "Isaltino vs Ventura: o duelo que ameaça entalar o PSD",
-      "https://observador.pt/programas/o-esplendor-e-a-infamia/isaltino-vs-ventura-o-duelo-que-ameaca-entalar-o-psd/"
-     ],
-     [
-      "2026-11-18 15:21",
-      "Notícias ao Minuto",
-      "Montenegro vai participar na reunião da bancada do PSD na quinta-feira",
-      "https://www.noticiasaominuto.com/politica/3086206/oe2027-montenegro-vai-participar-na-reuniao-da-bancada-do-psd-na-quinta-feira#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-18 13:48",
-      "Notícias ao Minuto",
-      "Madeira: PS propõe refeições escolares gratuitas, mas PSD opõe-se",
-      "https://www.noticiasaominuto.com/politica/3086125/maioria-rejeita-proposta-do-ps-para-gratuitidade-universal-das-refeicoes-nas-creches-da-madeira#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-18 13:03",
-      "JM Madeira",
-      "Coligação PSD/CDS destaca aumento de 107% no apoio à natalidade e à família no Funchal",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009611/coligacao-psd-cds-destaca-aumento-de-107-no-apoio-a-natalidade-e-a-familia-no-funchal.html"
-     ],
-     [
-      "2026-11-18 11:42",
-      "Diário de Notícias",
-      "OE2027: PSD diz que Chega faz lembrar Sócrates e que propostas do PS levariam a défice",
-      "https://www.dn.pt/pol%C3%ADtica/oe2027-psd-diz-que-chega-faz-lembrar-scrates-e-que-propostas-do-ps-levariam-a-dfice"
-     ],
-     [
-      "2026-11-18 11:40",
-      "Jornal de Notícias",
-      "PSD diz que Chega faz lembrar Sócrates e que propostas do PS levariam a défice",
-      "https://www.jn.pt/nacional/artigo/psd-diz-que-chega-faz-lembrar-socrates-e-que-propostas-do-ps-levariam-a-defice/18149475"
-     ],
-     [
-      "2026-11-18 10:55",
-      "Notícias ao Minuto",
-      "PSD diz que Chega faz \"lembrar os tempos de José Sócrates\"",
-      "https://www.noticiasaominuto.com/politica/3086018/oe2027-psd-diz-que-chega-faz-lembrar-socrates-e-que-propostas-do-ps-levariam-a-defice#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-18 10:45",
-      "Observador",
-      "Respostas sobre o caso da aluna agredida e o CEO da Nvidia",
-      "https://observador.pt/newsletters/360/mais-respostas-sobre-o-caso-da-aluna-agredida-a-decisao-da-nvidia-sobre-huang-e-a-reacao-do-psd-ao-partido-de-isaltino/"
-     ],
-     [
-      "2026-11-18 10:27",
-      "JM Madeira",
-      "\"Não percebo como é que se chega a estas contas\", diz PSD sobre proposta das refeições gratuitas",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009591/nao-percebo-como-e-que-se-chega-a-estas-contas-diz-psd-sobre-proposta-das-refeicoes-gratuitas.html"
-     ],
-     [
-      "2026-11-18 09:56",
-      "Correio da Manhã",
-      "Debate do Orçamento do Estado: PSD diz que Chega faz lembrar Sócrates e que propostas do PS levariam a défice",
-      "https://www.cmjornal.pt/politica/detalhe/debate-do-orcamento-do-estado-psd-diz-que-chega-faz-lembrar-socrates-e-que-propostas-do-ps-levariam-a-defice"
-     ],
-     [
-      "2026-11-18 09:43",
-      "JM Madeira",
-      "PSD enaltece \"sucesso\" alcançado no Porto Santo na transição energética",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009583/psd-enaltece-sucesso-alcancado-no-porto-santo-na-transicao-energetica.html"
-     ],
-     [
-      "2026-11-18 00:20",
-      "Observador",
-      "Isaltino e a pança das almoçaradas entre PS e PSD?",
-      "https://observador.pt/opiniao/isaltino-e-a-panca-das-almocaradas-entre-ps-e-psd/"
-     ],
-     [
-      "2026-11-18 00:07",
-      "Observador",
-      "O Centrão Voltou (e a culpa não é dele)",
-      "https://observador.pt/opiniao/o-centrao-voltou-e-a-culpa-nao-e-dele/"
-     ],
-     [
-      "2026-11-17 22:23",
-      "Jornal Económico",
-      "Habitação: Moedas propõe empresa ao nível da Área Metropolitana de Lisboa para responder à crise",
-      "https://jornaleconomico.sapo.pt/noticias/habitacao-moedas-propoe-empresa-ao-nivel-da-area-metropolitana-de-lisboa-para-responder-a-crise/"
-     ],
-     [
-      "2026-11-17 21:48",
-      "ECO",
-      "Moedas sugere criação de empresa metropolitana de habitação na região de Lisboa",
-      "https://eco.sapo.pt/2026/11/17/moedas-sugere-criacao-de-empresa-metropolitana-de-habitacao-na-regiao-de-lisboa/"
-     ],
-     [
-      "2026-11-17 20:21",
-      "Diário de Notícias",
-      "OE2027. PSD acusa PS de querer substituir-se ao Governo e desafia Chega a assumir consequências do voto",
-      "https://www.dn.pt/edicao-diaria/oe2027-psd-acusa-ps-de-querer-substituir-se-ao-governo-e-desafia-chega-a-assumir-consequncias-do-voto"
-     ],
-     [
-      "2026-11-17 20:19",
-      "Notícias ao Minuto",
-      "CIM da Península de Setúbal aprova orçamento de 668.962 euros para 2027",
-      "https://www.noticiasaominuto.com/pais/3085756/cim-da-peninsula-de-setubal-aprova-orcamento-de-668962-euros-para-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-17 19:41",
-      "Observador",
-      "\"Ressabiamento\". PSD desvaloriza Isaltino, que vem \"dividir\"",
-      "https://observador.pt/especiais/do-ressabiamento-a-ilusao-psd-desvaloriza-partido-de-isaltino-e-acredita-que-so-vem-dividir/"
-     ],
-     [
-      "2026-11-17 19:10",
-      "Observador",
-      "\"Fazemos\" vai ser um partido populista",
-      "https://observador.pt/programas/explicador/fazemos-vai-ser-um-partido-populista/"
-     ],
-     [
-      "2026-11-17 18:36",
-      "Executive Digest",
-      "CIM da Península de Setúbal aprovou orçamento de 668 mil euros para 2027",
-      "https://executivedigest.sapo.pt/cim-da-peninsula-de-setubal-aprovou-orcamento-de-668-mil-euros-para-2027/"
-     ],
-     [
-      "2026-11-17 18:32",
-      "Açoriano Oriental",
-      "Francisco César alerta que empresas turísticas açorianas passam “enormes dificuldades”",
-      "https://www.acorianooriental.pt/noticia/francisco-cesar-alerta-que-empresas-turisticas-acorianas-passam-enormes-dificuldades-382163"
-     ],
-     [
-      "2026-11-17 17:25",
-      "Notícias ao Minuto",
-      "Morreu José Luís Ramos. PSD recorda trabalho no caso Camarate",
-      "https://www.noticiasaominuto.com/politica/3085654/morreu-jose-luis-ramos-antigo-deputado-do-psd-tinha-67-anos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-17 17:13",
-      "Diário de Notícias da Madeira",
-      "PSD aprova suspensão parcial do PDM, mas exige esclarecimentos e inclusão da habitação",
-      "https://www.dnoticias.pt/2026/11/17/513267-psd-aprova-suspensao-parcial-do-pdm-mas-exige-esclarecimentos-e-inclusao-da-habitacao/"
-     ],
-     [
-      "2026-11-17 17:12",
-      "JM Madeira",
-      "PSD vota a favor da suspensão parcial do PDM, mas exige construção de mais habitação",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009553/psd-vota-a-favor-da-suspensao-parcial-do-pdm-mas-exige-construcao-de-mais-habitacao.html"
-     ],
-     [
-      "2026-11-17 16:56",
-      "Renascença",
-      "Morreu José Luís Ramos, antigo deputado do PSD",
-      "https://rr.pt/noticia/politica/2026/11/17/morreu-jose-luis-ramos-antigo-deputado-do-psd/493985/?utm_source=cxultimas"
-     ],
-     [
-      "2026-11-17 13:47",
-      "Notícias ao Minuto",
-      "PSD/Madeira apoia regime fiscal da Zona Franca até 2033",
-      "https://www.noticiasaominuto.com/politica/3085475/psdmadeira-apoia-regime-fiscal-da-zona-franca-ate-2033#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-17 12:37",
-      "Observador",
-      "Deputada do CDS anuncia queixa contra eleito do Chega",
-      "https://observador.pt/2026/11/17/deputada-do-cds-pp-madeira-anuncia-queixa-crime-por-difamacao-contra-eleito-do-chega/"
-     ],
-     [
-      "2026-11-17 12:34",
-      "JM Madeira",
-      "PSD garante que o «Casa Própria» não caiu",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009524/vera-duarte-garante-que-o-casa-propria-nao-caiu.html"
-     ],
-     [
-      "2026-11-17 12:21",
-      "Executive Digest",
-      "PSD/Madeira aplaude regime fiscal da Zona Franca até 2033 mas não abdica de sistema fiscal próprio",
-      "https://executivedigest.sapo.pt/psd-madeira-aplaude-regime-fiscal-da-zona-franca-ate-2033-mas-nao-abdica-de-sistema-fiscal-proprio/"
-     ],
-     [
-      "2026-11-17 12:11",
-      "Diário de Notícias da Madeira",
-      "PSD garante que Casa Própria não caiu e que em breve será colocado sobre a mesa",
-      "https://www.dnoticias.pt/2026/11/17/513221-psd-garante-que-casa-propria-nao-caiu-e-que-em-breve-sera-colocado-sobre-a-mesa/"
-     ],
-     [
-      "2026-11-17 10:29",
-      "Diário de Notícias da Madeira",
-      "PSD indicia que vai votar a favor de proposta do PS e Miguel Castro ataca proposta do CH",
-      "https://www.dnoticias.pt/2026/11/17/513201-psd-indicia-que-vai-votar-a-favor-de-proposta-do-ps-e-miguel-castro-ataca-proposta-do-ch/"
-     ],
-     [
-      "2026-11-17 07:42",
-      "Expresso",
-      "Passos insiste na reforma que o PSD tem urgência em fazer há décadas, mas Segurança Social é \"assunto fechado\" para esta a legislatura",
-      "https://expresso.pt/governo/2026-11-17-passos-insiste-na-reforma-que-o-psd-tem-urgencia-em-fazer-ha-decadas-mas-seguranca-social-e-assunto-fechado-para-esta-a-legislatura-64918a1a"
-     ],
-     [
-      "2026-11-17 07:30",
-      "Observador",
-      "Habitação. Aprovadas quatro de 16 propostas no Porto",
-      "https://observador.pt/2026/11/17/habitacao-partidos-aprovam-quatro-de-16-propostas-levadas-a-assembleia-municipal-do-porto/"
-     ],
-     [
-      "2026-11-17 07:00",
-      "Jornal de Negócios",
-      "AD quer novas regras dos vistos gold só a partir de maio de 2027",
-      "https://www.jornaldenegocios.pt/economia/detalhe/ad-quer-novas-regras-dos-vistos-gold-so-a-partir-de-maio-de-2027"
-     ],
-     [
-      "2026-11-16 23:25",
-      "SIC Notícias",
-      "Novo partido a caminho: \"Isaltino Morais só tem um propósito: destruir o PSD\"",
-      "https://sicnoticias.pt/programas/torto-e-direito/2026-11-16-video-novo-partido-a-caminho-isaltino-morais-so-tem-um-proposito-destruir-o-psd-1db3e242"
-     ],
-     [
-      "2026-11-16 16:00",
-      "Notícias ao Minuto",
-      "Nove das 20 propostas de alteração do PSD/Madeira aceites pelo partido",
-      "https://www.noticiasaominuto.com/politica/3084941/oe-2027-nove-das-20-propostas-de-alteracao-do-psdmadeira-foram-aceites-pelo-partido#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-16 14:31",
-      "Diário de Notícias da Madeira",
-      "PSD/M apresenta 20 propostas de alteração ao Orçamento do Estado",
-      "https://www.dnoticias.pt/2026/11/16/513101-psdm-apresenta-20-propostas-de-alteracao-ao-orcamento-do-estado/"
-     ],
-     [
-      "2026-11-16 14:19",
-      "Público",
-      "PSD e CDS querem incluir associações privadas nos “vistos gold”",
-      "https://www.publico.pt/2026/11/16/economia/noticia/psd-cds-querem-incluir-associacoes-privadas-vistos-gold-2195118"
-     ],
-     [
-      "2026-11-16 14:16",
-      "Observador",
-      "PS, Chega e PSD propõem-se mudar OE com desafio ao Governo",
-      "https://observador.pt/especiais/portas-abertas-algumas-atraves-de-coligacoes-negativas-para-alteracoes-ao-orcamento-propostas-pelo-psd-ps-e-chega-com-desafio-ao-governo/"
-     ],
-     [
-      "2026-11-16 13:34",
-      "Jornal Económico",
-      "Vereador da Habitação em Lisboa relativiza contestação da hasta pública de 10 terrenos municipais",
-      "https://jornaleconomico.sapo.pt/noticias/vereador-da-habitacao-em-lisboa-relativiza-contestacao-da-hasta-publica-de-10-terrenos-municipais/"
-     ],
-     [
-      "2026-11-16 09:53",
-      "Observador",
-      "Açores podem ter primeiro lançamento orbital em 2027",
-      "https://observador.pt/2026/11/16/atlantic-spaceport-consortium-pede-licenca-para-lancar-foguetao-sul-coreano-nos-acores-primeiro-voo-orbital-previsto-para-o-final-de-2027/"
-     ],
-     [
-      "2026-11-16 08:45",
-      "Observador",
-      "Isaltino Morais. O futuro partido mas sem esquecer o passado",
-      "https://observador.pt/newsletters/360/com-novo-partido-a-vista-isaltino-morais-nao-consegue-esconder-o-seu-passado-e-a-entrevista-ao-historiador-simon-segab-montefiore/"
-     ],
-     [
-      "2026-11-16 06:56",
-      "ECO",
-      "PSD e CDS restringem acesso a vistos gold via investimento na bolsa",
-      "https://eco.sapo.pt/2026/11/16/psd-e-cds-restringem-acesso-a-vistos-gold-via-investimento-na-bolsa/"
-     ],
-     [
-      "2026-11-15 18:29",
-      "Diário de Notícias da Madeira",
-      "Jardim defende música filarmónica e clássica nos arraiais e explicou saída do PSD",
-      "https://www.dnoticias.pt/2026/11/15/513015-jardim-defende-musica-filarmonica-e-classica-nos-arraiais-e-explicou-saida-do-psd/"
-     ],
-     [
-      "2026-11-15 16:16",
-      "SIC Notícias",
-      "Radiologia da ULS do Médio Tejo recebe certificação europeia de sustentabilidade",
-      "https://sicnoticias.pt/pais/2026-11-15-video-radiologia-da-uls-do-medio-tejo-recebe-certificacao-europeia-de-sustentabilidade-4dbafeb1?utm_source=sicnot&utm_medium=content&utm_campaign=WEB&utm_content=/pais/2026-11-15-video-radiologia-da-uls-do-medio-tejo-recebe-certificacao-europeia-de-sustentabilidade-4dbafeb1"
-     ],
-     [
-      "2026-11-15 11:02",
-      "SIC Notícias",
-      "\"Sou do PSD há muitos anos e não tenciono aderir a outros partidos\", diz Passos Coelho",
-      "https://sicnoticias.pt/pais/politica/2026-11-15-video-sou-do-psd-ha-muitos-anos-e-nao-tenciono-aderir-a-outros-partidos-diz-passos-coelho-0b13380d"
-     ],
-     [
-      "2026-11-15 09:13",
-      "Observador",
-      "9h. Jorge Jesus sobre Ronaldo: \"Sentir falta de quê?\"",
-      "https://observador.pt/programas/noticiario/as-noticias-das-9h-2532/"
-     ],
-     [
-      "2026-11-14 23:31",
-      "Jornal de Notícias",
-      "PSD de Guimarães acusa Ricardo Costa de \"incoerência política\" após renúncia ao mandato",
-      "https://www.jn.pt/pais/artigo/psd-de-guimaraes-acusa-ricardo-costa-de-incoerencia-politica-apos-renuncia-ao-mandato/18148143"
-     ],
-     [
-      "2026-11-14 21:37",
-      "Expresso",
-      "Passos sobre nova força política de Isaltino: “Sou do PSD há muito e não tenciono patrocinar nem aderir a outros partidos”",
-      "https://expresso.pt/partidos-politicos/2026-11-14-passos-sobre-nova-forca-politica-de-isaltino-sou-do-psd-ha-muito-e-nao-tenciono-patrocinar-nem-aderir-a-outros-partidos-40633c17"
-     ],
-     [
-      "2026-11-14 15:44",
-      "JM Madeira",
-      "PSD garante que Porto Santo continuará no centro das prioridades",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009357/psd-garante-que-porto-santo-continuara-no-centro-das-prioridades.html"
-     ],
-     [
-      "2026-11-14 11:47",
-      "Diário de Notícias da Madeira",
-      "PSD-Madeira reúne 'família' social-democrata no Porto Santo",
-      "https://www.dnoticias.pt/2026/11/14/512915-psd-madeira-reune-familia-social-democrata-no-porto-santo/"
-     ],
-     [
-      "2026-11-13 20:22",
-      "Observador",
-      "Gisela João será embaixadora dos novos Estados Gerais do PS",
-      "https://observador.pt/2026/11/13/fadista-gisela-joao-sera-uma-das-embaixadoras-dos-novos-estados-gerais-do-ps/"
-     ],
-     [
-      "2026-11-13 19:38",
-      "Observador",
-      "Porta-voz do PSD confronta Carneiro: “Soares faria isso?\"",
-      "https://observador.pt/2026/11/13/bugalho-confronta-carneiro-com-nega-a-mondlane-mario-soares-faria-isso/"
-     ],
-     [
-      "2026-11-13 17:46",
-      "Diário de Notícias",
-      "PSD e CDS propõem dar vistos gold a quem invista em obras sociais",
-      "http://dinheirovivo.dn.pt/economia/psd-e-cds-propem-dar-vistos-gold-a-quem-invista-em-obras-sociais-2"
-     ],
-     [
-      "2026-11-13 17:26",
-      "RTP Notícias",
-      "EDP conclui parque híbrido de Pracana e prepara novos projetos em Portugal",
-      "https://www.rtp.pt/noticias/economia/edp-conclui-parque-hibrido-de-pracana-e-prepara-novos-projetos-em-portugal_n1778971"
-     ],
-     [
-      "2026-11-13 17:19",
-      "Notícias ao Minuto",
-      "PSD de Tábua acusa PS de impasse na freguesia de Midões",
-      "https://www.noticiasaominuto.com/politica/3083865/psd-de-tabua-acusa-ps-de-impasse-na-freguesia-de-midoes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-13 17:10",
-      "Observador",
-      "PSD questiona Matosinhos sobre despejo de ex-combatente",
-      "https://observador.pt/2026/11/13/psd-questiona-camara-de-matosinhos-sobre-despejo-de-antigo-combatente/"
-     ],
-     [
-      "2026-11-13 16:46",
-      "Observador",
-      "Lisboa: 140 autocarros elétricos e MetroBus no orçamento",
-      "https://observador.pt/2026/11/13/camara-de-lisboa-quer-novos-corredores-bus-e-mais-140-autocarros-eletricos-em-2027/"
-     ],
-     [
-      "2026-11-13 16:42",
-      "Açoriano Oriental",
-      "Governo da Madeira apoia criação de 12 postos de trabalho com 286 mil euros",
-      "https://www.acorianooriental.pt/noticia/governo-da-madeira-apoia-criacao-de-12-postos-de-trabalho-com-286-mil-euros-382037"
-     ],
-     [
-      "2026-11-13 16:31",
-      "Renascença",
-      "Partido de Isaltino pode \"roubar\" mais votos a PSD e PS e \"menos ao Chega\"",
-      "https://rr.pt/noticia/politica/2026/11/13/partido-de-isaltino-pode-roubar-mais-votos-a-psd-e-ps-e-menos-ao-chega/493474/"
-     ],
-     [
-      "2026-11-13 16:20",
-      "Notícias ao Minuto",
-      "PSD questiona Câmara de Matosinhos sobre despejo",
-      "https://www.noticiasaominuto.com/pais/3083821/psd-questiona-camara-de-matosinhos-sobre-despejo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-13 16:12",
-      "ECO",
-      "Sucessão na EDP? “Estou focado no plano de negócios”, diz Bello",
-      "https://eco.sapo.pt/2026/11/13/sucessao-na-edp-estou-focado-no-plano-de-negocios-diz-bello/"
-     ],
-     [
-      "2026-11-13 15:40",
-      "Notícias ao Minuto",
-      "CIM Alto Alentejo aprova orçamento de 77,7 milhões de euros para 2027",
-      "https://www.noticiasaominuto.com/pais/3083799/cim-alto-alentejo-aprova-orcamento-de-77-7-milhoes-de-euros-para-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-13 15:10",
-      "Executive Digest",
-      "PSD questiona Câmara de Matosinhos sobre despejo de antigo combatente",
-      "https://executivedigest.sapo.pt/psd-questiona-camara-de-matosinhos-sobre-despejo-de-antigo-combatente/"
-     ],
-     [
-      "2026-11-13 14:40",
-      "Agroportal",
-      "CIM Alto Alentejo com orçamento para 2027 de cerca de 77,7ME",
-      "https://www.agroportal.pt/cim-alto-alentejo-com-orcamento-para-2027-de-cerca-de-777me/"
-     ],
-     [
-      "2026-11-13 14:23",
-      "ECO",
-      "Câmara de Lisboa prevê orçamento de 1.463 milhões de euros para 2027",
-      "https://eco.sapo.pt/2026/11/13/camara-de-lisboa-preve-orcamento-de-1-463-milhoes-de-euros-para-2027/"
-     ],
-     [
-      "2026-11-13 13:43",
-      "Notícias ao Minuto",
-      "CIM Terras de Trás-os-Montes quer áreas empresariais no interior",
-      "https://www.noticiasaominuto.com/pais/3083704/cim-terras-de-tras-os-montes-quer-areas-empresariais-no-interior#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-13 11:12",
-      "Observador",
-      "Charles. AD acusa oposição de não elogiar população",
-      "https://observador.pt/2026/11/13/ad-acusa-oposicao-de-criticar-governo-em-vez-de-elogiar-o-comportamento-dos-portugueses-face-a-tempestade/"
-     ],
-     [
-      "2026-11-13 10:30",
-      "SIC Notícias",
-      "PSD e CDS querem facilitar os 'vistos gold' para quem investir no apoio social",
-      "https://sicnoticias.pt/economia/2026-11-13-psd-e-cds-querem-facilitar-os-vistos-gold-para-quem-investir-no-apoio-social-23bad678"
-     ],
-     [
-      "2026-11-13 09:15",
-      "Jornal de Negócios",
-      "O festival perigoso das nomeações de ‘boys’ do PSD na Saúde",
-      "https://www.jornaldenegocios.pt/opiniao/colunistas/bruno-faria-lopes/detalhe/o-festival-perigoso-das-nomeacoes-de-boys-do-psd-na-saude"
-     ],
-     [
-      "2026-11-13 09:15",
-      "Jornal de Negócios",
-      "O festival perigoso das nomeações de ‘boys’ do PSD na Saúde - Bruno Faria Lopes",
-      "https://www.jornaldenegocios.pt/opiniao/colunistas/bruno-faria-lopes/detalhe/o-festival-perigoso-das-nomeacoes-de-boys-do-psd-na-saude"
-     ],
-     [
-      "2026-11-13 09:02",
-      "ECO",
-      "Isaltino Morais garante que novo partido é “irreversível” e aponta às eleições de 2029",
-      "https://eco.sapo.pt/2026/11/13/isaltino-morais-garante-que-novo-partido-e-irreversivel-e-aponta-as-eleicoes-de-2029/"
-     ],
-     [
-      "2026-11-13 07:31",
-      "SIC Notícias",
-      "Isaltino admite criar novo partido entre PS e PSD: “Há um espaço por preencher”",
-      "https://sicnoticias.pt/pais/politica/2026-11-13-isaltino-admite-criar-novo-partido-entre-ps-e-psd-ha-um-espaco-por-preencher-fb565667"
-     ],
-     [
-      "2026-11-12 22:57",
-      "Expresso",
-      "Isaltino cria partido para travar Chega: \"Este já não é o meu PSD\"",
-      "https://expresso.pt/politica/2026-11-12-um-novo-partido-e-irreversivel-diz-isaltino-morais-d8822f12"
-     ],
-     [
-      "2026-11-12 21:00",
-      "Notícias ao Minuto",
-      "IL acusa PS e PSD de mentirem sobre apoios aos agricultores açorianos",
-      "https://www.noticiasaominuto.com/politica/3083215/ilacores-acusa-responsaveis-politicos-de-mentirem-sobre-apoios-a-agricultura#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-12 19:48",
-      "Observador",
-      "Loures aprova redução do IMI e da participação do IRS",
-      "https://observador.pt/2026/11/12/camara-de-loures-aprova-reducao-do-imi-e-da-participacao-do-irs-2/"
-     ],
-     [
-      "2026-11-12 19:22",
-      "Observador",
-      "PM esteve a jogar golfe? \"Só posso perguntar pelo resultado\"",
-      "https://observador.pt/especiais/coordenador-do-psd-na-habitacao-sobre-montenegro-ter-jogado-golfe-durante-as-manifestacoes-so-posso-perguntar-se-ganhou-ou-perdeu/"
-     ],
-     [
-      "2026-11-12 18:33",
-      "Público",
-      "Foi a carga policial que fez cair PSD e Chega nas sondagens?",
-      "https://www.publico.pt/2026/11/12/politica/noticia/carga-policial-fez-cair-psd-chega-sondagens-2194795"
-     ],
-     [
-      "2026-11-12 18:33",
-      "Público",
-      "Foi a carga policial que fez cair PSD e Chega nas sondagens? | Podcast Soundbite",
-      "https://www.publico.pt/2026/11/12/politica/noticia/carga-policial-fez-cair-psd-chega-sondagens-2194795"
-     ],
-     [
-      "2026-11-12 18:12",
-      "CNN Portugal",
-      "Tempestade Charles: \"Se o líder parlamentar do PSD acha que o Governo está a exagerar, se calhar o Governo exagerou\"",
-      "https://cnnportugal.iol.pt/videos/tempestade-charles-se-o-lider-parlamentar-do-psd-acha-que-o-governo-esta-a-exagerar-se-calhar-o-governo-exagerou/6af5fa590cf2051820fb1804"
-     ],
-     [
-      "2026-11-12 17:22",
-      "Açoriano Oriental",
-      "Líder do PSD/Açores apela à responsabilidade da oposição no Orçamento 2027",
-      "https://www.acorianooriental.pt/noticia/lider-do-psd-acores-apela-a-responsabilidade-da-oposicao-no-orcamento-2027-381995"
-     ],
-     [
-      "2026-11-12 16:58",
-      "ECO",
-      "Ventura considera bloco central única estratégia para impedir Chega de governar",
-      "https://eco.sapo.pt/2026/11/12/ventura-considera-bloco-central-unica-estrategia-para-impedir-chega-de-governar/"
-     ],
-     [
-      "2026-11-12 15:37",
-      "JM Madeira",
-      "PSD chumba \"populismo político\" do JPP",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009227/psd-chumba-populismo-politico-do-jpp.html"
-     ],
-     [
-      "2026-11-12 15:07",
-      "Diário de Notícias da Madeira",
-      "\"Chumbo do PSD ao IVA das câmaras é tiro no pé\"",
-      "https://www.dnoticias.pt/2026/11/12/512703-chumbo-do-psd-ao-iva-das-camaras-e-tiro-no-pe/"
-     ],
-     [
-      "2026-11-12 14:49",
-      "RTP Notícias",
-      "\"Não podemos nomear pessoas só porque têm um cartão partidário\", denuncia o Livre",
-      "https://www.rtp.pt/noticias/politica/nao-podemos-nomear-pessoas-so-porque-tem-um-cartao-partidario-denuncia-o-livre_a1778656"
-     ],
-     [
-      "2026-11-12 14:49",
-      "JM Madeira",
-      "“Chumbo do PSD ao IVA das câmaras é tiro no pé”, diz Miguel Ganança",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009224/chumbo-do-psd-ao-iva-das-camaras-e-tiro-no-pe-diz-miguel-gananca.html"
-     ],
-     [
-      "2026-11-12 14:38",
-      "Notícias ao Minuto",
-      "Líder do PSD/Açores apela à responsabilidade da oposição no Orçamento",
-      "https://www.noticiasaominuto.com/politica/3083092/lider-do-psdacores-apela-a-responsabilidade-da-oposicao-no-orcamento-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-12 13:19",
-      "Jornal Económico",
-      "Governo da Madeira suspende emissão de licenças de TVDE por quatro meses",
-      "https://jornaleconomico.sapo.pt/noticias/governo-da-madeira-suspende-emissao-de-licencas-de-tvde-por-quatro-meses/"
-     ],
-     [
-      "2026-11-12 13:07",
-      "JM Madeira",
-      "PSD e CDS votam contra proposta do PS para monitorizar a saúde mental na Madeira",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009214/psd-e-cds-votam-contra-proposta-do-ps-para-monitorizar-a-saude-mental-na-madeira.html"
-     ],
-     [
-      "2026-11-12 13:05",
-      "Observador",
-      "Mau tempo. Madeira mostrou estar mais bem preparada",
-      "https://observador.pt/2026/11/12/mau-tempo-madeira-mostrou-estar-mais-bem-preparada-e-ter-aprendido-com-20-de-fevereiro-de-2010/"
-     ],
-     [
-      "2026-11-12 12:47",
-      "Açoriano Oriental",
-      "Madeira mostrou estar mais bem preparada e aprendeu com 20 de fevereiro de 2010",
-      "https://www.acorianooriental.pt/noticia/madeira-mostrou-estar-mais-bem-preparada-e-aprendeu-com-20-de-fevereiro-de-2010-381986"
-     ],
-     [
-      "2026-11-12 11:57",
-      "JM Madeira",
-      "PSD aponta \"sobreposição\" com estratégia regional em vigor para justificar reservas à proposta do PS sobre saúde mental",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009198/psd-aponta-sobreposicao-com-estrategia-regional-em-vigor-para-justificar-reservas-a-proposta-do-ps-sobre-saude-mental.html"
-     ],
-     [
-      "2026-11-12 11:52",
-      "ECO",
-      "OE2027. AD realiza a partir de hoje sessões em todos os distritos com ministros e dirigentes",
-      "https://eco.sapo.pt/2026/11/12/oe2027-ad-realiza-a-partir-de-hoje-sessoes-em-todos-os-distritos-com-ministros-e-dirigentes/"
-     ],
-     [
-      "2026-11-12 11:35",
-      "Notícias ao Minuto",
-      "CIM do Baixo Alentejo aprova orçamento de 12,2 milhões para o ano de 2027",
-      "https://www.noticiasaominuto.com/pais/3082948/cim-do-baixo-alentejo-aprova-orcamento-de-12-2me-para-o-ano-de-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-12 11:20",
-      "CNN Portugal",
-      "Medidas contra a tempestade Charles foram excessivas? \"É fácil criticar depois\", responde PSD",
-      "https://cnnportugal.iol.pt/videos/medidas-contra-a-tempestade-charles-foram-excessivas-e-facil-criticar-depois-responde-psd/6af58b470cf2cb2507aa86a0"
-     ],
-     [
-      "2026-11-12 09:53",
-      "Diário de Notícias da Madeira",
-      "Obras nas ribeiras reforçaram resiliência da Madeira, assume PSD",
-      "https://www.dnoticias.pt/2026/11/12/512656-obras-nas-ribeiras-reforcaram-resiliencia-da-madeira-assume-psd/"
-     ],
-     [
-      "2026-11-12 09:36",
-      "JM Madeira",
-      "PSD louva Madeira \"preparada e resiliente\" face à tempestade e papel da Proteção Civil Regional",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009172/psd-louva-madeira-preparada-e-resiliente-face-a-tempestade-e-papel-da-protecao-civil-regional.html"
-     ],
-     [
-      "2026-11-12 07:47",
-      "Observador",
-      "Prevenção da tempestade: Medidas foram assim tão excessivas?",
-      "https://observador.pt/programas/ainda-bem-que-faz-essa-pergunta/prevencao-da-tempestade-medidas-foram-assim-tao-excessivas/"
-     ],
-     [
-      "2026-11-12 00:30",
-      "Correio da Manhã",
-      "Líder parlamentar do PSD contraria decisão do Governo",
-      "https://www.cmjornal.pt/politica/detalhe/lider-parlamentar-do-psd-contraria-decisao-do-governo"
-     ],
-     [
-      "2026-11-12 00:10",
-      "Público",
-      "A “verdadeira coragem” do Governo ficou na gaveta",
-      "https://www.publico.pt/2026/11/12/opiniao/opiniao/verdadeira-coragem-governo-ficou-gaveta-2194599"
-     ],
-     [
-      "2026-11-11 20:48",
-      "Expresso",
-      "Ministra da Saúde (outra vez) sob pressão: preocupação aumenta no PSD",
-      "https://expresso.pt/governo/2026-11-11-ministra-da-saude--outra-vez--sob-pressao-preocupacao-aumenta-no-psd-b8f3c6a1"
-     ],
-     [
-      "2026-11-11 17:19",
-      "Expresso",
-      "ANACOM remete queixas à Comissão Europeia: há utilizadores sem conseguir ver contas de Instagram dos media portugueses há três semanas",
-      "https://expresso.pt/redes-sociais/2026-11-11-anacom-remete-queixas-a-comissao-europeia-ha-utilizadores-sem-conseguir-ver-contas-de-instagram-dos-media-portugueses-ha-tres-semanas-cf21fed8?utm_source=expresso&utm_medium=category&utm_campaign=WEB&utm_content=/redes-sociais/2026-11-11-anacom-remete-queixas-a-comissao-europeia-ha-utilizadores-sem-conseguir-ver-contas-de-instagram-dos-media-portugueses-ha-tres-semanas-cf21fed8"
-     ],
-     [
-      "2026-11-11 15:40",
-      "Expresso",
-      "PSD 'obriga' Parlamento a ter portaria e cafetaria abertas: \"A AR como órgão de soberania não fecha\", diz Hugo Soares",
-      "https://expresso.pt/parlamento/2026-11-11-psd-obriga-parlamento-a-ter-portaria-e-cafetaria-abertas-a-ar-como-orgao-de-soberania-nao-fecha-diz-hugo-soares-acb9c786"
-     ],
-     [
-      "2026-11-11 14:53",
-      "JM Madeira",
-      "PSD apresenta voto de louvor aos agentes de proteção civil e às populações pela resposta à tempestade Charles",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009124/psd-apresenta-voto-de-louvor-aos-agentes-de-protecao-civil-e-as-populacoes-pela-resposta-a-tempestade-charles.html"
-     ],
-     [
-      "2026-11-11 14:41",
-      "ECO",
-      "Depressão Charles. PSD obriga Aguiar-Branco a clarificar que Parlamento está a “trabalhar”",
-      "https://eco.sapo.pt/2026/11/11/depressao-charles-psd-obriga-aguiar-branco-a-clarificar-que-parlamento-esta-a-trabalhar/"
-     ],
-     [
-      "2026-11-11 14:20",
-      "Notícias ao Minuto",
-      "ULS Médio Tejo reabre centros de saúde para doenças súbitas",
-      "https://www.noticiasaominuto.com/pais/3082462/uls-medio-tejo-reabre-centros-de-saude-para-doencas-subitas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-11 13:35",
-      "Notícias ao Minuto",
-      "Deputado do PSD/Açores propõe 5 milhões para melhorias judiciais",
-      "https://www.noticiasaominuto.com/politica/3082446/deputado-do-psdacores-propoe-5-milhoes-para-melhorias-judiciais#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-11 12:25",
-      "Renascença",
-      "ANACOM faz participação à Comissão Europeia por Meta deixar páginas de media nacionais sem publicações no Instagram",
-      "https://rr.pt/noticia/amp/vida/2026/11/11/anacom-faz-participacao-a-comissao-europeia-por-meta-deixar-paginas-de-media-nacionais-sem-publicacoes-no-instagram/493078/"
-     ],
-     [
-      "2026-11-11 08:25",
-      "RTP Notícias",
-      "OE27: Deputados do PSD na AR apresentam propostas de alteração",
-      "https://acores.rtp.pt/politica/oe27-deputados-do-psd-na-ar-apresentam-propostas-de-alteracao/"
-     ],
-     [
-      "2026-11-11 07:43",
-      "Executive Digest",
-      "Lisboa pagou 537 mil euros para fiscalizar limpeza de grafítis a empresa ligada a dirigente do PSD",
-      "https://executivedigest.sapo.pt/lisboa-pagou-537-mil-euros-para-fiscalizar-limpeza-de-grafitis-a-empresa-ligada-a-dirigente-do-psd/"
-     ],
-     [
-      "2026-11-11 07:21",
-      "Healthnews",
-      "Mau tempo leva ULS Médio Tejo a fechar 35 unidades de saúde primários",
-      "https://healthnews.pt/2026/11/11/mau-tempo-leva-uls-medio-tejo-a-fechar-35-unidades-de-saude-primarios/#utm_source=rss&utm_medium=rss&utm_campaign=mau-tempo-leva-uls-medio-tejo-a-fechar-35-unidades-de-saude-primarios"
-     ],
-     [
-      "2026-11-11 07:15",
-      "Healthnews",
-      "PSD/Açores acusa Francisco César de confundir estruturas na saúde",
-      "https://healthnews.pt/2026/11/11/psd-acores-acusa-francisco-cesar-de-confundir-estruturas-na-saude/"
-     ],
-     [
-      "2026-11-10 23:03",
-      "Sábado",
-      "CM Lisboa contratou empresa familiar de colega de Moedas no PSD: €537 mil para \"fiscalizar grafítis\"",
-      "https://www.sabado.pt/portugal/detalhe/cml-paga-537-mil-a-homem-do-psd-para-fiscalizar-grafitis"
-     ],
-     [
-      "2026-11-10 20:40",
-      "Observador",
-      "Chega força audição de Carlos Alexandre na CPI à PJ",
-      "https://observador.pt/2026/11/10/chega-usa-direito-potestativo-para-forcar-audicao-do-juiz-carlos-alexandre-e-duas-jornalistas-na-cpi-a-pj/"
-     ],
-     [
-      "2026-11-10 19:32",
-      "Sábado",
-      "Aposta da ministra da Saúde em gestores com ligações ao PSD faz ricochete",
-      "https://www.sabado.pt/portugal/detalhe/aposta-da-ministra-da-saude-em-gestores-com-ligacoes-ao-psd-faz-ricochete"
-     ],
-     [
-      "2026-11-10 18:59",
-      "Notícias ao Minuto",
-      "CIM Terras de Trás-os-Montes suspende transportes públicos",
-      "https://www.noticiasaominuto.com/pais/3081840/cim-terras-de-tras-os-montes-suspende-transportes-publicos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-10 18:17",
-      "Açoriano Oriental",
-      "PSD/Açores critica proposta de Francisco César e defende Centro Académico Clínico",
-      "https://www.acorianooriental.pt/noticia/psd-acores-critica-proposta-de-francisco-cesar-e-defende-centro-academico-clinico-381927"
-     ],
-     [
-      "2026-11-10 18:10",
-      "Público",
-      "Algarve e Aveiro: ministra demite em 24 horas dois presidentes de ULS que escolheu com ligações ao PSD",
-      "https://www.publico.pt/2026/11/10/sociedade/noticia/algarve-aveiro-ministra-demite-24-horas-dois-presidentes-uls-escolheu-ligacoes-psd-2194488"
-     ],
-     [
-      "2026-11-10 17:17",
-      "Observador",
-      "Acampadas. \"Tribunal criou confusão e dúvida\"",
-      "https://observador.pt/programas/o-sof-do-parlamento/acampadas-tribunal-criou-confusao-e-duvida/"
-     ],
-     [
-      "2026-11-10 15:25",
-      "Notícias ao Minuto",
-      "PSD/Açores critica proposta de Francisco César",
-      "https://www.noticiasaominuto.com/politica/3081750/psdacores-critica-proposta-de-francisco-cesar-e-defende-centro-academico-clinico#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-10 13:41",
-      "Executive Digest",
-      "“Manifestamente incompetente”: associação TVDE exige a renúncia de quatro deputados do PSD e do Chega pela revisão da lei",
-      "https://executivedigest.sapo.pt/manifestamente-incompetente-associacao-tvde-exige-a-renuncia-de-quatro-deputados-do-psd-e-do-chega-pela-revisao-da-lei/"
-     ],
-     [
-      "2026-11-10 11:43",
-      "Observador",
-      "Casa Para Viver reune-se com PS, PCP, BE e Livre",
-      "https://observador.pt/2026/11/10/habitacao-plataforma-casa-para-viver-vai-reunir-se-com-ps-pcp-be-e-livre/"
-     ],
-     [
-      "2026-11-10 11:24",
-      "Açoriano Oriental",
-      "Nascimento Cabral questiona Bruxelas sobre apoios à lavoura",
-      "https://www.acorianooriental.pt/noticia/nascimento-cabral-questiona-bruxelas-sobre-apoios-a-lavoura-381916"
-     ],
-     [
-      "2026-11-10 10:58",
-      "Jornal Económico",
-      "Habitação: Plataforma Casa Para Viver vai reunir com PS, PCP, BE e Livre",
-      "https://jornaleconomico.sapo.pt/noticias/habitacao-plataforma-casa-para-viver-vai-reunir-com-ps-pcp-be-e-livre/"
-     ],
-     [
-      "2026-11-10 10:22",
-      "JM Madeira",
-      "PSD garante estudos técnicos no Orçamento de 2027 para novo acesso em Água de Pena",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30008963/psd-garante-estudos-tecnicos-no-orcamento-de-2027-para-novo-acesso-em-agua-de-pena.html"
-     ],
-     [
-      "2026-11-10 09:36",
-      "JM Madeira",
-      "JPP acusa PSD e CDS de abandonarem compromisso com o ferry",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30008953/jpp-acusa-psd-e-cds-de-abandonarem-compromisso-com-o-ferry.html"
-     ],
-     [
-      "2026-11-10 09:21",
-      "Diário de Notícias da Madeira",
-      "Chega diz que o PSD quer \"substituir um futuro presidiário por um ex-presidiário\"",
-      "https://www.dnoticias.pt/2026/11/10/512319-chega-diz-que-o-psd-quer-substituir-um-futuro-presidiario-por-um-ex-presidiario/"
-     ],
-     [
-      "2026-11-10 09:17",
-      "JM Madeira",
-      "Chega acusa PSD de querer trocar Albuquerque por Calado e denuncia \"incoerência\"",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30008950/chega-acusa-psd-de-querer-trocar-albuquerque-por-calado-e-denuncia-incoerencia.html"
-     ]
-    ]
    }
   },
   {
