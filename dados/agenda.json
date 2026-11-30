@@ -839,8 +839,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-11-30T08:43+00:00",
-  "atualizadoLabel": "30 de novembro, 08h43",
+  "atualizado": "2026-11-30T09:41+00:00",
+  "atualizadoLabel": "30 de novembro, 09h41",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "27 de novembro"
@@ -1787,9 +1787,18 @@
    "atencao": [],
    "blocos": [],
    "tabelas": [],
-   "fundo": [],
+   "fundo": [
+    {
+     "data": "2026-11-01",
+     "fonte": "Healthnews",
+     "url": "https://healthnews.pt/2026/11/01/caminhadas-e-corridas-juntam-trabalhadores-da-camara-de-setubal-ao-fim-do-dia/#utm_source=rss&utm_medium=rss&utm_campaign=caminhadas-e-corridas-juntam-trabalhadores-da-camara-de-setubal-ao-fim-do-dia",
+     "sintese": "Trinta e cinco trabalhadores da Câmara Municipal de Setúbal participaram numa caminhada e corrida organizada pelo clube Somos +Movimento, percorrendo quatro quilómetros entre os Paços do Concelho e o Parque Urbano de Albarcel.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    }
+   ],
    "amostra": {
-    "analisadas": 0,
+    "analisadas": 1,
     "encontradas": 1
    },
    "base": {
@@ -1797,7 +1806,7 @@
     "em": "2026-11-30"
    },
    "novas": 0,
-   "enquadramento": "A cobertura mediática da matéria da Assembleia da República sobre a Petição n.º 200/XVI/1, relativa à preservação da praia de Albarquel, tem sido limitada a uma única notícia num período de 60 dias. A notícia, publicada a 1 de novembro de 2026, descreve uma iniciativa local de caminhadas e corridas promovida pela Câmara de Setúbal, que inclui um percurso de quatro quilómetros entre os Paços do Concelho e o Parque Urbano de Albarquel. Esta notícia não aborda diretamente a questão da remoção de areia ou a petição em si, mas enquadra-se como um contexto local relacionado com a área geográfica da praia de Albarquel. Não existe evidência de cobertura adicional sobre a petição durante o período indicado."
+   "enquadramento": "A cobertura mediática da praia de Albarquel, tema central da Petição n.º 200/XVI/1, tem sido limitada a uma única notícia num período de 60 dias. Esta notícia, publicada a 1 de novembro de 2026, relata a participação de trinta e cinco trabalhadores da Câmara Municipal de Setúbal numa iniciativa de caminhadas e corridas, que inclui um percurso de quatro quilómetros entre os Paços do Concelho e o Parque Urbano de Albarquel. Embora não aborde diretamente a questão da remoção de areia ou a preservação da praia, a notícia enquadra-se como um contexto local relacionado com a área de Albarquel. Não existe evidência de cobertura adicional sobre a petição ou a sua temática durante o período indicado."
   },
   "2026-12-02-48749-ministra-da-cultura-juventude-e-desporto-au": {
    "titulo": "Ministra da Cultura, Juventude e Desporto: Audição da Ministra da Cultura e Juventude e Desporto",
@@ -1983,7 +1992,7 @@
   },
   "2026-12-02-48820-inc-ndios-rurais": {
    "titulo": "Incêndios Rurais",
-   "meta": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 53 · quarta, 2 dez, 17h00",
+   "meta": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 54 · quinta, 3 dez, 17h00",
    "nivel": "curta",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
