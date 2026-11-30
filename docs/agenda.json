@@ -851,8 +851,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-11-30T12:41+00:00",
-  "atualizadoLabel": "30 de novembro, 12h41",
+  "atualizado": "2026-11-30T14:20+00:00",
+  "atualizadoLabel": "30 de novembro, 14h20",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "27 de novembro"
@@ -922,7 +922,7 @@
    "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
   },
   "2026-12-02-48789-ministra-da-sa-de-sobre-a-situa-o-dos-servi": {
-   "titulo": "Ministra da Saúde «sobre a situação dos serviços de urgência na Unidade Local de Saúde do Algarve, em particular das mortes ocorridas no Hospital de Portimão»: Procriação Medicamente Assistida e Nutrição Infantil",
+   "titulo": "Requerimentos de audição da Ministra da Saúde (PS, CH)",
    "meta": "Comissão de Saúde · Reunião n.º 68 · quarta, 2 dez, 10h00",
    "nivel": "curta",
    "origem": "amalia",
@@ -1163,7 +1163,7 @@
    "enquadramento": "Durante 60 dias, a cobertura mediática focou-se na recusa do Governo em implementar medidas aprovadas no Orçamento de Estado para 2027, nomeadamente a redução do IVA dos alimentos e a atualização das pensões. Várias notícias detalharam declarações do Primeiro-Ministro Luís Montenegro, que afirmou que o Governo não iria executar certas medidas, incluindo o IVA zero sobre bens alimentares essenciais e o fim do benefício fiscal nas rendas moderadas. A oposição criticou esta decisão, acusando o Governo de arrogância e insensibilidade, e solicitando intervenção do Presidente da República. O Chega propôs medidas alternativas, como um projeto de lei para aplicar o IVA zero ao mesmo cabaz alimentar de 2023, enquanto o PS expressou insatisfação com a falta de resposta do Governo. A cobertura evoluiu de declarações iniciais sobre a recusa de medidas para debates mais amplos sobre a legitimidade do Governo para não executar o Orçamento de Estado e o impacto político destas decisões."
   },
   "2026-12-03-48781-ministra-da-sa-de-instituto-nacional-de-eme": {
-   "titulo": "Ministra da Saúde: Instituto Nacional de Emergência Médica, I.P.",
+   "titulo": "Requerimento de audição da Ministra da Saúde (PS) — Instituto Nacional de Emergência Médica, I.P.",
    "meta": "Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P. · Reunião n.º 43 · Sala 6 · quinta, 3 dez, 17h00",
    "nivel": "curta",
    "origem": "amalia",
@@ -1270,7 +1270,7 @@
    "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: Diretiva 2022/2381). A ficha é refeita automaticamente quando surgirem notícias."
   },
   "2026-12-03-48803-ministro-da-educa-o-ci-ncia-e-inova-o-ferna": {
-   "titulo": "Ministro da Educação, Ciência e Inovação, Fernando Alexandre: Programa FCT-Tenure e Aliança Ciência",
+   "titulo": "Requerimentos de audição do Ministro da Educação (PS, CH) e da Secretária de Estado da Ciência e Inovação (PS) — Programa FCT-Tenure e Aliança Ciência",
    "meta": "Comissão de Educação e Ciência · Reunião n.º 60 · Sala 5 · quinta, 3 dez, 14h00",
    "nivel": "curta",
    "origem": "amalia",
@@ -1346,7 +1346,7 @@
    ],
    "amostra": {
     "analisadas": 8,
-    "encontradas": 17
+    "encontradas": 8
    },
    "base": {
     "ultima": "2026-11-27 15:33",
@@ -2298,7 +2298,7 @@
    "enquadramento": "A comissão parlamentar de inquérito a Luís Neves, presidida por André Ventura, investiga a atuação do antigo diretor da Polícia Judiciária entre 2018 e 2026, procurando eventuais irregularidades e responsabilidades políticas. A discussão incide sobre a nomeação e tutela governamental durante os seus mandatos. \n\nNuma perspetiva de contexto, a Assembleia da República agendou a intervenção de Luís Neves para quarta-feira, 2 de dezembro, às 18h00, no âmbito desta investigação parlamentar."
   },
   "2026-12-02-48822-ministra-do-trabalho-solidariedade-e-segura": {
-   "titulo": "Ministra do Trabalho, Solidariedade e Segurança Social, Prof: Proteção Social e Segurança no Trabalho",
+   "titulo": "Requerimento de audição da Ministra do Trabalho (CH) — Proteção Social e Segurança no Trabalho",
    "meta": "Comissão de Trabalho, Segurança Social e Inclusão · Reunião n.º 78 · quarta, 2 dez, 11h30",
    "nivel": "curta",
    "origem": "amalia",
@@ -7188,7 +7188,7 @@
    "varrimento": "2026-12-02-48749-ministra-da-cultura-juventude-e-desporto-au"
   },
   {
-   "tema": "Ministra da Saúde «sobre a situação dos serviços de urgência na Unidade Local de Saúde do Algarve, em particular das mortes ocorridas no Hospital de Portimão»: Procriação Medicamente Assistida e Nutrição Infantil",
+   "tema": "Requerimentos de audição da Ministra da Saúde (PS, CH)",
    "data": "2026-12-02",
    "hora": "10h00",
    "interveniente": "",
@@ -7203,14 +7203,13 @@
     "Comissões Parlamentares"
    ],
    "uo": [
-    "DACDP",
     "DAPL"
    ],
    "pertinencia": "Vigilância",
    "criterio": [
     "«proposta de lei» (DAPL)",
     "«diretiva» (DAPL)",
-    "presença de membro do Governo → Vigilância"
+    "requerimento de audição de membro do Governo (Ministra da Saúde) → Vigilância"
    ],
    "periodo": "Manhã",
    "ligacoes": [
@@ -7275,7 +7274,8 @@
     ]
    },
    "varrimento": "2026-12-02-48789-ministra-da-sa-de-sobre-a-situa-o-dos-servi",
-   "alterado": "2026-11-30"
+   "alterado": "2026-11-30",
+   "tituloRegras": true
   },
   {
    "tema": "Visitas guiadas ao Palácio de São Bento",
@@ -7433,7 +7433,7 @@
    "validado": true
   },
   {
-   "tema": "Ministra do Trabalho, Solidariedade e Segurança Social, Prof: Proteção Social e Segurança no Trabalho",
+   "tema": "Requerimento de audição da Ministra do Trabalho (CH) — Proteção Social e Segurança no Trabalho",
    "data": "2026-12-02",
    "hora": "11h30",
    "interveniente": "",
@@ -7448,14 +7448,13 @@
     "Comissões Parlamentares"
    ],
    "uo": [
-    "DACDP",
     "UPE"
    ],
    "pertinencia": "Vigilância",
    "criterio": [
     "«pensões» (UPE)",
     "«caixa geral de aposentações» (UPE)",
-    "presença de membro do Governo → Vigilância"
+    "requerimento de audição de membro do Governo (Ministra do Trabalho) → Vigilância"
    ],
    "periodo": "Manhã",
    "ligacoes": [
@@ -7503,7 +7502,8 @@
      ]
     ]
    },
-   "varrimento": "2026-12-02-48822-ministra-do-trabalho-solidariedade-e-segura"
+   "varrimento": "2026-12-02-48822-ministra-do-trabalho-solidariedade-e-segura",
+   "tituloRegras": true
   },
   {
    "tema": "Comissão de Educação e Ciência",
@@ -9912,7 +9912,7 @@
    }
   },
   {
-   "tema": "Ministro da Educação, Ciência e Inovação, Fernando Alexandre: Programa FCT-Tenure e Aliança Ciência",
+   "tema": "Requerimentos de audição do Ministro da Educação (PS, CH) e da Secretária de Estado da Ciência e Inovação (PS) — Programa FCT-Tenure e Aliança Ciência",
    "data": "2026-12-03",
    "hora": "14h00",
    "interveniente": "",
@@ -9931,7 +9931,7 @@
    ],
    "pertinencia": "Vigilância",
    "criterio": [
-    "presença de membro do Governo → Vigilância"
+    "requerimento de audição de membro do Governo (Ministro da Educação; Secretária de Estado da Ciência e Inovação) → Vigilância"
    ],
    "periodo": "Tarde",
    "ligacoes": [
@@ -9958,45 +9958,63 @@
     ]
    },
    "cobertura": {
-    "n": 17,
-    "n7": 1,
-    "n7ant": 2,
+    "n": 7,
+    "n7": 4,
+    "n7ant": 3,
     "dias": 60,
     "ref": "2026-11-30",
     "metodo": "palavras",
-    "ultima": "2026-11-27 15:33",
+    "ultima": "2026-11-25 00:15",
     "ultimas": [
      {
-      "data": "2026-11-27",
+      "data": "2026-11-25",
       "fonte": "Observador",
-      "titulo": "Universidades perdem \"dezenas de milhões de euros\"",
-      "url": "https://observador.pt/2026/11/27/universidades-perdem-dezenas-de-milhoes-de-euros-com-congelamento-das-propinas-diz-o-ministro-da-educacao-ciencia-e-inovacao/"
+      "titulo": "Sindicato critica ausência de estratégia para ciência",
+      "url": "https://observador.pt/2026/11/25/sindicato-alerta-para-ausencia-de-um-plano-para-emprego-cientifico/"
      },
      {
-      "data": "2026-11-18",
+      "data": "2026-11-24",
       "fonte": "Observador",
-      "titulo": "A ciência de repartição pública",
-      "url": "https://observador.pt/opiniao/a-ciencia-de-reparticao-publica/"
+      "titulo": "Governo vai lançar novos programas de apoio a investigadores",
+      "url": "https://observador.pt/2026/11/24/governo-vai-lancar-novos-programas-de-apoio-ao-emprego-cientifico-ate-marco/"
      },
      {
-      "data": "2026-11-17",
+      "data": "2026-11-24",
       "fonte": "Público",
-      "titulo": "PS pede audição de Fernando Alexandre sobre fim de apoio ao emprego científico",
-      "url": "https://www.publico.pt/2026/11/17/ciencia/noticia/ps-pede-audicao-fernando-alexandre-fim-programas-emprego-cientifico-2195280"
+      "titulo": "Parlamento chumba proposta do PCP para financiar apoios ao emprego científico",
+      "url": "https://www.publico.pt/2026/11/24/ciencia/noticia/parlamento-chumba-proposta-pcp-financiar-apoios-emprego-cientifico-2196082"
      }
     ],
     "todas": [
      [
-      "2026-11-27 15:33",
+      "2026-11-25 00:15",
       "Observador",
-      "Universidades perdem \"dezenas de milhões de euros\"",
-      "https://observador.pt/2026/11/27/universidades-perdem-dezenas-de-milhoes-de-euros-com-congelamento-das-propinas-diz-o-ministro-da-educacao-ciencia-e-inovacao/"
+      "Sindicato critica ausência de estratégia para ciência",
+      "https://observador.pt/2026/11/25/sindicato-alerta-para-ausencia-de-um-plano-para-emprego-cientifico/"
      ],
      [
-      "2026-11-18 00:21",
+      "2026-11-24 16:09",
       "Observador",
-      "A ciência de repartição pública",
-      "https://observador.pt/opiniao/a-ciencia-de-reparticao-publica/"
+      "Governo vai lançar novos programas de apoio a investigadores",
+      "https://observador.pt/2026/11/24/governo-vai-lancar-novos-programas-de-apoio-ao-emprego-cientifico-ate-marco/"
+     ],
+     [
+      "2026-11-24 10:58",
+      "Público",
+      "Parlamento chumba proposta do PCP para financiar apoios ao emprego científico",
+      "https://www.publico.pt/2026/11/24/ciencia/noticia/parlamento-chumba-proposta-pcp-financiar-apoios-emprego-cientifico-2196082"
+     ],
+     [
+      "2026-11-24 07:30",
+      "Público",
+      "Saíram da precariedade há pouco. Agora temem um retrocesso",
+      "https://www.publico.pt/2026/11/24/ciencia/noticia/sairam-precariedade-ha-temem-retrocesso-2195937"
+     ],
+     [
+      "2026-11-18 14:23",
+      "Observador",
+      "Fenprof acusa Governo de trair o futuro da ciência",
+      "https://observador.pt/2026/11/18/fenprof-acusa-governo-de-trair-investigadores-e-o-futuro-da-ciencia-em-portugal/"
      ],
      [
       "2026-11-17 16:34",
@@ -10005,92 +10023,15 @@
       "https://www.publico.pt/2026/11/17/ciencia/noticia/ps-pede-audicao-fernando-alexandre-fim-programas-emprego-cientifico-2195280"
      ],
      [
-      "2026-11-05 10:10",
-      "Público",
-      "Fernando Alexandre desvaloriza corte e garante que não vai “desinvestir da ciência”",
-      "https://www.publico.pt/2026/11/05/ciencia/noticia/fernando-alexandre-desvaloriza-corte-garante-nao-vai-desinvestir-ciencia-2193828"
-     ],
-     [
-      "2026-11-05 09:12",
-      "Jornal Económico",
-      "Fernando Alexandre quer Matemática obrigatória em todos os cursos até ao 12.º",
-      "https://jornaleconomico.sapo.pt/noticias/fernando-alexandre-quer-matematica-obrigatoria-ate-ao-12-o/"
-     ],
-     [
-      "2026-11-05 02:16",
+      "2026-11-17 12:58",
       "Observador",
-      "OE2027. A audição do ministro da Educação no Parlamento",
-      "https://observador.pt/2026/11/05/matematica-obrigatoria-no-secundario-o-novo-gestor-escolar-e-acao-social-nas-universidades-a-audicao-do-ministro-da-educacao/"
-     ],
-     [
-      "2026-11-05 00:46",
-      "RTP Notícias",
-      "Escolas públicas receberam 400 matrículas novas só na última semana",
-      "https://www.rtp.pt/noticias/pais/escolas-publicas-receberam-400-matriculas-novas-so-na-ultima-semana_n1776968"
-     ],
-     [
-      "2026-11-04 19:09",
-      "ECO",
-      "Governo quer Matemática obrigatória até ao 12.º ano em todos os cursos",
-      "https://eco.sapo.pt/2026/11/04/oe2027-governo-vai-financiar-formacao-de-professores-em-41-milhoes-de-euros/"
-     ],
-     [
-      "2026-11-04 09:11",
-      "Jornal Económico",
-      "Professores protestam junto ao Parlamento por mais investimento e valorização da carreira no OE2027",
-      "https://jornaleconomico.sapo.pt/noticias/professores-protestam-junto-ao-parlamento-por-mais-investimento-e-valorizacao-da-carreira-no-oe2027/"
-     ],
-     [
-      "2026-10-30 13:43",
-      "ECO",
-      "Rankings. Ministro alerta para “competição desigual” entre escolas públicas e privadas",
-      "https://eco.sapo.pt/2026/10/30/rankings-ministro-alerta-para-competicao-desigual-entre-escolas-publicas-e-privadas/"
-     ],
-     [
-      "2026-10-21 20:23",
-      "Jornal Económico",
-      "Portugal e China vão negociar novo acordo de reconhecimento de cursos",
-      "https://jornaleconomico.sapo.pt/noticias/portugal-e-china-vao-negociar-novo-acordo-de-reconhecimento-de-cursos/"
-     ],
-     [
-      "2026-10-20 07:11",
-      "SAPO Tek",
-      "Acordo entre Portugal e China define 5 áreas prioritárias de colaboração na investigação e inovação",
-      "https://tek.sapo.pt/noticias/negocios/artigos/acordo-entre-portugal-e-china-define-5-areas-prioritarias-de-colaboracao-na-investigacao-e-inovacao/"
-     ],
-     [
-      "2026-10-19 13:16",
-      "Jornal Económico",
-      "Do oceano ao hidrogénio: Portugal e China vão cooperar de perto na investigação e inovação em cinco áreas",
-      "https://jornaleconomico.sapo.pt/noticias/do-oceano-ao-hidrogenio-portugal-e-china-vao-cooperar-de-perto-na-investigacao-e-inovacao-em-cinco-areas/"
-     ],
-     [
-      "2026-10-09 19:30",
-      "Público",
-      "PCP pede audição urgente de Fernando Alexandre sobre a nova Lei da Ciência",
-      "https://www.publico.pt/2026/10/09/ciencia/noticia/pcp-pede-audicao-urgente-fernando-alexandre-nova-lei-ciencia-2190876"
-     ],
-     [
-      "2026-10-09 04:16",
-      "Observador",
-      "4h. FENPROF apresenta queixa contra ministro da Educação",
-      "https://observador.pt/programas/noticiario/as-noticias-das-4h-2425/"
-     ],
-     [
-      "2026-10-06 22:11",
-      "RTP Notícias",
-      "Ministro da Educação diz que falta de professores é um problema",
-      "https://www.rtp.pt/noticias/pais/ministro-da-educacao-diz-que-falta-de-professores-e-um-problema_v1769971"
-     ],
-     [
-      "2026-10-03 12:00",
-      "Jornal de Negócios",
-      "Fernando Alexandre: \"Poupança dá maior segurança e um futuro melhor\"",
-      "https://www.jornaldenegocios.pt/mercados/detalhe/fernando-alexandre-poupanca-da-maior-seguranca-e-um-futuro-melhor"
+      "Apoio ao emprego científico. PS pede audição do ministro",
+      "https://observador.pt/2026/11/17/ps-pede-audicao-do-ministro-da-educacao-sobre-programas-de-apoio-ao-emprego-cientifico/"
      ]
     ]
    },
-   "varrimento": "2026-12-03-48803-ministro-da-educa-o-ci-ncia-e-inova-o-ferna"
+   "varrimento": "2026-12-03-48803-ministro-da-educa-o-ci-ncia-e-inova-o-ferna",
+   "tituloRegras": true
   },
   {
    "tema": "Audiências do Grupo Parlamentar do CDS-PP",
@@ -10401,7 +10342,7 @@
    "varrimento": "2026-12-03-48732-iva-dos-alimentos-e-pens-es"
   },
   {
-   "tema": "Ministra da Saúde: Instituto Nacional de Emergência Médica, I.P.",
+   "tema": "Requerimento de audição da Ministra da Saúde (PS) — Instituto Nacional de Emergência Médica, I.P.",
    "data": "2026-12-03",
    "hora": "17h00",
    "interveniente": "",
@@ -10420,7 +10361,7 @@
    ],
    "pertinencia": "Vigilância",
    "criterio": [
-    "presença de membro do Governo → Vigilância"
+    "requerimento de audição de membro do Governo (Ministra da Saúde) → Vigilância"
    ],
    "periodo": "Tarde",
    "ligacoes": [],
@@ -10514,7 +10455,8 @@
     ]
    },
    "varrimento": "2026-12-03-48781-ministra-da-sa-de-instituto-nacional-de-eme",
-   "alterado": "2026-11-30"
+   "alterado": "2026-11-30",
+   "tituloRegras": true
   },
   {
    "tema": "Incêndios Rurais",
