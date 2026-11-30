@@ -7,7 +7,7 @@ if not pathlib.Path('dados/agenda_bruta.json').exists():
 regras = json.loads(pathlib.Path('dados/regras_uo.json').read_text(encoding='utf-8'))
 bruto = json.loads(pathlib.Path('dados/agenda_bruta.json').read_text(encoding='utf-8'))
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from sintese import membros_governo
+from sintese import membros_governo, requerimentos_audicao
 import csv, unicodedata
 
 def norm(t):
@@ -78,6 +78,8 @@ def triar(item):
     if pert != 'Imediato':
         if membros or (plenario and re.search(r'(^|\n|/)\s*GOV\s*(\n|/|$)', item['ordemTrabalhos'])):
             pert = 'Vigilância'; crit.append('presença de membro do Governo → Vigilância'); uos.add('DACDP')
+        elif requerimentos_audicao(item):
+            pert = 'Vigilância'; crit.append('requerimento de audição de membro do Governo (' + '; '.join(c for c, _ in requerimentos_audicao(item)[:2]) + ') → Vigilância')
         bg = [t for t in regras.get('governo', {}).get('termos', []) if t in texto]
         if bg and pert == 'Registo':
             pert = 'Vigilância'; crit.append(f'«{bg[0]}» → Vigilância'); uos.add('DACDP')

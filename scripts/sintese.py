@@ -27,14 +27,53 @@ def _e_nome(t):
     pal = t.split()
     return 2 <= len(pal) <= 7 and pal[0][:1].isupper() and not any(w in _PASTA for w in pal) and all(w[:1].isupper() or w in ('de', 'da', 'do', 'das', 'dos', 'e') for w in pal)
 
+_SO_CITADO = re.compile(r"requerimento|apresentad[oa] pel[oa] (?:GP|Grupo Parlamentar)|peti[çc][ãa]o|projeto de (resolu[çc][ãa]o|lei)|proposta de resolu[çc][ãa]o|pedido de audi[çc][ãa]o|parecer", re.I)
+_PARTIDOS = ("PSD", "PS", "CH", "IL", "L", "PCP", "BE", "CDS-PP", "PAN", "JPP")
+
+def _linha_de(texto, i):
+    """A linha (ou o ponto da ordem de trabalhos) onde está a posição i."""
+    ini = max(texto.rfind('\n', 0, i), texto.rfind(' / ', 0, i)) + 1
+    fim = min([j for j in (texto.find('\n', i), texto.find(' / ', i)) if j >= 0] or [len(texto)])
+    return texto[ini:fim]
+
+def requerimentos_audicao(x):
+    """Requerimentos (para votação) de audição de membros do Governo: [(cargo, [partidos])], pela ordem em que aparecem."""
+    ot = x.get('ordemTrabalhos') or ''
+    out = {}
+    for m in _CARGO.finditer(ot):
+        l = _linha_de(ot, m.start())
+        if not re.search(r'requerimento|apresentad[oa] pel[oa] (?:GP|Grupo Parlamentar)', l, re.I) or not re.search(r'audi[çc](?:[ãa]o|[õo]es)', l, re.I): continue
+        resto = ot[m.start():m.start() + 200]
+        f = _FIM.search(resto, len(m.group(1)))
+        cargo = re.split(r',|«|\s+e\s+(?:d?[oa]s?|ao)\s', (resto[:f.start()] if f else resto))[0].strip()
+        cargo = re.sub(r'^(Senhor[a]?\s+)', '', cargo)
+        ps = [p for p in _PARTIDOS if re.search(r'(GP|Grupo Parlamentar|Deputados d[oa] grupo parlamentar)\s+d[oa]\s+' + re.escape(p) + r'\b|\bd[oa]\s+' + re.escape(p) + r'\b', l)]
+        out.setdefault(cargo, [])
+        out[cargo] += [p for p in ps if p not in out[cargo]]
+    return list(out.items())
+
+def titulo_requerimentos(x):
+    """«Requerimentos de audição da Ministra da Saúde (PS, CH)»."""
+    r = requerimentos_audicao(x)
+    if not r: return None
+    def art(c): return ('da ' if re.match(r'(Ministra|Secretária|Primeira)', c) else 'do ') + c
+    partes = [art(c) + (f" ({', '.join(p)})" if p else '') for c, p in r[:2]]
+    n = sum(1 for l in (x.get('ordemTrabalhos') or '').split('\n') if re.search(r'requerimento|apresentad[oa] pel[oa] (?:GP|Grupo Parlamentar)', l, re.I) and _CARGO.search(l))
+    return ('Requerimentos' if n > 1 else 'Requerimento') + ' de audição ' + ' e '.join(partes) + (' e de outros membros do Governo' if len(r) > 2 else '')
+
 def membros_governo(x):
     """Membros do Governo referidos na ordem de trabalhos, como pares (cargo, nome); nome vazio quando a AR não o escreve."""
     if 'Visitas' in (x.get('tipoLabel') or '') or (x.get('orgao') or x.get('tema') or '').startswith('Visitas guiadas'):
         return []                                           # visitas ao Palácio: delegações (muitas vezes estrangeiras), não o Governo
-    texto = ' / '.join([x.get('interveniente') or '', x.get('tema') or '', x.get('ordemTrabalhos') or ''])
+    # o tema só conta quando é o título publicado pela AR (os títulos feitos aqui ou pelo Amália derivam da ordem de trabalhos)
+    tema = '' if (x.get('amalia') or x.get('tituloRegras')) else (x.get('tema') or '')
+    texto = ' / '.join([x.get('interveniente') or '', tema, x.get('ordemTrabalhos') or ''])
     achados = {}                                            # cargo -> nome (o primeiro com nome ganha)
     for m in _CARGO.finditer(texto):
         if _ESTRANGEIRO.search(texto[max(0, m.start() - 30):m.start()]): continue
+        # só conta quem intervém: um membro do Governo citado num requerimento (de audição), numa petição ou num projeto
+        # não está presente na reunião (decisão de 30/11/2026)
+        if _SO_CITADO.search(_linha_de(texto, m.start())): continue
         linha = re.split(r'[\n/]', texto[m.start():m.start() + 250])[0]
         if re.search(r'delega[cç][aã]o d[aeo]s?\b|Kosovo|Rep[uú]blica d[aeo]', linha): continue   # «… e delegação do Kosovo»
         resto = texto[m.start():m.start() + 200]

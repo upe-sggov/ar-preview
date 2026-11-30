@@ -258,6 +258,19 @@ if por_rever:
 else:
     ed.pop('estado', None); ed.pop('aviso', None)
 
+# reuniões em que o membro do Governo só aparece em requerimentos de audição: o título diz isso, e não «Ministra da Saúde: …»
+from sintese import titulo_requerimentos, _CARGO
+for x in itens:
+    if x.get('validado') or membros_governo(x): continue
+    tr = titulo_requerimentos(x)
+    org = x.get('orgao') or ''
+    t0 = x.get('tema') or ''
+    if tr and _CARGO.match(t0) and not t0.startswith('Requerimento'):
+        # «Ministra da Saúde: Instituto Nacional de Emergência Médica» → «Requerimento de audição da Ministra da Saúde (PS) — Instituto …»
+        m = re.search(r':\s*(.+)$|«([^»]+)»', t0)
+        assunto = (m.group(1) or m.group(2)).strip() if m else ''
+        x['tema'], x['tituloRegras'] = tr + (' — ' + assunto if assunto and len(assunto) < 120 else ''), True
+
 ordem = lambda x: (x['data'], x.get('hora') or '99')
 nova = {k: ant[k] for k in ('produto', 'tagline', 'unidades', 'disclaimer', 'metodologia', 'pedidos') if k in ant}
 nova['futuro'] = sorted(fut, key=lambda x: (x['data'], x.get('hora') or '99'))
