@@ -845,8 +845,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-11-30T12:00+00:00",
-  "atualizadoLabel": "30 de novembro, 12h00",
+  "atualizado": "2026-11-30T12:15+00:00",
+  "atualizadoLabel": "30 de novembro, 12h15",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "27 de novembro"
@@ -2320,6 +2320,108 @@
    },
    "novas": 0,
    "enquadramento": "A matéria da Assembleia da República discute projetos de lei para proteger trabalhadores em condições meteorológicas extremas e em situações de calamidade, bem como resoluções sobre apoios sociais e teletrabalho. A discussão inclui também a proteção social e a segurança no trabalho."
+  },
+  "2026-12-02-48747-comiss-o-de-assuntos-constitucionais-direit": {
+   "titulo": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
+   "meta": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 111 · Sala 6 · quarta, 2 dez, 10h00",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [
+    {
+     "data": "2026-10-06",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/10/06/airbus-avalia-ativamente-renovacao-dos-helicopteros-para-fragatas-da-marinha/",
+     "sintese": "A Airbus está a avaliar ativamente a renovação dos helicópteros das fragatas da Marinha, com a empresa a preparar uma solução para a substituição destes equipamentos.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-06",
+     "fonte": "SIC Notícias",
+     "url": "https://sicnoticias.pt/pais/2026-10-06-video-tecnicos-da-aima-em-greve-por-aumentos-e-carreira-tecnica-3cae7009",
+     "sintese": "Técnicos da AIMA iniciaram uma greve devido a exigências de aumentos salariais e melhorias na carreira técnica, com críticas à gestão da agência.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-10-06",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/10/06/ntgroup-rejeita-vinculos-com-estado-no-negocio-das-fragatas-e-remete-caso-para-relacao-com-fincantieri/",
+     "sintese": "A NTGroup rejeita a sua ligação ao Estado no negócio das fragatas, após ter sido afastada pela Fincantieri, e ameaça com ações judiciais caso não se chegue a um acordo.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-10-06",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/pais/3062374/ntgroup-rejeita-vinculos-com-estado-no-negocio-das-fragatas-e-remete-caso-para-relacao-com-fincantieri#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "A NTGroup nega ter pedido 90 milhões ao Estado no negócio das fragatas, esclarecendo que não procura financiamento estatal.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-10-06",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/10/06/politica/noticia/novas-fragatas-ntgroup-admite-exigir-comissao-tribunal-nao-portugal-2190469?ref=hp&cx=ultimas_1",
+     "sintese": "A NTGroup admite a possibilidade de exigir uma comissão em tribunal, caso não se chegue a um acordo no negócio das fragatas.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-10-14",
+     "fonte": "JM Madeira",
+     "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30007070/presidente-do-governo-garante-majoracao-do-financiamento-da-uma-em-tres-anos.html",
+     "sintese": "O Presidente do Governo garante uma majoração do financiamento da Universidade da Madeira nos próximos três anos.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-06",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/11/06/sindicato-exige-valorizacao-salarial-dos-tecnicos-da-aima-apos-aumento-das-remuneracoes-dos-dirigentes/",
+     "sintese": "O Sindicato Técnicos da AIMA exige aumentos salariais para os seus membros, criticando a falta de progressão na carreira e as condições de trabalho.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-11-18",
+     "fonte": "Diário de Notícias da Madeira",
+     "url": "https://www.dnoticias.pt/2026/11/18/513426-deputados-do-psd-m-conseguem-aprovar-majoracao-do-financiamento-da-uma/",
+     "sintese": "Deputados do PSD-Madeira conseguiram aprovar a majoração do financiamento da Universidade da Madeira.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-21",
+     "fonte": "Diário de Notícias da Madeira",
+     "url": "https://www.dnoticias.pt/2026/11/20/513778-a-majoracao-do-financiamento-da-universidade-da-madeira/",
+     "sintese": "A Majoração do Financiamento da Universidade da Madeira foi aprovada, garantindo um apoio financeiro adicional à instituição.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-24",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/11/24/publico-brasil/noticia/tecnicos-aima-postos-atendimento-lisboa-porto-sao-indignos-2196053",
+     "sintese": "Técnicos da AIMA descrevem os postos de atendimento em Lisboa e no Porto como 'indignos', alertando para as más condições de trabalho para funcionários e imigrantes.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    }
+   ],
+   "amostra": {
+    "analisadas": 10,
+    "encontradas": 10
+   },
+   "base": {
+    "ultima": "2026-11-24 07:30",
+    "em": "2026-11-30"
+   },
+   "novas": 0,
+   "enquadramento": "Nos últimos seis meses, a cobertura mediática focou-se principalmente em questões relacionadas com a aquisição de novas fragatas para a Marinha Portuguesa, envolvendo a Airbus Helicopters e a NTGroup. A Airbus está a avaliar a possibilidade de renovar os helicópteros das fragatas, enquanto a NTGroup, uma empresa portuguesa, teve as suas reivindicações financeiras e negociações com a Fincantieri destacadas. Entretanto, a cobertura também incluiu discussões sobre a melhoria das condições de trabalho dos técnicos da AIMA, com pedidos de aumentos salariais e melhorias nas condições de atendimento. Não foram reportadas notícias diretamente relacionadas com a agenda da Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias."
   }
  },
  "destaques": [
@@ -2356,22 +2458,105 @@
    ],
    "expressoes": [
     "arguido colaborador",
-    "Estatuto do Arguido Colaborador"
+    "técnicos da AIMA",
+    "majoração do financiamento",
+    "fragatas"
    ],
    "cobertura": {
-    "n": 0,
-    "n7": 0,
-    "n7ant": 0,
+    "n": 10,
+    "n7": 1,
+    "n7ant": 2,
     "dias": 60,
     "ref": "2026-11-30",
     "metodo": "expressoes",
-    "ultima": "",
-    "ultimas": [],
-    "todas": []
+    "ultima": "2026-11-24 07:30",
+    "ultimas": [
+     {
+      "data": "2026-11-24",
+      "fonte": "Público",
+      "titulo": "Técnicos da AIMA dizem que postos de atendimento de Lisboa e do Porto são “indignos”",
+      "url": "https://www.publico.pt/2026/11/24/publico-brasil/noticia/tecnicos-aima-postos-atendimento-lisboa-porto-sao-indignos-2196053"
+     },
+     {
+      "data": "2026-11-21",
+      "fonte": "Diário de Notícias da Madeira",
+      "titulo": "A Majoração do Financiamento da Universidade da Madeira",
+      "url": "https://www.dnoticias.pt/2026/11/20/513778-a-majoracao-do-financiamento-da-universidade-da-madeira/"
+     },
+     {
+      "data": "2026-11-18",
+      "fonte": "Diário de Notícias da Madeira",
+      "titulo": "Deputados do PSD-M conseguem aprovar majoração do financiamento da UMa",
+      "url": "https://www.dnoticias.pt/2026/11/18/513426-deputados-do-psd-m-conseguem-aprovar-majoracao-do-financiamento-da-uma/"
+     }
+    ],
+    "todas": [
+     [
+      "2026-11-24 07:30",
+      "Público",
+      "Técnicos da AIMA dizem que postos de atendimento de Lisboa e do Porto são “indignos”",
+      "https://www.publico.pt/2026/11/24/publico-brasil/noticia/tecnicos-aima-postos-atendimento-lisboa-porto-sao-indignos-2196053"
+     ],
+     [
+      "2026-11-21 02:00",
+      "Diário de Notícias da Madeira",
+      "A Majoração do Financiamento da Universidade da Madeira",
+      "https://www.dnoticias.pt/2026/11/20/513778-a-majoracao-do-financiamento-da-universidade-da-madeira/"
+     ],
+     [
+      "2026-11-18 18:50",
+      "Diário de Notícias da Madeira",
+      "Deputados do PSD-M conseguem aprovar majoração do financiamento da UMa",
+      "https://www.dnoticias.pt/2026/11/18/513426-deputados-do-psd-m-conseguem-aprovar-majoracao-do-financiamento-da-uma/"
+     ],
+     [
+      "2026-11-06 17:06",
+      "Observador",
+      "Sindicato defende aumento salarial para técnicos da AIMA",
+      "https://observador.pt/2026/11/06/sindicato-exige-valorizacao-salarial-dos-tecnicos-da-aima-apos-aumento-das-remuneracoes-dos-dirigentes/"
+     ],
+     [
+      "2026-10-14 12:20",
+      "JM Madeira",
+      "Presidente do Governo garante majoração do financiamento da UMa em três anos",
+      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30007070/presidente-do-governo-garante-majoracao-do-financiamento-da-uma-em-tres-anos.html"
+     ],
+     [
+      "2026-10-06 18:58",
+      "Público",
+      "Novas fragatas: NTGroup admite exigir comissão em tribunal, mas não a Portugal",
+      "https://www.publico.pt/2026/10/06/politica/noticia/novas-fragatas-ntgroup-admite-exigir-comissao-tribunal-nao-portugal-2190469?ref=hp&cx=ultimas_1"
+     ],
+     [
+      "2026-10-06 18:12",
+      "Notícias ao Minuto",
+      "Fragatas: NTGroup nega pedir 90 milhões ao Estado e aponta à Fincantieri",
+      "https://www.noticiasaominuto.com/pais/3062374/ntgroup-rejeita-vinculos-com-estado-no-negocio-das-fragatas-e-remete-caso-para-relacao-com-fincantieri#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-10-06 18:02",
+      "Observador",
+      "NTGroup rejeita vínculos com Estado no negócio das fragatas",
+      "https://observador.pt/2026/10/06/ntgroup-rejeita-vinculos-com-estado-no-negocio-das-fragatas-e-remete-caso-para-relacao-com-fincantieri/"
+     ],
+     [
+      "2026-10-06 08:21",
+      "SIC Notícias",
+      "Técnicos da AIMA em greve por aumentos e carreira técnica",
+      "https://sicnoticias.pt/pais/2026-10-06-video-tecnicos-da-aima-em-greve-por-aumentos-e-carreira-tecnica-3cae7009"
+     ],
+     [
+      "2026-10-06 06:51",
+      "ECO",
+      "Airbus avalia “ativamente” renovação dos helicópteros para fragatas da Marinha",
+      "https://eco.sapo.pt/2026/10/06/airbus-avalia-ativamente-renovacao-dos-helicopteros-para-fragatas-da-marinha/"
+     ]
+    ]
    },
    "alterado": "2026-11-27",
    "expressoesFixas": true,
-   "expressoesRevistas": true
+   "expressoesRevistas": true,
+   "varrimento": "2026-12-02-48747-comiss-o-de-assuntos-constitucionais-direit"
   },
   {
    "tema": "Regime fiscal para pensionistas emigrantes",
