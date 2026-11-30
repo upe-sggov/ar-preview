@@ -6,18 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48774@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T110000Z
 DTEND:20261202T130000Z
 SUMMARY:AR · Comissão de Defesa Nacional
-LOCATION:Assembleia da República
-DESCRIPTION:Comissão de Defesa Nacional · Reunião n.º 51\nSíntese: Au
- dição do Chefe do Estado-Maior da Força Aérea e Autoridade Aeronáuti
- ca Nacional\, General Sérgio da Costa Pereira no âmbito do plano de…\
- nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/3CDN/Paginas/
- default.aspx\nEmissões em direto (quando houver): https://canal.parlamen
- to.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim 
- indicativa\; a agenda da AR pode mudar.
+LOCATION:Assembleia da República · Sala 8
+DESCRIPTION:Comissão de Defesa Nacional · Reunião n.º 51 · Sala 8\nS
+ íntese: Audição do Chefe do Estado-Maior da Força Aérea e Autoridade
+  Aeronáutica Nacional\, General Sérgio da Costa Pereira no âmbito do p
+ lano de…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/3C
+ DN/Paginas/default.aspx\nEmissões em direto (quando houver): https://can
+ al.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nH
+ ora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/3CDN/Paginas/default.aspx
 TRANSP:TRANSPARENT
 END:VEVENT

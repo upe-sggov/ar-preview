@@ -837,10 +837,16 @@
     "novos": 8,
     "alterados": 1,
     "retirados": 0
+   },
+   {
+    "data": "2026-11-30",
+    "novos": 1,
+    "alterados": 2,
+    "retirados": 0
    }
   ],
-  "atualizado": "2026-11-30T09:41+00:00",
-  "atualizadoLabel": "30 de novembro, 09h41",
+  "atualizado": "2026-11-30T12:00+00:00",
+  "atualizadoLabel": "30 de novembro, 12h00",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "27 de novembro"
@@ -848,7 +854,7 @@
  "fichas": {
   "2026-12-02-48780-audi-ncia-com-a-dire-o-da-comiss-o-de-conco": {
    "titulo": "Audiência com a Direção da Comissão de Concorrência da ICC Portugal",
-   "meta": "Comissão de Economia e Coesão Territorial · Reunião n.º 56 · quarta, 2 dez, 11h00",
+   "meta": "Comissão de Economia e Coesão Territorial · Reunião n.º 56 · Sala 5 · quarta, 2 dez, 11h00",
    "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -946,44 +952,6 @@
    },
    "novas": 0,
    "enquadramento": "O Parlamento aprovou um projeto-lei para criar o Estatuto do Conselho Nacional de Procriação Medicamente Assistida, com abstenções à esquerda e críticas do PS. O PSD apresentou e obteve aprovação na generalidade para a iniciativa."
-  },
-  "2026-12-02-48792-ministra-do-trabalho-solidariedade-e-segura": {
-   "titulo": "Ministra do Trabalho, Solidariedade e Segurança Social, Prof: Proteção Social e Trabalho em Condições Extremas",
-   "meta": "Comissão de Trabalho, Segurança Social e Inclusão · Reunião n.º 78 · quarta, 2 dez, 11h30",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-12",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/10/12/bolseiros-ocupacionais-reivindicam-melhores-condicoes-laborais-nos-acores/",
-     "sintese": "Os bolseiros ocupacionais exigem melhores condições laborais e estão disponíveis para reunir com os partidos para promover alterações que garantam maior justiça laboral e proteção social.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-22",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/opiniao/quem-paga-a-destruicao-a-contabilidade-dos-protestos-e-o-preco-da-iliteracia-financeira/",
-     "sintese": "Há um paradoxo económico nas imagens de destruição que recentemente chegaram de França, com episódios de violência que acabam por destruir. A notícia menciona a crescente contestação social e reivindicações de melhores condições de vida, mais investimento público e maior proteção social.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 2,
-    "encontradas": 2
-   },
-   "base": {
-    "ultima": "2026-10-22 09:30",
-    "em": "2026-11-27"
-   },
-   "novas": 0,
-   "enquadramento": "Os bolseiros ocupacionais exigem melhores condições laborais e estão disponíveis para reunir com os partidos para promover alterações que garantam maior justiça laboral e proteção social. A notícia discute a necessidade de maior proteção social e justiça laboral."
   },
   "2026-12-02-48745-altera-es-designa-o-dos-membros-dos-rg-os-d": {
    "titulo": "Alterações à designação dos membros dos órgãos de administração do SNS",
@@ -1179,18 +1147,18 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 26
+    "encontradas": 27
    },
    "base": {
     "ultima": "2026-11-28 22:15",
     "em": "2026-11-29"
    },
-   "novas": 0,
+   "novas": 1,
    "enquadramento": "Durante 60 dias, a cobertura mediática focou-se na recusa do Governo em implementar medidas aprovadas no Orçamento de Estado para 2027, nomeadamente a redução do IVA dos alimentos e a atualização das pensões. Várias notícias detalharam declarações do Primeiro-Ministro Luís Montenegro, que afirmou que o Governo não iria executar certas medidas, incluindo o IVA zero sobre bens alimentares essenciais e o fim do benefício fiscal nas rendas moderadas. A oposição criticou esta decisão, acusando o Governo de arrogância e insensibilidade, e solicitando intervenção do Presidente da República. O Chega propôs medidas alternativas, como um projeto de lei para aplicar o IVA zero ao mesmo cabaz alimentar de 2023, enquanto o PS expressou insatisfação com a falta de resposta do Governo. A cobertura evoluiu de declarações iniciais sobre a recusa de medidas para debates mais amplos sobre a legitimidade do Governo para não executar o Orçamento de Estado e o impacto político destas decisões."
   },
   "2026-12-03-48781-ministra-da-sa-de-instituto-nacional-de-eme": {
    "titulo": "Ministra da Saúde: Instituto Nacional de Emergência Médica, I.P.",
-   "meta": "Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P. · Reunião n.º 43 · quinta, 3 dez, 17h00",
+   "meta": "Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P. · Reunião n.º 43 · Sala 6 · quinta, 3 dez, 17h00",
    "nivel": "curta",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -1297,7 +1265,7 @@
   },
   "2026-12-03-48803-ministro-da-educa-o-ci-ncia-e-inova-o-ferna": {
    "titulo": "Ministro da Educação, Ciência e Inovação, Fernando Alexandre: Programa FCT-Tenure e Aliança Ciência",
-   "meta": "Comissão de Educação e Ciência · Reunião n.º 60 · quinta, 3 dez, 14h00",
+   "meta": "Comissão de Educação e Ciência · Reunião n.º 60 · Sala 5 · quinta, 3 dez, 14h00",
    "nivel": "curta",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -1383,7 +1351,7 @@
   },
   "2026-12-02-48747-comiss-o-de-assuntos-constitucionais-direit": {
    "titulo": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
-   "meta": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 111 · quarta, 2 dez, 10h00",
+   "meta": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 111 · Sala 6 · quarta, 2 dez, 10h00",
    "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -1506,7 +1474,7 @@
   },
   "2026-12-02-48785-recupera-o-p-s-cheias-e-atribui-o-de-apoios": {
    "titulo": "Recuperação pós-cheias e atribuição de apoios",
-   "meta": "Comissão da Reforma do Estado e Poder Local · Reunião n.º 64 · quarta, 2 dez, 11h00",
+   "meta": "Comissão da Reforma do Estado e Poder Local · Reunião n.º 64 · Sala 7 · quarta, 2 dez, 11h00",
    "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -1606,7 +1574,7 @@
   },
   "2026-12-02-48779-audi-o-do-primeiro-peticion-rio-da-peti-o-n": {
    "titulo": "Audição do primeiro peticionário da Petição n.º 213/XVII/1.ª – Pela Revisão dos Critérios de Elegibilidade…",
-   "meta": "Comissão de Economia e Coesão Territorial · Reunião n.º 24 · quarta, 2 dez, 14h00",
+   "meta": "Comissão de Economia e Coesão Territorial · Reunião n.º 24 · Sala 5 · quarta, 2 dez, 14h00",
    "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -2078,8 +2046,8 @@
   },
   "2026-12-02-48819-classifica-o-digital-dos-exames-nacionais-2": {
    "titulo": "Classificação digital dos exames nacionais 2025-2026",
-   "meta": "Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 · Reunião n.º 3 · quarta, 2 dez, 17h00",
-   "nivel": "curta",
+   "meta": "Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 · Reunião n.º 3 · Sala 2 · quarta, 2 dez, 17h00",
+   "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
    "atencao": [],
@@ -2087,34 +2055,82 @@
    "tabelas": [],
    "fundo": [
     {
+     "data": "2026-10-06",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/10/06/comissao-de-inquerito-aos-exames-nacionais-vai-escrutinar-contratos-e-custos-da-classificacao-digital/",
+     "sintese": "A comissão parlamentar de inquérito à classificação digital dos exames nacionais vai analisar contratos celebrados desde 2023, custos e decisões que levaram à generalização do sistema, incluindo potenciais responsabilidades políticas.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-07",
+     "fonte": "Executive Digest",
+     "url": "https://executivedigest.sapo.pt/parlamento-marca-data-comissoes-de-inquerito-aos-exames-nacionais-e-a-luis-neves-arrancam-no-mesmo-dia/",
+     "sintese": "O Parlamento marca data para o arranque das comissões de inquérito aos exames nacionais e a Luís Neves, com foco na classificação digital.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
      "data": "2026-10-07",
      "fonte": "TSF",
      "url": "https://www.tsf.pt/politica/artigo/comissoes-de-inquerito-a-luis-neves-e-sobre-exames-nacionais-instaladas-em-14-de-outubro/18134424",
-     "sintese": "Comissões de inquérito instaladas na próxima quarta-feira sobre a classificação digital dos exames nacionais.",
+     "sintese": "A comissão parlamentar de inquérito aos exames nacionais vai iniciar trabalhos na próxima quarta-feira, com foco na classificação digital.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-07",
+     "fonte": "Observador",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-das-14h-2496/",
+     "sintese": "14h. Arrancam a 14 de outubro as comissões parlamentares de inquérito aos exames nacionais e a Luís Neves",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-10-09",
      "fonte": "SIC Notícias",
      "url": "https://sicnoticias.pt/programas/jornais-10---15---20/jornal-da-noite-15/2026-10-09-video-15-minutos-fenprof-apresenta-queixa-crime-contra-ministro-da-educacao-por-acusacoes-sobre-exames-nacionais-b37db8e8",
-     "sintese": "Fenprof apresenta queixa-crime contra ministro da Educação por acusações sobre exames nacionais.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
+     "sintese": "O ministro da Educação afirma que não há igualdade de oportunidades sem exames nacionais, em resposta a críticas sobre falhas no sistema.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-10-14",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/politica/2026/10/14/exames-nacionais-aguiar-branco-pede-aos-deputados-que-evitem-jogos-partidarios/489142/",
-     "sintese": "Aguiar-Branco pede aos deputados que evitem jogos partidários na investigação dos exames nacionais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "fonte": "Expresso",
+     "url": "https://expresso.pt/parlamento/2026-10-14-aguiar-branco-pede-que-cpi-sobre-exames-nacionais-nao-fique-refem-de-jogos-partidarios-51630948?utm_source=expresso&utm_medium=category&utm_campaign=WEB&utm_content=/parlamento/2026-10-14-aguiar-branco-pede-que-cpi-sobre-exames-nacionais-nao-fique-refem-de-jogos-partidarios-51630948",
+     "sintese": "Aguiar-Branco pede que CPI sobre exames nacionais não fique \"refém de jogos partidários\"",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-10-21",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/pais/missao-escola-publica-exige-garantias-para-evitar-falhas-nos-exames-nacionais-de-2027_n1773198",
+     "sintese": "Missão Escola Pública exige garantias para evitar falhas nos exames nacionais de 2027",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-10-26",
+     "fonte": "Correio da Manhã",
+     "url": "https://www.cmjornal.pt/sociedade/amp/ministro-da-educacao-diz-que-nao-ha-igualdade-de-oportunidades-sem-exames-nacionais",
+     "sintese": "Ministro da Educação diz que não há igualdade de oportunidades sem exames nacionais",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-10-26",
      "fonte": "Dinheiro Vivo",
      "url": "https://www.dn.pt/pol%C3%ADtica/iniciativa-liberal-chama-pessoas-por-identificar-a-serem-ouvidas-na-cpi-dos-exames-nacionais",
-     "sintese": "Iniciativa Liberal chama pessoas para serem ouvidas na CPI dos exames nacionais.",
+     "sintese": "A Iniciativa Liberal convoca pessoas para serem ouvidas na CPI dos exames nacionais, reforçando a pressão sobre o Governo.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-10-27",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/10/27/politica/noticia/cpi-exames-nacionais-suspende-trabalhos-ate-2-dezembro-nao-relator-2192790",
+     "sintese": "A CPI aos exames nacionais suspende trabalhos até 2 de dezembro, após PSD tentar retirar nomes de intervenientes.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2122,23 +2138,47 @@
      "data": "2026-10-27",
      "fonte": "CNN Portugal",
      "url": "https://cnnportugal.iol.pt/comissao-parlamentar-de-inquerito/cpi/comissao-parlamentar-de-inquerito-sobre-exames-nacionais-suspensa-ate-2-de-dezembro/20261027/6ae0dd81d34e9a786e75e0f4",
-     "sintese": "Comissão parlamentar de inquérito sobre exames nacionais suspensa até 2 de dezembro.",
+     "sintese": "A comissão parlamentar de inquérito sobre exames nacionais suspende trabalhos até 2 de dezembro.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-10-30",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/pais/3075741/estudantes-exigem-fim-dos-exames-nacionais-por-penalizarem-pobres#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "Estudantes exigem o fim dos exames nacionais, alegando que penalizam alunos mais pobres.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-10-30",
      "fonte": "ECO",
      "url": "https://eco.sapo.pt/2026/10/30/movimento-de-estudantes-pede-fim-dos-exames-nacionais-por-penalizarem-alunos-mais-pobres/",
-     "sintese": "Movimento de estudantes pede fim dos exames nacionais por penalizarem alunos mais pobres.",
+     "sintese": "O movimento 'Voz aos Estudantes' recolhe cinco mil assinaturas para exigir o fim dos exames nacionais, alegando desigualdade de oportunidades.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-11-16",
+     "fonte": "Diário de Notícias",
+     "url": "https://www.dn.pt/pol%C3%ADtica/ministro-da-educao-diz-que-todos-os-anos-h-relatrio-sobre-inflao-de-notas",
+     "sintese": "O Ministro da Educação afirma que todos os anos há relatório sobre inflação de notas, em resposta a críticas sobre falhas no sistema.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-16",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/11/16/ministro-da-educacao-diz-que-todos-os-anos-ha-relatorio-sobre-inflacao-de-notas/",
-     "sintese": "Ministério garante investigação anual à inflação de notas. Professores do ensino público pediram investigação.",
+     "fonte": "Renascença",
+     "url": "https://rr.pt/noticia/amp/pais/2026/11/17/notas-de-20-valores-a-educacao-fisica-ministro-garante-investigacao-a-eventual-inflacao-de-notas/493890/",
+     "sintese": "O ministro da Educação garante investigação a eventual inflação de notas em Educação Física.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-18",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/11/18/opiniao/opiniao/analise-publico-inflacao-notas-nao-permite-sustentar-conclusao-anunciada-2195156",
+     "sintese": "A análise do PÚBLICO sobre a inflação de notas não permite sustentar a conclusão anunciada.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2146,21 +2186,45 @@
      "data": "2026-11-30",
      "fonte": "Expresso",
      "url": "https://expresso.pt/educacao/2026-11-30-exames-nacionais-ministerio-da-educacao-forcado-a-entregar-documentos-a-movimento-de-professores-8cb569d6",
-     "sintese": "Ministério da Educação forçado a entregar documentos a movimento de professores.",
+     "sintese": "O Ministério da Educação é forçado a entregar documentos a movimento de professores sobre digitalização dos exames.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/pais/missao-escola-publica-divulga-parecer-que-lhe-da-razao-no-acesso-a-informacao-sobre-exames_n1782437",
+     "sintese": "A Comissão de Acesso aos Documentos Administrativos dá razão à Missão Escola Pública sobre acesso a informação sobre exames.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "SIC Notícias",
+     "url": "https://sicnoticias.pt/pais/educacao/2026-11-30-cada-da-razao-a-missao-escola-publica-e-obriga-ministerio-a-revelar-documentos-sobre-exames-nacionais-78a31ef7",
+     "sintese": "O Ministério da Educação é obrigado a divulgar documentos sobre digitalização das provas de exames.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/11/30/cada-deu-razao-a-queixa-da-missao-escola-publica-no-acesso-a-informacao-sobre-exames-nacionais/",
+     "sintese": "A Comissão de Acesso aos Documentos Administrativos dá razão à Missão Escola Pública sobre exames nacionais.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     }
    ],
    "amostra": {
-    "analisadas": 8,
-    "encontradas": 62
+    "analisadas": 20,
+    "encontradas": 65
    },
    "base": {
-    "ultima": "2026-11-30 00:01",
+    "ultima": "2026-11-30 08:33",
     "em": "2026-11-30"
    },
    "novas": 0,
-   "enquadramento": "A comissão parlamentar investiga falhas na classificação digital dos exames nacionais, com foco em decisões e responsabilidades. A investigação abrange contratações e potenciais irregularidades na conceção e execução."
+   "enquadramento": "A cobertura mediática tem acompanhado de perto a investigação parlamentar sobre falhas na classificação digital dos exames nacionais, iniciada em outubro de 2026. As notícias detalham a criação de comissões de inquérito, a análise de contratos e custos, e a procura de garantias para evitar repetições. A polémica surge com acusações e queixas-crime, enquanto o Governo e partidos defendem a importância dos exames. A cobertura inclui também pedidos de transparência e acesso a documentos administrativos."
   },
   "2026-12-02-48802-interven-o-de-lu-s-neves-na-pol-cia-judici": {
    "titulo": "Intervenção de Luís Neves na Polícia Judiciária",
@@ -2247,6 +2311,36 @@
    },
    "novas": 0,
    "enquadramento": "A comissão parlamentar de inquérito a Luís Neves, presidida por André Ventura, investiga a atuação do antigo diretor da Polícia Judiciária entre 2018 e 2026, procurando eventuais irregularidades e responsabilidades políticas. A discussão incide sobre a nomeação e tutela governamental durante os seus mandatos. \n\nNuma perspetiva de contexto, a Assembleia da República agendou a intervenção de Luís Neves para quarta-feira, 2 de dezembro, às 18h00, no âmbito desta investigação parlamentar."
+  },
+  "2026-12-02-48822-ministra-do-trabalho-solidariedade-e-segura": {
+   "titulo": "Ministra do Trabalho, Solidariedade e Segurança Social, Prof: Proteção Social e Segurança no Trabalho",
+   "meta": "Comissão de Trabalho, Segurança Social e Inclusão · Reunião n.º 78 · quarta, 2 dez, 11h30",
+   "nivel": "curta",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [
+    {
+     "data": "2026-11-03",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/economia/mocambique-quer-67327-empresas-inscritas-na-seguranca-social-obrigatoria-ate-2030_n1776503",
+     "sintese": "Moçambique pretende chegar a 67.327 empresas inscritas no sistema obrigatório de Segurança Social até 2030, reforçando a cobertura contributiva e o sistema nacional de proteção social.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    }
+   ],
+   "amostra": {
+    "analisadas": 1,
+    "encontradas": 1
+   },
+   "base": {
+    "ultima": "2026-11-03 08:03",
+    "em": "2026-11-30"
+   },
+   "novas": 0,
+   "enquadramento": "A matéria da Assembleia da República discute projetos de lei para proteger trabalhadores em condições meteorológicas extremas e em situações de calamidade, bem como resoluções sobre apoios sociais e teletrabalho. A discussão inclui também a proteção social e a segurança no trabalho."
   }
  },
  "destaques": [
@@ -2255,7 +2349,7 @@
    "data": "2026-12-02",
    "hora": "10h00",
    "interveniente": "",
-   "tipoLabel": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 111",
+   "tipoLabel": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 111 · Sala 6",
    "resumo": "1. Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n 2. Distribuição de iniciativas europeias;\n 3. Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n a) Projeto de Lei 704/XVII/1 (CH) – Criação do Estatuto do Argu",
    "ordemTrabalhos": "1. Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n 2. Distribuição de iniciativas europeias;\n 3. Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n a) Projeto de Lei 704/XVII/1 (CH) – Criação do Estatuto do Arguido Colaborador;\n Relator: Deputado Rui Rocha (IL)\n b) Projeto de Lei 720/XVII/1 (PCP) – Gestão democrática do Sistema de Assistência na Doença da GNR e PSP (Sexta alteração ao Decreto-lei n.º 158/2005, de 20 de setembro);\n Relator: Deputado Paulo Muacho (L)\n c) Projeto de Lei 731/XVII/1 (CH)  – Institui a prioridade das crianças de nacionalidade portuguesa ou filhos de portugueses e os filhos de cidadãos de Estados-Membros da UE no processo de matrícula e renovação de matrícula nos estabelecimentos de ensino;\n Relator: Deputado João Pinho de Almeida (CDS-PP)\n d) Projeto de Lei 811/XVII/2 (PAN)  – Prevê a inibição de conduzir e a subtração de pontos por abandono de animais mediante utilização de veículo;\n Relator: Deputado Cristóvão Norte (PSD)\n 4. Discussão, nos termos dos n. os 1 e 2 do artigo 128.º do RAR, dos seguintes Projetos de Resolução:\n a) Projeto de Resolução 1305 XVII 2 (JPP) - Recomenda ao Governo que promova a revisão das regras sobre atos dilatórios no processo penal para salvaguardar as garantias de defesa ;\n b) Projeto de Resolução 1286 XVII 2 (CH) - Recomenda ao Governo que incentive a proteção e valorização dos técnicos de migração da AIMA, I. P., e inicie a negociação de uma carreira especial ;\n  5. Apreciação e votação dos pareceres sobre:\n a) a constitucionalidade da Proposta de Lei n.º 91/XVII/1.ª (GOV) – Pela majoração do financiamento da Universidade da Madeira e da Universidade dos Açores e acesso a apoios europeus, através da alteração à Lei n.º 37/2003, de 22 de agosto, que estabelece as bases do financiamento do ensino superior \nRelator: Deputado Cristóvão Norte;\n b) o sentido e alcance do artigo 102.º, n.º 4 do RAR na sequência de audições de titulares de administração local e outros, aprovadas na Comissão de Ambiente e Energia\nRelatora: Deputada Inês de Sousa Real (PAN);\n c) sobre o pedido da Comissão de Defesa Nacional de pronúncia da CACDLG sobre a admissibilidade da Petição n.º 219/XVII/1.ª - Escrutínio parlamentar urgente ao Ministro da Defesa sobre o negócio das fragatas italianas, incluindo reprimenda pública e pedido de desculpas pela utilização indevida do cargo em ação judicial sobre matéria pública , do ponto de vista da eventual inconstitucionalidade do objeto, ou de parte do objeto\nRelatora: Deputada Nuna Menezes (PSD);\n 6. Apreciação e votação dos seguintes requerimentos:\n a) Apresentado pelo GP do L para realização, com caráter de urgência, de audições ao Ministro da Administração Interna e ao Diretor Nacional da Polícia de Segurança Pública, sobre a ofensiva policial nas manifestações pelo direito à habitação, em Lisboa e no Porto;\n b) Apresentado pelo GP do BE para realização, com carácter de urgência, da audição do Ministro da Administração Interna e do Diretor Nacional da Polícia de Segurança Pública, sobre as intervenções policiais relativas às acampadas pela habitação no Porto e em Lisboa, bem como sobre a interpretação dada pelo Governo à sentença do Tribunal Administrativo de Círculo de Lisboa de 1 de novembro de 2026;\n 7. Admissão e distribuição de petições;\n 8. Discussão e votação de relatórios finais de petições, designadamente da Petição n.º 118 XVII 1.ª - Revisão e atualização do Regime Remuneratório dos Militares da Guarda Nacional Republicana (Decreto-Lei n.º 298/2009, de 14 de outubro)\n Relator: Deputado Rui Rocha (IL);\n 9. Anúncio de projetos de voto e discussão e votação, nos termos dos n.ºs 7, 8 e 10 do artigo 75.º do RAR, dos seguintes Projetos de Voto:\n a) 782/XVII/2 (CDS-PP) - Pela actuação da Polícia de Segurança Pública na reposição da legalidade e na defesa da ordem pública, na Praça D. João I, no Porto ; 781/XVII/2 (BE) - De solidariedade com os manifestantes em defesa do direito da habitação na Praça D. João I, no Porto ; 788/XVII/2 (L) - De solidariedade com os manifestantes pelo direito à habitação na sequência da ofensiva policial na Praça D. João I, no Porto; \n b) 807/XVII/2 (PSD) – De saudação aos agentes de proteção civil e forças de segurança envolvidas no apoio às tempestades ;\n c) 826/XVII/2 (CDS-PP) - De congratulação pelo 135.º aniversário da Associação Humanitária dos Bombeiros Voluntários de Sabrosa ;\n d) 827/XVII/2 (PSD) - De saudação pelo Dia Internacional para a Eliminação da Violência contra as Mulheres e 828/XVII/2 (PS) - De saudação ao Dia Internacional para a Eliminação da Violência contra as Mulheres ;\n e) 829/XVII/2 (PS) - De saudação ao Dia Internacional da Memória Trans ;\n 10. Apreciação da competência para a concretização do Projeto de Resolução n.º 1200/XVII/1.ª (JPP) – Institui o programa \"Parlamento Sénior\" na Assembleia da República, em face do entendimento da 10.ª Comissão de que deve ser a CACDLG a promover tal Programa;\n 11. Apreciação e votação das atas n.ºs 102 a 110/XVII/2.ª (correspondentes às reuniões da Comissão de outubro e novembro de 2026);\n 12. Outros assuntos.",
    "orgao": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
@@ -2455,7 +2549,7 @@
    "data": "2026-12-02",
    "hora": "11h00",
    "interveniente": "",
-   "tipoLabel": "Comissão da Reforma do Estado e Poder Local · Reunião n.º 64",
+   "tipoLabel": "Comissão da Reforma do Estado e Poder Local · Reunião n.º 64 · Sala 7",
    "resumo": "Audição sobre as consequências das cheias e o processo de recuperação em Alcácer do Sal, com foco na atribuição de apoios às populações afetadas. Discussão sobre a gestão de riscos e a resiliência territorial face a eventos climáticos extremos.",
    "ordemTrabalhos": "Parte I – 11h00 \n 1. Audição da Presidente da Comunidade Intermunicipal do Alentejo Litoral, Clarisse Campos, a requerimento do PS e a requerimento do CH , no âmbito das «consequências das cheias e o processo de recuperação no concelho» e «para análise do processo de recuperação após as cheias e da atribuição de apoios às populações em Alcácer do Sal».\n Parte II – 12h30 \n 2. Apreciação e votação das atas n.º 56, 57, 58, 59, 60, 61, 62 e 63, referentes às reuniões dos dias 07, 13, 14, 21, 29 e 30 de outubro e 04 de novembro;\n 3. Votação do Projeto de Voto n.º 775/XVII/2.ª (PSD, CDS-PP) - «De saudação pelo centenário da emancipação Concelhia de São João da Madeira»;\n 4. Votação do Projeto de Voto n.º 785/XVII/2.ª (PS) - «De saudação pelo centenário da emancipação concelhia de São João da Madeira»;\n 5. Votação do Projeto de Voto n.º 797/XVII/2.ª (PS) - «De saudação pelo Centenário da Criação do Concelho da Murtosa»;\n 6. Votação do Projeto de Voto n.º 798/XVII/2.ª (PS) - «De saudação pelo Centenário da Criação da Freguesia da Torreira»;\n 7. Votação do Projeto de Voto n.º 802/XVII/2.ª (PSD, CDS-PP) - «De saudação pelo centenário da criação da Freguesia da Torreira»;\n 8. Votação do Projeto de Voto n.º 803/XVII/2.ª (PSD, CDS-PP) - «De saudação pelo centenário do Concelho da Murtosa»;\n 9. Deliberação sobre a admissibilidade da petição:\n Petição n.º 2613/XVII/2.ª - «Em defesa do Mercado de Natal no Rossio»\n 10. Informação de baixa à Comissão do Projeto de Lei n.º 821/XVII/2.ª (PSD) - «Alteração da denominação da freguesia de «Aves», no município de Santo Tirso, para «Vila das Aves»\n Indicação de relator cabe ao GP L;\n 11. Informação de baixa à Comissão do Projeto de Lei n.º 822/XVII/2.ª (PSD) - «Alteração da denominação da freguesia de «Dornelas», no município de Boticas, para «Couto de Dornelas»\n Indicação de relator cabe ao GP IL;\n 12. Informação da distribuição pela Comissão de Assuntos Europeus da iniciativa COM(2026)1037 - «Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à digitalização da gestão de processos no domínio do regresso, da readmissão e da reintegração, e que altera os Regulamentos (UE) 2018/1726, (UE) 2018/1860, (UE) 2019/817 e (UE) 2019/818 do Parlamento Europeu e do Conselho»\n Indicação de relator cabe ao GP L;\n (Prazo para envio do relatório à CAE 11 de dezembro)\n 13. Outros assuntos.",
    "orgao": "Comissão da Reforma do Estado e Poder Local",
@@ -2539,7 +2633,7 @@
    "data": "2026-12-02",
    "hora": "11h00",
    "interveniente": "",
-   "tipoLabel": "Comissão de Economia e Coesão Territorial · Reunião n.º 56",
+   "tipoLabel": "Comissão de Economia e Coesão Territorial · Reunião n.º 56 · Sala 5",
    "resumo": "Audiência com a Comissão de Concorrência da ICC Portugal para discutir a aplicação da legislação de concorrência e a cooperação regulatória. A delegação governamental avaliará o impacto das políticas de concorrência na economia nacional.",
    "ordemTrabalhos": "Parte I \n Audiência com a Direção da Comissão de Concorrência da ICC Portugal.\n Delegação: \n Joaquim Caimoto Duarte, Presidente da Comissão de Concorrência da ICC Portugal;\n Sara M. Rodrigues, Vice-Presidente da Comissão de Concorrência da ICC Portugal;\n Parte II \n Informações gerais;\n Apreciação e votação das atas das reuniões n. os 67, 68, 69, 70 e 71 de 21 e 29 de outubro e 5, 9 e 10 de novembro, respetivamente;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover:\n Projeto de Lei n.º 812/XVII/2.ª (IL) - Transparência fiscal nos combustíveis: Afixar os impostos sobre os combustíveis nas gasolineiras; \n Anúncio e distribuição de iniciativas europeias e nomeação de relatores:\n Baixou para escrutínio da Comissão a iniciativa europeia n.º COM(2026)590 - Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo aos contratos públicos e às concessões, que revoga as Diretivas 2014/23/UE, 2014/24/UE e 2014/25/UE e altera os Regulamentos (CE) n.º 1370/2007, (UE) 2023/1542, (UE) 2024/1157, (UE) 2024/1252, (UE) 2024/1735, (UE) 2024/1781, (UE) 2024/2847, (UE) 2024/3110 e (UE) 2025/40 e as Diretivas 2008/98/CE, (UE) 2019/882, (UE) 2022/2381, (UE) 2023/1791 e (UE) 2024/1760 (Regulamento Contratos Públicos); \n Deputado Relator: GP PSD;\n Fixação da redação final referente ao Projeto de Resolução n.º 1248/XVII/2.ª (JPP) - Pela redução dos sobrecustos da insularidade no custo de vida nas Regiões Autónomas ;\n Apreciação e votação do requerimento apresentado pelo Grupo Parlamentar do L, para uma audição, com carácter de urgência, do Conselho de Administração da ESTAMO “sobre a execução e revisão do contrato de concessão do Quartel da Graça”;\n Outros assuntos.",
    "orgao": "Comissão de Economia e Coesão Territorial",
@@ -2717,7 +2811,7 @@
    "data": "2026-12-02",
    "hora": "14h00",
    "interveniente": "",
-   "tipoLabel": "Comissão de Economia e Coesão Territorial · Reunião n.º 24",
+   "tipoLabel": "Comissão de Economia e Coesão Territorial · Reunião n.º 24 · Sala 5",
    "resumo": "Audição sobre a necessidade de rever os critérios de elegibilidade dos fundos comunitários, especificamente para territórios de baixa densidade, visando apoiar a habitação e a fixação de população. O peticionário defende que as freguesias necessitam de maior flexibilidade para aceder a financiamento.",
    "ordemTrabalhos": "Audição do primeiro peticionário da Petição n.º 213/XVII/1.ª – Pela Revisão dos Critérios de Elegibilidade dos Fundos Comunitários (Portugal 2030) para o Poder Local em Territórios de Baixa Densidade: O Direito das Freguesias de Promover Habitação e Fixação de População .\n Relator: Deputado Armando Mourisco (PS) \n Daniel Pereira Ferreira Gonçalves– primeiro peticionário",
    "orgao": "Comissão de Economia e Coesão Territorial",
@@ -3438,7 +3532,7 @@
    "data": "2026-12-02",
    "hora": "09h00",
    "interveniente": "",
-   "tipoLabel": "Comissão de Infraestruturas, Mobilidade e Habitação · Reunião n.º 72",
+   "tipoLabel": "Comissão de Infraestruturas, Mobilidade e Habitação · Reunião n.º 72 · Sala 3",
    "resumo": "09h00 – Audição da ANACOM – Autoridade Nacional de Comunicações, a requerimento do PSD, sobre «Recusa de entrega de encomendas, a aplicação de custos de envio desproporcionados e a limitação do acesso a condições comerciais equivalentes às do território continental»\n 10h00 – Audição da Transportes M",
    "ordemTrabalhos": "09h00 – Audição da ANACOM – Autoridade Nacional de Comunicações, a requerimento do PSD, sobre «Recusa de entrega de encomendas, a aplicação de custos de envio desproporcionados e a limitação do acesso a condições comerciais equivalentes às do território continental»\n 10h00 – Audição da Transportes Metropolitanos de Lisboa, no âmbito da apreciação em especialidade, do Projeto de Lei n.º 501/XVII/1.ª (IL) - «Promove a concorrência no transporte rodoviário através do acesso aberto a terminais e interfaces»\n 11h00 – Audição da CIM Médio Tejo, no âmbito da apreciação em especialidade, do Projeto de Lei n.º 501/XVII/1.ª (IL) - «Promove a concorrência no transporte rodoviário através do acesso aberto a terminais e interfaces» - a confirmar \n Reunião Ordinária \n 1. Informações Gerais\n 2. Apreciação e votação das atas n.º 67, 68 e 69, 70 e 71, referentes às reuniões dos dias 20, 21, 22, 26 de outubro e 2 de novembro de 2026\n 3. Apreciação e votação do relatório relativo à visita de trabalho da Comissão aos Portos da Europa\n 4. Apreciação e votação do relatório relativo à visita de trabalho da Comissão aos projetos de construção de casas com impressora 3D da CIMPOR\n 5. Apreciação e votação do requerimento, apresentado pelo GP BE, para «audição, com carácter de urgência, do presidente do conselho diretivo do Instituto da Habitação e da Reabilitação Urbana, I. P., sobre as declarações acerca do “sacrifício” dos jovens e as condições para o exercício do cargo»\n 6. Apreciação e votação do requerimento, apresentado pelo GP PCP, para «audição, com carácter de urgência, do presidente do conselho diretivo do Instituto da Habitação e da Reabilitação Urbana, I. P., sobre as declarações acerca do “sacrifício” dos jovens e as condições para o exercício do cargo»\n 7. Apreciação e votação do requerimento, apresentado pelo GP L, para «audição, com carácter de urgência, do Presidente do Instituto da Habitação e da Reabilitação Urbana, I.P., Benjamim Pereira»\n 8. Apreciação e votação do requerimento, apresentado pelo GP IL, para «audição com carácter de urgência do Presidente do Conselho de Administração da CP - Comboios de Portugal, E. P., Eng. Pedro Miguel Sousa Pereira Guedes Moreira»\n 9. Apreciação e votação do relatório do Projeto de Lei n.º 808/XVII/2.ª (PCP) - «Aprova o desenvolvimento conceptual e normativo da Carta Municipal de Habitação»\n 10. Baixa à Comissão, em conexão, do Projeto de Lei n.º 811/XVII/2.ª (PAN) - «Prevê a inibição de conduzir e a subtração de pontos por abandono de animais mediante utilização de veículo» - Comissão competente: Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias\n 11. Fixação da redação final dos Projetos de Resolução:\n Projeto de Resolução n.º 314/XVII/1.ª (PAN) - «Recomenda ao Governo a criação do Programa Nacional de Resiliência Sísmica e o reforço da fiscalização e da prevenção sísmica na construção e reabilitação urbana»\n Projeto de Resolução n.º 315/XVII/1.ª (PAN) - «Pela utilização de dispositivo de bloqueio da ignição sensível ao álcool por veículos utilizados para transporte coletivo de passageiros e em especial de crianças e jovens»\n Projeto de Resolução n.º 359/XVII/1.ª (PAN) - «Pelo reforço dos padrões de segurança e garantia de supervisão independente dos funiculares e dos carros elétricos sobre carris»\n Projeto de Resolução n.º 439/XVII/1.ª (CH) - «Recomenda ao Governo a realização de um levantamento nacional dos terminais rodoviários e a definição de um programa de requalificação para garantir padrões de qualidade, segurança e equidade territorial na mobilidade»\n Projeto de Resolução n.º 947/XVII/1.ª (CH) – «Recomenda ao Governo a adoção das medidas necessárias à qualificação e atribuição de um posto de fronteira marítimo sazonal ou condicionado na Ilha das Flores, na Região Autónoma dos Açores»\n Projeto de Resolução n.º 1131/XVII/1.ª (CH ) - «Recomenda ao Governo que garanta a estabilidade operacional e a segurança dos aeroportos portugueses, que depende diretamente da estabilidade laboral dos profissionais, que asseguram os serviços de assistência em escala»\n Projeto de Resolução n.º 1152/XVII/1.ª (CH) - «Recomenda ao Governo o reforço da segurança e proteção de mulheres e outros utilizadores vulneráveis nos transportes públicos»\n 12. Definição de metodologia para apreciação na especialidade das seguintes iniciativas:\n Projeto de Resolução n.º 987/XVII/1.ª (IL) - «Recomenda a criação de um regime de cedência de imóveis devolutos do Estado para valorização e arrendamento»\n Projeto de Resolução n.º 988/XVII/1.ª (CH) - «Recomenda ao Governo a criação de um programa nacional de levantamento, transferência e reabilitação de património público habitacional devoluto, com prioridade aos bairros do Estado abandonados»\n Projeto de Resolução n.º 990/XVII/1.ª (PAN) - «Recomenda ao Governo a adoção de medidas urgentes para garantir o direito à habitação e a disponibilização do património público devoluto para fins habitacionais»\n 13. Definição de metodologia para apreciação na especialidade das seguintes iniciativas:\n Projeto de Resolução n.º 737/XVII/1.ª (L) -  «Recomenda ao Governo a criação do Passe de Mobilidade Nacional» \n Projeto de Resolução n.º 851/XVII/1.ª (PS) - «Recomenda ao Governo a adoção de medidas de simplificação tarifária, integração da bilhética e a revisão dos mecanismos de financiamento aos serviços de transporte público de passageiros»\n Projeto de Resolução n.º 852/XVII/1.ª (CH) - «Recomenda ao Governo a implementação do Sistema Nacional Único de Bilhética Integrada, com base na plataforma 1bilhete.pt, garantindo a interoperabilidade total dos transportes públicos»\n Projeto de Resolução n.º 855/XVII/1.ª (PAN) - «Pela criação de um passe nacional multimodal»\n 14. Definição de metodologia para apreciação na especialidade das seguintes iniciativas:\n Projeto de Resolução n.º 526/XVII/1.ª (CH) - «Recomenda ao governo a concretização da ligação marítima regular de passageiros e carga rodada entre a Região Autónoma da Madeira e o continente»\n Projeto de Resolução n.º 534/XVII/1.ª (JPP) - «Recomenda ao Governo medidas urgentes para assegurar uma ligação marítima regular ferry entre a Madeira e o Continente»\n 15. Definição de metodologia para apreciação na especialidade das seguintes iniciativas:\n Projeto de Resolução n.º 745/XVII/1.ª (CH) - «Recomenda ao Governo a reabertura integral da Linha Ferroviária do Corgo, entre Peso da Régua e Chaves»\n Projeto de Resolução n.º 1077/XVII/ ª (BE) - «Recomenda ao Governo a reabertura da Linha Ferroviária do Corgo e a sua integração na Rede Ferroviária Nacional»\n Projeto de Resolução n.º 1081/XVII/1.ª (PCP) - «Pela reativação e modernização da linha ferroviária do Corgo»\n 16. Definição de metodologia para apreciação na especialidade do Projeto de Resolução n.º 272/XVII/1.ª (CH) - «Recomenda ao Governo a inclusão da travessia fluvial Setúbal-Tróia no sistema tarifário da Área Metropolitana de Lisboa/Passe Navegante»\n 17. Baixa inicial do Projeto de Resolução n.º 1337/XVII/2.ª (PCP) - «Regulação e qualificação da atividade de angariação imobiliária e criação de Registo Nacional de Consultores Imobiliários»\n 18. Apreciação e votação da admissibilidade das seguintes Petições:\n Petição n.º 244/XVII/2.ª - «Rede de alta velocidade ferroviária» (51 assinaturas)\n Petição n.º 251/XVII/2.ª - «Pela revogação do regime que associa a validade da carta de condução de cidadãos estrangeiros ao título de residência (Decreto-Lei n.º 114/2026, de 8 de junho)» (3062 assinaturas)\n Petição n.º 253/XVII/2.ª - «Direito à Habitação» (20 assinaturas)\n Petição n.º 262/XVII/2.ª - «Constituição de uma Comissão Eventual para responder à Crise da Habitação» (1 assinatura)\n Petição n.º 264/XVII/2.ª - «Petição sobre habitação digna e fiscalização das responsabilidades públicas» (1 assinatura)\n 19. Outros assuntos",
    "orgao": "Comissão de Infraestruturas, Mobilidade e Habitação",
@@ -6304,7 +6398,7 @@
    "interveniente": "",
    "tipoLabel": "Comissão de Saúde · Reunião n.º 68",
    "resumo": "Audição sobre o Projeto de Lei da Procriação Medicamente Assistida e discussão de propostas de alteração ao Estatuto da Ordem dos Nutricionistas.",
-   "ordemTrabalhos": "I Parte \n 1. Audição do Conselho Nacional de Procriação Medicamente Assistida no âmbito da apreciação do Projeto de Lei n.º 623/XVII/1.ª (PSD) - «Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho».\n 2. Discussão e votação das atas n.º 64, 65 e 67, relativas às reuniões dos dias 14, 20 e 21 de outubro, respetivamente.\n 3. Definição de metodologia a adotar para elaboração do plano de atividades da Comissão para a 2.ª sessão legislativa.\n 4. Distribuição e nomeação de relator do Projeto de Lei n.º 818/XVII/2.ª (PCP) - «Aprova o regime de comparticipação total para a aquisição de óculos, calçado ortopédico, tratamento ortodôntico durante a infância e a adolescência»\n Indicação de autor do relatório cabe ao GP PSD.\n 5. Informação de baixa à Comissão, por conexão, da Proposta de Lei n.º 112/XVII/2.ª (GOV) - «Altera o Decreto-Lei n.º 15/93, de 22 de janeiro, que aprova o regime jurídico aplicável ao tráfico e consumo de estupefacientes e substâncias psicotrópicas»\n (Comissão competente: Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias). \n 6. Fixação de prazo para apresentação de propostas de alteração:\n a) ao texto comum relativo ao Projeto de Lei n.º 150/XVII/1.ª (L) - «Altera o Estatuto da Ordem dos Nutricionistas, alterando a obrigatoriedade de realização de estágio profissional para o acesso a membro efetivo da Ordem»; ao Projeto de Lei n.º 400/XVII/1.ª (IL) - «Alteração ao Estatuto da Ordem dos Nutricionistas» e ao Projeto de Lei n.º 595/XVII/1.ª (PSD/CDS-PP) - «Terceira alteração ao Estatuto da Ordem dos Nutricionistas»;\n b) ao Projeto de Lei n.º 647/XVII/1.ª (CH) - «Altera o Estatuto da Ordem dos Nutricionistas, estabelecendo a conclusão da licenciatura habilitante com estágio curricular integrado como requisito suficiente para a inscrição na Ordem».\n 7. Informação da baixa à Comissão, para efeitos do n.º 2, do artigo 128.º, do Regimento, do Projeto de Resolução n.º 1329/XVII/2.ª (PSD) - «Recomenda ao Governo a concretização da ampliação do Hospital de Santo André, em Leiria».\n 8. Fixação da redação final relativa ao Projeto de Resolução n.º 416/XVII/1.ª (PS) - «Saúde e Direitos das Mulheres na Menopausa».\n 9. Discussão e votação do requerimento do CH para audição do Presidente do Conselho de Administração dos Serviços Partilhados do Ministério da Saúde, sobre «a nova falha de energia ocorrida no centro de dados do SNS».\n 10. Discussão e votação do requerimento do CH para obtenção de documentação relativa à revisão da carreira dos Técnicos Superiores das Áreas de Diagnóstico e Terapêutica.\n 11. Discussão e votação do requerimento do CH para obtenção de documentação relativa à devolução e cancelamento de primeiras consultas hospitalares.\n 12. Discussão e votação do requerimento do BE para audição urgente da ministra da saúde «sobre as mortes associadas a falhas de assistência nas urgências do Hospital de Portimão e os encerramentos recorrentes da urgência pediátrica e do bloco de partos».\n 13. Discussão e votação do requerimento do PS para audição, com carácter de urgência, do Diretor Executivo do SNS e da Senhora Ministra da Saúde «sobre a situação dos serviços de urgência na Unidade Local de Saúde do Algarve, em particular das mortes ocorridas no Hospital de Portimão».\n 14. Discussão e votação do requerimento do CH para audição urgente da Ministra da Saúde e do Presidente do Conselho de Administração da Unidade Local de Saúde do Algarve, «sobre o funcionamento do Serviço de Urgência do Hospital de Portimão».\n 15. Discussão e votação do requerimento do BE para audição conjunta, e com carácter de urgência, do Presidente cessante do Conselho de Administração da Unidade Local de Saúde do Algarve, Tiago Botelho, do ex-diretor do Departamento de Emergência, Urgência e Cuidados Intensivos, Daniel Nunez, e do ex-diretor do Serviço de Urgência do Hospital de Portimão, João Coucelo, «sobre as falhas graves de assistência no Hospital de Portimão».\n 16. Outros assuntos.\n II Parte \n 12:00 HORAS * \n 17. Audiência a um grupo de Médicos Internos de Saúde Pública, no âmbito de uma visita de estudo à Assembleia da República integrada no Curso de Especialização em Saúde Pública do Instituto de Saúde Pública da Universidade do Porto.\n * Se, às 12h00, não estiver concluída a primeira parte da ordem do dia, será suspensa a apreciação dos pontos nela previstos para a realização da audiência constante do ponto 17, retomando-se, após a conclusão da audiência, os trabalhos no ponto em que foram suspensos.",
+   "ordemTrabalhos": "I Parte \n 1. Audição do Conselho Nacional de Procriação Medicamente Assistida no âmbito da apreciação do Projeto de Lei n.º 623/XVII/1.ª (PSD) - «Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho».\n 2. Discussão e votação das atas n.º 64, 65, 66 e 67, relativas às reuniões dos dias 14, 20, 21 e 30 de outubro, respetivamente.\n 3. Definição de metodologia a adotar para elaboração do plano de atividades da Comissão para a 2.ª sessão legislativa.\n 4. Distribuição e nomeação de relator do Projeto de Lei n.º 818/XVII/2.ª (PCP) - «Aprova o regime de comparticipação total para a aquisição de óculos, calçado ortopédico, tratamento ortodôntico durante a infância e a adolescência»\n Indicação de autor do relatório cabe ao GP PSD.\n 5. Informação de baixa à Comissão, por conexão, da Proposta de Lei n.º 112/XVII/2.ª (GOV) - «Altera o Decreto-Lei n.º 15/93, de 22 de janeiro, que aprova o regime jurídico aplicável ao tráfico e consumo de estupefacientes e substâncias psicotrópicas»\n (Comissão competente: Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias). \n 6. Fixação de prazo para apresentação de propostas de alteração:\n a) ao texto comum relativo ao Projeto de Lei n.º 150/XVII/1.ª (L) - «Altera o Estatuto da Ordem dos Nutricionistas, alterando a obrigatoriedade de realização de estágio profissional para o acesso a membro efetivo da Ordem»; ao Projeto de Lei n.º 400/XVII/1.ª (IL) - «Alteração ao Estatuto da Ordem dos Nutricionistas» e ao Projeto de Lei n.º 595/XVII/1.ª (PSD/CDS-PP) - «Terceira alteração ao Estatuto da Ordem dos Nutricionistas»;\n b) ao Projeto de Lei n.º 647/XVII/1.ª (CH) - «Altera o Estatuto da Ordem dos Nutricionistas, estabelecendo a conclusão da licenciatura habilitante com estágio curricular integrado como requisito suficiente para a inscrição na Ordem».\n 7. Discussão e votação, na especialidade, da Proposta de Lei n.º 71/XVII/1.ª (GOV) - «Altera a Lei n.º 9/2009, de 4 de março, transpondo a Diretiva (UE) 2024/505, a Diretiva Delegada (UE) 2024/782 e a Decisão Delegada (UE) 2024/1395, para atualizar as regras sobre o reconhecimento de qualificações profissionais e sobre formação nas áreas da enfermagem, da medicina dentária e da farmácia».\n 8. Informação da baixa à Comissão, para efeitos do n.º 2, do artigo 128.º, do Regimento, do Projeto de Resolução n.º 1329/XVII/2.ª (PSD) - «Recomenda ao Governo a concretização da ampliação do Hospital de Santo André, em Leiria».\n 9. Fixação da redação final relativa ao Projeto de Resolução n.º 416/XVII/1.ª (PS) - «Saúde e Direitos das Mulheres na Menopausa».\n 10. Discussão e votação do requerimento do CH para audição do Presidente do Conselho de Administração dos Serviços Partilhados do Ministério da Saúde, sobre «a nova falha de energia ocorrida no centro de dados do SNS».\n 11. Discussão e votação do requerimento do CH para obtenção de documentação relativa à revisão da carreira dos Técnicos Superiores das Áreas de Diagnóstico e Terapêutica.\n 12. Discussão e votação do requerimento do CH para obtenção de documentação relativa à devolução e cancelamento de primeiras consultas hospitalares.\n 13. Discussão e votação do requerimento do BE para audição urgente da ministra da saúde «sobre as mortes associadas a falhas de assistência nas urgências do Hospital de Portimão e os encerramentos recorrentes da urgência pediátrica e do bloco de partos».\n 14. Discussão e votação do requerimento do PS para audição, com carácter de urgência, do Diretor Executivo do SNS e da Senhora Ministra da Saúde «sobre a situação dos serviços de urgência na Unidade Local de Saúde do Algarve, em particular das mortes ocorridas no Hospital de Portimão».\n 15. Discussão e votação do requerimento do CH para audição urgente da Ministra da Saúde e do Presidente do Conselho de Administração da Unidade Local de Saúde do Algarve, «sobre o funcionamento do Serviço de Urgência do Hospital de Portimão».\n 16. Discussão e votação do requerimento do BE para audição conjunta, e com carácter de urgência, do Presidente cessante do Conselho de Administração da Unidade Local de Saúde do Algarve, Tiago Botelho, do ex-diretor do Departamento de Emergência, Urgência e Cuidados Intensivos, Daniel Nunez, e do ex-diretor do Serviço de Urgência do Hospital de Portimão, João Coucelo, «sobre as falhas graves de assistência no Hospital de Portimão».\n 17. Outros assuntos.\n II Parte \n 12:00 HORAS * \n 18. Audiência a um grupo de Médicos Internos de Saúde Pública, no âmbito de uma visita de estudo à Assembleia da República integrada no Curso de Especialização em Saúde Pública do Instituto de Saúde Pública da Universidade do Porto.\n * Se, às 12h00, não estiver concluída a primeira parte da ordem do dia, será suspensa a apreciação dos pontos nela previstos para a realização da audiência constante do ponto 18, retomando-se, após a conclusão da audiência, os trabalhos no ponto em que foram suspensos.",
    "orgao": "Comissão de Saúde",
    "id_ar": 48789,
    "chave": "ar-48789",
@@ -6319,6 +6413,7 @@
    "pertinencia": "Vigilância",
    "criterio": [
     "«proposta de lei» (DAPL)",
+    "«diretiva» (DAPL)",
     "presença de membro do Governo → Vigilância"
    ],
    "periodo": "Manhã",
@@ -6384,7 +6479,7 @@
     ]
    },
    "varrimento": "2026-12-02-48789-ministra-da-sa-de-sobre-a-situa-o-dos-servi",
-   "alterado": "2026-11-27"
+   "alterado": "2026-11-30"
   },
   {
    "tema": "Visitas guiadas ao Palácio de São Bento",
@@ -6452,7 +6547,7 @@
    "data": "2026-12-02",
    "hora": "11h00",
    "interveniente": "",
-   "tipoLabel": "Comissão de Defesa Nacional · Reunião n.º 51",
+   "tipoLabel": "Comissão de Defesa Nacional · Reunião n.º 51 · Sala 8",
    "resumo": "1 - Audição do Chefe do Estado-Maior da Força Aérea e Autoridade Aeronáutica Nacional, General Sérgio da Costa Pereira, no âmbito do plano de atividades da Comissão.\n 2 – Outros assuntos.\n [audição realizada à porta fechada, nos termos do n.º 2 do artigo 110.º do Regimento da Assembleia da República",
    "ordemTrabalhos": "1 - Audição do Chefe do Estado-Maior da Força Aérea e Autoridade Aeronáutica Nacional, General Sérgio da Costa Pereira, no âmbito do plano de atividades da Comissão.\n 2 – Outros assuntos.\n [audição realizada à porta fechada, nos termos do n.º 2 do artigo 110.º do Regimento da Assembleia da República]",
    "orgao": "Comissão de Defesa Nacional",
@@ -6542,16 +6637,16 @@
    "validado": true
   },
   {
-   "tema": "Ministra do Trabalho, Solidariedade e Segurança Social, Prof: Proteção Social e Trabalho em Condições Extremas",
+   "tema": "Ministra do Trabalho, Solidariedade e Segurança Social, Prof: Proteção Social e Segurança no Trabalho",
    "data": "2026-12-02",
    "hora": "11h30",
    "interveniente": "",
    "tipoLabel": "Comissão de Trabalho, Segurança Social e Inclusão · Reunião n.º 78",
-   "resumo": "A Comissão discute a aprovação de medidas legislativas para proteger trabalhadores em condições meteorológicas extremas e garantir direitos sociais em situações de calamidade. São debatidos relatórios sobre projetos de lei, resoluções e uma petição relacionada com pensões bancárias.",
-   "ordemTrabalhos": "Apreciação e votação das atas das reuniões n.ºs 73, 74, 75, 76 e 77, respetivamente, de 20, 21 e 26 de outubro e de 5 e 6 de novembro de 2026;\n Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n - Projeto de Lei n.º 85/XVII/1.ª (L) - Proteção dos trabalhadores: dispensa do trabalho quem executa atividades ao ar livre em condições meteorológicas extremas ;\n Relator: Deputado Francisco José Martins (PSD)\n - Projeto de Lei n.º 437/XVII/1.ª (L) - Cria a falta justificada e garante a proteção social de trabalhadores cujo posto de trabalho esteja abrangido por declaração de calamidade ;\n Relatora : Deputada Sandra Pereira (PSD)\n Fixação da redação final, nos termos do artigo 156.º do RAR, dos textos relativos às seguintes iniciativas:\nA) Projeto de Lei n.º 176/XVII/1.ª (Cidadãos) — Alargamento da Licença Parental Inicial ;\nB)  Projeto de Resolução n.º 1179/XVII/1.ª (PS) — Recomenda ao Governo a prorrogação dos apoios destinados à manutenção do emprego e à recuperação das empresas afetadas pelas tempestades que assolaram a Região Centro ;\nC) Projeto de Resolução n.º 1282/XVII/2.ª (JPP) — Recomenda ao Governo que permita o acompanhamento simultâneo dos filhos com doença oncológica por ambos os progenitores;\nD) Projeto de Resolução n.º 1283/XVII/2.ª (JPP) — Recomenda ao Governo que promova o teletrabalho sempre que possível para reduzir os encargos com combustíveis ;\n Discussão, nos termos do artigo 128.º do RAR, do Projeto de Resolução n.º 1314/XVII/2.ª (BE) – Recomenda ao Governo que permita a ambos os progenitores acompanhar em simultâneo o filho com doença oncológica e garanta o pagamento efetivo do subsídio a 100% ;\n Discussão e votação, nos termos dos n.ºs 8 e 9 do artigo 75.º do RAR, do Projeto de Voto n.º 809/XVII/2.ª (PSD) – De saudação pelo 50.º Aniversário do CEERIA – Centro de Educação Especial, Reabilitação e Integração de Alcobaça e do Projeto de Voto n.º 823/XVII/2.ª (CDS-PP) - De Saudação ao CEERIA – Centro de Educação Especial, Reabilitação e Integração de Alcobaça pelo seu 50.º Aniversário ;\n Deliberação sobre a admissibilidade da Petição n.º 259/XVII/2.ª — Abaixo-assinado «Em Defesa das Pensões dos Bancários» - Petição para uma intervenção legislativa sobre o acerto das pensões de reforma , da iniciativa do S\nindicato Nacional dos Quadros e Técnicos Bancários, com 20.994 assinaturas;\n Relator: Grupo Parlamentar do PSD\n Discussão e votação dos seguintes requerimentos: \nA) Requerimento apresentado pelo Grupo Parlamentar do CH para nova audição urgente do Presidente do Conselho Diretivo da Caixa Geral de Aposentações para apuramento de responsabilidades na redução de pensões já atribuídas;\nRequerimento apresentado pelo Deputado Único Representante do BE para audição, com carácter de urgência , do Presidente do Conselho Diretivo da Caixa Geral de Aposentações, I. P., sobre a redução de pensões de aposentação já fixadas em resolução final com fundamento no limite de 40 anos previsto na alínea b) do n.º 1 do artigo 5.º da Lei n.º 60/2005, de 29 de dezembro; \nB) Requerimento apresentado pelo Grupo Parlamentar do CH para audição urgente da Ministra do Trabalho, Solidariedade e Segurança Social, Prof. Doutora Maria do Rosário Palma Ramalho, para prestar esclarecimentos sobre a insuficiência de respostas de acolhimento residencial e as medidas previstas para garantir a proteção das crianças e jovens que permanecem internados em unidades hospitalares por motivos exclusivamente sociais;\n Outros assuntos",
+   "resumo": "A comissão discute projetos de lei para proteger trabalhadores em condições meteorológicas extremas e em situações de calamidade, bem como resoluções sobre apoios sociais e teletrabalho.",
+   "ordemTrabalhos": "1. Apreciação e votação das atas das reuniões n.ºs 73, 74, 75, 76 e 77, respetivamente, de 20, 21 e 26 de outubro e de 5 e 6 de novembro de 2026;\n 2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n - Projeto de Lei n.º 85/XVII/1.ª (L) - Proteção dos trabalhadores: dispensa do trabalho quem executa atividades ao ar livre em condições meteorológicas extremas ;\n Relator: Deputado Francisco José Martins (PSD)\n - Projeto de Lei n.º 437/XVII/1.ª (L) - Cria a falta justificada e garante a proteção social de trabalhadores cujo posto de trabalho esteja abrangido por declaração de calamidade ;\n Relatora : Deputada Sandra Pereira (PSD)\n 4. Fixação da redação final, nos termos do artigo 156.º do RAR, dos textos relativos às seguintes iniciativas:\n A) Projeto de Lei n.º 176/XVII/1.ª (Cidadãos) — Alargamento da Licença Parental Inicial ;\n B) Projeto de Resolução n.º 1179/XVII/1.ª (PS) — Recomenda ao Governo a prorrogação dos apoios destinados à manutenção do emprego e à recuperação das empresas afetadas pelas tempestades que assolaram a Região Centro ;\n C) Projeto de Resolução n.º 1282/XVII/2.ª (JPP) — Recomenda ao Governo que permita o acompanhamento simultâneo dos filhos com doença oncológica por ambos os progenitores;\n D) Projeto de Resolução n.º 1283/XVII/2.ª (JPP) — Recomenda ao Governo que promova o teletrabalho sempre que possível para reduzir os encargos com combustíveis ;\n 5. Discussão e votação, nos termos dos n.ºs 8 e 9 do artigo 75.º do RAR, do Projeto de Voto n.º 809/XVII/2.ª (PSD) – De saudação pelo 50.º Aniversário do CEERIA – Centro de Educação Especial, Reabilitação e Integração de Alcobaça e do Projeto de Voto n.º 823/XVII/2.ª (CDS-PP) - De Saudação ao CEERIA – Centro de Educação Especial, Reabilitação e Integração de Alcobaça pelo seu 50.º Aniversário ;\n 6. Deliberação sobre a admissibilidade da Petição n.º 259/XVII/2.ª — Abaixo-assinado «Em Defesa das Pensões dos Bancários» - Petição para uma intervenção legislativa sobre o acerto das pensões de reforma , da iniciativa do Sindicato Nacional dos Quadros e Técnicos Bancários, com 20.994 assinaturas;\n Relator: Grupo Parlamentar do PSD\n 7. Discussão e votação dos seguintes requerimentos:\n A) Requerimento apresentado pelo Deputado Único Representante do BE para audição, com carácter de urgência , do Presidente do Conselho Diretivo da Caixa Geral de Aposentações, I. P., sobre a redução de pensões de aposentação já fixadas em resolução final com fundamento no limite de 40 anos previsto na alínea b) do n.º 1 do artigo 5.º da Lei n.º 60/2005, de 29 de dezembro; e\n Requerimento apresentado pelo Grupo Parlamentar do CH para nova audição urgente do Presidente do Conselho Diretivo da Caixa Geral de Aposentações para apuramento de responsabilidades na redução de pensões já atribuídas;\n B) Requerimento apresentado pelo Grupo Parlamentar do CH para audição urgente da Ministra do Trabalho, Solidariedade e Segurança Social, Prof. Doutora Maria do Rosário Palma Ramalho, para prestar esclarecimentos sobre a insuficiência de respostas de acolhimento residencial e as medidas previstas para garantir a proteção das crianças e jovens que permanecem internados em unidades hospitalares por motivos exclusivamente sociais;\n 8. Outros assuntos.",
    "orgao": "Comissão de Trabalho, Segurança Social e Inclusão",
-   "id_ar": 48792,
-   "chave": "ar-48792",
+   "id_ar": 48822,
+   "chave": "ar-48822",
    "dataLabel": "quarta, 2 dez",
    "tipo": [
     "Comissões Parlamentares"
@@ -6573,65 +6668,53 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx"
     }
    ],
+   "novo": "2026-11-30",
+   "amalia": {
+    "assunto": "Proteção Social e Segurança no Trabalho",
+    "resumo": "A comissão discute projetos de lei para proteger trabalhadores em condições meteorológicas extremas e em situações de calamidade, bem como resoluções sobre apoios sociais e teletrabalho.",
+    "uo": [],
+    "justificacao": "A DAPL (Divisão de Apoio ao Processo Legislativo) é competente para o apoio técnico em todas as fases do procedimento legislativo, incluindo a análise e redação de projetos de lei e resoluções.",
+    "expressoes": [
+     "PSD",
+     "Caixa Geral de Aposentações",
+     "Calamidade",
+     "Licença Parental",
+     "Teletrabalho"
+    ]
+   },
    "cobertura": {
-    "n": 2,
+    "n": 1,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
     "ref": "2026-11-30",
     "metodo": "palavras",
-    "ultima": "2026-10-22 09:30",
+    "ultima": "2026-11-03 08:03",
     "ultimas": [
      {
-      "data": "2026-10-22",
-      "fonte": "ECO",
-      "titulo": "Quem paga a destruição? A contabilidade dos protestos e o preço da iliteracia financeira",
-      "url": "https://eco.sapo.pt/opiniao/quem-paga-a-destruicao-a-contabilidade-dos-protestos-e-o-preco-da-iliteracia-financeira/"
-     },
-     {
-      "data": "2026-10-12",
-      "fonte": "Observador",
-      "titulo": "Bolseiros ocupacionais exigem melhores condições laborais",
-      "url": "https://observador.pt/2026/10/12/bolseiros-ocupacionais-reivindicam-melhores-condicoes-laborais-nos-acores/"
+      "data": "2026-11-03",
+      "fonte": "RTP Notícias",
+      "titulo": "Moçambique quer 67.327 empresas inscritas na Segurança Social obrigatória até 2030",
+      "url": "https://www.rtp.pt/noticias/economia/mocambique-quer-67327-empresas-inscritas-na-seguranca-social-obrigatoria-ate-2030_n1776503"
      }
     ],
     "todas": [
      [
-      "2026-10-22 09:30",
-      "ECO",
-      "Quem paga a destruição? A contabilidade dos protestos e o preço da iliteracia financeira",
-      "https://eco.sapo.pt/opiniao/quem-paga-a-destruicao-a-contabilidade-dos-protestos-e-o-preco-da-iliteracia-financeira/"
-     ],
-     [
-      "2026-10-12 16:22",
-      "Observador",
-      "Bolseiros ocupacionais exigem melhores condições laborais",
-      "https://observador.pt/2026/10/12/bolseiros-ocupacionais-reivindicam-melhores-condicoes-laborais-nos-acores/"
+      "2026-11-03 08:03",
+      "RTP Notícias",
+      "Moçambique quer 67.327 empresas inscritas na Segurança Social obrigatória até 2030",
+      "https://www.rtp.pt/noticias/economia/mocambique-quer-67327-empresas-inscritas-na-seguranca-social-obrigatoria-ate-2030_n1776503"
      ]
     ]
    },
-   "amalia": {
-    "assunto": "Proteção Social e Trabalho em Condições Extremas",
-    "resumo": "A Comissão discute a aprovação de medidas legislativas para proteger trabalhadores em condições meteorológicas extremas e garantir direitos sociais em situações de calamidade. São debatidos relatórios sobre projetos de lei, resoluções e uma petição relacionada com pensões bancárias.",
-    "uo": [],
-    "justificacao": "A DAPL apoia o processo legislativo e a análise de conformidade dos textos com boas práticas de legística.",
-    "expressoes": [
-     "Comissão de Trabalho, Segurança Social e Inclusão",
-     "Projeto de Lei n.º 85/XVII/1.ª",
-     "Calamidade",
-     "Licença Parental Inicial",
-     "Caixa Geral de Aposentações"
-    ]
-   },
-   "varrimento": "2026-12-02-48792-ministra-do-trabalho-solidariedade-e-segura",
-   "alterado": "2026-11-28"
+   "varrimento": "2026-12-02-48822-ministra-do-trabalho-solidariedade-e-segura"
   },
   {
    "tema": "Comissão de Educação e Ciência",
    "data": "2026-12-02",
    "hora": "13h45",
    "interveniente": "",
-   "tipoLabel": "Comissão de Educação e Ciência · Reunião n.º 30",
+   "tipoLabel": "Comissão de Educação e Ciência · Reunião n.º 30 · Sala 8",
    "resumo": "Reunião com José Bravo Nico, docente da Universidade de Évora e Diretor do Curso de Licenciatura em Ciências da Educação e uma delagação de alunos da respetiva unidade curricular denominada Educação e Instituições Políticas, no âmbito da qual se estuda a responsabilidade e o papel da AR nas política",
    "ordemTrabalhos": "Reunião com José Bravo Nico, docente da Universidade de Évora e Diretor do Curso de Licenciatura em Ciências da Educação e uma delagação de alunos da respetiva unidade curricular denominada Educação e Instituições Políticas, no âmbito da qual se estuda a responsabilidade e o papel da AR nas políticas educativas portuguesas",
    "orgao": "Comissão de Educação e Ciência",
@@ -6696,7 +6779,7 @@
    "data": "2026-12-02",
    "hora": "14h00",
    "interveniente": "",
-   "tipoLabel": "Comissão de Transparência e Estatuto dos Deputados · Reunião n.º 9",
+   "tipoLabel": "Comissão de Transparência e Estatuto dos Deputados · Reunião n.º 9 · Sala 4",
    "resumo": "1 – Apreciação e votação da ata n.º 8, correspondente à reunião de 20 de outubro de 2026;\n 2 – Deliberação sobre a admissibilidade de participação(ões) e denúncia(s) enviadas à Comissão (matéria reservada);\n 3 – Outros assuntos.",
    "ordemTrabalhos": "1 – Apreciação e votação da ata n.º 8, correspondente à reunião de 20 de outubro de 2026;\n 2 – Deliberação sobre a admissibilidade de participação(ões) e denúncia(s) enviadas à Comissão (matéria reservada);\n 3 – Outros assuntos.",
    "orgao": "Comissão de Transparência e Estatuto dos Deputados",
@@ -6769,7 +6852,7 @@
    "data": "2026-12-02",
    "hora": "14h00",
    "interveniente": "",
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 17",
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 17 · Sala 6",
    "resumo": "Ponto da situação da atualização da plataforma;\n Identificação da lista de entidades a inscrever oficiosamente ;\n Resolução de questões interpretativas/de aplicação recebidas ;\n Planeamento de sessões de apresentação e aviso a emitir acerca da entrada em funcionamento faseada;\n Outros assuntos.",
    "ordemTrabalhos": "Ponto da situação da atualização da plataforma;\n Identificação da lista de entidades a inscrever oficiosamente ;\n Resolução de questões interpretativas/de aplicação recebidas ;\n Planeamento de sessões de apresentação e aviso a emitir acerca da entrada em funcionamento faseada;\n Outros assuntos.",
    "orgao": "Grupo de Trabalho para a Implementação da Lei n.º 5-A 2026, de 28 de janeiro - Representação de Interesses",
@@ -6931,7 +7014,7 @@
    "data": "2026-12-02",
    "hora": "14h30",
    "interveniente": "",
-   "tipoLabel": "Comissão de Transparência e Estatuto dos Deputados · Reunião n.º 60",
+   "tipoLabel": "Comissão de Transparência e Estatuto dos Deputados · Reunião n.º 60 · Sala 4",
    "resumo": "1 – Apreciação e votação da ata 59, correspondente à reunião da Comissão de 17 de novembro de 2026;\n 2 – Apreciação e votação do relatório sobre o Projeto de Lei 746/XVII/2.ª (BE) - Reforça a eficácia da fiscalização das obrigações declarativas dos titulares de cargos políticos e altos cargos públic",
    "ordemTrabalhos": "1 – Apreciação e votação da ata 59, correspondente à reunião da Comissão de 17 de novembro de 2026;\n 2 – Apreciação e votação do relatório sobre o Projeto de Lei 746/XVII/2.ª (BE) - Reforça a eficácia da fiscalização das obrigações declarativas dos titulares de cargos políticos e altos cargos públicos e resolve o vazio de competência sobre as obrigações anteriores à entrada em funcionamento da Entidade para a Transparência, procedendo à sexta alteração à Lei n.º 52/2019, de 31 de julho – Relator: Deputado Rodrigo Alves Taxa (CH);\n 3 – Apreciação e votação de parecer(es) sobre levantamento de imunidade parlamentar (matéria reservada) - Autor do parecer: Deputado José Barreira Soares (CH);\n 4 – Apreciação e votação do relatório sobre a aplicação do Código de Conduta dos Deputados à Assembleia da República (matéria reservada) - Relator: Deputado Rui Rocha (IL);\n 5 – Deliberação sobre a admissibilidade e distribuição de participações e denúncias enviadas à Comissão (matéria reservada);\n 6 – Outros assuntos.",
    "orgao": "Comissão de Transparência e Estatuto dos Deputados",
@@ -7429,7 +7512,7 @@
    "data": "2026-12-02",
    "hora": "17h00",
    "interveniente": "",
-   "tipoLabel": "Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 · Reunião n.º 3",
+   "tipoLabel": "Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 · Reunião n.º 3 · Sala 2",
    "resumo": "A comissão parlamentar investiga falhas na classificação digital dos exames nacionais, com foco em decisões e responsabilidades. A investigação abrange contratações e potenciais irregularidades na conceção e execução.",
    "ordemTrabalhos": "Após Plenário \n 1. Apreciação e votação da ata da reunião n.º 2, de 27 de outubro de 2026;\n2. Deliberação sobre a metodologia para a realização das audições aprovadas;\n3. Designação de relator, nos termos do artigo 10.º do Regime Jurídico dos Inquéritos Parlamentares;\n4. Deliberação sobre a prossecução do inquérito parlamentar na sequência da informação da Procuradoria-Geral da República sobre os processos judiciais em curso, nos termos do artigo 5.º do Regime Jurídico dos Inquéritos Parlamentares;\n5. Deliberação sobre a suspensão dos trabalhos da Comissão entre os dias 3 de dezembro de 2026 e 5 de janeiro de 2027;\n6. Outros Assuntos.",
    "orgao": "Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026",
@@ -7469,34 +7552,52 @@
     "inflação de notas"
    ],
    "cobertura": {
-    "n": 62,
-    "n7": 1,
+    "n": 65,
+    "n7": 4,
     "n7ant": 2,
     "dias": 60,
     "ref": "2026-11-30",
     "metodo": "expressoes",
-    "ultima": "2026-11-30 00:01",
+    "ultima": "2026-11-30 08:33",
     "ultimas": [
      {
       "data": "2026-11-30",
-      "fonte": "Expresso",
-      "titulo": "Exames nacionais: Ministério da Educação forçado a entregar documentos a movimento de professores",
-      "url": "https://expresso.pt/educacao/2026-11-30-exames-nacionais-ministerio-da-educacao-forcado-a-entregar-documentos-a-movimento-de-professores-8cb569d6"
+      "fonte": "Observador",
+      "titulo": "CADA dá razão à Missão Escola Pública sobre exames nacionais",
+      "url": "https://observador.pt/2026/11/30/cada-deu-razao-a-queixa-da-missao-escola-publica-no-acesso-a-informacao-sobre-exames-nacionais/"
      },
      {
-      "data": "2026-11-18",
-      "fonte": "Público",
-      "titulo": "A análise do PÚBLICO sobre a inflação de notas não permite sustentar a conclusão anunciada",
-      "url": "https://www.publico.pt/2026/11/18/opiniao/opiniao/analise-publico-inflacao-notas-nao-permite-sustentar-conclusao-anunciada-2195156"
+      "data": "2026-11-30",
+      "fonte": "SIC Notícias",
+      "titulo": "Exames nacionais: Ministério da Educação obrigado a divulgar documentos sobre digitalização das provas",
+      "url": "https://sicnoticias.pt/pais/educacao/2026-11-30-cada-da-razao-a-missao-escola-publica-e-obriga-ministerio-a-revelar-documentos-sobre-exames-nacionais-78a31ef7"
      },
      {
-      "data": "2026-11-17",
-      "fonte": "Expresso",
-      "titulo": "Professores de Educação Física recusam “inflação de notas” e defendem exame nacional à disciplina",
-      "url": "https://expresso.pt/educacao/2026-11-17-professores-de-educacao-fisica-recusam-inflacao-de-notas-e-defendem-exame-nacional-a-disciplina-d51a806a"
+      "data": "2026-11-30",
+      "fonte": "RTP Notícias",
+      "titulo": "Missão Escola Pública divulga parecer que lhe dá razão no acesso a informação sobre exames",
+      "url": "https://www.rtp.pt/noticias/pais/missao-escola-publica-divulga-parecer-que-lhe-da-razao-no-acesso-a-informacao-sobre-exames_n1782437"
      }
     ],
     "todas": [
+     [
+      "2026-11-30 08:33",
+      "Observador",
+      "CADA dá razão à Missão Escola Pública sobre exames nacionais",
+      "https://observador.pt/2026/11/30/cada-deu-razao-a-queixa-da-missao-escola-publica-no-acesso-a-informacao-sobre-exames-nacionais/"
+     ],
+     [
+      "2026-11-30 06:47",
+      "SIC Notícias",
+      "Exames nacionais: Ministério da Educação obrigado a divulgar documentos sobre digitalização das provas",
+      "https://sicnoticias.pt/pais/educacao/2026-11-30-cada-da-razao-a-missao-escola-publica-e-obriga-ministerio-a-revelar-documentos-sobre-exames-nacionais-78a31ef7"
+     ],
+     [
+      "2026-11-30 05:20",
+      "RTP Notícias",
+      "Missão Escola Pública divulga parecer que lhe dá razão no acesso a informação sobre exames",
+      "https://www.rtp.pt/noticias/pais/missao-escola-publica-divulga-parecer-que-lhe-da-razao-no-acesso-a-informacao-sobre-exames_n1782437"
+     ],
      [
       "2026-11-30 00:01",
       "Expresso",
@@ -9019,7 +9120,7 @@
    "data": "2026-12-03",
    "hora": "14h00",
    "interveniente": "",
-   "tipoLabel": "Comissão de Educação e Ciência · Reunião n.º 60",
+   "tipoLabel": "Comissão de Educação e Ciência · Reunião n.º 60 · Sala 5",
    "resumo": "A Comissão de Educação e Ciência discute o cancelamento de programas de financiamento científico e as implicações para a investigação. Os deputados questionam o Governo sobre o futuro do emprego científico e a integridade dos dados escolares.",
    "ordemTrabalhos": "Aprovação da proposta de Ordem do Dia\n Aprovação das atas das reuniões anteriores\n Comunicações da Presidente\n Discussão e votação do Projeto de Voto da Comissão de Educação e Ciência, alternativo ao Projeto de Voto n.º 796/XVII/2 (PSD) - De congratulação pelo 50.º aniversário da Universidade dos Açores\n Discussão e votação do requerimento do Grupo Parlamentar do PS para «audição, com carácter de urgência, do Ministro da Educação, Ciência e Inovação, Fernando Alexandre, e da Secretária de Estado da Ciência e Inovação, Helena Canhão, sobre o cancelamento da 2.ª edição do programa FCT-Tenure e a descontinuação do programa Aliança Ciência»\n Discussão e votação do requerimento do Grupo Parlamentar do CH para «audição urgente do Ministro da Educação, Ciência e Inovação sobre os compromissos de financiamento do emprego científico, a avaliação dos programas FCT-Tenure e Aliança Ciência e as medidas previstas para a sua continuidade » \n Discussão e votação do requerimento do Grupo Parlamentar do CH para «audição urgente do Senhor Ministro da Educação, Ciência e Inovação, sobre as celebrações de Natal nas escolas públicas e as orientações da tutela para o ano letivo de 2026/2027 » \n Apreciação e votação da admissibilidade da Petição n.º 238/XVII/2.ª – Pela exatidão e integridade dos dados pessoais dos pais nos sistemas de informação escolares (INOVAR) \n Baixou à Comissão em 09/10\n 1.º Peticionário: Andrei Levitschi\n n.º de assinaturas: 5\n Outros assuntos\n Datas das próximas reuniões",
    "orgao": "Comissão de Educação e Ciência",
@@ -9234,7 +9335,7 @@
    "data": "2026-12-03",
    "hora": "14h00",
    "interveniente": "",
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 23",
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 23 · Sala 6",
    "resumo": "Audição dos primeiros subscritores da Petição n.º 205/XVII/1.ª – Pela obrigação do cumprimento dos prazos legais para decisão dos processos de nacionalidade portuguesa\n Relator: Deputado Nuno Jorge Gonçalves (PSD)\n Subscritores\n João Roseira\nRenato Castro",
    "ordemTrabalhos": "Audição dos primeiros subscritores da Petição n.º 205/XVII/1.ª – Pela obrigação do cumprimento dos prazos legais para decisão dos processos de nacionalidade portuguesa\n Relator: Deputado Nuno Jorge Gonçalves (PSD)\n Subscritores\n João Roseira\nRenato Castro",
    "orgao": "Grupo de Trabalho - Audição de Peticionários e Audiências",
@@ -9291,14 +9392,20 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 26,
-    "n7": 21,
+    "n": 27,
+    "n7": 22,
     "n7ant": 1,
     "dias": 60,
     "ref": "2026-11-30",
     "metodo": "expressoes",
-    "ultima": "2026-11-28 22:15",
+    "ultima": "2026-11-30 06:56",
     "ultimas": [
+     {
+      "data": "2026-11-30",
+      "fonte": "ECO",
+      "titulo": "Carneiro endurece a oposição a Montenegro, mas trava à porta de uma crise",
+      "url": "https://eco.sapo.pt/2026/11/30/carneiro-endurece-a-oposicao-a-montenegro-mas-trava-a-porta-de-uma-crise/"
+     },
      {
       "data": "2026-11-28",
       "fonte": "Público",
@@ -9310,15 +9417,15 @@
       "fonte": "RTP Notícias",
       "titulo": "Carneiro acusa primeiro-ministro de afrontar o país e pede intervenção de Seguro",
       "url": "https://www.rtp.pt/noticias/pais/carneiro-acusa-primeiro-ministro-de-afrontar-o-pais-e-pede-intervencao-de-seguro_v1782290"
-     },
-     {
-      "data": "2026-11-28",
-      "fonte": "Público",
-      "titulo": "IVA Zero: Carneiro não esclarece como vota cabaz do Chega e fica a aguardar decisão de Belém",
-      "url": "https://www.publico.pt/2026/11/28/politica/noticia/iva-zero-carneiro-nao-esclarece-vota-cabaz-chega-fica-aguardar-decisao-belem-2196661"
      }
     ],
     "todas": [
+     [
+      "2026-11-30 06:56",
+      "ECO",
+      "Carneiro endurece a oposição a Montenegro, mas trava à porta de uma crise",
+      "https://eco.sapo.pt/2026/11/30/carneiro-endurece-a-oposicao-a-montenegro-mas-trava-a-porta-de-uma-crise/"
+     ],
      [
       "2026-11-28 22:15",
       "Público",
@@ -9502,9 +9609,9 @@
    "data": "2026-12-03",
    "hora": "17h00",
    "interveniente": "",
-   "tipoLabel": "Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P. · Reunião n.º 43",
+   "tipoLabel": "Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P. · Reunião n.º 43 · Sala 6",
    "resumo": "A comissão parlamentar de inquérito examina a gestão e o desempenho do INEM, I.P., face a alegações de irregularidades. Discute-se a transparência e a responsabilização na área da emergência médica.",
-   "ordemTrabalhos": "Parte I \n Apreciação e votação da ata n.º 42, referente à reunião do dia 8 de setembro;\n Discussão e votação do requerimento apresentado pelos Deputados do grupo parlamentar do PS para audição da Ministra da Saúde;\n Apreciação e votação do requerimento apresentado por Ana Sofia Sousa Santos para realização da sua audição sem captação de imagem;\n Outros assuntos.\n Parte II \n Audições, ao abrigo do n.º 1 do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares de:\n - António Carlos Caeiro Carapeto , na qualidade de Inspetor-Geral das Atividades em Saúde (IGAS), desde setembro de 2020.\n - Sérgio Dias Janeiro , na qualidade de Presidente do Conselho Diretivo do INEM, de julho de 2024 a novembro de 2025;",
+   "ordemTrabalhos": "Parte I \n Apreciação e votação da ata n.º 42, referente à reunião do dia 8 de setembro;\n Discussão e votação do requerimento apresentado pelos Deputados do grupo parlamentar do PS para audição da Ministra da Saúde;\n Apreciação e votação do requerimento apresentado por Ana Sofia Sousa Santos para realização da sua audição sem captação de imagem;\n Outros assuntos.\n Parte II \n Audições, ao abrigo do n.º 1 do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares de:\n - António Carlos Caeiro Carapeto , na qualidade de Inspetor-Geral das Atividades em Saúde (IGAS), desde setembro de 2020;\n - Sérgio Dias Janeiro , na qualidade de Presidente do Conselho Diretivo do INEM, de julho de 2024 a novembro de 2025;",
    "orgao": "Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P.",
    "id_ar": 48781,
    "chave": "ar-48781",
@@ -9610,7 +9717,8 @@
      "Diário da República"
     ]
    },
-   "varrimento": "2026-12-03-48781-ministra-da-sa-de-instituto-nacional-de-eme"
+   "varrimento": "2026-12-03-48781-ministra-da-sa-de-instituto-nacional-de-eme",
+   "alterado": "2026-11-30"
   },
   {
    "tema": "Incêndios Rurais",
@@ -9899,7 +10007,7 @@
    "data": "2026-12-04",
    "hora": "09h00",
    "interveniente": "",
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 24",
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 24 · Sala 6",
    "resumo": "Audição do primeiro subscritor da Petição n.º 220/XVII/1.ª – Nacionalidade Portuguesa - Regime de Transição Lei Orgânica n.º 1/2026, de 18 de maio \n Relator: Deputado Nuno Jorge Gonçalves (PSD)\n Subscritor\n Célio César Sauer Júnior",
    "ordemTrabalhos": "Audição do primeiro subscritor da Petição n.º 220/XVII/1.ª – Nacionalidade Portuguesa - Regime de Transição Lei Orgânica n.º 1/2026, de 18 de maio \n Relator: Deputado Nuno Jorge Gonçalves (PSD)\n Subscritor\n Célio César Sauer Júnior",
    "orgao": "Grupo de Trabalho - Audição de Peticionários e Audiências",

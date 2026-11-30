@@ -6,18 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48790@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T134500Z
 DTEND:20261202T154500Z
 SUMMARY:AR · Comissão de Educação e Ciência
-LOCATION:Assembleia da República
-DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 30\nSínte
- se: Reunião com José Bravo Nico\, docente da Universidade de Évora e D
- iretor do Curso de Licenciatura em Ciências da Educação e uma delagaç
- ão de…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/8CE
- C/Paginas/default.aspx\nEmissões em direto (quando houver): https://cana
- l.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHo
- ra de fim indicativa\; a agenda da AR pode mudar.
+LOCATION:Assembleia da República · Sala 8
+DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 30 · Sala
+  8\nSíntese: Reunião com José Bravo Nico\, docente da Universidade de 
+ Évora e Diretor do Curso de Licenciatura em Ciências da Educação e um
+ a delagação de…\nPágina na AR: https://www.parlamento.pt/sites/com/X
+ VIILeg/8CEC/Paginas/default.aspx\nEmissões em direto (quando houver): ht
+ tps://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-pr
+ eview/\nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Paginas/default.aspx
 TRANSP:TRANSPARENT
 END:VEVENT

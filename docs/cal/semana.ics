@@ -6,28 +6,28 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview · 30 de novembro a 6 de dezembro de 2026
 BEGIN:VEVENT
 UID:ar-48747@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Comissão de Assuntos Constitucionais\, Direitos\, Liberdade
  s e Garantias
-LOCATION:Assembleia da República
+LOCATION:Assembleia da República · Sala 6
 DESCRIPTION:Comissão de Assuntos Constitucionais\, Direitos\, Liberdades 
- e Garantias · Reunião n.º 111\nGoverno: Ministro da Defesa · Ministro
-  da Administração Interna e ao Diretor Nacional da Polícia de Seguran
- ça Pública e mais 1 membro do Governo\nSíntese: Distribuição de inic
- iativas legislativas: nomeação de relatores e deliberação sobre consu
- ltas a promover\nPágina na AR: https://www.parlamento.pt/sites/com/XVIIL
- eg/1CACDLG/Paginas/default.aspx\nEmissões em direto (quando houver): htt
- ps://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-pre
- view/\nHora de fim indicativa\; a agenda da AR pode mudar.
+ e Garantias · Reunião n.º 111 · Sala 6\nGoverno: Ministro da Defesa 
+ · Ministro da Administração Interna e ao Diretor Nacional da Polícia 
+ de Segurança Pública e mais 1 membro do Governo\nSíntese: Distribuiç
+ ão de iniciativas legislativas: nomeação de relatores e deliberação 
+ sobre consultas a promover\nPágina na AR: https://www.parlamento.pt/site
+ s/com/XVIILeg/1CACDLG/Paginas/default.aspx\nEmissões em direto (quando h
+ ouver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.githu
+ b.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.as
  px
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48801@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Regime fiscal para pensionistas emigrantes
@@ -46,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48749@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Ministra da Cultura\, Juventude e Desporto: Audição da Min
@@ -67,7 +67,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48789@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Ministra da Saúde «sobre a situação dos serviços de urg
@@ -92,45 +92,45 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48785@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T110000Z
 DTEND:20261202T130000Z
 SUMMARY:AR · Recuperação pós-cheias e atribuição de apoios
-LOCATION:Assembleia da República
+LOCATION:Assembleia da República · Sala 7
 DESCRIPTION:Comissão da Reforma do Estado e Poder Local · Reunião n.º 
- 64\nSíntese: Parte I – 11h00\; Audição da Presidente da Comunidade I
- ntermunicipal do Alentejo Litoral\, Clarisse Campos\, a requerimento do P
- S e a…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/13CR
- EPL/Paginas/default.aspx\nEmissões em direto (quando houver): https://ca
- nal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\n
- Hora de fim indicativa\; a agenda da AR pode mudar.
+ 64 · Sala 7\nSíntese: Parte I – 11h00\; Audição da Presidente da Co
+ munidade Intermunicipal do Alentejo Litoral\, Clarisse Campos\, a requeri
+ mento do PS e a…\nPágina na AR: https://www.parlamento.pt/sites/com/XV
+ IILeg/13CREPL/Paginas/default.aspx\nEmissões em direto (quando houver): 
+ https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-
+ preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/13CREPL/Paginas/default.as
  px
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48780@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T110000Z
 DTEND:20261202T130000Z
 SUMMARY:AR · Audiência com a Direção da Comissão de Concorrência da 
  ICC Portugal
-LOCATION:Assembleia da República
+LOCATION:Assembleia da República · Sala 5
 DESCRIPTION:Comissão de Economia e Coesão Territorial · Reunião n.º 5
- 6\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Pagin
- as/default.aspx\nEmissões em direto (quando houver): https://canal.parla
- mento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de f
- im indicativa\; a agenda da AR pode mudar.
+ 6 · Sala 5\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/6
+ CECT/Paginas/default.aspx\nEmissões em direto (quando houver): https://c
+ anal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\
+ nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ar-48792@ar-preview
-DTSTAMP:20261130T094539Z
+UID:ar-48822@ar-preview
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T113000Z
 DTEND:20261202T133000Z
 SUMMARY:AR · Ministra do Trabalho\, Solidariedade e Segurança Social\, P
- rof: Proteção Social e Trabalho em Condições Extremas
+ rof: Proteção Social e Segurança no Trabalho
 LOCATION:Assembleia da República
 DESCRIPTION:Comissão de Trabalho\, Segurança Social e Inclusão · Reuni
  ão n.º 78\nGoverno: Ministra do Trabalho\, Solidariedade e Segurança S
@@ -146,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48776@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T140000Z
 DTEND:20261202T160000Z
 SUMMARY:AR · Alterações Climáticas e Ambiente
@@ -164,24 +164,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48779@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T140000Z
 DTEND:20261202T160000Z
 SUMMARY:AR · Audição do primeiro peticionário da Petição n.º 213/XV
  II/1.ª – Pela Revisão dos Critérios de Elegibilidade…
-LOCATION:Assembleia da República
+LOCATION:Assembleia da República · Sala 5
 DESCRIPTION:Comissão de Economia e Coesão Territorial · Reunião n.º 2
- 4\nSíntese: Daniel Pereira Ferreira Gonçalves– primeiro peticionário
- \nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Pagina
- s/default.aspx\nEmissões em direto (quando houver): https://canal.parlam
- ento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fi
- m indicativa\; a agenda da AR pode mudar.
+ 4 · Sala 5\nSíntese: Daniel Pereira Ferreira Gonçalves– primeiro pet
+ icionário\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/6C
+ ECT/Paginas/default.aspx\nEmissões em direto (quando houver): https://ca
+ nal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\n
+ Hora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48745@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T150000Z
 DTEND:20261202T170000Z
 SUMMARY:AR · Alterações à designação dos membros dos órgãos de adm
@@ -198,7 +198,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48820@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T170000Z
 DTEND:20261202T190000Z
 SUMMARY:AR · Incêndios Rurais
@@ -214,24 +214,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48819@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T170000Z
 DTEND:20261202T190000Z
 SUMMARY:AR · Classificação digital dos exames nacionais 2025-2026
-LOCATION:Assembleia da República
+LOCATION:Assembleia da República · Sala 2
 DESCRIPTION:Comissão Parlamentar de Inquérito relativa às decisões\, c
  ontratações e responsabilidades na conceção e execução da classific
- ação digital dos exames nacionais de 2025 e 2026 · Reunião n.º 3\nS
- íntese: Após Plenário\; Deliberação sobre a metodologia para a reali
- zação das audições aprovadas\nEmissões em direto (quando houver): ht
- tps://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-pr
- eview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+ ação digital dos exames nacionais de 2025 e 2026 · Reunião n.º 3 · 
+ Sala 2\nSíntese: Após Plenário\; Deliberação sobre a metodologia par
+ a a realização das audições aprovadas\nEmissões em direto (quando ho
+ uver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github
+ .io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://canal.parlamento.pt/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48802@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261202T180000Z
 DTEND:20261202T200000Z
 SUMMARY:AR · Intervenção de Luís Neves na Polícia Judiciária
@@ -249,7 +249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48777@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261203T140000Z
 DTEND:20261203T160000Z
 SUMMARY:AR · Audição de Peticionários (Relator: Deputado Pedro Roque (
@@ -266,27 +266,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48803@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261203T140000Z
 DTEND:20261203T160000Z
 SUMMARY:AR · Ministro da Educação\, Ciência e Inovação\, Fernando Al
  exandre: Programa FCT-Tenure e Aliança Ciência
-LOCATION:Assembleia da República
-DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 60\nGovern
- o: Ministro da Educação\, Ciência e Inovação\, Fernando Alexandre ·
-  Secretária de Estado da Ciência e Inovação\, Helena Canhão\nSíntes
- e: Discussão e votação do Projeto de Voto da Comissão de Educação e
-  Ciência\, alternativo ao Projeto de Voto n.º 796/XVII/2 (PSD) - De…\
- nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Paginas/
- default.aspx\nEmissões em direto (quando houver): https://canal.parlamen
- to.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim 
- indicativa\; a agenda da AR pode mudar.
+LOCATION:Assembleia da República · Sala 5
+DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 60 · Sala
+  5\nGoverno: Ministro da Educação\, Ciência e Inovação\, Fernando Al
+ exandre · Secretária de Estado da Ciência e Inovação\, Helena Canhã
+ o\nSíntese: Discussão e votação do Projeto de Voto da Comissão de Ed
+ ucação e Ciência\, alternativo ao Projeto de Voto n.º 796/XVII/2 (PSD
+ ) - De…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/8CE
+ C/Paginas/default.aspx\nEmissões em direto (quando houver): https://cana
+ l.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHo
+ ra de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Paginas/default.aspx
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48732@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261203T150000Z
 DTEND:20261203T170000Z
 SUMMARY:AR · IVA dos alimentos e pensões
@@ -302,25 +302,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48781@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261203T170000Z
 DTEND:20261203T190000Z
 SUMMARY:AR · Ministra da Saúde: Instituto Nacional de Emergência Médic
  a\, I.P.
-LOCATION:Assembleia da República
+LOCATION:Assembleia da República · Sala 6
 DESCRIPTION:Comissão Parlamentar de Inquérito ao Instituto Nacional de E
- mergência Médica\, I.P. · Reunião n.º 43\nGoverno: Ministra da Saúd
- e\nSíntese: Discussão e votação do requerimento apresentado pelos Dep
- utados do grupo parlamentar do PS para audição\nEmissões em direto (qu
- ando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov
- .github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode muda
- r.
+ mergência Médica\, I.P. · Reunião n.º 43 · Sala 6\nGoverno: Ministr
+ a da Saúde\nSíntese: Discussão e votação do requerimento apresentado
+  pelos Deputados do grupo parlamentar do PS para audição\nEmissões em 
+ direto (quando houver): https://canal.parlamento.pt/\nAR Preview: https:/
+ /upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR
+  pode mudar.
 URL:https://canal.parlamento.pt/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48821@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261203T170000Z
 DTEND:20261203T190000Z
 SUMMARY:AR · Incêndios Rurais
@@ -336,7 +336,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48730@ar-preview
-DTSTAMP:20261130T094539Z
+DTSTAMP:20261130T121458Z
 DTSTART:20261204T100000Z
 DTEND:20261204T120000Z
 SUMMARY:AR · Equilíbrio de género em cargos dirigentes
