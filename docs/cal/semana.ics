@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview · 30 de novembro a 6 de dezembro de 2026
 BEGIN:VEVENT
 UID:ar-48800@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T090000Z
 DTEND:20261202T110000Z
 SUMMARY:AR · Comissão de Infraestruturas\, Mobilidade e Habitação
@@ -23,7 +23,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48747@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Comissão de Assuntos Constitucionais\, Direitos\, Liberdade
@@ -42,7 +42,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48786@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Comissão de Agricultura e Pescas
@@ -60,7 +60,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48801@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Regime fiscal para pensionistas emigrantes
@@ -79,27 +79,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48749@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Ministra da Cultura\, Juventude e Desporto: Audição da Min
  istra da Cultura e Juventude e Desporto
-LOCATION:Assembleia da República
+LOCATION:Assembleia da República · Sala 1
 DESCRIPTION:Comissão de Cultura\, Comunicação\, Juventude e Desporto ·
-  Reunião n.º 58\nGoverno: Ministra da Cultura\, Juventude e Desporto\nS
- íntese: Audição regimental da Senhora Ministra da Cultura\, Juventude 
- e Desporto ao abrigo do n.º 5 do artigo 104.º do Regimento da Assemblei
- a da…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/12CCC
- JD/Paginas/default.aspx\nEmissões em direto (quando houver): https://can
- al.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nH
- ora de fim indicativa\; a agenda da AR pode mudar.
+  Reunião n.º 58 · Sala 1\nGoverno: Ministra da Cultura\, Juventude e D
+ esporto\nSíntese: Audição regimental da Senhora Ministra da Cultura\, 
+ Juventude e Desporto ao abrigo do n.º 5 do artigo 104.º do Regimento da
+  Assembleia da…\nPágina na AR: https://www.parlamento.pt/sites/com/XVI
+ ILeg/12CCCJD/Paginas/default.aspx\nEmissões em direto (quando houver): h
+ ttps://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-p
+ review/\nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/12CCCJD/Paginas/default.as
  px
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48789@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Requerimentos de audição da Ministra da Saúde (PS\, CH)
@@ -116,7 +116,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48785@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T110000Z
 DTEND:20261202T130000Z
 SUMMARY:AR · Recuperação pós-cheias e atribuição de apoios
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48780@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T110000Z
 DTEND:20261202T130000Z
 SUMMARY:AR · Audiência com a Direção da Comissão de Concorrência da 
@@ -150,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48822@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T113000Z
 DTEND:20261202T133000Z
 SUMMARY:AR · Requerimento de audição da Ministra do Trabalho (CH) — P
@@ -170,7 +170,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48776@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T140000Z
 DTEND:20261202T160000Z
 SUMMARY:AR · Alterações Climáticas e Ambiente
@@ -188,7 +188,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48779@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T140000Z
 DTEND:20261202T160000Z
 SUMMARY:AR · Audição do primeiro peticionário da Petição n.º 213/XV
@@ -205,7 +205,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48745@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T150000Z
 DTEND:20261202T170000Z
 SUMMARY:AR · Alterações à designação dos membros dos órgãos de adm
@@ -222,24 +222,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48820@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T170000Z
 DTEND:20261202T190000Z
 SUMMARY:AR · Incêndios Rurais
-LOCATION:Assembleia da República
+LOCATION:Assembleia da República · Sala 1
 DESCRIPTION:Comissão Parlamentar de Inquérito aos Negócios dos Incêndi
- os Rurais · Reunião n.º 53\nSíntese: Discussão e votação das atas 
- das reuniões n.ºs 30 e 31\, respetivamente de 24 e 25 de junho\nPágina
-  na AR: https://agenda.parlamento.pt/?contentAnchor=48820\nEmissões em d
- ireto (quando houver): https://canal.parlamento.pt/\nAR Preview: https://
- upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR 
- pode mudar.
+ os Rurais · Reunião n.º 53 · Sala 1\nSíntese: Discussão e votação
+  das atas das reuniões n.ºs 30 e 31\, respetivamente de 24 e 25 de junh
+ o\nPágina na AR: https://agenda.parlamento.pt/?contentAnchor=48820\nEmis
+ sões em direto (quando houver): https://canal.parlamento.pt/\nAR Preview
+ : https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a age
+ nda da AR pode mudar.
 URL:https://agenda.parlamento.pt/?contentAnchor=48820
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48819@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T170000Z
 DTEND:20261202T190000Z
 SUMMARY:AR · Classificação digital dos exames nacionais 2025-2026
@@ -257,7 +257,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48802@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T180000Z
 DTEND:20261202T200000Z
 SUMMARY:AR · Intervenção de Luís Neves na Polícia Judiciária
@@ -276,7 +276,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48777@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261203T140000Z
 DTEND:20261203T160000Z
 SUMMARY:AR · Audição de Peticionários (Relator: Deputado Pedro Roque (
@@ -293,7 +293,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48803@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261203T140000Z
 DTEND:20261203T160000Z
 SUMMARY:AR · Requerimentos de audição do Ministro da Educação (PS\, C
@@ -312,7 +312,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48732@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261203T150000Z
 DTEND:20261203T170000Z
 SUMMARY:AR · IVA dos alimentos e pensões
@@ -329,7 +329,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48781@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261203T170000Z
 DTEND:20261203T190000Z
 SUMMARY:AR · Requerimento de audição da Ministra da Saúde (PS) — Ins
@@ -347,24 +347,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48821@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261203T170000Z
 DTEND:20261203T190000Z
 SUMMARY:AR · Incêndios Rurais
-LOCATION:Assembleia da República
+LOCATION:Assembleia da República · Sala 1
 DESCRIPTION:Comissão Parlamentar de Inquérito aos Negócios dos Incêndi
- os Rurais · Reunião n.º 54\nSíntese: Audição\, ao abrigo do artigo 
- 16.º do Regime Jurídico dos Inquéritos Parlamentares\, do Tenente-Gene
- ral Piloto-Aviador António Carlos da…\nPágina na AR: https://agenda.p
- arlamento.pt/?contentAnchor=48821\nEmissões em direto (quando houver): h
- ttps://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-p
- review/\nHora de fim indicativa\; a agenda da AR pode mudar.
+ os Rurais · Reunião n.º 54 · Sala 1\nSíntese: Audição\, ao abrigo 
+ do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares\, do Te
+ nente-General Piloto-Aviador António Carlos da…\nPágina na AR: https:
+ //agenda.parlamento.pt/?contentAnchor=48821\nEmissões em direto (quando 
+ houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.gith
+ ub.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://agenda.parlamento.pt/?contentAnchor=48821
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48730@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261204T100000Z
 DTEND:20261204T120000Z
 SUMMARY:AR · Equilíbrio de género em cargos dirigentes

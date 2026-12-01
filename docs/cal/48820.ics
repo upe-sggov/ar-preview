@@ -6,18 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48820@ar-preview
-DTSTAMP:20261130T204011Z
+DTSTAMP:20261201T082848Z
 DTSTART:20261202T170000Z
 DTEND:20261202T190000Z
 SUMMARY:AR · Incêndios Rurais
-LOCATION:Assembleia da República
+LOCATION:Assembleia da República · Sala 1
 DESCRIPTION:Comissão Parlamentar de Inquérito aos Negócios dos Incêndi
- os Rurais · Reunião n.º 53\nSíntese: Discussão e votação das atas 
- das reuniões n.ºs 30 e 31\, respetivamente de 24 e 25 de junho\nPágina
-  na AR: https://agenda.parlamento.pt/?contentAnchor=48820\nEmissões em d
- ireto (quando houver): https://canal.parlamento.pt/\nAR Preview: https://
- upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR 
- pode mudar.
+ os Rurais · Reunião n.º 53 · Sala 1\nSíntese: Discussão e votação
+  das atas das reuniões n.ºs 30 e 31\, respetivamente de 24 e 25 de junh
+ o\nPágina na AR: https://agenda.parlamento.pt/?contentAnchor=48820\nEmis
+ sões em direto (quando houver): https://canal.parlamento.pt/\nAR Preview
+ : https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a age
+ nda da AR pode mudar.
 URL:https://agenda.parlamento.pt/?contentAnchor=48820
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -47,7 +47,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -81,7 +81,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -115,7 +115,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -154,7 +154,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -188,7 +188,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -219,10 +219,10 @@
    "ligacoes": [],
    "cobertura": {
     "n": 8,
-    "n7": 2,
+    "n7": 1,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-11-26 18:58",
     "ultimas": [
@@ -324,7 +324,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -358,7 +358,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -392,7 +392,7 @@
     "n7": 17,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-11-26 18:39",
     "ultimas": [
@@ -604,7 +604,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -642,7 +642,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -679,7 +679,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -717,7 +717,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -726,6 +726,54 @@
   }
  ],
  "calendarizacao": [
+  {
+   "data": "2026-11-18",
+   "diaSemana": "Quarta-feira",
+   "atividade": "Reunião Plenária (OE 2027) Conferência de Líderes",
+   "horas": "10h00 · 15h00"
+  },
+  {
+   "data": "2026-11-19",
+   "diaSemana": "Quinta-feira",
+   "atividade": "Reunião Plenária (OE 2027)",
+   "horas": "10h00"
+  },
+  {
+   "data": "2026-11-20",
+   "diaSemana": "Sexta-feira",
+   "atividade": "Reunião Plenária (OE 2027)",
+   "horas": ""
+  },
+  {
+   "data": "2026-11-23",
+   "diaSemana": "Segunda-feira",
+   "atividade": "Reunião Plenária (OE 2027)",
+   "horas": "10h00"
+  },
+  {
+   "data": "2026-11-24",
+   "diaSemana": "Terça-feira",
+   "atividade": "Reunião Plenária (OE 2027)",
+   "horas": "10h00"
+  },
+  {
+   "data": "2026-11-25",
+   "diaSemana": "Quarta-feira",
+   "atividade": "Sessão Solene Evocativa do 25 de Novembro de 1975",
+   "horas": "11h00"
+  },
+  {
+   "data": "2026-11-27",
+   "diaSemana": "Sexta-feira",
+   "atividade": "Contacto com o Eleitorado",
+   "horas": ""
+  },
+  {
+   "data": "2026-11-30",
+   "diaSemana": "Segunda-feira",
+   "atividade": "Contacto com o Eleitorado",
+   "horas": ""
+  },
   {
    "data": "2026-12-01",
    "diaSemana": "Terça-feira",
@@ -855,10 +903,16 @@
     "novos": 0,
     "alterados": 5,
     "retirados": 0
+   },
+   {
+    "data": "2026-12-01",
+    "novos": 0,
+    "alterados": 1,
+    "retirados": 0
    }
   ],
-  "atualizado": "2026-11-30T20:29+00:00",
-  "atualizadoLabel": "30 de novembro, 20h29",
+  "atualizado": "2026-12-01T08:27+00:00",
+  "atualizadoLabel": "1 de dezembro, 08h27",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "27 de novembro"
@@ -1761,7 +1815,7 @@
   },
   "2026-12-02-48749-ministra-da-cultura-juventude-e-desporto-au": {
    "titulo": "Ministra da Cultura, Juventude e Desporto: Audição da Ministra da Cultura e Juventude e Desporto",
-   "meta": "Comissão de Cultura, Comunicação, Juventude e Desporto · Reunião n.º 58 · quarta, 2 dez, 10h00",
+   "meta": "Comissão de Cultura, Comunicação, Juventude e Desporto · Reunião n.º 58 · Sala 1 · quarta, 2 dez, 10h00",
    "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -1943,7 +1997,7 @@
   },
   "2026-12-02-48820-inc-ndios-rurais": {
    "titulo": "Incêndios Rurais",
-   "meta": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 54 · quinta, 3 dez, 17h00",
+   "meta": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 54 · Sala 1 · quinta, 3 dez, 17h00",
    "nivel": "curta",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -2600,7 +2654,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 72
+    "encontradas": 65
    },
    "base": {
     "ultima": "2026-11-30 14:39",
@@ -2827,7 +2881,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-05 12:31",
     "ultimas": [
@@ -3170,10 +3224,10 @@
    ],
    "cobertura": {
     "n": 10,
-    "n7": 1,
-    "n7ant": 2,
+    "n7": 0,
+    "n7ant": 3,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-24 07:30",
     "ultimas": [
@@ -3299,11 +3353,11 @@
     }
    ],
    "cobertura": {
-    "n": 72,
-    "n7": 3,
-    "n7ant": 3,
+    "n": 65,
+    "n7": 1,
+    "n7ant": 5,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-30 14:39",
     "ultimas": [
@@ -3716,48 +3770,6 @@
       "Agroportal",
       "Ministro da Agricultura assinala em Lousada 20 anos da ALIP",
       "https://www.agroportal.pt/ministro-da-agricultura-assinala-em-lousada-20-anos-da-alip/"
-     ],
-     [
-      "2026-10-01 14:35",
-      "Agroportal",
-      "Universidade Lusófona reforça ensino e investigação em medicina veterinária com dois novos polos dedicados a animais de companhia e espécies pecuárias",
-      "https://www.agroportal.pt/universidade-lusofona-reforca-ensino-e-investigacao-em-medicina-veterinaria-com-dois-novos-polos-dedicados-a-animais-de-companhia-e-especies-pecuarias/"
-     ],
-     [
-      "2026-10-01 14:18",
-      "Observador",
-      "Seguro quer políticas públicas de acesso à água potável",
-      "https://observador.pt/2026/10/01/presidente-da-repubica-realca-importancia-de-politicas-publicas-que-garantam-acesso-a-agua-potavel/"
-     ],
-     [
-      "2026-10-01 13:11",
-      "Agroportal",
-      "PS quer ouvir com urgência Ministro da Agricultura e confederações agrícolas sobre gravidade da situação do setor",
-      "https://www.agroportal.pt/ps-quer-ouvir-com-urgencia-ministro-da-agricultura-e-confederacoes-agricolas-sobre-gravidade-da-situacao-do-setor/"
-     ],
-     [
-      "2026-10-01 10:37",
-      "Agroportal",
-      "Ministro da Agricultura e Mar visita Laboratório Interprofissional do Leite e Laticínios",
-      "https://www.agroportal.pt/ministro-da-agricultura-e-mar-visita-laboratorio-interprofissional-do-leite-e-laticinios/"
-     ],
-     [
-      "2026-10-01 10:27",
-      "Observador",
-      "PS pede audição urgente do ministro da Agricultura",
-      "https://observador.pt/2026/10/01/ps-pede-audicao-urgente-do-ministro-da-agricultura-sobre-gravidade-da-situacao-do-setor/"
-     ],
-     [
-      "2026-10-01 10:27",
-      "Observador",
-      "PS pede audição urgente do ministro da Agricultura sobre \"gravidade da situação\" do setor",
-      "https://observador.pt/2026/10/01/ps-pede-audicao-urgente-do-ministro-da-agricultura-sobre-gravidade-da-situacao-do-setor/"
-     ],
-     [
-      "2026-10-01 07:14",
-      "Notícias ao Minuto",
-      "\"Gravidade\". PS pede audição urgente do ministro da Agricultura",
-      "https://www.noticiasaominuto.com/politica/3060017/gravidade-ps-pede-audicao-urgente-do-ministro-da-agricultura#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ]
     ]
    },
@@ -3832,10 +3844,10 @@
    ],
    "cobertura": {
     "n": 10,
-    "n7": 5,
-    "n7ant": 5,
+    "n7": 0,
+    "n7ant": 10,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-24 08:49",
     "ultimas": [
@@ -3964,7 +3976,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-10 21:01",
     "ultimas": [
@@ -4043,7 +4055,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "",
     "ultimas": [],
@@ -4101,7 +4113,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-23 17:32",
     "ultimas": [
@@ -4222,10 +4234,10 @@
    ],
    "cobertura": {
     "n": 19,
-    "n7": 1,
+    "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-24 06:46",
     "ultimas": [
@@ -4424,7 +4436,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-01 07:17",
     "ultimas": [
@@ -4468,67 +4480,6 @@
  ],
  "agenda": [
   {
-   "tema": "Visitas guiadas ao Palácio de São Bento",
-   "data": "2026-11-30",
-   "hora": "10h30",
-   "interveniente": "",
-   "tipoLabel": "Visitas ao Palácio de S. Bento",
-   "resumo": "10h30 - Um grupo de 29 alunos e professores do Agrupamento de Escolas de Cascais",
-   "ordemTrabalhos": "10h30 - Um grupo de 29 alunos e professores do Agrupamento de Escolas de Cascais",
-   "orgao": "Visitas guiadas ao Palácio de São Bento",
-   "id_ar": 48812,
-   "chave": "ar-48812",
-   "dataLabel": "segunda, 30 nov",
-   "tipo": [
-    "Visitas ao Palácio de S. Bento"
-   ],
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "periodo": "Manhã",
-   "ligacoes": [],
-   "novo": "2026-11-27",
-   "cobertura": {
-    "n": 2,
-    "n7": 0,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-11-30",
-    "metodo": "palavras",
-    "ultima": "2026-10-05 15:16",
-    "ultimas": [
-     {
-      "data": "2026-10-05",
-      "fonte": "Observador",
-      "titulo": "15h. Palácio de São Bento abre portas para visitas livres",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     },
-     {
-      "data": "2026-10-05",
-      "fonte": "Observador",
-      "titulo": "15h. Palácio de São Bento abre portas para visitas livres nas comemorações do 5 de Outubro",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     }
-    ],
-    "todas": [
-     [
-      "2026-10-05 15:16",
-      "Observador",
-      "15h. Palácio de São Bento abre portas para visitas livres",
-      "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     ],
-     [
-      "2026-10-05 15:16",
-      "Observador",
-      "15h. Palácio de São Bento abre portas para visitas livres nas comemorações do 5 de Outubro",
-      "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     ]
-    ]
-   }
-  },
-  {
    "tema": "Encontro com o Presidente da Assembleia Nacional de Angola",
    "data": "2026-11-30",
    "hora": "10h30",
@@ -4561,7 +4512,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-10-20 00:16",
     "ultimas": [
@@ -4637,6 +4588,67 @@
    }
   },
   {
+   "tema": "Visitas guiadas ao Palácio de São Bento",
+   "data": "2026-11-30",
+   "hora": "10h30",
+   "interveniente": "",
+   "tipoLabel": "Visitas ao Palácio de S. Bento",
+   "resumo": "10h30 - Um grupo de 29 alunos e professores do Agrupamento de Escolas de Cascais",
+   "ordemTrabalhos": "10h30 - Um grupo de 29 alunos e professores do Agrupamento de Escolas de Cascais",
+   "orgao": "Visitas guiadas ao Palácio de São Bento",
+   "id_ar": 48812,
+   "chave": "ar-48812",
+   "dataLabel": "segunda, 30 nov",
+   "tipo": [
+    "Visitas ao Palácio de S. Bento"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [],
+   "novo": "2026-11-27",
+   "cobertura": {
+    "n": 2,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-01",
+    "metodo": "palavras",
+    "ultima": "2026-10-05 15:16",
+    "ultimas": [
+     {
+      "data": "2026-10-05",
+      "fonte": "Observador",
+      "titulo": "15h. Palácio de São Bento abre portas para visitas livres",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
+     },
+     {
+      "data": "2026-10-05",
+      "fonte": "Observador",
+      "titulo": "15h. Palácio de São Bento abre portas para visitas livres nas comemorações do 5 de Outubro",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
+     }
+    ],
+    "todas": [
+     [
+      "2026-10-05 15:16",
+      "Observador",
+      "15h. Palácio de São Bento abre portas para visitas livres",
+      "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
+     ],
+     [
+      "2026-10-05 15:16",
+      "Observador",
+      "15h. Palácio de São Bento abre portas para visitas livres nas comemorações do 5 de Outubro",
+      "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
+     ]
+    ]
+   }
+  },
+  {
    "tema": "Assinatura do Protocolo de Cooperação entre a Assembleia Nacional de Angola e a Assembleia da República",
    "data": "2026-11-30",
    "hora": "12h00",
@@ -4669,10 +4681,10 @@
    "novo": "2026-11-28",
    "cobertura": {
     "n": 15,
-    "n7": 2,
-    "n7ant": 0,
+    "n7": 1,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-11-28 19:23",
     "ultimas": [
@@ -4822,7 +4834,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -4862,7 +4874,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -4902,7 +4914,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -4942,7 +4954,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-11-06 15:44",
     "ultimas": [
@@ -5022,7 +5034,7 @@
    "data": "2026-12-02",
    "hora": "10h00",
    "interveniente": "",
-   "tipoLabel": "Comissão de Cultura, Comunicação, Juventude e Desporto · Reunião n.º 58",
+   "tipoLabel": "Comissão de Cultura, Comunicação, Juventude e Desporto · Reunião n.º 58 · Sala 1",
    "resumo": "Audição da Ministra da Cultura, Juventude e Desporto e de Sofia Galvão para escrutínio parlamentar. Debate sobre políticas culturais e a nomeação para o Conselho Geral Independente da RTP.",
    "ordemTrabalhos": "I PARTE \n Audição regimental da Senhora Ministra da Cultura, Juventude e Desporto ao abrigo do n.º 5 do artigo 104.º do Regimento da Assembleia da República (10:00).\n II PARTE \n Audição de Sofia Galvão, nos termos do n.º 5 do artigo 14.º da Lei n.º 39/2014, de 9 de Julho, indigitado para o Conselho Geral Independente da RTP (12:00).",
    "orgao": "Comissão de Cultura, Comunicação, Juventude e Desporto",
@@ -5051,10 +5063,10 @@
    ],
    "cobertura": {
     "n": 27,
-    "n7": 9,
-    "n7ant": 3,
+    "n7": 7,
+    "n7ant": 4,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-29 12:30",
     "ultimas": [
@@ -5303,7 +5315,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-10-17 07:18",
     "ultimas": [
@@ -5385,7 +5397,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-10-05 15:16",
     "ultimas": [
@@ -5450,7 +5462,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5491,7 +5503,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5562,7 +5574,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-11-03 08:03",
     "ultimas": [
@@ -5618,7 +5630,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-11-02 10:50",
     "ultimas": [
@@ -5683,7 +5695,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5717,7 +5729,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5751,7 +5763,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5785,7 +5797,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5816,10 +5828,10 @@
    "ligacoes": [],
    "cobertura": {
     "n": 2,
-    "n7": 2,
-    "n7ant": 0,
+    "n7": 0,
+    "n7ant": 2,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-11-24 19:04",
     "ultimas": [
@@ -5857,7 +5869,7 @@
    "data": "2026-12-02",
    "hora": "14h00",
    "interveniente": "",
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 13",
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 13 · Sala 1",
    "resumo": "Audição da Subinspetora-Geral da Inspeção-Geral das Atividades Culturais, Sara Medina, sobre as iniciativas no âmbito do Código do Direito de Autor e Direitos Conexos que incidem na reprodução de partituras musicais.",
    "ordemTrabalhos": "Audição da Subinspetora-Geral da Inspeção-Geral das Atividades Culturais, Sara Medina, sobre as iniciativas no âmbito do Código do Direito de Autor e Direitos Conexos que incidem na reprodução de partituras musicais.",
    "orgao": "Grupo de Trabalho para a análise e acompanhamento das iniciativas no âmbito do Código do Direito de Autor e Direitos Conexos que incidem na reprodução de partituras musicais",
@@ -5879,7 +5891,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5915,10 +5927,10 @@
    ],
    "cobertura": {
     "n": 5,
-    "n7": 1,
+    "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-11-24 14:05",
     "ultimas": [
@@ -6004,7 +6016,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "",
     "ultimas": [],
@@ -6059,7 +6071,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6099,7 +6111,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6111,7 +6123,7 @@
    "data": "2026-12-02",
    "hora": "17h00",
    "interveniente": "",
-   "tipoLabel": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 53",
+   "tipoLabel": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 53 · Sala 1",
    "resumo": "A comissão parlamentar discute as atas das audições anteriores e agenda uma nova audição com um alto oficial militar.",
    "ordemTrabalhos": "I Parte \n 17h00 \n 1. Discussão e votação das atas das reuniões n.ºs 30 e 31, respetivamente de 24 e 25 de junho.\n 2. Outros assuntos.   \n II Parte \n 17h10 \n Audição, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, do Tenente-General Fernando Lourenço da Costa, na qualidade de Comandante da Logística da Força Aérea.",
    "orgao": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
@@ -6156,7 +6168,7 @@
     "n7": 0,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-19 22:54",
     "ultimas": [
@@ -6432,9 +6444,9 @@
    "cobertura": {
     "n": 67,
     "n7": 6,
-    "n7ant": 2,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-30 09:59",
     "ultimas": [
@@ -6899,7 +6911,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-11-01 10:11",
     "ultimas": [
@@ -6994,7 +7006,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-11 18:11",
     "ultimas": [
@@ -7582,7 +7594,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7617,7 +7629,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-10-05 15:16",
     "ultimas": [
@@ -7677,7 +7689,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7707,11 +7719,11 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 37,
+    "n": 36,
     "n7": 3,
     "n7ant": 5,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-11-27 12:28",
     "ultimas": [
@@ -7950,12 +7962,6 @@
       "Jornal Económico",
       "Scope melhora ‘rating’ de Portugal para “A+” com perspetiva “estável”",
       "https://jornaleconomico.sapo.pt/noticias/scope-melhora-rating-de-portugal-para-a-com-perspetiva-estavel/"
-     ],
-     [
-      "2026-10-01 16:01",
-      "ECO",
-      "Governo quer integrar “parte importante” dos trabalhadores do PRR nos quadros da Função Pública",
-      "https://eco.sapo.pt/2026/10/01/governo-quer-integrar-parte-importante-dos-trabalhadores-do-prr-nos-quadros-da-funcao-publica/"
      ]
     ]
    }
@@ -7965,9 +7971,9 @@
    "data": "2026-12-03",
    "hora": "14h00",
    "interveniente": "",
-   "tipoLabel": "Comissão de Cultura, Comunicação, Juventude e Desporto · Reunião n.º 59",
+   "tipoLabel": "Comissão de Cultura, Comunicação, Juventude e Desporto · Reunião n.º 59 · Sala 3",
    "resumo": "Informações:\n Apreciação e votação das atas de 21 e 22 de outubro de 2026 e 2 e 3 de novembro de 2026.\n Projeto de resolução n.º 1338/XVII (2.ª) (PSD) - Recomenda ao Governo que promova um enquadramento adequado dos jogos eletrónicos:\n Discussão em Plenário ou em Comissão?\n Fixação da redação final ",
-   "ordemTrabalhos": "Informações:\n Apreciação e votação das atas de 21 e 22 de outubro de 2026 e 2 e 3 de novembro de 2026.\n Projeto de resolução n.º 1338/XVII (2.ª) (PSD) - Recomenda ao Governo que promova um enquadramento adequado dos jogos eletrónicos:\n Discussão em Plenário ou em Comissão?\n Fixação da redação final do projeto de resolução n.º 906/XVII (1.ª) (CH) - Recomenda ao Governo que assegure a independência editorial, a autonomia institucional, a transparência financeira e o escrutínio parlamentar da Lusa – Agência de Notícias de Portugal, S.A.\n Apreciação e votação do orçamento da Comissão.\n Apreciação e votação do requerimento apresentado pelo Grupo Parlamentar da IL, solicitando a audição da Presidente do Conselho Geral Independente da RTP, Ana Margarida Carvalho, sobre o processo de escolha do Conselho de Administração da RTP para o novo mandato.\n Apreciação e votação na especialidade:\n Projeto de resolução n.º 1209/XVII (1.ª) (CH) - Recomenda ao Governo a realização de uma auditoria abrangente à RTP e o acompanhamento reforçado do aumento de capital de 20 milhões de euros\n Projeto de resolução n.º 1250/XVII (2.ª) (PS) - Pela defesa, valorização e sustentabilidade do serviço público de rádio e de televisão\n Projeto de resolução n.º 1267/XVII (2.ª) (PSD) - Pela sustentabilidade, modernização e adequação do serviço público de media.\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia da República, do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalísticos\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia a República, do Projeto de resolução n.º 1237/XVII (2.ª) (CH) - Recomenda ao Governo a aprovação de um programa nacional de salvaguarda do vitral histórico português.\n Apreciação da nota de admissibilidade da Petição n.º 270/XVII/2.ª - Pela suspensão e revisão do modelo de comercialização centralizada dos direitos audiovisuais:\n Deputado Relator: (CH)\n Votação do texto de fusão:\n Projeto de voto n.º 789/XVII (2.ª) (IL) - De congratulação pela conquista do título de Campeão do Mundo de Omnium por Iúri Leitão nos Campeonatos do Mundo de Ciclismo de Pista de 2026\n Projeto de voto n.º 799/XVII (2.ª) (PS) - De saudação a Iúri Leitão pela conquista do título de Campeão do Mundo de Omnium e à prestação portuguesa nos Campeonatos do Mundo de Ciclismo de Pista de 2026\n Projeto de voto n.º 817/XVII (2.ª) (CH) - De congratulação pela conquista do título de campeão mundial de omnium por Iúri Leitão\n Votação do projeto de voto n.º 793/XVII (2.ª) (PSD) - De saudação pelo 90.º aniversário do Rancho Folclórico «Os Campinos» de Vila Chã de Ourique.\n Votação do projeto de voto n.º 795/XVII (2.ª) (PSD) - De congratulação pelos 50 anos da Associação Desportiva Flaviense.\n Votação do projeto de voto n,º 804/XVII (2.ª) (PSD) - De saudação ao surfista mirense Guilherme Caetano pela conquista do Turismo do Centro Award 2026.\n Votação do Projeto de voto n.º 806/XVII (2.ª) (IL) - De congratulação pela conquista do título de Campeão do Mundo de Tumbling por Vasco Peso e pelos resultados alcançados pela Seleção Nacional de Trampolins no Campeonato do Mundo de 2026.\n Votação do projeto de voto n.º 812/XVII (2.ª) (CH) - De congratulação pela conquista do vice-campeonato mundial de freestyle skate por Francisco Patrone.\n Votação do projeto de voto n.º 813/XVII (2.ª) ( CH) - De congratulação pela conquista de 31 medalhas e cinco recordes mundiais pela seleção portuguesa no Campeonato do Mundo de Natação para Atletas com Síndrome de Down.\n Votação do projeto de voto n.º 814/XVII (2.ª ) (CH) - De congratulação pelo título mundial de Nuno Mendes e pela medalha de bronze de Maria Mendes no Campeonato do Mundo de Kickboxing.\n Votação do projeto de voto n.º 815/XVII (2.ª) (CH) - De saudação pela conquista do título de campeão mundial Youth A de XTERRA por Dinis Cabral.\n Votação do projeto de voto n.º 816/XVII (2.ª) (CH) - De congratulação pela conquista do título de campeão mundial de kickboxing da Glory por Miguel Trindade.\n Votação do projeto de voto n.º 818/XVII (2.ª) (PS) – De saudação pelo centenário do Sport Marítimo Murtoense.\n Votação do projeto de voto n.º 820/XVII (2.ª) (CH) - De saudação pelo centenário do Centro Recreativo Amadores de Música «Os Leões».\n Votação do projeto de voto n.º 821/XVII (2.ª) (CH) - De congratulação à Sociedade Musical de Pevidém pelo 1.º Prémio no XXV Certamen Internacional de Bandas de Música Villa de Aranda .\n Votação do projeto de voto n.º 822/XVII (2.ª) (PS) - De saudação ao músico Dino D’Santiago pela conquista do Grammy Latino.\n Votação do projeto de voto n.º 824/XVII (2.ª) (PSD) - De saudação pelo 75.º aniversário do Rancho Típico de Pombal.\n Votação do projeto de voto n.º 825XVII (2.ª) (JPP) - De congratulação ao treinador Leonardo Jardim pela conquista do Campeonato Brasileiro de Futebol de 2026 e pelo seu percurso desportivo internacional.\n Votação do projeto de voto n.º 831/XVII (2.ª) (PSD) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial.\n Outros assuntos.",
+   "ordemTrabalhos": "Informações:\n Apreciação e votação das atas de 21 e 22 de outubro de 2026 e 2 e 3 de novembro de 2026.\n Projeto de resolução n.º 1338/XVII (2.ª) (PSD) - Recomenda ao Governo que promova um enquadramento adequado dos jogos eletrónicos:\n Discussão em Plenário ou em Comissão?\n Fixação da redação final do projeto de resolução n.º 906/XVII (1.ª) (CH) - Recomenda ao Governo que assegure a independência editorial, a autonomia institucional, a transparência financeira e o escrutínio parlamentar da Lusa – Agência de Notícias de Portugal, S.A.\n Apreciação e votação do orçamento da Comissão.\n Apreciação e votação do requerimento apresentado pelo Grupo Parlamentar da IL, solicitando a audição da Presidente do Conselho Geral Independente da RTP, Ana Margarida Carvalho, sobre o processo de escolha do Conselho de Administração da RTP para o novo mandato.\n Apreciação e votação na especialidade:\n Projeto de resolução n.º 1209/XVII (1.ª) (CH) - Recomenda ao Governo a realização de uma auditoria abrangente à RTP e o acompanhamento reforçado do aumento de capital de 20 milhões de euros\n Projeto de resolução n.º 1250/XVII (2.ª) (PS) - Pela defesa, valorização e sustentabilidade do serviço público de rádio e de televisão\n Projeto de resolução n.º 1267/XVII (2.ª) (PSD) - Pela sustentabilidade, modernização e adequação do serviço público de media.\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia da República, do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalísticos\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia a República, do Projeto de resolução n.º 1237/XVII (2.ª) (CH) - Recomenda ao Governo a aprovação de um programa nacional de salvaguarda do vitral histórico português.\n Apreciação da nota de admissibilidade da Petição n.º 270/XVII (2.ª ) - Pela suspensão e revisão do modelo de comercialização centralizada dos direitos audiovisuais:\n Deputado Relator: (CH)\n Votação do texto de fusão:\n Projeto de voto n.º 789/XVII (2.ª) (IL) - De congratulação pela conquista do título de Campeão do Mundo de Omnium por Iúri Leitão nos Campeonatos do Mundo de Ciclismo de Pista de 2026\n Projeto de voto n.º 799/XVII (2.ª) (PS) - De saudação a Iúri Leitão pela conquista do título de Campeão do Mundo de Omnium e à prestação portuguesa nos Campeonatos do Mundo de Ciclismo de Pista de 2026\n Projeto de voto n.º 817/XVII (2.ª) (CH) - De congratulação pela conquista do título de campeão mundial de omnium por Iúri Leitão\n Votação do projeto de voto n.º 793/XVII (2.ª) (PSD) - De saudação pelo 90.º aniversário do Rancho Folclórico «Os Campinos» de Vila Chã de Ourique.\n Votação do projeto de voto n.º 795/XVII (2.ª) (PSD) - De congratulação pelos 50 anos da Associação Desportiva Flaviense.\n Votação do projeto de voto n,º 804/XVII (2.ª) (PSD) - De saudação ao surfista mirense Guilherme Caetano pela conquista do Turismo do Centro Award 2026.\n Votação do Projeto de voto n.º 806/XVII (2.ª) (IL) - De congratulação pela conquista do título de Campeão do Mundo de Tumbling por Vasco Peso e pelos resultados alcançados pela Seleção Nacional de Trampolins no Campeonato do Mundo de 2026.\n Votação do projeto de voto n.º 812/XVII (2.ª) (CH) - De congratulação pela conquista do vice-campeonato mundial de freestyle skate por Francisco Patrone.\n Votação do projeto de voto n.º 813/XVII (2.ª) ( CH) - De congratulação pela conquista de 31 medalhas e cinco recordes mundiais pela seleção portuguesa no Campeonato do Mundo de Natação para Atletas com Síndrome de Down.\n Votação do projeto de voto n.º 814/XVII (2.ª ) (CH) - De congratulação pelo título mundial de Nuno Mendes e pela medalha de bronze de Maria Mendes no Campeonato do Mundo de Kickboxing.\n Votação do projeto de voto n.º 815/XVII (2.ª) (CH) - De saudação pela conquista do título de campeão mundial Youth A de XTERRA por Dinis Cabral.\n Votação do projeto de voto n.º 816/XVII (2.ª) (CH) - De congratulação pela conquista do título de campeão mundial de kickboxing da Glory por Miguel Trindade.\n Votação do projeto de voto n.º 818/XVII (2.ª) (PS) – De saudação pelo centenário do Sport Marítimo Murtoense.\n Votação do projeto de voto n.º 820/XVII (2.ª) (CH) - De saudação pelo centenário do Centro Recreativo Amadores de Música «Os Leões».\n Votação do projeto de voto n.º 821/XVII (2.ª) (CH) - De congratulação à Sociedade Musical de Pevidém pelo 1.º Prémio no XXV Certamen Internacional de Bandas de Música Villa de Aranda .\n Votação do projeto de voto n.º 822/XVII (2.ª) (PS) - De saudação ao músico Dino D’Santiago pela conquista do Grammy Latino.\n Votação do projeto de voto n.º 824/XVII (2.ª) (PSD) - De saudação pelo 75.º aniversário do Rancho Típico de Pombal.\n Votação do projeto de voto n.º 825XVII (2.ª) (JPP) - De congratulação ao treinador Leonardo Jardim pela conquista do Campeonato Brasileiro de Futebol de 2026 e pelo seu percurso desportivo internacional.\n Votação do projeto de voto n.º 831/XVII (2.ª) (PSD) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial.\n Votação do projeto de voto n.º 833/XVII (2.ª) (PS) - De congratulação pela atribuição do Grande Prémio The Sovereign Portuguese Art Prize 2026 à artista Mané Pacheco\n Outros assuntos.",
    "orgao": "Comissão de Cultura, Comunicação, Juventude e Desporto",
    "id_ar": 48773,
    "chave": "ar-48773",
@@ -7996,13 +8002,13 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
     "todas": []
    },
-   "alterado": "2026-11-30"
+   "alterado": "2026-12-01"
   },
   {
    "tema": "Requerimentos de audição do Ministro da Educação (PS, CH) e da Secretária de Estado da Ciência e Inovação (PS) — Programa FCT-Tenure e Aliança Ciência",
@@ -8052,10 +8058,10 @@
    },
    "cobertura": {
     "n": 7,
-    "n7": 4,
-    "n7ant": 3,
+    "n7": 1,
+    "n7ant": 4,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-11-25 00:15",
     "ultimas": [
@@ -8153,7 +8159,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8187,7 +8193,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8226,7 +8232,7 @@
     "n7": 22,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-30 06:59",
     "ultimas": [
@@ -8463,7 +8469,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-11-20 19:56",
     "ultimas": [
@@ -8556,7 +8562,7 @@
    "data": "2026-12-03",
    "hora": "17h00",
    "interveniente": "",
-   "tipoLabel": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 54",
+   "tipoLabel": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 54 · Sala 1",
    "resumo": "Audição do antigo comandante da Logística da Força Aérea sobre a gestão de recursos e operações durante os incêndios rurais. A comissão pretende apurar responsabilidades e falhas na resposta a estes eventos.",
    "ordemTrabalhos": "Audição, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, do Tenente-General Piloto-Aviador António Carlos da Costa Nascimento, na qualidade de Anterior Comandante da Logística da Força Aérea.",
    "orgao": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
@@ -8604,7 +8610,7 @@
     "n7": 0,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "2026-11-19 22:54",
     "ultimas": [
@@ -8860,7 +8866,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8899,7 +8905,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "expressoes",
     "ultima": "",
     "ultimas": [],
@@ -8951,7 +8957,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8985,7 +8991,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9020,7 +9026,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "2026-10-05 15:16",
     "ultimas": [
@@ -9080,7 +9086,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-11-30",
+    "ref": "2026-12-01",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
