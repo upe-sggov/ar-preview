@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview · 30 de novembro a 6 de dezembro de 2026
 BEGIN:VEVENT
 UID:ar-48800@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T090000Z
 DTEND:20261202T110000Z
 SUMMARY:AR · Comissão de Infraestruturas\, Mobilidade e Habitação
@@ -23,7 +23,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48747@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Comissão de Assuntos Constitucionais\, Direitos\, Liberdade
@@ -42,7 +42,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48786@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Comissão de Agricultura e Pescas
@@ -60,7 +60,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48801@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Regime fiscal para pensionistas emigrantes
@@ -79,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48749@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Ministra da Cultura\, Juventude e Desporto: Audição da Min
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48789@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T100000Z
 DTEND:20261202T120000Z
 SUMMARY:AR · Requerimentos de audição da Ministra da Saúde (PS\, CH)
@@ -116,7 +116,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48785@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T110000Z
 DTEND:20261202T130000Z
 SUMMARY:AR · Recuperação pós-cheias e atribuição de apoios
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48780@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T110000Z
 DTEND:20261202T130000Z
 SUMMARY:AR · Audiência com a Direção da Comissão de Concorrência da 
@@ -150,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48822@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T113000Z
 DTEND:20261202T133000Z
 SUMMARY:AR · Requerimento de audição da Ministra do Trabalho (CH) — P
@@ -170,25 +170,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48776@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T140000Z
 DTEND:20261202T160000Z
 SUMMARY:AR · Alterações Climáticas e Ambiente
-LOCATION:Assembleia da República
-DESCRIPTION:Comissão de Ambiente e Energia · Reunião n.º 63\nSíntese:
-  Discussão e votação dos relatórios referentes às seguintes iniciati
- vas legislativas\; Projeto de Lei n.º 151/XVII/1.ª (PAN) - Atribui aos
- …\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/P
- aginas/default.aspx\nEmissões em direto (quando houver): https://canal.p
- arlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora 
- de fim indicativa\; a agenda da AR pode mudar.
+LOCATION:Assembleia da República · Sala 9
+DESCRIPTION:Comissão de Ambiente e Energia · Reunião n.º 63 · Sala 9\
+ nSíntese: Discussão e votação dos relatórios referentes às seguinte
+ s iniciativas legislativas\; Projeto de Lei n.º 151/XVII/1.ª (PAN) - At
+ ribui aos…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/
+ 11CAEne/Paginas/default.aspx\nEmissões em direto (quando houver): https:
+ //canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-previe
+ w/\nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.as
  px
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48779@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T140000Z
 DTEND:20261202T160000Z
 SUMMARY:AR · Audição do primeiro peticionário da Petição n.º 213/XV
@@ -196,16 +196,16 @@ SUMMARY:AR · Audição do primeiro peticionário da Petição n.º 213/XV
 LOCATION:Assembleia da República · Sala 5
 DESCRIPTION:Comissão de Economia e Coesão Territorial · Reunião n.º 2
  4 · Sala 5\nSíntese: Daniel Pereira Ferreira Gonçalves– primeiro pet
- icionário\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/6C
- ECT/Paginas/default.aspx\nEmissões em direto (quando houver): https://ca
- nal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\n
- Hora de fim indicativa\; a agenda da AR pode mudar.
+ icionário\; José Rui Baptista\nPágina na AR: https://www.parlamento.pt
+ /sites/com/XVIILeg/6CECT/Paginas/default.aspx\nEmissões em direto (quand
+ o houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.gi
+ thub.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48745@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T150000Z
 DTEND:20261202T170000Z
 SUMMARY:AR · Alterações à designação dos membros dos órgãos de adm
@@ -222,7 +222,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48820@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T170000Z
 DTEND:20261202T190000Z
 SUMMARY:AR · Incêndios Rurais
@@ -239,7 +239,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48819@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T170000Z
 DTEND:20261202T190000Z
 SUMMARY:AR · Classificação digital dos exames nacionais 2025-2026
@@ -257,7 +257,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48802@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261202T180000Z
 DTEND:20261202T200000Z
 SUMMARY:AR · Intervenção de Luís Neves na Polícia Judiciária
@@ -276,24 +276,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48777@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261203T140000Z
 DTEND:20261203T160000Z
 SUMMARY:AR · Audição de Peticionários (Relator: Deputado Pedro Roque (
  GP PSD)): Petição n.º 200/XVI/1 - Querem Tirar-nos a…
-LOCATION:Assembleia da República
-DESCRIPTION:Comissão de Ambiente e Energia · Reunião n.º 4\nPágina na
-  AR: https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.
- aspx\nEmissões em direto (quando houver): https://canal.parlamento.pt/\n
- AR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim indicati
- va\; a agenda da AR pode mudar.
+LOCATION:Assembleia da República · Sala 2
+DESCRIPTION:Comissão de Ambiente e Energia · Reunião n.º 4 · Sala 2\n
+ Página na AR: https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Pagina
+ s/default.aspx\nEmissões em direto (quando houver): https://canal.parlam
+ ento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fi
+ m indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.as
  px
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48803@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261203T140000Z
 DTEND:20261203T160000Z
 SUMMARY:AR · Requerimentos de audição do Ministro da Educação (PS\, C
@@ -312,7 +312,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48732@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261203T150000Z
 DTEND:20261203T170000Z
 SUMMARY:AR · IVA dos alimentos e pensões
@@ -329,7 +329,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48781@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261203T170000Z
 DTEND:20261203T190000Z
 SUMMARY:AR · Requerimento de audição da Ministra da Saúde (PS) — Ins
@@ -347,7 +347,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48821@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261203T170000Z
 DTEND:20261203T190000Z
 SUMMARY:AR · Incêndios Rurais
@@ -364,7 +364,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-48730@ar-preview
-DTSTAMP:20261202T045809Z
+DTSTAMP:20261202T150427Z
 DTSTART:20261204T100000Z
 DTEND:20261204T120000Z
 SUMMARY:AR · Equilíbrio de género em cargos dirigentes
