@@ -415,7 +415,7 @@
   "documents": [
    {
     "id": "366",
-    "url": "https://app.parlamento.pt/webutils/docs/doc.pdf?path=HXdiIUyLgTAs8ve3KszF9KsZAK9uWcOiXVqe4dOXvraaubLh9zHlIbCO4P3lVCfYCyMfsZFocpmhtF5UWWiRSA%2b5bUG1EgrAk%2farmiuvASFE6b7m7ahncJyuGMWoQyIyxSCk%2bes7vGDJ2mYyll8%2bO9H4zmwwcDk%2bibPwLY3SXWNjkVv%2fRbThWpRz8iofihGOj6fOmrQdyn3gCSvfttk3QAF9QnaVbT2JcZEE%2fsTQdj5Y7INtFG%2f%2f3%2fBGTPqOguIgr%2fyHyy7mjjdfhIuoc2kIQ0tDHCoV%2b28bQtAmdlbXXGIuTVJbtrDps6PmYctpFOla8TpxWheks0k8zXZvjGnAru7rGPUd%2bGxR2RARf7T1cUYu3eu1j3RFwAu4kjYRpfdyzBW%2bKkRqH4mq%2bpu%2bf4tuTlAbpTATCIwuOujBy0ryFXsT58DjuwQhLsI8boA4E%2b3ZnpQF%2bNnNTVXLBqr6iL5b0Q%3d%3d&fich=votacoes.pdf&Inline = true",
+    "url": "https://app.parlamento.pt/webutils/docs/doc.pdf?path=Xgy6VxvKedGNp%2b40zzS%2b7PtHzbz0YGaZ5bZGXwz4rFUJ0Fp%2fZqCUa6M7iNAVM1ULTy%2b0pUcwSWNrfzcKQU1slaf6K4faPzMplWqkNEfjtozVKhY9oDrUbzDxuN9s%2bBJIe3EB9fqMgpWI7QICIoqcRZYw2UB90yL74E2hYTpgcuuq2eqsMYxnbPkSR9FFaovnd1kOb4IZJCMM5hRvLYoiGcWJ7gQ6%2b6NmY8oYVYFIoUytxqcyd4tWclGiiOzzecPHAA4GxhbGcFgIx0n8v1mlR8DqVLBqSd1jMRBwpqDxe0laQjE3zSPZgxgx26rEUpNW7A5DWZnvzvsm6VVtRUzzLQJDsi57hOPrmtVBE9P83bt628kqOhvO3124yCoT6XtPbU6WDL%2bDRlXjleTKEZt6zz%2fyBPWgoB9udIDrn3HA7xr9dR4y8FWkgn5RBJjarhZDIG79cfAkDMpXVmCNAZRAyg%3d%3d&fich=votacoes.pdf&Inline = true",
     "type": "GuiaoVotacoes",
     "title": "Guião de votações"
    }
@@ -1126,5 +1126,24 @@
   "legDes": "XVII",
   "selNumero": "2",
   "reuNumero": "31"
+ },
+ {
+  "id": 48722,
+  "title": "Calendarização de dezembro de 2026",
+  "subtitle": null,
+  "section": "Resumo da Calendarização",
+  "theme": "Resumo da Calendarização",
+  "eventStartDate": "2026-12-31T00:00:00",
+  "eventStartTime": null,
+  "eventEndDate": "2026-12-31T00:00:00",
+  "eventEndTime": null,
+  "local": null,
+  "intranetText": null,
+  "link": null,
+  "icon": null,
+  "documents": [],
+  "legDes": "XVII",
+  "selNumero": null,
+  "reuNumero": null
  }
 ]

@@ -47,7 +47,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -81,7 +81,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -115,7 +115,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -154,7 +154,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -188,7 +188,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -220,9 +220,9 @@
    "cobertura": {
     "n": 8,
     "n7": 1,
-    "n7ant": 2,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-11-26 18:58",
     "ultimas": [
@@ -236,7 +236,7 @@
       "data": "2026-11-24",
       "fonte": "Jornal de Notícias",
       "titulo": "Um ano para celebrar 50 anos de eleições autárquicas em democracia",
-      "url": "https://www.jn.pt/poder-local/artigo/um-ano-para-celebrar-50-anos-de-eleicoes-autarquicas-em-democracia/18151568"
+      "url": "https://www.jn.pt/nacional/artigo/um-ano-para-celebrar-50-anos-de-eleicoes-autarquicas-em-democracia/18151568"
      },
      {
       "data": "2026-11-18",
@@ -256,7 +256,7 @@
       "2026-11-24 07:10",
       "Jornal de Notícias",
       "Um ano para celebrar 50 anos de eleições autárquicas em democracia",
-      "https://www.jn.pt/poder-local/artigo/um-ano-para-celebrar-50-anos-de-eleicoes-autarquicas-em-democracia/18151568"
+      "https://www.jn.pt/nacional/artigo/um-ano-para-celebrar-50-anos-de-eleicoes-autarquicas-em-democracia/18151568"
      ],
      [
       "2026-11-18 18:29",
@@ -324,7 +324,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -358,7 +358,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -390,9 +390,9 @@
    "cobertura": {
     "n": 26,
     "n7": 17,
-    "n7ant": 3,
+    "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-11-26 18:39",
     "ultimas": [
@@ -604,7 +604,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -642,7 +642,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -679,7 +679,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -717,7 +717,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -725,140 +725,7 @@
    }
   }
  ],
- "calendarizacao": [
-  {
-   "data": "2026-11-18",
-   "diaSemana": "Quarta-feira",
-   "atividade": "Reunião Plenária (OE 2027) Conferência de Líderes",
-   "horas": "10h00 · 15h00"
-  },
-  {
-   "data": "2026-11-19",
-   "diaSemana": "Quinta-feira",
-   "atividade": "Reunião Plenária (OE 2027)",
-   "horas": "10h00"
-  },
-  {
-   "data": "2026-11-20",
-   "diaSemana": "Sexta-feira",
-   "atividade": "Reunião Plenária (OE 2027)",
-   "horas": ""
-  },
-  {
-   "data": "2026-11-23",
-   "diaSemana": "Segunda-feira",
-   "atividade": "Reunião Plenária (OE 2027)",
-   "horas": "10h00"
-  },
-  {
-   "data": "2026-11-24",
-   "diaSemana": "Terça-feira",
-   "atividade": "Reunião Plenária (OE 2027)",
-   "horas": "10h00"
-  },
-  {
-   "data": "2026-11-25",
-   "diaSemana": "Quarta-feira",
-   "atividade": "Sessão Solene Evocativa do 25 de Novembro de 1975",
-   "horas": "11h00"
-  },
-  {
-   "data": "2026-11-27",
-   "diaSemana": "Sexta-feira",
-   "atividade": "Contacto com o Eleitorado",
-   "horas": ""
-  },
-  {
-   "data": "2026-11-30",
-   "diaSemana": "Segunda-feira",
-   "atividade": "Contacto com o Eleitorado",
-   "horas": ""
-  },
-  {
-   "data": "2026-12-01",
-   "diaSemana": "Terça-feira",
-   "atividade": "Comissões Parlamentares",
-   "horas": ""
-  },
-  {
-   "data": "2026-12-02",
-   "diaSemana": "Quarta-feira",
-   "atividade": "Reunião Plenária",
-   "horas": "15h00"
-  },
-  {
-   "data": "2026-12-03",
-   "diaSemana": "Quinta-feira",
-   "atividade": "Reunião Plenária",
-   "horas": "15h00"
-  },
-  {
-   "data": "2026-12-04",
-   "diaSemana": "Sexta-feira",
-   "atividade": "Reunião Plenária",
-   "horas": "10h00"
-  },
-  {
-   "data": "2026-12-07",
-   "diaSemana": "Segunda-feira",
-   "atividade": "Contacto com o Eleitorado",
-   "horas": ""
-  },
-  {
-   "data": "2026-12-08",
-   "diaSemana": "Terça-feira",
-   "atividade": "Feriado",
-   "horas": ""
-  },
-  {
-   "data": "2026-12-09",
-   "diaSemana": "Quarta-feira",
-   "atividade": "Reunião Plenária",
-   "horas": "15h00"
-  },
-  {
-   "data": "2026-12-10",
-   "diaSemana": "Quinta-feira",
-   "atividade": "Reunião Plenária",
-   "horas": "15h00"
-  },
-  {
-   "data": "2026-12-11",
-   "diaSemana": "Sexta-feira",
-   "atividade": "Sessão Plenária Alusiva às Comemorações dos 50 Anos das Primeiras Eleições Autárquicas",
-   "horas": "10h00"
-  },
-  {
-   "data": "2026-12-14",
-   "diaSemana": "Segunda-feira",
-   "atividade": "Contacto com o Eleitorado",
-   "horas": ""
-  },
-  {
-   "data": "2026-12-15",
-   "diaSemana": "Terça-feira",
-   "atividade": "Comissões Parlamentares",
-   "horas": ""
-  },
-  {
-   "data": "2026-12-16",
-   "diaSemana": "Quarta-feira",
-   "atividade": "Conferência de Líderes Reunião Plenária",
-   "horas": "10h30 · 15h00"
-  },
-  {
-   "data": "2026-12-17",
-   "diaSemana": "Quinta-feira",
-   "atividade": "Reunião Plenária",
-   "horas": "15h00"
-  },
-  {
-   "data": "2026-12-18",
-   "diaSemana": "Sexta-feira",
-   "atividade": "Reunião Plenária",
-   "horas": ""
-  }
- ],
+ "calendarizacao": [],
  "edicao": {
   "numero": 7,
   "ano": 2026,
@@ -911,8 +778,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-12-01T08:27+00:00",
-  "atualizadoLabel": "1 de dezembro, 08h27",
+  "atualizado": "2026-12-02T04:17+00:00",
+  "atualizadoLabel": "2 de dezembro, 04h17",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "27 de novembro"
@@ -1213,13 +1080,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 27
+    "encontradas": 29
    },
    "base": {
     "ultima": "2026-11-28 22:15",
     "em": "2026-11-29"
    },
-   "novas": 1,
+   "novas": 3,
    "enquadramento": "Durante 60 dias, a cobertura mediática focou-se na recusa do Governo em implementar medidas aprovadas no Orçamento de Estado para 2027, nomeadamente a redução do IVA dos alimentos e a atualização das pensões. Várias notícias detalharam declarações do Primeiro-Ministro Luís Montenegro, que afirmou que o Governo não iria executar certas medidas, incluindo o IVA zero sobre bens alimentares essenciais e o fim do benefício fiscal nas rendas moderadas. A oposição criticou esta decisão, acusando o Governo de arrogância e insensibilidade, e solicitando intervenção do Presidente da República. O Chega propôs medidas alternativas, como um projeto de lei para aplicar o IVA zero ao mesmo cabaz alimentar de 2023, enquanto o PS expressou insatisfação com a falta de resposta do Governo. A cobertura evoluiu de declarações iniciais sobre a recusa de medidas para debates mais amplos sobre a legitimidade do Governo para não executar o Orçamento de Estado e o impacto político destas decisões."
   },
   "2026-12-03-48781-ministra-da-sa-de-instituto-nacional-de-eme": {
@@ -1305,7 +1172,7 @@
     "ultima": "2026-11-20 19:56",
     "em": "2026-11-28"
    },
-   "novas": 0,
+   "novas": 1,
    "enquadramento": "O INEM, I.P. interveveu em incidentes de emergência médica, como a afogamento de uma idosa num lar em Mogadouro. O instituto regista uma média de 26 casos suspeitos de AVC por dia e deverá receber receitas de seguros de 313 milhões de euros em 2027."
   },
   "2026-12-04-48730-equil-brio-de-g-nero-em-cargos-dirigentes": {
@@ -2254,13 +2121,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 67
+    "encontradas": 68
    },
    "base": {
     "ultima": "2026-11-30 08:33",
     "em": "2026-11-30"
    },
-   "novas": 1,
+   "novas": 3,
    "enquadramento": "A cobertura mediática tem acompanhado de perto a investigação parlamentar sobre falhas na classificação digital dos exames nacionais, iniciada em outubro de 2026. As notícias detalham a criação de comissões de inquérito, a análise de contratos e custos, e a procura de garantias para evitar repetições. A polémica surge com acusações e queixas-crime, enquanto o Governo e partidos defendem a importância dos exames. A cobertura inclui também pedidos de transparência e acesso a documentos administrativos."
   },
   "2026-12-02-48802-interven-o-de-lu-s-neves-na-pol-cia-judici": {
@@ -2340,7 +2207,7 @@
    ],
    "amostra": {
     "analisadas": 8,
-    "encontradas": 88
+    "encontradas": 87
    },
    "base": {
     "ultima": "2026-11-11 18:11",
@@ -2654,7 +2521,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 65
+    "encontradas": 64
    },
    "base": {
     "ultima": "2026-11-30 14:39",
@@ -2881,7 +2748,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
     "ultima": "2026-11-05 12:31",
     "ultimas": [
@@ -3225,9 +3092,9 @@
    "cobertura": {
     "n": 10,
     "n7": 0,
-    "n7ant": 3,
+    "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
     "ultima": "2026-11-24 07:30",
     "ultimas": [
@@ -3353,11 +3220,11 @@
     }
    ],
    "cobertura": {
-    "n": 65,
+    "n": 64,
     "n7": 1,
-    "n7ant": 5,
+    "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
     "ultima": "2026-11-30 14:39",
     "ultimas": [
@@ -3369,15 +3236,15 @@
      },
      {
       "data": "2026-11-24",
-      "fonte": "Expresso",
-      "titulo": "Quercus contesta instalação de centro de dados para inteligência artificial em Coruche",
-      "url": "https://expresso.pt/sustentabilidade/ambiente/2026-11-24-quercus-contesta-instalacao-de-centro-de-dados-para-inteligencia-artificial-em-coruche-2820e1d0"
-     },
-     {
-      "data": "2026-11-24",
       "fonte": "Jornal Económico",
       "titulo": "Quercus contesta instalação de centro de dados para inteligência artificial em Coruche",
       "url": "https://jornaleconomico.sapo.pt/noticias/quercus-contesta-instalacao-de-centro-de-dados-para-inteligencia-artificial-em-coruche/"
+     },
+     {
+      "data": "2026-11-23",
+      "fonte": "Observador",
+      "titulo": "Animais de companhia: o que os faz viver mais?",
+      "url": "https://observador.pt/especiais/animais-de-companhia-o-que-os-faz-viver-mais/"
      }
     ],
     "todas": [
@@ -3388,19 +3255,13 @@
       "https://www.rtp.pt/noticias/pais/assembleia-municipal-de-ferreira-do-zezere-rejeita-prospecao-de-ouro-e-outros-minerais-no-concelho_n1782561"
      ],
      [
-      "2026-11-24 09:39",
-      "Expresso",
-      "Quercus contesta instalação de centro de dados para inteligência artificial em Coruche",
-      "https://expresso.pt/sustentabilidade/ambiente/2026-11-24-quercus-contesta-instalacao-de-centro-de-dados-para-inteligencia-artificial-em-coruche-2820e1d0"
-     ],
-     [
       "2026-11-24 09:11",
       "Jornal Económico",
       "Quercus contesta instalação de centro de dados para inteligência artificial em Coruche",
       "https://jornaleconomico.sapo.pt/noticias/quercus-contesta-instalacao-de-centro-de-dados-para-inteligencia-artificial-em-coruche/"
      ],
      [
-      "2026-11-23 14:58",
+      "2026-11-23 15:58",
       "Observador",
       "Animais de companhia: o que os faz viver mais?",
       "https://observador.pt/especiais/animais-de-companhia-o-que-os-faz-viver-mais/"
@@ -3843,46 +3704,34 @@
     "regime fiscal de apoio ao regresso"
    ],
    "cobertura": {
-    "n": 10,
+    "n": 8,
     "n7": 0,
-    "n7ant": 10,
+    "n7ant": 8,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
-    "ultima": "2026-11-24 08:49",
+    "ultima": "2026-11-24 06:50",
     "ultimas": [
-     {
-      "data": "2026-11-24",
-      "fonte": "JM Madeira",
-      "titulo": "Especialidade fecha com suplemento a polícias e baixa do IRS a emigrantes pensionistas",
-      "url": "https://www.jm-madeira.pt/not%C3%ADcias/nacional/30009987/especialidade-fecha-com-suplemento-a-policias-e-baixa-do-irs-a-emigrantes-pensionistas.html"
-     },
-     {
-      "data": "2026-11-24",
-      "fonte": "Visão",
-      "titulo": "OE2027: Especialidade fecha com suplemento a polícias e baixa do IRS a emigrantes pensionistas",
-      "url": "https://visao.pt/atualidade/economia/2026-11-24-oe2027-especialidade-fecha-com-suplemento-a-policias-e-baixa-do-irs-a-emigrantes-pensionistas/?utm_source=rss&utm_medium=rss&utm_campaign=oe2027-especialidade-fecha-com-suplemento-a-policias-e-baixa-do-irs-a-emigrantes-pensionistas"
-     },
      {
       "data": "2026-11-24",
       "fonte": "RTP Notícias",
       "titulo": "Especialidade fecha com suplemento a polícias e baixa do IRS a emigrantes pensionistas",
       "url": "https://www.rtp.pt/noticias/economia/especialidade-fecha-com-suplemento-a-policias-e-baixa-do-irs-a-emigrantes-pensionistas_n1781199"
+     },
+     {
+      "data": "2026-11-24",
+      "fonte": "Notícias ao Minuto",
+      "titulo": "Pensionistas emigrantes e polícias beneficiam com OE2027",
+      "url": "https://www.noticiasaominuto.com/politica/3089081/pensionistas-emigrantes-e-policias-beneficiam-com-oe2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     },
+     {
+      "data": "2026-11-24",
+      "fonte": "ECO",
+      "titulo": "Programa Regressar marca o derradeiro dia de votações na especialidade do OE2027",
+      "url": "https://eco.sapo.pt/2026/11/24/programa-regressar-marca-o-derradeiro-dia-de-votacoes-na-especialidade-do-oe2027/"
      }
     ],
     "todas": [
-     [
-      "2026-11-24 08:49",
-      "JM Madeira",
-      "Especialidade fecha com suplemento a polícias e baixa do IRS a emigrantes pensionistas",
-      "https://www.jm-madeira.pt/not%C3%ADcias/nacional/30009987/especialidade-fecha-com-suplemento-a-policias-e-baixa-do-irs-a-emigrantes-pensionistas.html"
-     ],
-     [
-      "2026-11-24 07:47",
-      "Visão",
-      "OE2027: Especialidade fecha com suplemento a polícias e baixa do IRS a emigrantes pensionistas",
-      "https://visao.pt/atualidade/economia/2026-11-24-oe2027-especialidade-fecha-com-suplemento-a-policias-e-baixa-do-irs-a-emigrantes-pensionistas/?utm_source=rss&utm_medium=rss&utm_campaign=oe2027-especialidade-fecha-com-suplemento-a-policias-e-baixa-do-irs-a-emigrantes-pensionistas"
-     ],
      [
       "2026-11-24 06:50",
       "RTP Notícias",
@@ -3890,10 +3739,10 @@
       "https://www.rtp.pt/noticias/economia/especialidade-fecha-com-suplemento-a-policias-e-baixa-do-irs-a-emigrantes-pensionistas_n1781199"
      ],
      [
-      "2026-11-24 06:43",
-      "ECO",
-      "Emigrantes pensionistas que regressem a Portugal vão passar a ter “bónus” fiscal",
-      "https://eco.sapo.pt/2026/11/23/emigrantes-pensionistas-que-regressem-a-portugal-vao-passar-a-ter-bonus-fiscal/"
+      "2026-11-24 02:04",
+      "Notícias ao Minuto",
+      "Pensionistas emigrantes e polícias beneficiam com OE2027",
+      "https://www.noticiasaominuto.com/politica/3089081/pensionistas-emigrantes-e-policias-beneficiam-com-oe2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ],
      [
       "2026-11-24 00:44",
@@ -3920,10 +3769,10 @@
       "https://sicnoticias.pt/especiais/orcamento-do-estado/2026-11-23-aprovada-proposta-de-alteracao-do-ps-irs-reduzido-aos-pensionistas-emigrantes-que-voltem-a-portugal-em-2027-aeb83b4c"
      ],
      [
-      "2026-11-23 15:19",
-      "CNN Portugal",
-      "IRS reduzido do “Programa Regressar” alargado a pensionistas emigrantes",
-      "https://cnnportugal.iol.pt/orcamento-do-estado/oe2027/irs-reduzido-do-programa-regressar-alargado-a-pensionistas-emigrantes/20261123/6b0459050cf294b9345eb612"
+      "2026-11-23 15:00",
+      "ECO",
+      "Emigrantes pensionistas que regressem a Portugal vão passar a ter “bónus” fiscal",
+      "https://eco.sapo.pt/2026/11/23/emigrantes-pensionistas-que-regressem-a-portugal-vao-passar-a-ter-bonus-fiscal/"
      ],
      [
       "2026-11-23 13:45",
@@ -3976,7 +3825,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
     "ultima": "2026-11-10 21:01",
     "ultimas": [
@@ -4055,7 +3904,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
     "ultima": "",
     "ultimas": [],
@@ -4113,7 +3962,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
     "ultima": "2026-11-23 17:32",
     "ultimas": [
@@ -4233,13 +4082,13 @@
     }
    ],
    "cobertura": {
-    "n": 19,
+    "n": 18,
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
-    "ultima": "2026-11-24 06:46",
+    "ultima": "2026-11-24 06:44",
     "ultimas": [
      {
       "data": "2026-11-24",
@@ -4262,7 +4111,7 @@
     ],
     "todas": [
      [
-      "2026-11-24 06:46",
+      "2026-11-24 06:44",
       "ECO",
       "Atrasos no Portugal 2030 obrigam a rever plano de avaliações",
       "https://eco.sapo.pt/2026/11/24/atrasos-no-portugal-2030-obrigam-a-rever-plano-de-avaliacoes/"
@@ -4368,12 +4217,6 @@
       "Jornal Económico",
       "Portugal 2030: Os incentivos não faltam. Os projetos preparados sim.",
       "https://easytax.jornaleconomico.pt/easytax/portugal-2030-os-incentivos-nao-faltam-os-projetos-preparados-sim/"
-     ],
-     [
-      "2026-10-02 15:30",
-      "SAPO Tek",
-      "5G.CONNECT quer levar 5G a 45 municípios do Norte e ao rio Douro até ao final de 2028",
-      "https://tek.sapo.pt/noticias/telecomunicacoes/artigos/5g-connect-quer-levar-5g-a-45-municipios-do-norte-e-ao-rio-douro-ate-ao-final-de-2028/"
      ]
     ]
    },
@@ -4436,7 +4279,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
     "ultima": "2026-11-01 07:17",
     "ultimas": [
@@ -4512,7 +4355,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-10-20 00:16",
     "ultimas": [
@@ -4615,7 +4458,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-10-05 15:16",
     "ultimas": [
@@ -4684,7 +4527,7 @@
     "n7": 1,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-11-28 19:23",
     "ultimas": [
@@ -4715,7 +4558,7 @@
       "https://observador.pt/2026/11/28/bolseiros-de-investigacao-avancam-com-manifestacao-nacional-contra-precariedade-em-janeiro/"
      ],
      [
-      "2026-11-24 18:45",
+      "2026-11-24 18:44",
       "ECO",
       "Feira de municípios vai promover investimento e partilhar os melhores projetos",
       "https://eco.sapo.pt/2026/11/24/feira-de-municipios-vai-promover-investimento-e-partilhar-os-melhores-projetos/"
@@ -4834,7 +4677,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -4874,7 +4717,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -4914,7 +4757,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -4954,7 +4797,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-11-06 15:44",
     "ultimas": [
@@ -5063,10 +4906,10 @@
    ],
    "cobertura": {
     "n": 27,
-    "n7": 7,
-    "n7ant": 4,
+    "n7": 6,
+    "n7ant": 5,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
     "ultima": "2026-11-29 12:30",
     "ultimas": [
@@ -5315,7 +5158,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-10-17 07:18",
     "ultimas": [
@@ -5397,7 +5240,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-10-05 15:16",
     "ultimas": [
@@ -5462,7 +5305,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5503,7 +5346,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5574,7 +5417,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-11-03 08:03",
     "ultimas": [
@@ -5630,7 +5473,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-11-02 10:50",
     "ultimas": [
@@ -5695,7 +5538,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5729,7 +5572,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5763,7 +5606,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5797,7 +5640,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5831,7 +5674,7 @@
     "n7": 0,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-11-24 19:04",
     "ultimas": [
@@ -5891,7 +5734,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5930,9 +5773,9 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
-    "ultima": "2026-11-24 14:05",
+    "ultima": "2026-11-24 15:05",
     "ultimas": [
      {
       "data": "2026-11-24",
@@ -5955,7 +5798,7 @@
     ],
     "todas": [
      [
-      "2026-11-24 14:05",
+      "2026-11-24 15:05",
       "Observador",
       "MENAC. \"Abrimos 70 de processos de contra-ordenação\"",
       "https://observador.pt/programas/justica-cega/menac-abrimos-70-de-processos-de-contra-ordenacao/"
@@ -6016,7 +5859,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
     "ultima": "",
     "ultimas": [],
@@ -6071,7 +5914,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6111,7 +5954,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6168,7 +6011,7 @@
     "n7": 0,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
     "ultima": "2026-11-19 22:54",
     "ultimas": [
@@ -6442,34 +6285,46 @@
     "inflação de notas"
    ],
    "cobertura": {
-    "n": 67,
-    "n7": 6,
-    "n7ant": 1,
+    "n": 68,
+    "n7": 7,
+    "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
-    "ultima": "2026-11-30 09:59",
+    "ultima": "2026-12-01 00:30",
     "ultimas": [
+     {
+      "data": "2026-12-01",
+      "fonte": "Correio da Manhã",
+      "titulo": "Ministério obrigado a mostrar documentos sobre exames nacionais",
+      "url": "https://www.cmjornal.pt/sociedade/amp/ministerio-obrigado-a-mostrar-documentos-sobre-exames-nacionais"
+     },
+     {
+      "data": "2026-11-30",
+      "fonte": "Açoriano Oriental",
+      "titulo": "Missão Escola Pública divulga parecer que lhe dá razão no acesso a informação sobre exames",
+      "url": "https://www.acorianooriental.pt/noticia/missao-escola-publica-divulga-parecer-que-lhe-da-razao-no-acesso-a-informacao-sobre-exames-382548"
+     },
      {
       "data": "2026-11-30",
       "fonte": "Diário de Notícias",
       "titulo": "Movimento consegue decisão favorável para aceder a contratos e dados da digitalização dos exames nacionais",
       "url": "https://www.dn.pt/sociedade/movimento-consegue-deciso-favorvel-para-aceder-a-contratos-e-dados-da-digitalizao-dos-exames-nacionais"
-     },
-     {
-      "data": "2026-11-30",
-      "fonte": "Observador",
-      "titulo": "CADA dá razão à Missão Escola Pública sobre exames nacionais",
-      "url": "https://observador.pt/2026/11/30/cada-deu-razao-a-queixa-da-missao-escola-publica-no-acesso-a-informacao-sobre-exames-nacionais/"
-     },
-     {
-      "data": "2026-11-30",
-      "fonte": "SIC Notícias",
-      "titulo": "Exames nacionais: Ministério da Educação obrigado a divulgar documentos sobre digitalização das provas",
-      "url": "https://sicnoticias.pt/pais/educacao/2026-11-30-cada-da-razao-a-missao-escola-publica-e-obriga-ministerio-a-revelar-documentos-sobre-exames-nacionais-78a31ef7"
      }
     ],
     "todas": [
+     [
+      "2026-12-01 00:30",
+      "Correio da Manhã",
+      "Ministério obrigado a mostrar documentos sobre exames nacionais",
+      "https://www.cmjornal.pt/sociedade/amp/ministerio-obrigado-a-mostrar-documentos-sobre-exames-nacionais"
+     ],
+     [
+      "2026-11-30 13:17",
+      "Açoriano Oriental",
+      "Missão Escola Pública divulga parecer que lhe dá razão no acesso a informação sobre exames",
+      "https://www.acorianooriental.pt/noticia/missao-escola-publica-divulga-parecer-que-lhe-da-razao-no-acesso-a-informacao-sobre-exames-382548"
+     ],
      [
       "2026-11-30 09:59",
       "Diário de Notícias",
@@ -6499,12 +6354,6 @@
       "Expresso",
       "Exames nacionais: Ministério da Educação forçado a entregar documentos a movimento de professores",
       "https://expresso.pt/educacao/2026-11-30-exames-nacionais-ministerio-da-educacao-forcado-a-entregar-documentos-a-movimento-de-professores-8cb569d6"
-     ],
-     [
-      "2026-11-29 23:04",
-      "Executive Digest",
-      "Missão Escola Pública divulga parecer que lhe dá razão no acesso a informação sobre exames",
-      "https://executivedigest.sapo.pt/missao-escola-publica-divulga-parecer-que-lhe-da-razao-no-acesso-a-informacao-sobre-exames/"
      ],
      [
       "2026-11-18 00:15",
@@ -6911,7 +6760,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-11-01 10:11",
     "ultimas": [
@@ -7002,11 +6851,11 @@
     "Luís Neves enquanto diretor"
    ],
    "cobertura": {
-    "n": 88,
+    "n": 87,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
     "ultima": "2026-11-11 18:11",
     "ultimas": [
@@ -7551,12 +7400,6 @@
       "Renascença",
       "André Ventura vai presidir comissão de inquérito a Luís Neves",
       "https://rr.pt/noticia/politica/2026/10/03/andre-ventura-vai-presidir-comissao-de-inquerito-a-luis-neves/487816/"
-     ],
-     [
-      "2026-10-02 20:59",
-      "Observador",
-      "PS indica Marina Gonçalves para CPI a Luís Neves",
-      "https://observador.pt/2026/10/02/ps-indica-marina-goncalves-e-mais-quatro-deputados-para-a-comissao-de-inquerito-aos-mandatos-de-luis-neves-na-pj/"
      ]
     ]
    },
@@ -7594,7 +7437,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7629,7 +7472,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-10-05 15:16",
     "ultimas": [
@@ -7689,7 +7532,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7720,10 +7563,10 @@
    "ligacoes": [],
    "cobertura": {
     "n": 36,
-    "n7": 3,
-    "n7ant": 5,
+    "n7": 2,
+    "n7ant": 6,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-11-27 12:28",
     "ultimas": [
@@ -8002,7 +7845,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8058,10 +7901,10 @@
    },
    "cobertura": {
     "n": 7,
-    "n7": 1,
+    "n7": 0,
     "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-11-25 00:15",
     "ultimas": [
@@ -8159,7 +8002,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8193,7 +8036,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8228,34 +8071,46 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 27,
-    "n7": 22,
-    "n7ant": 1,
+    "n": 29,
+    "n7": 20,
+    "n7ant": 5,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
-    "ultima": "2026-11-30 06:59",
+    "ultima": "2026-12-01 07:14",
     "ultimas": [
+     {
+      "data": "2026-12-01",
+      "fonte": "Observador",
+      "titulo": "8h. OE. Rui Rio: oposição deve recorrer ao TC, não Governo",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2594/"
+     },
+     {
+      "data": "2026-12-01",
+      "fonte": "Observador",
+      "titulo": "4h. Seis mortos em ataque dos EUA nas Caraíbas",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2475/"
+     },
      {
       "data": "2026-11-30",
       "fonte": "ECO",
       "titulo": "Carneiro endurece a oposição a Montenegro, mas trava à porta de uma crise",
       "url": "https://eco.sapo.pt/2026/11/30/carneiro-endurece-a-oposicao-a-montenegro-mas-trava-a-porta-de-uma-crise/"
-     },
-     {
-      "data": "2026-11-28",
-      "fonte": "Público",
-      "titulo": "Montenegro promete superavit em 2027 e afasta cenário de moções",
-      "url": "https://www.publico.pt/2026/11/28/politica/noticia/montenegro-promete-superavit-2027-afasta-cenario-mocoes-2196690"
-     },
-     {
-      "data": "2026-11-28",
-      "fonte": "RTP Notícias",
-      "titulo": "Carneiro acusa primeiro-ministro de afrontar o país e pede intervenção de Seguro",
-      "url": "https://www.rtp.pt/noticias/pais/carneiro-acusa-primeiro-ministro-de-afrontar-o-pais-e-pede-intervencao-de-seguro_v1782290"
      }
     ],
     "todas": [
+     [
+      "2026-12-01 07:14",
+      "Observador",
+      "8h. OE. Rui Rio: oposição deve recorrer ao TC, não Governo",
+      "https://observador.pt/programas/noticiario/as-noticias-das-8h-2594/"
+     ],
+     [
+      "2026-12-01 03:16",
+      "Observador",
+      "4h. Seis mortos em ataque dos EUA nas Caraíbas",
+      "https://observador.pt/programas/noticiario/as-noticias-das-4h-2475/"
+     ],
      [
       "2026-11-30 06:59",
       "ECO",
@@ -8465,14 +8320,20 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 7,
+    "n": 8,
     "n7": 0,
-    "n7ant": 1,
+    "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
-    "ultima": "2026-11-20 19:56",
+    "ultima": "2026-11-23 06:40",
     "ultimas": [
+     {
+      "data": "2026-11-23",
+      "fonte": "Healthnews",
+      "titulo": "Adepto do Torreense morreu após ser assistido durante o jogo com o Benfica",
+      "url": "https://healthnews.pt/2026/11/23/adepto-do-torreense-morreu-apos-ser-assistido-durante-o-jogo-com-o-benfica/#utm_source=rss&utm_medium=rss&utm_campaign=adepto-do-torreense-morreu-apos-ser-assistido-durante-o-jogo-com-o-benfica"
+     },
      {
       "data": "2026-11-20",
       "fonte": "ECO",
@@ -8484,15 +8345,15 @@
       "fonte": "Healthnews",
       "titulo": "INEM deverá receber 313 milhões de euros de receitas de seguros em 2027",
       "url": "https://healthnews.pt/2026/10/31/inem-devera-receber-313-milhoes-de-euros-de-receitas-de-seguros-em-2027/#utm_source=rss&utm_medium=rss&utm_campaign=inem-devera-receber-313-milhoes-de-euros-de-receitas-de-seguros-em-2027"
-     },
-     {
-      "data": "2026-10-30",
-      "fonte": "Healthnews",
-      "titulo": "AVC: INEM sinalizou mais de 6.700 suspeitas desde janeiro",
-      "url": "https://healthnews.pt/2026/10/30/avc-inem-sinalizou-mais-de-6-700-suspeitas-desde-janeiro/#utm_source=rss&utm_medium=rss&utm_campaign=avc-inem-sinalizou-mais-de-6-700-suspeitas-desde-janeiro"
      }
     ],
     "todas": [
+     [
+      "2026-11-23 06:40",
+      "Healthnews",
+      "Adepto do Torreense morreu após ser assistido durante o jogo com o Benfica",
+      "https://healthnews.pt/2026/11/23/adepto-do-torreense-morreu-apos-ser-assistido-durante-o-jogo-com-o-benfica/#utm_source=rss&utm_medium=rss&utm_campaign=adepto-do-torreense-morreu-apos-ser-assistido-durante-o-jogo-com-o-benfica"
+     ],
      [
       "2026-11-20 19:56",
       "ECO",
@@ -8610,7 +8471,7 @@
     "n7": 0,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
     "ultima": "2026-11-19 22:54",
     "ultimas": [
@@ -8866,7 +8727,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8905,7 +8766,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "expressoes",
     "ultima": "",
     "ultimas": [],
@@ -8957,7 +8818,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8991,7 +8852,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9026,7 +8887,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "2026-10-05 15:16",
     "ultimas": [
@@ -9086,7 +8947,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-01",
+    "ref": "2026-12-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
