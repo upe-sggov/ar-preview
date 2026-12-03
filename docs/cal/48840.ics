@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48840@ar-preview
+DTSTAMP:20261203T194210Z
+DTSTART:20261210T183000Z
+DTEND:20261210T203000Z
+SUMMARY:AR · Audição da Provedora de Justiça\, para apresentação do 
+ Relatório anual relativo ao ano de 2025 \, bem como do…
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Assuntos Constitucionais\, Direitos\, Liberdades 
+ e Garantias · Reunião n.º 113\nPágina na AR: https://www.parlamento.p
+ t/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx\nEmissões em direto (qu
+ ando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov
+ .github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode muda
+ r.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

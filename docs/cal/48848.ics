@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48848@ar-preview
+DTSTAMP:20261203T194210Z
+DTSTART:20261210T140000Z
+DTEND:20261210T160000Z
+SUMMARY:AR · Comissão Eventual para a Resiliência Nacional\, Prevençã
+ o de Catástrofes Naturais e Acompanhamento do Portugal Transformação\,
+  Recuperação e Resiliência (PTRR)
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão Eventual para a Resiliência Nacional\, Prevenção 
+ de Catástrofes Naturais e Acompanhamento do Portugal Transformação\, R
+ ecuperação e Resiliência (PTRR) · Reunião n.º 19\nSíntese: Aprecia
+ ção e votação das propostas de orçamentos\; Audição do Instituto d
+ a Conservação da Natureza e das Florestas (ICNF) no âmbito do…\nPág
+ ina na AR: https://agenda.parlamento.pt/?contentAnchor=48848\nEmissões e
+ m direto (quando houver): https://canal.parlamento.pt/\nAR Preview: https
+ ://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da 
+ AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48848
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
