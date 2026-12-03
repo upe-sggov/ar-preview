@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48834@ar-preview
+DTSTAMP:20261203T091000Z
+DTSTART:20261203T130000Z
+DTEND:20261203T150000Z
+SUMMARY:AR · Comissão de Trabalho\, Segurança Social e Inclusão
+LOCATION:Assembleia da República · Sala 8
+DESCRIPTION:Comissão de Trabalho\, Segurança Social e Inclusão · Reuni
+ ão n.º 79 · Sala 8\nSíntese: Fixação da redação final\, nos termo
+ s do artigo 156.º do RAR\, do texto relativo ao Projeto de Lei n.º 176/
+ XVII/1.ª (Cidadãos) — Alargamento…\nPágina na AR: https://www.parl
+ amento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx\nEmissões em di
+ reto (quando houver): https://canal.parlamento.pt/\nAR Preview: https://u
+ pe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR p
+ ode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

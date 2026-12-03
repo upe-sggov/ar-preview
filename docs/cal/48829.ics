@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48829@ar-preview
+DTSTAMP:20261203T091000Z
+DTSTART:20261203T150000Z
+DTEND:20261203T170000Z
+SUMMARY:AR · IVA e Pensões
+LOCATION:Assembleia da República · Sala das Sessões
+DESCRIPTION:Plenário · Reunião n.º 24 · Plenário\nGoverno: Governo (
+ intervenção prevista)\nSíntese: Debate de Urgência a pedido do GP do 
+ CH sobre “O incumprimento gravíssimo do governo\, anunciado pelo Sr. p
+ rimeiro-Ministro relativamente a…\nPágina na AR: https://agenda.parlam
+ ento.pt/?contentAnchor=48829\nEmissões em direto (quando houver): https:
+ //canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-previe
+ w/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48829
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

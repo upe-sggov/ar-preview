@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48832@ar-preview
+DTSTAMP:20261203T091000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:AR · Audiências do Grupo Parlamentar do Livre
+LOCATION:Assembleia da República
+DESCRIPTION:Grupos Parlamentares / Partidos / DURP / Ninsc\nPágina na AR:
+  https://agenda.parlamento.pt/?contentAnchor=48832\nEmissões em direto (
+ quando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sgg
+ ov.github.io/ar-preview/\nA AR não publicou hora para esta entrada\; a a
+ genda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48832
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
