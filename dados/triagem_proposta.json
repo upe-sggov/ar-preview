@@ -1,9 +1,30 @@
 {
  "inicio": "2026-12-07",
  "fim": "2026-12-13",
- "recolha": "2026-12-04T15:50",
+ "recolha": "2026-12-04T17:52",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [
+  {
+   "id_ar": 48891,
+   "data": "2026-12-07",
+   "hora": "15h00",
+   "tema": "Audiências do Grupo Parlamentar da IL",
+   "orgao": "Audiências do Grupo Parlamentar da IL",
+   "interveniente": "",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "15h00 – Tabaqueira\n16h30 – Os 230",
+   "ordemTrabalhos": "15h00 – Tabaqueira\n16h30 – Os 230",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
   {
    "id_ar": 48884,
    "data": "2026-12-07",
@@ -259,8 +280,8 @@
     "Comissões Parlamentares"
    ],
    "tipoLabel": "Comissões Parlamentares · Reunião n.º 60",
-   "resumo": "I PARTE \n Audiência à Associação dos Escoteiros de Portugal, sobre a atribuição do Estatuto de Utilidade Pública à Associação. (a confirmar)\n II PARTE \n Informações.\n Apreciação e votação das atas das reuniões de 2 e 3 de dezembro de 2026\n Apreciação e votação na especialidade:\n Projeto de resolução",
-   "ordemTrabalhos": "I PARTE \n Audiência à Associação dos Escoteiros de Portugal, sobre a atribuição do Estatuto de Utilidade Pública à Associação. (a confirmar)\n II PARTE \n Informações.\n Apreciação e votação das atas das reuniões de 2 e 3 de dezembro de 2026\n Apreciação e votação na especialidade:\n Projeto de resolução n.º 1209/XVII (1.ª) (CH) - Recomenda ao Governo a realização de uma auditoria abrangente à RTP e o acompanhamento reforçado do aumento de capital de 20 milhões de euros\n Projeto de resolução n.º 1250/XVII (2.ª) (PS) - Pela defesa, valorização e sustentabilidade do serviço público de rádio e de televisão\n Projeto de resolução n.º 1267/XVII (2.ª) (PSD) - Pela sustentabilidade, modernização e adequação do serviço público de media.\n Apreciação e votação do relatório da proposta de lei n.º 104XVII (1.ª) - Estabelece o regime jurídico do associativismo jovem:\n Deputado Relator: Alfredo Maia (PCP)\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia da República, do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalísticos\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia a República, do Projeto de resolução n.º 1237/XVII (2.ª) (CH) - Recomenda ao Governo a aprovação de um programa nacional de salvaguarda do vitral histórico português.\n Apreciação e votação do relatório final da petição n.º 235XVII (2.ª) - Honras de Panteão Nacional a Luísa Todi - A cantora de todas as centúrias:\n Deputada Relatora: Joana Seabra (PSD)\n Votação do projeto de voto n.º 838/XVII (2.ª) (CH) - De congratulação ao Sporting Clube de Portugal pela conquista da Taça Intercontinental de futsal.\n Votação do texto de fusão:\n Projeto de voto n.º 831/XVII (2.ª) (PSD) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial;\n Projeto de voto n.º 845/XVII (2.ª) (PS) - De saudação pela celebração dos 40 anos da classificação do Centro Histórico de Évora como Património Mundial da UNESCO;\n Projeto de voto n.º 846/XVII (2.ª) (PCP) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial pela UNESCO\n Projeto de voto n.º 850/XVII (2.ª) (CH) - De saudação pelo 40.º aniversário da inscrição do Centro Histórico de Évora na Lista do Património Mundial.\n Outros assuntos",
+   "resumo": "I PARTE \n Audiência à Associação dos Escoteiros de Portugal, sobre a atribuição do Estatuto de Utilidade Pública à Associação. \n II PARTE \n Informações.\n Apreciação e votação das atas das reuniões de 2 e 3 de dezembro de 2026\n Apreciação e votação na especialidade:\n Projeto de resolução n.º 1209/XVI",
+   "ordemTrabalhos": "I PARTE \n Audiência à Associação dos Escoteiros de Portugal, sobre a atribuição do Estatuto de Utilidade Pública à Associação. \n II PARTE \n Informações.\n Apreciação e votação das atas das reuniões de 2 e 3 de dezembro de 2026\n Apreciação e votação na especialidade:\n Projeto de resolução n.º 1209/XVII (1.ª) (CH) - Recomenda ao Governo a realização de uma auditoria abrangente à RTP e o acompanhamento reforçado do aumento de capital de 20 milhões de euros\n Projeto de resolução n.º 1250/XVII (2.ª) (PS) - Pela defesa, valorização e sustentabilidade do serviço público de rádio e de televisão\n Projeto de resolução n.º 1267/XVII (2.ª) (PSD) - Pela sustentabilidade, modernização e adequação do serviço público de media.\n Apreciação e votação do relatório da proposta de lei n.º 104XVII (1.ª) - Estabelece o regime jurídico do associativismo jovem:\n Deputado Relator: Alfredo Maia (PCP)\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia da República, do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalísticos\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia a República, do Projeto de resolução n.º 1237/XVII (2.ª) (CH) - Recomenda ao Governo a aprovação de um programa nacional de salvaguarda do vitral histórico português.\n Apreciação e votação do relatório final da petição n.º 235XVII (2.ª) - Honras de Panteão Nacional a Luísa Todi - A cantora de todas as centúrias:\n Deputada Relatora: Joana Seabra (PSD)\n Votação do projeto de voto n.º 838/XVII (2.ª) (CH) - De congratulação ao Sporting Clube de Portugal pela conquista da Taça Intercontinental de futsal.\n Votação do texto de fusão:\n Projeto de voto n.º 831/XVII (2.ª) (PSD) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial;\n Projeto de voto n.º 845/XVII (2.ª) (PS) - De saudação pela celebração dos 40 anos da classificação do Centro Histórico de Évora como Património Mundial da UNESCO;\n Projeto de voto n.º 846/XVII (2.ª) (PCP) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial pela UNESCO\n Projeto de voto n.º 850/XVII (2.ª) (CH) - De saudação pelo 40.º aniversário da inscrição do Centro Histórico de Évora na Lista do Património Mundial.\n Outros assuntos",
    "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/12CCCJD/Paginas/default.aspx",
    "uo": [
     "DAPL",
@@ -285,8 +306,8 @@
     "Comissões Parlamentares"
    ],
    "tipoLabel": "Comissões Parlamentares · Reunião n.º 9",
-   "resumo": "Após reunião ordinária da Comissão de Saúde \n 1. Agendamentos.\n 2. Apreciação da proposta de alteração legislativa à Lei n.º 12/2005, de 26 de janeiro, da autoria do Professor Rui de Vasconcelos Guimarães.\n 3. Apreciação do pedido de audiência da APPDI – Associação Portuguesa para a Diversidade e In",
-   "ordemTrabalhos": "Após reunião ordinária da Comissão de Saúde \n 1. Agendamentos.\n 2. Apreciação da proposta de alteração legislativa à Lei n.º 12/2005, de 26 de janeiro, da autoria do Professor Rui de Vasconcelos Guimarães.\n 3. Apreciação do pedido de audiência da APPDI – Associação Portuguesa para a Diversidade e Inclusão.\n 4. Apreciação dos pedidos da UNITE – Parliamentarians Network for Global Health, relativos à realização de um evento na Assembleia da República e à apresentação de um voto de louvor.\n 5. Apreciação do pedido de audiência da VIDAs – Associação Portuguesa de Menopausa, relativo à execução das medidas sobre os direitos em menopausa.\n 6. Outros assuntos.",
+   "resumo": "Após reunião ordinária da Comissão de Saúde \n Agendamentos.\n Apreciação da exposição apresentada à Comissão de Saúde pelo Professor Rui Vasconcelos Guimarães.\n Apreciação de pedidos de audiência.\n Apreciação da solicitação da UNITE – Parliamentarians Network for Global Health.\n Outros assuntos.",
+   "ordemTrabalhos": "Após reunião ordinária da Comissão de Saúde \n Agendamentos.\n Apreciação da exposição apresentada à Comissão de Saúde pelo Professor Rui Vasconcelos Guimarães.\n Apreciação de pedidos de audiência.\n Apreciação da solicitação da UNITE – Parliamentarians Network for Global Health.\n Outros assuntos.",
    "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx",
    "uo": [],
    "pertinencia": "Registo",
@@ -531,7 +552,7 @@
   {
    "id_ar": 48831,
    "data": "2026-12-09",
-   "hora": "14h00",
+   "hora": "10h00",
    "tema": "Audiências do Grupo Parlamentar do PS",
    "orgao": "Audiências do Grupo Parlamentar do PS",
    "interveniente": "",
@@ -539,8 +560,8 @@
     "Grupos Parlamentares / Partidos / DURP / Ninsc"
    ],
    "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "14h00 - Comissão de Trabalhadores da ULS Região de Aveiro",
-   "ordemTrabalhos": "14h00 - Comissão de Trabalhadores da ULS Região de Aveiro",
+   "resumo": "10h00 - Sindicato Nacional dos Quadros e Técnicos Bancários (SNQTB)\n14h00 - Comissão de Trabalhadores da ULS Região de Aveiro",
+   "ordemTrabalhos": "10h00 - Sindicato Nacional dos Quadros e Técnicos Bancários (SNQTB)\n14h00 - Comissão de Trabalhadores da ULS Região de Aveiro",
    "ligacao": "",
    "uo": [],
    "pertinencia": "Registo",
@@ -779,8 +800,29 @@
     "Grupos Parlamentares / Partidos / DURP / Ninsc"
    ],
    "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "10h00 - Filipa Osório - Instituto + Liberdade",
-   "ordemTrabalhos": "10h00 - Filipa Osório - Instituto + Liberdade",
+   "resumo": "10h00 - Filipa Osório - Instituto + Liberdade\n10h00 - Signatários do Memorando Especialistas Universidade Técnica do Porto",
+   "ordemTrabalhos": "10h00 - Filipa Osório - Instituto + Liberdade\n10h00 - Signatários do Memorando Especialistas Universidade Técnica do Porto",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 48892,
+   "data": "2026-12-10",
+   "hora": "10h00",
+   "tema": "Audiências do Grupo Parlamentar da IL",
+   "orgao": "Audiências do Grupo Parlamentar da IL",
+   "interveniente": "",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "10h00 – Juliet Cristino – Petição 137\n11h30 – Sindicato Unificado da Segurança Privada",
+   "ordemTrabalhos": "10h00 – Juliet Cristino – Petição 137\n11h30 – Sindicato Unificado da Segurança Privada",
    "ligacao": "",
    "uo": [],
    "pertinencia": "Registo",
@@ -842,8 +884,8 @@
     "Visitas ao Palácio de S. Bento"
    ],
    "tipoLabel": "Visitas ao Palácio de S. Bento",
-   "resumo": "10h30 - Um grupo de 30 cidadãos da Junta de Freguesia do Lavre\n11h00 - Um grupo de 25 cidadãos da Junta de Freguesia da Landeira\n11h30 - Um grupo de 30 cidadãos do Conselho Nacional de Ética para as Ciências da Vida",
-   "ordemTrabalhos": "10h30 - Um grupo de 30 cidadãos da Junta de Freguesia do Lavre\n11h00 - Um grupo de 25 cidadãos da Junta de Freguesia da Landeira\n11h30 - Um grupo de 30 cidadãos do Conselho Nacional de Ética para as Ciências da Vida",
+   "resumo": "10h30 - Um grupo de 30 cidadãos da Junta de Freguesia do Lavre\n11h00 - Um grupo de 22 cidadãos da Junta de Freguesia da Landeira\n11h30 - Um grupo de 30 cidadãos do Conselho Nacional de Ética para as Ciências da Vida",
+   "ordemTrabalhos": "10h30 - Um grupo de 30 cidadãos da Junta de Freguesia do Lavre\n11h00 - Um grupo de 22 cidadãos da Junta de Freguesia da Landeira\n11h30 - Um grupo de 30 cidadãos do Conselho Nacional de Ética para as Ciências da Vida",
    "ligacao": "",
    "uo": [],
    "pertinencia": "Registo",
@@ -884,13 +926,15 @@
     "Plenário"
    ],
    "tipoLabel": "Plenário · Reunião n.º 28 · Plenário",
-   "resumo": "ORDEM DO DIA  \n 10:00 \n Sessão Plenária Comemorativa do 50.º Aniversário das Primeiras Eleições Autárquicas em Democracia\n Tempos: A definir.",
-   "ordemTrabalhos": "ORDEM DO DIA  \n 10:00 \n Sessão Plenária Comemorativa do 50.º Aniversário das Primeiras Eleições Autárquicas em Democracia\n Tempos: A definir.",
+   "resumo": "ORDEM DO DIA  \n 10:00 \n Sessão Plenária Comemorativa do 50.º Aniversário das Primeiras Eleições Autárquicas em Democracia\n Tempos: 5m a cada Grupo Parlamentar e 3m aos DURP, pela seguinte ordem: JPP,\nPAN, BE, CDS-PP, PCP, L, IL, PS, CH e PSD;\n 5m ao Presidente da Associação Nacional de Freguesias;\n ",
+   "ordemTrabalhos": "ORDEM DO DIA  \n 10:00 \n Sessão Plenária Comemorativa do 50.º Aniversário das Primeiras Eleições Autárquicas em Democracia\n Tempos: 5m a cada Grupo Parlamentar e 3m aos DURP, pela seguinte ordem: JPP,\nPAN, BE, CDS-PP, PCP, L, IL, PS, CH e PSD;\n 5m ao Presidente da Associação Nacional de Freguesias;\n 5m ao Presidente da Associação Nacional de Assembleias Municipais;\n 5m ao Presidente da Associação Nacional de Municípios Portugueses; e\n 5m ao Ministro da Economia e da Coesão Territorial",
    "ligacao": "",
-   "uo": [],
-   "pertinencia": "Registo",
+   "uo": [
+    "DACDP"
+   ],
+   "pertinencia": "Vigilância",
    "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+    "presença de membro do Governo → Vigilância"
    ],
    "validado": false
   },
@@ -1089,6 +1133,27 @@
    "tipoLabel": "Subcomissão · Reunião n.º 17",
    "resumo": "Discussão e votação indiciárias, na especialidade, das iniciativas legislativas relativas à violência doméstica, em sede de Subcomissão;\n Outros assuntos.",
    "ordemTrabalhos": "Discussão e votação indiciárias, na especialidade, das iniciativas legislativas relativas à violência doméstica, em sede de Subcomissão;\n Outros assuntos.",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 48893,
+   "data": "2027-01-07",
+   "hora": "10h30",
+   "tema": "Audiências do Grupo Parlamentar do PS",
+   "orgao": "Audiências do Grupo Parlamentar do PS",
+   "interveniente": "",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "10h30 - Juliet Cristino",
+   "ordemTrabalhos": "10h30 - Juliet Cristino",
    "ligacao": "",
    "uo": [],
    "pertinencia": "Registo",
