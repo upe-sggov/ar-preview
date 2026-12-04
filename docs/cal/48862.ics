@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48862@ar-preview
+DTSTAMP:20261204T175224Z
+DTSTART:20261209T113000Z
+DTEND:20261209T133000Z
+SUMMARY:AR · Reforço da negociação coletiva e pensões
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Trabalho\, Segurança Social e Inclusão · Reuni
+ ão n.º 80\nSíntese: Apreciação e votação das atas das reuniões n.
+ ºs 78 e 79\, de 2 e 3 de dezembro de 2026\nPágina na AR: https://www.pa
+ rlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx\nEmissões em 
+ direto (quando houver): https://canal.parlamento.pt/\nAR Preview: https:/
+ /upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR
+  pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

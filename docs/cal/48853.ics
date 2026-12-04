@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48853@ar-preview
+DTSTAMP:20261204T175224Z
+DTSTART:20261210T180000Z
+DTEND:20261210T200000Z
+SUMMARY:AR · Incêndios Rurais
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão Parlamentar de Inquérito aos Negócios dos Incêndi
+ os Rurais · Reunião n.º 56\nSíntese: Após Plenário\; Audição\, ao
+  abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares
+ \, do Dr. Pedro Pimpão\, na qualidade de…\nPágina na AR: https://agen
+ da.parlamento.pt/?contentAnchor=48853\nEmissões em direto (quando houver
+ ): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/
+ ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48853
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

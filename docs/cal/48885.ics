@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48885@ar-preview
+DTSTAMP:20261204T175224Z
+DTSTART:20261209T100000Z
+DTEND:20261209T120000Z
+SUMMARY:AR · Comissão de Saúde
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Saúde · Reunião n.º 69\nSíntese: Audição d
+ o Presidente da Comissão de Combate à Fraude no Serviço Nacional de Sa
+ úde\, a requerimento do CH \, para apresentação do balanço da…\nPá
+ gina na AR: https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/defau
+ lt.aspx\nEmissões em direto (quando houver): https://canal.parlamento.pt
+ /\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim indic
+ ativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

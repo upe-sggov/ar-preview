@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48873@ar-preview
+DTSTAMP:20261204T175224Z
+DTSTART:20261209T100000Z
+DTEND:20261209T120000Z
+SUMMARY:AR · Comissão de Educação e Ciência
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 61\nSínte
+ se: Audiência da Federação Nacional dos Sindicatos dos Trabalhadores e
+ m Funções Públicas e Sociais para exposição da situação dos Técni
+ cos…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/8CEC/P
+ aginas/default.aspx\nEmissões em direto (quando houver): https://canal.p
+ arlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora 
+ de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
