@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48931@ar-preview
+DTSTAMP:20261205T183418Z
+DTSTART:20270107T140000Z
+DTEND:20270107T160000Z
+SUMMARY:AR · Subcomissão para a Igualdade e Não Discriminação
+LOCATION:Assembleia da República
+DESCRIPTION:Subcomissão · Reunião n.º 17\nSíntese: Discussão e vota
+ ção indiciárias\, na especialidade\, das iniciativas legislativas rela
+ tivas à violência doméstica\, em sede de Subcomissão\nPágina na AR: 
+ https://agenda.parlamento.pt/?contentAnchor=48931\nEmissões em direto (q
+ uando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggo
+ v.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mud
+ ar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48931
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

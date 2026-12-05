@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48918@ar-preview
+DTSTAMP:20261205T183418Z
+DTSTART:20261209T140000Z
+DTEND:20261209T160000Z
+SUMMARY:AR · Reconhecimento de qualificações de médicos dentistas na U
+ E
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Assuntos Europeus · Reunião n.º 67\nSíntese: 
+ Audiência ao Bastonário da Ordem dos Médicos Dentistas\, Miguel Pavão
+ \; [no âmbito do processo de escrutínio da COM(2026) 990 – Proposta d
+ e…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/4CAE/Pag
+ inas/default.aspx\nEmissões em direto (quando houver): https://canal.par
+ lamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de
+  fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/4CAE/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

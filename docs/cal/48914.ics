@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48914@ar-preview
+DTSTAMP:20261205T183418Z
+DTSTART:20261209T140000Z
+DTEND:20261209T160000Z
+SUMMARY:AR · Transparência fiscal dos membros do Governo
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Transparência e Estatuto dos Deputados · Reuni
+ ão n.º 61\nSíntese: Deliberação sobre a admissibilidade da Petição
+  n. º 276/XVII/2.ª - Petição pela transparência fiscal dos membros d
+ o Governo\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/15C
+ TED/Paginas/default.aspx\nEmissões em direto (quando houver): https://ca
+ nal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\n
+ Hora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/15CTED/Paginas/default.asp
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
