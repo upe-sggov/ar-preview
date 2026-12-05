@@ -41,7 +41,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -71,11 +71,11 @@
    "periodo": "Manhã",
    "ligacoes": [],
    "cobertura": {
-    "n": 25,
+    "n": 23,
     "n7": 0,
     "n7ant": 16,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "2026-11-26 18:39",
     "ultimas": [
@@ -236,18 +236,6 @@
       "Jornal Económico",
       "Maioria apoia Aguiar-Branco para limitar a duas as comissões de inquérito parlamentar",
       "https://jornaleconomico.sapo.pt/noticias/maioria-apoia-aguiar-branco-para-limitar-a-duas-as-comissoes-de-inquerito-parlamentar/"
-     ],
-     [
-      "2026-10-05 17:16",
-      "Público",
-      "Aguiar-Branco defende limite de duas comissões de inquérito a funcionar em simultâneo",
-      "https://www.publico.pt/2026/10/05/politica/noticia/aguiarbranco-defende-limite-duas-comissoes-inquerito-funcionar-simultaneo-2190343"
-     ],
-     [
-      "2026-10-05 17:14",
-      "Observador",
-      "17h. PAR pede duas comissões de inquérito em simultâneo",
-      "https://observador.pt/programas/noticiario/as-noticias-das-17h-2299/"
      ]
     ]
    }
@@ -281,7 +269,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -319,7 +307,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -356,7 +344,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -394,7 +382,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -428,7 +416,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -462,7 +450,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -485,10 +473,16 @@
     "novos": 2,
     "alterados": 6,
     "retirados": 0
+   },
+   {
+    "data": "2026-12-05",
+    "novos": 1,
+    "alterados": 0,
+    "retirados": 0
    }
   ],
-  "atualizado": "2026-12-04T17:52+00:00",
-  "atualizadoLabel": "4 de dezembro, 17h52",
+  "atualizado": "2026-12-05T00:54+00:00",
+  "atualizadoLabel": "5 de dezembro, 00h54",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "4 de dezembro"
@@ -550,7 +544,7 @@
      "data": "2026-10-06",
      "fonte": "Agroportal",
      "url": "https://www.agroportal.pt/10-junho-missao-de-promocao-une-vinho-do-porto-e-replicas-de-caravelas-na-suica-2/",
-     "sintese": "Uma missão de promoção do vinho do Porto, com réplicas de caravelas, foi realizada na Suíça.",
+     "sintese": "Uma missão de promoção do Vinho do Porto e réplicas de caravelas foi realizada na Suíça, destacando a imagem do vinho.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -558,7 +552,7 @@
      "data": "2026-10-07",
      "fonte": "Agroportal",
      "url": "https://www.agroportal.pt/ivdp-promove-formacao-em-todo-o-pais-sobre-o-servico-de-vinho-do-porto/",
-     "sintese": "O IVDP promoveu formação sobre o serviço de Vinho do Porto em todo o País.",
+     "sintese": "O IVDP promoveu uma formação sobre o serviço de Vinho do Porto em todo o País.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -566,7 +560,7 @@
      "data": "2026-10-17",
      "fonte": "SAPO Tek",
      "url": "https://tek.sapo.pt/analises/artigos/volvo-xc90-t8-ultra-o-suv-de-sete-lugares-que-aprendeu-a-poupar-mesmo-sem-bateria/",
-     "sintese": "A Volvo XC90 T8 Ultra foi apresentada como um veículo que, tal como o vinho do Porto, melhora com a idade.",
+     "sintese": "A Volvo XC90 T8 Ultra foi apresentada como um veículo eficiente, comparando-o ao Vinho do Porto.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -574,7 +568,7 @@
      "data": "2026-11-17",
      "fonte": "Expresso",
      "url": "https://expresso.pt/boa-cama-boa-mesa/vinhos-enoturismo/tendencias-lancamentos/2026-11-03-envelhecido-no-mar-este-vinho-do-porto-mergulhou-no-atlantico-para-celebrar-camoes-e-os-descobrimentos-38cd3400?utm_source=expresso&utm_medium=root&utm_campaign=WEB&utm_content=/boa-cama-boa-mesa/vinhos-enoturismo/tendencias-lancamentos/2026-11-03-envelhecido-no-mar-este-vinho-do-porto-mergulhou-no-atlantico-para-celebrar-camoes-e-os-descobrimentos-38cd3400",
-     "sintese": "Um vinho do Porto foi envelhecido no mar para celebrar os Descobrimentos.",
+     "sintese": "Um Vinho do Porto foi envelhecido no mar para celebrar Camões e os Descobrimentos.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -582,7 +576,7 @@
      "data": "2026-11-17",
      "fonte": "Jornal de Notícias",
      "url": "https://www.jn.pt/iniciativas/artigo/assinatura-jn-anual-oferta-vinho-do-porto-30-anos-porto-cruz/18148835",
-     "sintese": "O Jornal de Notícias ofereceu uma assinatura anual e um vinho do Porto de 30 anos.",
+     "sintese": "O Jornal de Notícias ofereceu uma assinatura anual e um Vinho do Porto de 30 anos.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -590,21 +584,29 @@
      "data": "2026-11-19",
      "fonte": "Executive Digest",
      "url": "https://executivedigest.sapo.pt/executive-digest-talks-a-licao-de-lideranca-de-rupert-symington-quinta-geracao-de-uma-familia-que-produz-vinho-do-porto-desde-1882/",
-     "sintese": "Rupert Symington partilhou a lição de liderança de uma família que produz vinho do Porto desde 1882.",
+     "sintese": "Rupert Symington, quinta geração de uma família produtora de Vinho do Porto, partilhou a sua experiência de liderança.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-04",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/lifestyle/3094748/de-comer-e-chorar-por-mais-receita-de-tiramisu-com-vinho-do-porto#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "Foi divulgada uma receita de tiramisu com Vinho do Porto.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     }
    ],
    "amostra": {
-    "analisadas": 6,
-    "encontradas": 7
+    "analisadas": 7,
+    "encontradas": 8
    },
    "base": {
-    "ultima": "2026-11-19 09:30",
-    "em": "2026-12-04"
+    "ultima": "2026-12-04 19:00",
+    "em": "2026-12-05"
    },
    "novas": 0,
-   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em aspetos positivos e de promoção do setor vitivinícola nacional, com destaque para o Vinho do Porto. A notícia 1, de 6 de outubro, relatou uma missão de promoção que uniu o vinho do Porto a réplicas de caravelas na Suíça. A notícia 3, de 7 de outubro, destacou a formação promovida pelo IVDP sobre o serviço de Vinho do Porto. A notícia 5, de 17 de novembro, mencionou um vinho do Porto envelhecido no mar para celebrar os Descobrimentos. A notícia 6, de 17 de novembro, ofereceu uma assinatura do Jornal de Notícias e um vinho do Porto de 30 anos. A notícia 7, de 19 de novembro, apresentou uma entrevista sobre liderança na produção de vinho do Porto. Não foram encontradas notícias que abordem diretamente a alteração do uso de aguardente vínica no Vinho do Porto ou as preocupações levantadas pela ANDOVI."
+   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em aspetos positivos e de contexto do setor vitivinícola nacional, com destaque para a promoção internacional do Vinho do Porto e iniciativas de formação. A notícia 1, sobre uma missão de promoção na Suíça, e a 3, que descreve a formação do IVDP, são exemplos de ações de divulgação. A notícia 5, que menciona uma experiência de envelhecimento do Vinho do Porto no mar, e a 7, que apresenta uma entrevista com Rupert Symington, acrescentam perspetivas sobre a qualidade e a história do vinho. A notícia 8, que propõe uma receita com Vinho do Porto, demonstra a sua integração na cultura gastronómica. Não foram encontradas notícias que abordem diretamente a alteração do uso de aguardente vínica no Vinho do Porto, sendo a natureza destas notícias 'relevante' ou 'contexto'."
   },
   "2026-12-09-48871-prote-o-de-advogados": {
    "titulo": "Proteção de Advogados",
@@ -1047,7 +1049,7 @@
     "ultima": "2026-12-03 11:25",
     "em": "2026-12-04"
    },
-   "novas": 1,
+   "novas": 2,
    "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em petições e projetos de lei relacionados com questões ambientais, habitação, educação, segurança e saúde, com algumas menções a legislação internacional. Embora nenhuma das notícias seja diretamente sobre a contaminação radioativa Urgeiriça, a cobertura inclui desenvolvimentos legislativos relevantes para a proteção ambiental e a saúde pública. A Assembleia da República debateu medidas para combater odores e regular resíduos, conforme mencionado na agenda. A cobertura evoluiu com discussões sobre políticas habitacionais, direitos dos professores e iniciativas de saúde, mas não inclui desenvolvimentos específicos sobre a contaminação radioativa Urgeiriça."
   },
   "2026-12-09-48878-grupo-de-trabalho-de-escrut-nio-de-iniciati": {
@@ -1229,7 +1231,7 @@
     "ultima": "2026-12-04 07:05",
     "em": "2026-12-04"
    },
-   "novas": 0,
+   "novas": 1,
    "enquadramento": "A cobertura mediática focou-se intensamente nas negociações do orçamento da UE, com críticas à proposta irlandesa e esforços subsequentes para alcançar um acordo. António Costa assumiu a liderança nas negociações, propondo revisões e enfrentando resistência de países frugais. O envelope nacional de Portugal sofreu cortes, enquanto outros países exigiam reduções adicionais. Apesar das divergências, houve esforços para finalizar o acordo antes do final do ano, com propostas revistas apresentadas em dezembro. O contexto inclui a pressão do calendário eleitoral e a necessidade de salvaguardar as verbas para a Política de Coesão."
   },
   "2026-12-09-48879-reconhecimento-de-qualifica-es-de-m-dicos-d": {
@@ -1459,13 +1461,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 97
+    "encontradas": 98
    },
    "base": {
     "ultima": "2026-12-04 15:13",
     "em": "2026-12-04"
    },
-   "novas": 0,
+   "novas": 2,
    "enquadramento": "A cobertura mediática dos últimos seis meses demonstra um interesse crescente em questões de direitos humanos, com 19 notícias a abordar temas como violações, condenações judiciais, políticas de proteção e a governação da inteligência artificial. Estas notícias refletem uma preocupação contínua com a defesa dos direitos fundamentais, incluindo a violência contra as mulheres, a proteção de refugiados e a responsabilização de Estados por violações. A cobertura inclui tanto críticas a falhas na proteção de direitos como anúncios de medidas e decisões favoráveis à sua defesa. A notícia do Prémio Nansen, embora não esteja no período de 60 dias, sublinha a importância internacional da defesa dos direitos humanos."
   },
   "2026-12-10-48856-audi-o-da-provedora-de-justi-a-para-apresen": {
@@ -1911,31 +1913,31 @@
      "data": "2026-10-07",
      "fonte": "Diário de Notícias",
      "url": "https://www.dn.pt/pol%C3%ADtica/ventura-ataca-aguiar-branco-por-querer-limites-ao-nmero-de-cpi",
-     "sintese": "O líder do Chega, André Ventura, criticou o presidente da Assembleia da República, Aguiar-Branco, por querer limitar o número de pessoas a serem ouvidas na CPI aos incêndios, demonstrando a polarização política em torno da investigação.",
+     "sintese": "O líder do Chega, André Ventura, criticou o ministro Aguiar-Branco durante a CPI a Luís Neves, levantando questões sobre limites e potenciais conflitos de interesses.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     },
     {
-     "data": "2026-10-11",
-     "fonte": "Diário de Notícias da Madeira",
-     "url": "https://www.dnoticias.pt/2026/10/11/508574-forca-aerea-transporta-doente-em-missao-urgente-entre-ilhas/",
-     "sintese": "A Força Aérea realizou uma missão urgente de transporte de um doente entre ilhas, demonstrando a sua capacidade de resposta em situações críticas.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "data": "2026-10-13",
+     "fonte": "Expresso",
+     "url": "https://expresso.pt/parlamento/2026-10-13-cpi-a-luis-neves-livre-quer-que-comissao-de-transparencia-avalie-eventual-conflito-de-interesses-de-ventura-d7db2bd3",
+     "sintese": "O partido Livre solicitou que a Comissão de Transparência avaliasse potenciais conflitos de interesses de André Ventura durante a CPI a Luís Neves.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-10-14",
      "fonte": "Dinheiro Vivo",
      "url": "https://www.dn.pt/pol%C3%ADtica/incio-da-cpi-a-lus-neves-ventura-e-aguiar-branco-divergem-sobre-bloqueios-e-livre-quer-ouvir-lder-do-chega",
-     "sintese": "O início da CPI a Luís Neves, com divergências entre Ventura e Aguiar-Branco sobre os bloqueios, indica a importância política da investigação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "O início da CPI a Luís Neves resultou em divergências entre André Ventura e Aguiar-Branco sobre bloqueios e a inclusão de figuras políticas na lista de depoimentos.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-10-17",
      "fonte": "SIC Notícias",
      "url": "https://sicnoticias.pt/pais/2026-10-17-forca-aerea-transportou-tres-toneladas-de-bens-essenciais-para-a-ilha-do-corvo-274247b8-1?utm_source=sicnot&utm_medium=content&utm_campaign=WEB&utm_content=/pais/2026-10-17-forca-aerea-transportou-tres-toneladas-de-bens-essenciais-para-a-ilha-do-corvo-274247b8-1",
-     "sintese": "A Força Aérea transportou três toneladas de bens essenciais para a ilha do Corvo, demonstrando o apoio logístico em zonas remotas.",
+     "sintese": "A Força Aérea transportou três toneladas de bens essenciais para a ilha do Corvo durante um incêndio, demonstrando a resposta imediata a emergências.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -1943,7 +1945,7 @@
      "data": "2026-10-23",
      "fonte": "TSF",
      "url": "https://www.tsf.pt/amp/18140478/chega-quer-ouvir-mais-de-50-pessoas-na-cpi-a-luis-neves-incluindo-antonio-costa-e-vitor-escaria",
-     "sintese": "O Chega propôs ouvir mais de 50 pessoas na CPI, incluindo António Costa e Vítor Escária, evidenciando a amplitude da investigação.",
+     "sintese": "O Chega solicitou que mais de 50 pessoas, incluindo António Costa e Vítor Escária, fossem ouvidas na CPI a Luís Neves, expandindo a investigação a figuras políticas.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -1951,7 +1953,7 @@
      "data": "2026-10-24",
      "fonte": "Correio da Manhã",
      "url": "https://www.cmjornal.pt/politica/amp/jpp-quer-ouvir-luis-neves-rui-pinto-antonio-costa-e-carlos-alexandre-na-cpi",
-     "sintese": "O JPP propôs ouvir Luís Neves, Rui Pinto, António Costa e Carlos Alexandre na CPI, demonstrando o interesse de diferentes partidos no tema.",
+     "sintese": "O JPP propôs que Luís Neves, Rui Pinto, António Costa e Carlos Alexandre fossem ouvidos na CPI a Luís Neves, adicionando mais figuras políticas à investigação.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -1959,23 +1961,31 @@
      "data": "2026-10-25",
      "fonte": "SIC Notícias",
      "url": "https://sicnoticias.pt/pais/politica/2026-10-25-cpi-sobre-luis-neves-ps-quer-chamar-a-depor-montenegro-costa-e-outros-32-nomes-81a36ea8?utm_source=sicnot&utm_medium=content&utm_campaign=WEB&utm_content=/pais/politica/2026-10-25-cpi-sobre-luis-neves-ps-quer-chamar-a-depor-montenegro-costa-e-outros-32-nomes-81a36ea8",
-     "sintese": "O PS propôs chamar a depor Montenegro, Costa e outros 32 nomes na CPI, evidenciando a abrangência da investigação parlamentar.",
+     "sintese": "O PS solicitou que Montenegro, Costa e outros 32 nomes fossem chamados a depor na CPI a Luís Neves, alargando a lista de potenciais testemunhas.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
     {
-     "data": "2026-10-30",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/partidos-politicos/2026-10-30-ventura-recandidata-se-a-presidente-do-chega-com-foco-na-grande-batalha-da-cpi-a-neves-0601902c?utm_source=expresso&utm_medium=content&utm_campaign=WEB&utm_content=/partidos-politicos/2026-10-30-ventura-recandidata-se-a-presidente-do-chega-com-foco-na-grande-batalha-da-cpi-a-neves-0601902c",
-     "sintese": "Ventura recandidatou-se à presidência do Chega, focando-se na 'grande batalha' da CPI a Neves, demonstrando a importância política do tema.",
+     "data": "2026-10-27",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/10/27/politica/noticia/cpi-luis-neves-suspensa-ate-26-novembro-costa-montenegro-vao-responder-2192802",
+     "sintese": "A CPI a Luís Neves foi suspensa até 26 de Novembro, com a inclusão de Costa e Montenegro na lista de depoimentos.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-01",
+     "fonte": "Executive Digest",
+     "url": "https://executivedigest.sapo.pt/irao-teerao-classifica-marinha-e-forca-aerea-britanicas-como-organizacoes-terroristas/",
+     "sintese": "O Irão classificou a Marinha e a Força Aérea britânicas como organizações terroristas, num contexto internacional não relacionado com a matéria.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-09",
      "fonte": "JM Madeira",
      "url": "https://www.jm-madeira.pt/not%C3%ADcias/ocorr-ncias/30008880/forca-aerea-socorreu-tres-doentes-em-tres-dias-na-madeira-com-video.html",
-     "sintese": "A Força Aérea socorreu três doentes em três dias na Madeira, demonstrando a capacidade de resposta em situações de emergência.",
+     "sintese": "A Força Aérea socorreu três doentes na Madeira em três dias, demonstrando operações de socorro em resposta a emergências.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -1983,7 +1993,31 @@
      "data": "2026-11-19",
      "fonte": "Diário de Notícias da Madeira",
      "url": "https://www.dnoticias.pt/2026/11/19/513576-forca-aerea-transporta-doente-da-madeira-para-o-continente/",
-     "sintese": "A Força Aérea transportou um doente da Madeira para o continente, evidenciando a sua função de apoio à saúde pública.",
+     "sintese": "A Força Aérea transportou um doente da Madeira para o continente, evidenciando a capacidade de resposta a emergências.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-28",
+     "fonte": "Diário de Notícias",
+     "url": "https://www.dn.pt/topic/fora-area-norte-americana",
+     "sintese": "A notícia refere a 'Força Aérea norte-americana', sem ligação direta à matéria.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "La Vanguardia",
+     "url": "https://www.lavanguardia.com/internacional/20261130/11696813/cpi-empieza-juzgar-rodrigo-duterte-guerra-drogas.html",
+     "sintese": "A notícia menciona a 'Força Aérea britânica', num contexto internacional não relacionado com a matéria.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-01",
+     "fonte": "Lusa",
+     "url": "https://www.lusa.pt/lusofonia/article/2026-12-01/48225380/unita-pede-cpi-sobre-cidad%C3%A3os-desalojados-no-lote-1-do-prenda-em-luanda",
+     "sintese": "A Força Aérea transportou um doente da Madeira para o continente, evidenciando a capacidade de resposta a emergências.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -1991,23 +2025,31 @@
      "data": "2026-12-02",
      "fonte": "Renascença",
      "url": "https://rr.pt/noticia/politica/2026/12/02/cristina-rodrigues-e-a-relatora-da-cpi-aos-mandatos-de-luis-neves-na-pj/495957/",
-     "sintese": "Cristina Rodrigues é a relatora da CPI aos mandatos de Luís Neves na PJ, um detalhe da investigação que não se foca diretamente na matéria.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "A notícia refere a 'Força Aérea norte-americana', sem ligação direta à matéria.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-02",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/noticiario-antena1/21h-cpi-aos-exames-nacionais-volta-a-ser-adiada_a1_1783011",
+     "sintese": "A CPI aos exames nacionais foi adiada novamente, sem ligação direta à matéria.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-12-03",
      "fonte": "Observador",
      "url": "https://observador.pt/2026/12/03/ana-paula-martins-volta-a-cpi-ao-inem-ps-chega-e-il-aprovam-novo-requerimento-para-ouvir-ministra-da-saude/",
-     "sintese": "A ministra da Saúde será ouvida novamente na CPI ao INEM, demonstrando a continuidade da investigação sobre a gestão de crises de saúde.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "A Ministra da Saúde será ouvida novamente na CPI ao INEM, relacionada com a gestão de greves, não diretamente com a matéria.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-12-04",
      "fonte": "ECO",
      "url": "https://eco.sapo.pt/2026/12/04/forca-aerea-tem-ok-de-170-milhoes-para-comprar-tres-novas-aeronaves-de-transporte-estrategico/",
-     "sintese": "A Força Aérea obteve autorização para comprar três novas aeronaves de transporte estratégico, um investimento que pode melhorar a capacidade de resposta a emergências.",
+     "sintese": "A Força Aérea obteve aprovação para a compra de três novas aeronaves de transporte estratégico, demonstrando investimento em capacidades de resposta a emergências.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2015,21 +2057,29 @@
      "data": "2026-12-04",
      "fonte": "Jornal de Negócios",
      "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/forca-aerea-tem-mais-um-ano-para-entregar-estudos-do-campo-de-tiro-de-alter-do-chao",
-     "sintese": "A Força Aérea tem mais um ano para entregar estudos do campo de tiro de Alter do Chão, um atraso que pode afetar a capacidade operacional.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "A Força Aérea tem mais um ano para entregar estudos do campo de tiro de Alter do Chão, adiando a conclusão até ao final de 2027.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-04",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/mundo/3094862/caca-f-16-da-forca-aerea-dos-eua-despenha-se-perto-do-estreito-de-ormuz#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "Um caça F-16 da Força Aérea dos EUA despenhou-se perto do Estreito de Ormuz, num incidente internacional não relacionado com a matéria.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     }
    ],
    "amostra": {
-    "analisadas": 14,
-    "encontradas": 240
+    "analisadas": 20,
+    "encontradas": 234
    },
    "base": {
-    "ultima": "2026-12-04 15:17",
-    "em": "2026-12-04"
+    "ultima": "2026-12-04 23:41",
+    "em": "2026-12-05"
    },
    "novas": 0,
-   "enquadramento": "A cobertura noticiosa sobre a CPI aos incêndios rurais e a coordenação da Força Aérea tem vindo a aumentar nos últimos meses, com a divulgação de audições de figuras políticas e a discussão de potenciais testemunhas, incluindo o antigo responsável da Força Aérea. Embora algumas notícias se foquem em operações de socorro e transporte de doentes, a maioria dos artigos abordam a investigação das falhas na resposta e prevenção de incêndios, com críticas e divergências políticas. A cobertura evoluiu para incluir pedidos de audições de figuras de topo do Governo, como António Costa e Vítor Escária, demonstrando a importância que este tema tem na esfera política. No entanto, algumas notícias reportam operações de socorro bem-sucedidas, como o transporte de bens essenciais e doentes, que demonstram a capacidade de resposta da Força Aérea. Nenhuma das notícias apresentadas se foca diretamente em medidas de prevenção de incêndios, mas sim na investigação das falhas e na coordenação dos esforços de combate."
+   "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado principalmente em investigações parlamentares e audições relacionadas com a coordenação de incêndios e a prevenção de falhas, com destaque para a Comissão de Inquérito Parlamentar (CPI) a Luís Neves. Embora algumas notícias mencionem a Força Aérea em operações de socorro, estas não estão diretamente relacionadas com a matéria em discussão. A cobertura evoluiu de discussões sobre bloqueios e potenciais conflitos de interesses para a audição de figuras políticas e a análise de medidas de resposta a incêndios. A maioria das notícias reportam desenvolvimentos dentro da CPI, com pedidos de depoimento de figuras políticas e a análise de falhas na resposta a incêndios."
   },
   "2026-12-09-48883-interven-o-de-lu-s-neves-na-pol-cia-judici": {
    "titulo": "Intervenção de Luís Neves na Polícia Judiciária",
@@ -2204,7 +2254,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 183
+    "encontradas": 180
    },
    "base": {
     "ultima": "2026-12-03 21:37",
@@ -2502,7 +2552,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 92
+    "encontradas": 91
    },
    "base": {
     "ultima": "2026-12-03 21:37",
@@ -2536,10 +2586,31 @@
    },
    "base": {
     "ultima": "2026-11-26 18:58",
-    "em": "2026-12-04"
+    "em": "2026-12-05"
    },
    "novas": 0,
    "enquadramento": "A primeira notícia relata uma reunião de 16 autarcas no Local Summit, no Centro Cultural de Belém, onde discutiram temas como habitação, financiamento local e adaptação às alterações climáticas, a poucos meses do 50º aniversário das primeiras eleições autárquicas democráticas em Portugal. A segunda notícia menciona que, um ano após um golpe de estado, a Guiné-Bissau remarca as primeiras eleições autárquicas para Novembro de 2028 devido à falta de condições técnicas, materiais e financeiras."
+  },
+  "2026-12-09-48894-audi-o-de-peticion-rios-relator-deputado-hu": {
+   "titulo": "Audição de Peticionários (Relator: Deputado Hugo Costa (GP PS)): Petição n.º 210/XVI/1 - Defender Argea…",
+   "meta": "Comissão de Ambiente e Energia · Reunião n.º 5 · quarta, 9 dez, 14h00",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [],
+   "amostra": {
+    "analisadas": 0,
+    "encontradas": 0
+   },
+   "base": {
+    "ultima": "",
+    "em": "2026-12-05"
+   },
+   "novas": 0,
+   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
   }
  },
  "destaques": [
@@ -2589,14 +2660,20 @@
     "DACDP"
    ],
    "cobertura": {
-    "n": 7,
-    "n7": 0,
+    "n": 8,
+    "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "expressoes",
-    "ultima": "2026-11-19 09:30",
+    "ultima": "2026-12-04 19:00",
     "ultimas": [
+     {
+      "data": "2026-12-04",
+      "fonte": "Notícias ao Minuto",
+      "titulo": "De comer e chorar por mais! Receita de tiramisu com vinho do Porto",
+      "url": "https://www.noticiasaominuto.com/lifestyle/3094748/de-comer-e-chorar-por-mais-receita-de-tiramisu-com-vinho-do-porto#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     },
      {
       "data": "2026-11-19",
       "fonte": "Executive Digest",
@@ -2608,15 +2685,15 @@
       "fonte": "Jornal de Notícias",
       "titulo": "Assinatura JN Anual + OFERTA Vinho do Porto 30 Anos | Porto Cruz",
       "url": "https://www.jn.pt/iniciativas/artigo/assinatura-jn-anual-oferta-vinho-do-porto-30-anos-porto-cruz/18148835"
-     },
-     {
-      "data": "2026-11-17",
-      "fonte": "Expresso",
-      "titulo": "Envelhecido no mar, este vinho do Porto mergulhou no Atlântico para celebrar Camões e os Descobrimentos",
-      "url": "https://expresso.pt/boa-cama-boa-mesa/vinhos-enoturismo/tendencias-lancamentos/2026-11-03-envelhecido-no-mar-este-vinho-do-porto-mergulhou-no-atlantico-para-celebrar-camoes-e-os-descobrimentos-38cd3400?utm_source=expresso&utm_medium=root&utm_campaign=WEB&utm_content=/boa-cama-boa-mesa/vinhos-enoturismo/tendencias-lancamentos/2026-11-03-envelhecido-no-mar-este-vinho-do-porto-mergulhou-no-atlantico-para-celebrar-camoes-e-os-descobrimentos-38cd3400"
      }
     ],
     "todas": [
+     [
+      "2026-12-04 19:00",
+      "Notícias ao Minuto",
+      "De comer e chorar por mais! Receita de tiramisu com vinho do Porto",
+      "https://www.noticiasaominuto.com/lifestyle/3094748/de-comer-e-chorar-por-mais-receita-de-tiramisu-com-vinho-do-porto#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
      [
       "2026-11-19 09:30",
       "Executive Digest",
@@ -2711,10 +2788,10 @@
    ],
    "cobertura": {
     "n": 27,
-    "n7": 4,
-    "n7ant": 0,
+    "n7": 3,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "expressoes",
     "ultima": "2026-12-02 12:31",
     "ultimas": [
@@ -2957,7 +3034,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "2026-10-07 19:04",
     "ultimas": [
@@ -3042,7 +3119,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3104,7 +3181,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3167,13 +3244,19 @@
    ],
    "cobertura": {
     "n": 117,
-    "n7": 6,
-    "n7ant": 26,
+    "n7": 7,
+    "n7ant": 22,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "expressoes",
-    "ultima": "2026-12-04 15:05",
+    "ultima": "2026-12-04 19:30",
     "ultimas": [
+     {
+      "data": "2026-12-04",
+      "fonte": "Observador",
+      "titulo": "CDP \"perplexa\" com chumbo do Fundo Desportivo",
+      "url": "https://observador.pt/2026/12/04/confederacao-do-desporto-de-portugal-perplexa-com-chumbo-do-fundo-de-desenvolvimento-desportivo/"
+     },
      {
       "data": "2026-12-04",
       "fonte": "Observador",
@@ -3185,15 +3268,15 @@
       "fonte": "Healthnews",
       "titulo": "Parlamento aprova concurso público para escolher administrações das ULS",
       "url": "https://healthnews.pt/2026/12/03/parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls/#utm_source=rss&utm_medium=rss&utm_campaign=parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls"
-     },
-     {
-      "data": "2026-12-02",
-      "fonte": "Renascença",
-      "titulo": "Pensões da CGA: petição defende contagem de todo o tempo de serviço",
-      "url": "https://rr.pt/noticia/pais/2026/12/02/pensoes-da-cga-peticao-defende-contagem-de-todo-o-tempo-de-servico/495960/"
      }
     ],
     "todas": [
+     [
+      "2026-12-04 19:30",
+      "Observador",
+      "CDP \"perplexa\" com chumbo do Fundo Desportivo",
+      "https://observador.pt/2026/12/04/confederacao-do-desporto-de-portugal-perplexa-com-chumbo-do-fundo-de-desenvolvimento-desportivo/"
+     ],
      [
       "2026-12-04 15:05",
       "Observador",
@@ -3247,12 +3330,6 @@
       "Observador",
       "16h. IVA Zero. Chega apresenta projeto de lei",
       "https://observador.pt/programas/noticiario/as-noticias-das-16h-2428/"
-     ],
-     [
-      "2026-11-27 15:52",
-      "Expresso",
-      "Chega apresenta projeto de lei para aplicar IVA zero ao mesmo cabaz alimentar de 2023",
-      "https://expresso.pt/partidos-politicos/2026-11-27-chega-apresenta-projeto-de-lei-para-aplicar-iva-zero-ao-mesmo-cabaz-alimentar-de-2023-90bd9520"
      ],
      [
       "2026-11-27 15:48",
@@ -3935,12 +4012,18 @@
    "cobertura": {
     "n": 205,
     "n7": 11,
-    "n7ant": 59,
+    "n7ant": 38,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "expressoes",
-    "ultima": "2026-12-04 06:05",
+    "ultima": "2026-12-04 18:04",
     "ultimas": [
+     {
+      "data": "2026-12-04",
+      "fonte": "Visão",
+      "titulo": "A Europa prepara o futuro. Mas para quem?",
+      "url": "https://visao.pt/opiniao/politica-em-perspetiva/2026-12-04-a-europa-prepara-o-futuro-mas-para-quem/?utm_source=rss&utm_medium=rss&utm_campaign=a-europa-prepara-o-futuro-mas-para-quem"
+     },
      {
       "data": "2026-12-04",
       "fonte": "ECO",
@@ -3952,15 +4035,15 @@
       "fonte": "Açoriano Oriental",
       "titulo": "Costa apresenta na próxima semana proposta revista para orçamento da UE até 2034",
       "url": "https://www.acorianooriental.pt/noticia/costa-apresenta-na-proxima-semana-proposta-revista-para-orcamento-da-ue-ate-2034-382619"
-     },
-     {
-      "data": "2026-12-03",
-      "fonte": "Diário de Notícias da Madeira",
-      "titulo": "Costa apresenta na próxima semana proposta revista para orçamento da UE até 2034",
-      "url": "https://www.dnoticias.pt/2026/12/3/515096-costa-apresenta-na-proxima-semana-proposta-revista-para-orcamento-da-ue-ate-2034/"
      }
     ],
     "todas": [
+     [
+      "2026-12-04 18:04",
+      "Visão",
+      "A Europa prepara o futuro. Mas para quem?",
+      "https://visao.pt/opiniao/politica-em-perspetiva/2026-12-04-a-europa-prepara-o-futuro-mas-para-quem/?utm_source=rss&utm_medium=rss&utm_campaign=a-europa-prepara-o-futuro-mas-para-quem"
+     ],
      [
       "2026-12-04 06:05",
       "ECO",
@@ -4052,7 +4135,7 @@
       "https://www.noticiasaominuto.com/mundo/3091316/ugt-pede-ao-governo-que-rejeite-cortes-no-orcamento-da-ue-ate-2034#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ],
      [
-      "2026-11-27 10:18",
+      "2026-11-27 10:12",
       "CNN Portugal",
       "Impasse no Orçamento da UE. \"A ajuda à Ucrânia é um investimento: estamos a poupar vidas com dinheiro\"",
       "https://cnnportugal.iol.pt/videos/impasse-no-orcamento-da-ue-a-ajuda-a-ucrania-e-um-investimento-estamos-a-poupar-vidas-com-dinheiro/6b09420e0cf294b9345ebe9b"
@@ -4070,13 +4153,13 @@
       "https://rr.pt/artigo/explicador-renascenca/2026/11/27/orcamento-da-ue-ainda-sem-acordo-depois-de-reuniao-do-conselho-europeu-o-que-falhou/495331/?utm_source=cxultimas"
      ],
      [
-      "2026-11-27 06:13",
+      "2026-11-27 07:29",
       "ECO",
       "Orçamento da UE ainda sem acordo, mas Costa vê caminho para compromisso em dezembro",
       "https://eco.sapo.pt/2026/11/27/orcamento-da-ue-ainda-sem-acordo-mas-costa-ve-caminho-para-compromisso-em-dezembro/"
      ],
      [
-      "2026-11-27 00:27",
+      "2026-11-27 00:26",
       "Jornal de Negócios",
       "Reunião sobre Orçamento da UE termina sem acordo mas Costa espera aval em dezembro",
       "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/reuniao-sobre-orcamento-da-ue-termina-sem-acordo-mas-costa-espera-aval-em-dezembro"
@@ -5184,12 +5267,6 @@
       "Observador",
       "A Global Gateway e o Fim da Ambiguidade",
       "https://observador.pt/opiniao/a-global-gateway-e-o-fim-da-ambiguidade/"
-     ],
-     [
-      "2026-10-05 21:37",
-      "Expresso",
-      "Uma guerra de epístolas: Montenegro vai a Estrasburgo defender zero cortes no orçamento europeu contra vontade dos \"frugais\"",
-      "https://expresso.pt/uniao-europeia/2026-10-05-uma-guerra-de-epistolas-montenegro-vai-a-estrasburgo-defender-zero-cortes-no-orcamento-europeu-contra-vontade-dos-frugais-043c9118?utm_source=expresso&utm_medium=content&utm_campaign=WEB&utm_content=/uniao-europeia/2026-10-05-uma-guerra-de-epistolas-montenegro-vai-a-estrasburgo-defender-zero-cortes-no-orcamento-europeu-contra-vontade-dos-frugais-043c9118"
      ]
     ]
    },
@@ -5257,7 +5334,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "expressoes",
     "ultima": "2026-11-09 13:40",
     "ultimas": [
@@ -5310,6 +5387,68 @@
    "varrimento": "2026-12-09-48879-reconhecimento-de-qualifica-es-de-m-dicos-d"
   },
   {
+   "tema": "Audição de Peticionários (Relator: Deputado Hugo Costa (GP PS)): Petição n.º 210/XVI/1 - Defender Argea…",
+   "data": "2026-12-09",
+   "hora": "14h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Ambiente e Energia · Reunião n.º 5",
+   "resumo": "Petição contra a instalação de uma unidade de biometano perto de uma aldeia em Torres Novas. Relator defende a proteção da comunidade local.",
+   "ordemTrabalhos": "Audição de Peticionários (Relator: Deputado Hugo Costa (GP PS)): Petição n.º 210/XVI/1 - Defender Argea (Torres Novas): Não à Unidade de Biometano da Gasdaterra junto à aldeia (3876 assinaturas)",
+   "orgao": "Comissão de Ambiente e Energia",
+   "id_ar": 48894,
+   "chave": "ar-48894",
+   "dataLabel": "quarta, 9 dez",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "DACDP",
+    "UPE"
+   ],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "comissão da área de cliente com pedidos à UPE (Ministra do Ambiente e Energia) → Imediato",
+    "unidade pelo Amália: A DACDP coordena iniciativas legislativas e políticas públicas, enquanto a UPE fornece dados estatísticos relevantes para a análise do impac"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-05",
+   "tituloRegras": true,
+   "amalia": {
+    "assunto": "Unidade de Biometano da Gasdaterra",
+    "resumo": "Petição contra a instalação de uma unidade de biometano perto de uma aldeia em Torres Novas. Relator defende a proteção da comunidade local.",
+    "uo": [
+     "DACDP",
+     "UPE"
+    ],
+    "justificacao": "A DACDP coordena iniciativas legislativas e políticas públicas, enquanto a UPE fornece dados estatísticos relevantes para a análise do impacto local.",
+    "expressoes": [
+     "Petição",
+     "Torres Novas",
+     "Gasdaterra",
+     "Unidade de Biometano",
+     "Defender Argea"
+    ]
+   },
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-05",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   },
+   "varrimento": "2026-12-09-48894-audi-o-de-peticion-rios-relator-deputado-hu"
+  },
+  {
    "tema": "Prémio Direitos Humanos 2026",
    "data": "2026-12-10",
    "hora": "12h00",
@@ -5355,34 +5494,46 @@
     "Prémio"
    ],
    "cobertura": {
-    "n": 97,
-    "n7": 8,
-    "n7ant": 17,
+    "n": 98,
+    "n7": 10,
+    "n7ant": 14,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "expressoes",
-    "ultima": "2026-12-04 15:13",
+    "ultima": "2026-12-05 00:15",
     "ultimas": [
+     {
+      "data": "2026-12-05",
+      "fonte": "Observador",
+      "titulo": "Reforma do Estado ou não precisamos de governos e oposições",
+      "url": "https://observador.pt/opiniao/reforma-do-estado-ou-nao-precisamos-de-governos-e-oposicoes/"
+     },
+     {
+      "data": "2026-12-04",
+      "fonte": "Jornal de Notícias",
+      "titulo": "\"Um buraco negro para os Direitos Humanos\": centro europeu de deportação de imigrantes no Ruanda gera revolta",
+      "url": "https://www.jn.pt/mundo/artigo/um-buraco-negro-para-os-direitos-humanos-centro-europeu-de-deportacao-de-imigrantes-no-ruanda-gera-revolta/18150389"
+     },
      {
       "data": "2026-12-04",
       "fonte": "Notícias ao Minuto",
       "titulo": "Defensor dos direitos humanos líbio é o vencedor do Prémio Nansen",
       "url": "https://www.noticiasaominuto.com/mundo/3094615/defensor-dos-direitos-humanos-libio-e-o-grande-vencedor-do-premio-nansen-para-os-refugiados#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     },
-     {
-      "data": "2026-12-04",
-      "fonte": "Healthnews",
-      "titulo": "Sociedade Portuguesa de Literacia em Saúde faz da literacia em saúde um verdadeiro foco dos direitos humanos",
-      "url": "https://healthnews.pt/2026/12/04/sociedade-portuguesa-de-literacia-em-saude-faz-da-literacia-em-saude-um-verdadeiro-foco-dos-direitos-humanos/#utm_source=rss&utm_medium=rss&utm_campaign=sociedade-portuguesa-de-literacia-em-saude-faz-da-literacia-em-saude-um-verdadeiro-foco-dos-direitos-humanos"
-     },
-     {
-      "data": "2026-12-04",
-      "fonte": "JM Madeira",
-      "titulo": "Conferência leva reflexão sobre os direitos humanos de Sharpeville à Madeira",
-      "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010712/conferencia-leva-reflexao-sobre-os-direitos-humanos-de-sharpeville-a-madeira.html"
      }
     ],
     "todas": [
+     [
+      "2026-12-05 00:15",
+      "Observador",
+      "Reforma do Estado ou não precisamos de governos e oposições",
+      "https://observador.pt/opiniao/reforma-do-estado-ou-nao-precisamos-de-governos-e-oposicoes/"
+     ],
+     [
+      "2026-12-04 18:50",
+      "Jornal de Notícias",
+      "\"Um buraco negro para os Direitos Humanos\": centro europeu de deportação de imigrantes no Ruanda gera revolta",
+      "https://www.jn.pt/mundo/artigo/um-buraco-negro-para-os-direitos-humanos-centro-europeu-de-deportacao-de-imigrantes-no-ruanda-gera-revolta/18150389"
+     ],
      [
       "2026-12-04 15:13",
       "Notícias ao Minuto",
@@ -5958,12 +6109,6 @@
       "Ambiente Magazine",
       "Globaldata: empresas precisam de abordagem estruturada devido à exposição ao risco ESG nas suas operações",
       "https://www.ambientemagazine.com/globaldata-empresa-precisam-de-abordagem-estruturada-para-lidar-com-a-exposicao-ao-risco-esg-nas-suas-operacoes/"
-     ],
-     [
-      "2026-10-05 18:50",
-      "RTP Notícias",
-      "ONU insta talibãs a respeitar liberdades fundamentais das mulheres",
-      "https://www.rtp.pt/noticias/mundo/onu-insta-talibas-a-respeitar-liberdades-fundamentais-das-mulheres_n1769762"
      ]
     ]
    },
@@ -6001,7 +6146,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6061,7 +6206,7 @@
     "n7": 9,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "2026-12-02 00:30",
     "ultimas": [
@@ -6594,41 +6739,15 @@
    "periodo": "Manhã",
    "ligacoes": [],
    "cobertura": {
-    "n": 2,
+    "n": 0,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
-    "ultima": "2026-10-05 15:16",
-    "ultimas": [
-     {
-      "data": "2026-10-05",
-      "fonte": "Observador",
-      "titulo": "15h. Palácio de São Bento abre portas para visitas livres",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     },
-     {
-      "data": "2026-10-05",
-      "fonte": "Observador",
-      "titulo": "15h. Palácio de São Bento abre portas para visitas livres nas comemorações do 5 de Outubro",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     }
-    ],
-    "todas": [
-     [
-      "2026-10-05 15:16",
-      "Observador",
-      "15h. Palácio de São Bento abre portas para visitas livres",
-      "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     ],
-     [
-      "2026-10-05 15:16",
-      "Observador",
-      "15h. Palácio de São Bento abre portas para visitas livres nas comemorações do 5 de Outubro",
-      "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     ]
-    ]
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
    }
   },
   {
@@ -6659,7 +6778,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6701,7 +6820,7 @@
     "n7": 2,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "2026-12-03 03:06",
     "ultimas": [
@@ -6769,7 +6888,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6803,7 +6922,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6834,41 +6953,15 @@
    "periodo": "Manhã",
    "ligacoes": [],
    "cobertura": {
-    "n": 2,
+    "n": 0,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
-    "ultima": "2026-10-05 15:16",
-    "ultimas": [
-     {
-      "data": "2026-10-05",
-      "fonte": "Observador",
-      "titulo": "15h. Palácio de São Bento abre portas para visitas livres",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     },
-     {
-      "data": "2026-10-05",
-      "fonte": "Observador",
-      "titulo": "15h. Palácio de São Bento abre portas para visitas livres nas comemorações do 5 de Outubro",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     }
-    ],
-    "todas": [
-     [
-      "2026-10-05 15:16",
-      "Observador",
-      "15h. Palácio de São Bento abre portas para visitas livres",
-      "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     ],
-     [
-      "2026-10-05 15:16",
-      "Observador",
-      "15h. Palácio de São Bento abre portas para visitas livres nas comemorações do 5 de Outubro",
-      "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     ]
-    ]
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
    }
   },
   {
@@ -6903,7 +6996,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "2026-11-12 10:57",
     "ultimas": [
@@ -7041,7 +7134,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "expressoes",
     "ultima": "2026-12-03 12:30",
     "ultimas": [
@@ -7136,7 +7229,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7176,7 +7269,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7238,9 +7331,9 @@
    "cobertura": {
     "n": 89,
     "n7": 3,
-    "n7ant": 13,
+    "n7ant": 10,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "expressoes",
     "ultima": "2026-12-04 15:05",
     "ultimas": [
@@ -7829,7 +7922,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7863,7 +7956,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7903,7 +7996,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7938,7 +8031,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7987,7 +8080,7 @@
     "n7": 1,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "2026-12-03 19:13",
     "ultimas": [
@@ -8117,14 +8210,20 @@
     "2024/2025"
    ],
    "cobertura": {
-    "n": 240,
-    "n7": 26,
-    "n7ant": 11,
+    "n": 234,
+    "n7": 21,
+    "n7ant": 17,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "expressoes",
-    "ultima": "2026-12-04 15:17",
+    "ultima": "2026-12-04 23:41",
     "ultimas": [
+     {
+      "data": "2026-12-04",
+      "fonte": "Notícias ao Minuto",
+      "titulo": "Caça F-16 da Força Aérea dos EUA despenha-se perto do Estreito de Ormuz",
+      "url": "https://www.noticiasaominuto.com/mundo/3094862/caca-f-16-da-forca-aerea-dos-eua-despenha-se-perto-do-estreito-de-ormuz#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     },
      {
       "data": "2026-12-04",
       "fonte": "Observador",
@@ -8136,15 +8235,15 @@
       "fonte": "Jornal de Negócios",
       "titulo": "Força Aérea tem mais um ano para entregar estudos do campo de tiro de Alter do Chão",
       "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/forca-aerea-tem-mais-um-ano-para-entregar-estudos-do-campo-de-tiro-de-alter-do-chao"
-     },
-     {
-      "data": "2026-12-04",
-      "fonte": "ECO",
-      "titulo": "Força Aérea tem ‘ok’ de 170 milhões para comprar três novas aeronaves de transporte estratégico",
-      "url": "https://eco.sapo.pt/2026/12/04/forca-aerea-tem-ok-de-170-milhoes-para-comprar-tres-novas-aeronaves-de-transporte-estrategico/"
      }
     ],
     "todas": [
+     [
+      "2026-12-04 23:41",
+      "Notícias ao Minuto",
+      "Caça F-16 da Força Aérea dos EUA despenha-se perto do Estreito de Ormuz",
+      "https://www.noticiasaominuto.com/mundo/3094862/caca-f-16-da-forca-aerea-dos-eua-despenha-se-perto-do-estreito-de-ormuz#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
      [
       "2026-12-04 15:17",
       "Observador",
@@ -8170,10 +8269,10 @@
       "https://observador.pt/2026/12/04/edmundo-gonzalez-regressa-a-venezuela-apos-mais-de-dois-anos-no-exilio/"
      ],
      [
-      "2026-12-04 07:30",
+      "2026-12-04 07:29",
       "Público",
       "Portugal investe 88 milhões de euros na produção de satélites",
-      "https://www.publico.pt/2026/12/04/politica/noticia/portugal-investe-88-milhoes-euros-producao-satelites-2197173"
+      "https://www.publico.pt/2026/12/04/politica/noticia/portugal-investe-88-milhoes-euros-producao-satelites-2197173?ref=hp&cx=ultimas_1"
      ],
      [
       "2026-12-04 01:36",
@@ -8308,10 +8407,10 @@
       "https://www.publico.pt/2026/11/27/enter/noticia/hackers-invadem-principal-plataforma-computacao-nuvem-forca-aerea-eua-2196542"
      ],
      [
-      "2026-11-27 17:39",
+      "2026-11-27 17:36",
       "Sábado",
       "Piratas informáticos acederam à principal plataforma de computação da Força Aérea dos EUA",
-      "https://www.sabado.pt/mundo/detalhe/piratas-informaticos-acederam-a-principal-plataforma-de-computacao-da-forca-aerea-dos-eua"
+      "https://www.sabado.pt/mundo/amp/piratas-informaticos-acederam-a-principal-plataforma-de-computacao-da-forca-aerea-dos-eua"
      ],
      [
       "2026-11-27 13:58",
@@ -9542,48 +9641,6 @@
       "Observador",
       "2h. Ventura critica declarações de Aguiar Branco sobre CPI",
       "https://observador.pt/programas/noticiario/as-noticias-das-2h-2432/"
-     ],
-     [
-      "2026-10-05 23:33",
-      "RTP Notícias",
-      "21h CPI: Chega contesta decisão de presidente da AR",
-      "https://www.rtp.pt/noticias/noticiario-antena1/21h-cpi-chega-contesta-decisao-de-presidente-da-ar_a1_1769811"
-     ],
-     [
-      "2026-10-05 21:25",
-      "RTP Notícias",
-      "20h Chega contra Aguiar-Branco exige início imediato da CPI a Luís Neves",
-      "https://www.rtp.pt/noticias/noticiario-antena1/20h-chega-contra-aguiar-branco-exige-inicio-imediato-da-cpi-a-luis-neves_a1_1769798"
-     ],
-     [
-      "2026-10-05 21:14",
-      "Observador",
-      "21h. Aguiar-Branco defende apenas duas CPI em simultâneo",
-      "https://observador.pt/programas/noticiario/as-noticias-das-21h-1778/"
-     ],
-     [
-      "2026-10-05 21:14",
-      "Observador",
-      "21h. Presidente da Assembleia da República defende apenas duas CPI em simultâneo",
-      "https://observador.pt/programas/noticiario/as-noticias-das-21h-1778/"
-     ],
-     [
-      "2026-10-05 20:11",
-      "Diário de Notícias",
-      "Chega acusa Aguiar-Branco de querer travar inquérito a Luís Neves e exige início rápido da CPI",
-      "https://www.dn.pt/pol%C3%ADtica/chega-acusa-aguiar-branco-de-querer-travar-investigao-a-lus-neves-e-exige-incio-rpido-da-cpi"
-     ],
-     [
-      "2026-10-05 10:26",
-      "Diário de Notícias da Madeira",
-      "Força Aérea evacua dois doentes do Porto Santo",
-      "https://www.dnoticias.pt/2026/10/5/507847-forca-aerea-evacua-dois-doentes-do-porto-santo/"
-     ],
-     [
-      "2026-10-05 08:00",
-      "Expresso",
-      "Quatro CPI ao mesmo tempo? Aguiar-Branco vai pedir aos partidos que cumpram compromisso de só haver duas",
-      "https://expresso.pt/parlamento/2026-10-05-quatro-cpi-ao-mesmo-tempo--aguiar-branco-vai-pedir-aos-partidos-que-cumpram-compromisso-de-so-haver-duas-df304280?utm_source=expresso&utm_medium=content&utm_campaign=WEB&utm_content=/parlamento/2026-10-05-quatro-cpi-ao-mesmo-tempo--aguiar-branco-vai-pedir-aos-partidos-que-cumpram-compromisso-de-so-haver-duas-df304280"
      ]
     ]
    },
@@ -9612,34 +9669,46 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 132,
-    "n7": 4,
-    "n7ant": 12,
+    "n": 134,
+    "n7": 6,
+    "n7ant": 11,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
-    "ultima": "2026-12-04 03:25",
+    "ultima": "2026-12-04 19:21",
     "ultimas": [
+     {
+      "data": "2026-12-04",
+      "fonte": "Diário de Notícias",
+      "titulo": "Lagarde escolhida como presidente do Fórum Económico Mundial",
+      "url": "http://dinheirovivo.dn.pt/economia/lagarde-escolhida-como-presidente-do-frum-econmico-mundial"
+     },
+     {
+      "data": "2026-12-04",
+      "fonte": "Observador",
+      "titulo": "Lagarde escolhida como presidente do Fórum Económico Mundial",
+      "url": "https://observador.pt/2026/12/04/lagarde-escolhida-como-presidente-do-forum-economico-mundial/"
+     },
      {
       "data": "2026-12-04",
       "fonte": "ECO",
       "titulo": "Vera Pinto Pereira passa da EDP para a comissão executiva da Brisa",
       "url": "https://eco.sapo.pt/2026/12/04/vera-pinto-pereira-passa-da-edp-para-a-comissao-executiva-da-brisa/"
-     },
-     {
-      "data": "2026-12-03",
-      "fonte": "Jornal de Negócios",
-      "titulo": "Negócios distingue Maria Cândida Rocha e Silva com Prémio Carreira",
-      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/negocios-distingue-maria-candida-rocha-e-silva-com-premio-carreira"
-     },
-     {
-      "data": "2026-12-03",
-      "fonte": "RTP Notícias",
-      "titulo": "Administração do IPO do Porto garante que espera para realizar biópsias mamárias é de 28 dias",
-      "url": "https://www.rtp.pt/noticias/pais/administracao-do-ipo-do-porto-garante-que-espera-para-realizar-biopsias-mamarias-e-de-28-dias_n1783136"
      }
     ],
     "todas": [
+     [
+      "2026-12-04 19:21",
+      "Diário de Notícias",
+      "Lagarde escolhida como presidente do Fórum Económico Mundial",
+      "http://dinheirovivo.dn.pt/economia/lagarde-escolhida-como-presidente-do-frum-econmico-mundial"
+     ],
+     [
+      "2026-12-04 19:02",
+      "Observador",
+      "Lagarde escolhida como presidente do Fórum Económico Mundial",
+      "https://observador.pt/2026/12/04/lagarde-escolhida-como-presidente-do-forum-economico-mundial/"
+     ],
      [
       "2026-12-04 03:25",
       "ECO",
@@ -10482,11 +10551,11 @@
     "Direção Nacional de Investigação Criminal"
    ],
    "cobertura": {
-    "n": 183,
-    "n7": 19,
-    "n7ant": 12,
+    "n": 180,
+    "n7": 18,
+    "n7ant": 10,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "expressoes",
     "ultima": "2026-12-04 13:34",
     "ultimas": [
@@ -10629,18 +10698,6 @@
       "RTP Notícias",
       "Homem de 22 anos detido em Viseu por coação sexual e pornografia de menores",
       "https://www.rtp.pt/noticias/pais/homem-de-22-anos-detido-em-viseu-por-coacao-sexual-e-pornografia-de-menores_n1782008"
-     ],
-     [
-      "2026-11-27 09:09",
-      "Correio da Manhã",
-      "Homem encontrado morto dentro de autocaravana em Santo Tirso",
-      "https://www.cmjornal.pt/cmtv/videos/detalhe/20261127-100907-homem-encontrado-morto-dentro-de-autocaravana-em-santo-tirso"
-     ],
-     [
-      "2026-11-27 08:13",
-      "Correio da Manhã",
-      "Homem de 22 anos detido em Viseu por coação sexual e pornografia de menores",
-      "https://www.cmjornal.pt/portugal/detalhe/homem-de-22-anos-detido-em-viseu-por-coacao-sexual-e-pornografia-de-menores"
      ],
      [
       "2026-11-26 21:25",
@@ -11601,12 +11658,6 @@
       "ECO",
       "Comissão de inquérito aos exames nacionais vai escrutinar contratos e custos da classificação digital",
       "https://eco.sapo.pt/2026/10/06/comissao-de-inquerito-aos-exames-nacionais-vai-escrutinar-contratos-e-custos-da-classificacao-digital/"
-     ],
-     [
-      "2026-10-05 18:09",
-      "Correio da Manhã",
-      "Ventura acusa Aguiar-Branco de querer proteger MAI e atrasar comissão de inquérito a mandatos de Luís Neves na PJ",
-      "https://www.cmjornal.pt/politica/amp/ventura-acusa-aguiar-branco-de-querer-proteger-mai-e-atrasar-comissao-de-inquerito-a-mandatos-de-luis-neves-na-pj"
      ]
     ]
    },
@@ -11639,7 +11690,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11673,7 +11724,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11709,7 +11760,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11739,41 +11790,15 @@
    "periodo": "Manhã",
    "ligacoes": [],
    "cobertura": {
-    "n": 2,
+    "n": 0,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
-    "ultima": "2026-10-05 15:16",
-    "ultimas": [
-     {
-      "data": "2026-10-05",
-      "fonte": "Observador",
-      "titulo": "15h. Palácio de São Bento abre portas para visitas livres",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     },
-     {
-      "data": "2026-10-05",
-      "fonte": "Observador",
-      "titulo": "15h. Palácio de São Bento abre portas para visitas livres nas comemorações do 5 de Outubro",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     }
-    ],
-    "todas": [
-     [
-      "2026-10-05 15:16",
-      "Observador",
-      "15h. Palácio de São Bento abre portas para visitas livres",
-      "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     ],
-     [
-      "2026-10-05 15:16",
-      "Observador",
-      "15h. Palácio de São Bento abre portas para visitas livres nas comemorações do 5 de Outubro",
-      "https://observador.pt/programas/noticiario/as-noticias-das-15h-2476/"
-     ]
-    ]
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
    },
    "alterado": "2026-12-04"
   },
@@ -11804,7 +11829,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11858,7 +11883,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "2026-10-13 17:58",
     "ultimas": [
@@ -11919,7 +11944,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11953,7 +11978,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12002,7 +12027,7 @@
     "n7": 1,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "2026-12-03 19:13",
     "ultimas": [
@@ -12132,11 +12157,11 @@
     "Incêndios Rurais"
    ],
    "cobertura": {
-    "n": 92,
+    "n": 91,
     "n7": 17,
     "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "expressoes",
     "ultima": "2026-12-04 13:34",
     "ultimas": [
@@ -12705,12 +12730,6 @@
       "ECO",
       "Comissão de inquérito aos exames nacionais vai escrutinar contratos e custos da classificação digital",
       "https://eco.sapo.pt/2026/10/06/comissao-de-inquerito-aos-exames-nacionais-vai-escrutinar-contratos-e-custos-da-classificacao-digital/"
-     ],
-     [
-      "2026-10-05 18:09",
-      "Correio da Manhã",
-      "Ventura acusa Aguiar-Branco de querer proteger MAI e atrasar comissão de inquérito a mandatos de Luís Neves na PJ",
-      "https://www.cmjornal.pt/politica/amp/ventura-acusa-aguiar-branco-de-querer-proteger-mai-e-atrasar-comissao-de-inquerito-a-mandatos-de-luis-neves-na-pj"
      ]
     ]
    },
@@ -12743,7 +12762,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12779,7 +12798,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "2026-11-26 18:58",
     "ultimas": [
@@ -12853,7 +12872,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12887,7 +12906,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-04",
+    "ref": "2026-12-05",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],

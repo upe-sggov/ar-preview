@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-07",
  "fim": "2026-12-13",
- "recolha": "2026-12-04T17:52",
+ "recolha": "2026-12-05T00:54",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [
   {
@@ -386,6 +386,27 @@
     "«união europeia» (DCIRI)",
     "comissão acompanhada pela área (apoio da UPE à DCIRI em assuntos europeus) → Imediato",
     "dossier acompanhado: Vistos (UPE-2026-001) → Vigilância"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 48894,
+   "data": "2026-12-09",
+   "hora": "14h00",
+   "tema": "Comissão de Ambiente e Energia",
+   "orgao": "Comissão de Ambiente e Energia",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 5",
+   "resumo": "Audição de Peticionários (Relator: Deputado Hugo Costa (GP PS)): Petição n.º 210/XVI/1 - Defender Argea (Torres Novas): Não à Unidade de Biometano da Gasdaterra junto à aldeia (3876 assinaturas)",
+   "ordemTrabalhos": "Audição de Peticionários (Relator: Deputado Hugo Costa (GP PS)): Petição n.º 210/XVI/1 - Defender Argea (Torres Novas): Não à Unidade de Biometano da Gasdaterra junto à aldeia (3876 assinaturas)",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.aspx",
+   "uo": [],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "comissão da área de cliente com pedidos à UPE (Ministra do Ambiente e Energia) → Imediato"
    ],
    "validado": false
   },
