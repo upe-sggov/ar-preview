@@ -487,8 +487,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-12-05T23:55+00:00",
-  "atualizadoLabel": "5 de dezembro, 23h55",
+  "atualizado": "2026-12-06T16:18+00:00",
+  "atualizadoLabel": "6 de dezembro, 16h18",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "4 de dezembro"
@@ -667,13 +667,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 52
+    "encontradas": 54
    },
    "base": {
     "ultima": "2026-12-04 19:30",
     "em": "2026-12-06"
    },
-   "novas": 0,
+   "novas": 2,
    "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em alterações ao Código de Processo Penal, com a Provedora de Justiça a solicitar a inconstitucionalidade de algumas alterações. Embora não haja notícias diretamente sobre a proteção de advogados, a discussão sobre direitos processuais e condições laborais no âmbito da advocacia surge como um contexto relevante para a agenda da Assembleia da República. A cobertura inclui também notícias sobre projetos de lei de outros partidos políticos, como o Chega e o JPP, que abordam temas relacionados com a justiça e direitos. Não foram reportadas notícias diretamente sobre a proteção de advogados em situações de saúde e parentalidade."
   },
   "2026-12-09-48920-setor-vitivin-cola-nacional": {
@@ -768,29 +768,37 @@
      "data": "2026-10-07",
      "fonte": "JM Madeira",
      "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30006580/chega-chama-eduardo-jesus-ao-parlamento-por-mecanismo-de-continuidade-territorial.html",
-     "sintese": "O Chega solicita a audição do Ministro das Infraestruturas e Habitação no Parlamento para discutir o Mecanismo de Continuidade Territorial.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "O partido Chega chama Eduardo Jesus ao Parlamento para questionar a implementação do Mecanismo de Continuidade Territorial.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-10-07",
      "fonte": "JM Madeira",
      "url": "https://www.jm-madeira.pt/not%C3%ADcias/nacional/30006631/chega-quer-ouvir-governos-dos-acores-e-da-madeira-na-ar-sobre-mecanismo-de-continuidade-territorial.html",
-     "sintese": "O Chega propõe audições aos governos da Madeira e dos Açores para discutir a implementação do Mecanismo de Continuidade Territorial.",
+     "sintese": "O Chega solicita audições aos governos regionais da Madeira e dos Açores sobre o Mecanismo de Continuidade Territorial.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-06",
+     "fonte": "Diário de Notícias da Madeira",
+     "url": "https://www.dnoticias.pt/2026/12/6/515409-governo-da-republica-prepara-simplificacao-para-agencias-antifraude-e-lojas-fisicas-no-mecanismo-de-continuidade-territorial/",
+     "sintese": "O Governo da República prepara simplificações para o Mecanismo de Continuidade Territorial, abrangendo agências, combate à fraude e lojas físicas.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     }
    ],
    "amostra": {
-    "analisadas": 2,
-    "encontradas": 2
+    "analisadas": 3,
+    "encontradas": 3
    },
    "base": {
-    "ultima": "2026-10-07 19:04",
-    "em": "2026-12-05"
+    "ultima": "2026-12-06 12:55",
+    "em": "2026-12-06"
    },
    "novas": 0,
-   "enquadramento": "Duas notícias, publicadas a 7 de outubro de 2026, abordam a audição do Ministro das Infraestruturas e Habitação sobre o Mecanismo de Continuidade Territorial. A primeira notícia refere que o Chega solicitou a presença do Ministro no Parlamento para discutir a implementação desta medida. A segunda notícia expande a solicitação, propondo audições aos governos da Madeira e dos Açores. Ambas as notícias indicam que a matéria em questão é a implementação do Mecanismo de Continuidade Territorial, e não apresentam qualquer crítica ou polémica direta ao Governo ou à medida."
+   "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado na implementação e gestão do Mecanismo de Continuidade Territorial (MCT), com destaque para a audição do Ministro das Infraestruturas e Habitação. A primeira notícia, de 7 de outubro de 2026, aponta para uma chamada ao Parlamento por parte do partido Chega, indicando uma preocupação política com o MCT. Posteriormente, a 7 de outubro do mesmo ano, o mesmo partido solicita audições aos governos regionais da Madeira e dos Açores, evidenciando um interesse crescente na questão. A cobertura evolui para um tom mais prático, com a notícia de 6 de dezembro de 2026 a reportar a preparação de simplificações governamentais para o MCT, abrangendo agências, combate à fraude e lojas físicas."
   },
   "2026-12-09-48928-reforma-do-estado-e-poder-local": {
    "titulo": "Reforma do Estado e Poder Local",
@@ -848,7 +856,7 @@
      "data": "2026-10-16",
      "fonte": "Diário de Notícias",
      "url": "https://www.dn.pt/sociedade/pedro-duarte-suaviza-tom-numa-altura-em-que-corre-uma-petio-a-exigir-a-sua-demisso",
-     "sintese": "Pedro Duarte suaviza o seu tom face a uma petição que exige a sua demissão, num momento de tensão política.",
+     "sintese": "Pedro Duarte suaviza o tom face a uma petição que exige a sua demissão, num contexto de debate político.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -856,7 +864,7 @@
      "data": "2026-10-22",
      "fonte": "SIC Notícias",
      "url": "https://sicnoticias.pt/economia/habitacao/2026-10-22-peticao-a-provedora-de-justica-pede-clarificacao-constitucional-do-limite-horario-de-manifestacoes-eafcd6cc?utm_source=sicnot&utm_medium=category&utm_campaign=WEB&utm_content=/economia/habitacao/2026-10-22-peticao-a-provedora-de-justica-pede-clarificacao-constitucional-do-limite-horario-de-manifestacoes-eafcd6cc",
-     "sintese": "Uma petição à Provedora de Justiça solicita uma clarificação constitucional sobre o limite horário de manifestações.",
+     "sintese": "Uma petição à Provedora de Justiça solicita clarificação constitucional sobre o limite horário de manifestações.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -864,7 +872,7 @@
      "data": "2026-10-28",
      "fonte": "Diário de Notícias",
      "url": "https://www.dn.pt/internacional/senado-francs-aprova-projeto-de-lei-que-endurece-penas-para-autores-de-distrbios",
-     "sintese": "O Senado francês aprova um projeto de lei que endurece as penas para autores de distúrbios.",
+     "sintese": "O Senado francês aprova um projeto de lei que endurece penas para autores de distúrbios.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -872,7 +880,7 @@
      "data": "2026-10-29",
      "fonte": "Agroportal",
      "url": "https://www.agroportal.pt/omv-entrega-peticao-na-assembleia-da-republica-para-descida-do-iva-nos-cuidados-medico-veterinarios-para-os-animais-de-companhia/",
-     "sintese": "A OMV entrega uma petição na Assembleia da República para reduzir o IVA nos cuidados médico-veterinários para animais de companhia.",
+     "sintese": "A OMV entrega uma petição na Assembleia da República para a redução do IVA nos cuidados médico-veterinários para animais de companhia.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -880,7 +888,7 @@
      "data": "2026-10-30",
      "fonte": "Jornal Económico",
      "url": "https://jornaleconomico.sapo.pt/noticias/peticao-que-pede-regulacao-de-rendas-e-fim-dos-despejos-ultrapassa-as-dez-mil-assinaturas-vai-ser-entregue-no-parlamento/",
-     "sintese": "Uma petição que exige a regulação de rendas e o fim dos despejos ultrapassa as dez mil assinaturas e será entregue no Parlamento.",
+     "sintese": "Uma petição ultrapassa as dez mil assinaturas e será entregue no Parlamento, defendendo a regulação de rendas e o fim dos despejos.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -889,22 +897,22 @@
      "fonte": "Diário de Notícias da Madeira",
      "url": "https://www.dnoticias.pt/2026/11/6/511882-sindicato-dos-professores-lanca-peticao-para-exigir-cumprimento-de-compromissos/",
      "sintese": "Um sindicato lança uma petição para exigir o cumprimento de compromissos na educação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-09",
      "fonte": "JM Madeira",
      "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30008917/sindicato-lanca-peticao-e-postal-de-natal-a-secretaria-de-educacao.html",
-     "sintese": "Um sindicato lança uma petição e um postal de Natal à secretária de Educação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Um sindicato envia um postal de Natal à secretária de Educação, acompanhado de uma petição.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-20",
      "fonte": "Dinheiro Vivo",
      "url": "https://dnbrasil.dn.pt/educacao-dn-brasil/brasileira-apresenta-petio-para-tornar-cmeras-obrigatrias-em-escolas-e-creches-aps-agresso-a-aluna",
-     "sintese": "Uma petição é apresentada para tornar câmaras obrigatórias em escolas e creches após uma agressão a uma aluna.",
+     "sintese": "Uma brasileira apresenta uma petição para tornar câmaras obrigatórias em escolas e creches, após uma agressão a uma aluna.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -920,15 +928,15 @@
      "data": "2026-11-26",
      "fonte": "CNN Portugal",
      "url": "https://cnnportugal.iol.pt/andy-burnham/reino-unido/governo-britanico-apresenta-projeto-de-lei-para-aplicar-acordo-pos-brexit-com-a-uniao-europeia/20261126/6b07cc8b0cf294b9345ebb8a",
-     "sintese": "O governo britânico apresenta um projeto de lei para aplicar o acordo pós-Brexit com a União Europeia.",
+     "sintese": "O Governo britânico apresenta um projeto de lei para aplicar o acordo pós-Brexit com a União Europeia.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-27",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/economia/3091485/jpp-avanca-com-projeto-para-fixar-alimentos-com-iva-zero-e-recupera-lista-de-governo-de-costa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "O JPP apresenta um projeto de lei para aplicar o IVA zero.",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/11/27/chega-apresenta-projeto-de-lei-para-aplicar-iva-zero-ao-mesmo-cabaz-alimentar-de-2023/",
+     "sintese": "O Chega apresenta um projeto de lei para aplicar o 'IVA zero' ao mesmo cabaz alimentar de 2023.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -936,7 +944,7 @@
      "data": "2026-11-30",
      "fonte": "RTP Notícias",
      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/parlamento-israelita-da-passo-decisivo-para-desmantelar-reforma-judicial-de-netanyahu_n1782640",
-     "sintese": "O parlamento israelita dá um passo decisivo para desmantelar a reforma judicial de Netanyahu.",
+     "sintese": "O Parlamento israelita aprova um projeto de lei que visa revogar uma reforma judicial de Netanyahu.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -952,7 +960,7 @@
      "data": "2026-12-02",
      "fonte": "Expresso",
      "url": "https://expresso.pt/internacional/2026-12-02-senado-dos-eua-aprova-projeto-de-lei-para-divulgar-mais-ficheiros-do-caso-epstein-46dcb3d3",
-     "sintese": "Senadores dos EUA aprovam um projeto de lei para divulgar mais ficheiros do caso Epstein.",
+     "sintese": "O Senado dos EUA aprova um projeto de lei para divulgar mais ficheiros do caso Epstein.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -968,15 +976,7 @@
      "data": "2026-12-03",
      "fonte": "Healthnews",
      "url": "https://healthnews.pt/2026/12/03/parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls/#utm_source=rss&utm_medium=rss&utm_campaign=parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls",
-     "sintese": "O parlamento aprova um concurso público para escolher administrações das ULS.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/04/conselho-geral-da-rtp-pede-a-erc-para-se-pronunciar-sobre-touradas-na-rtp-em-2027/",
-     "sintese": "A petição pela não transmissão obrigatória de touradas na RTP conta com 90.206 assinaturas e a relativa ao regresso dos espetáculos tauromáquicos tem 3.835.",
+     "sintese": "O Parlamento aprova um concurso público para escolher administrações das ULS.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -985,28 +985,36 @@
      "fonte": "Jornal de Notícias",
      "url": "https://www.jn.pt/mundo/artigo/supremo-do-brasil-analisa-projeto-de-lei-que-preve-a-reducao-da-pena-de-bolsonaro/18155513",
      "sintese": "O Supremo do Brasil analisa um projeto de lei que prevê a redução da pena de Bolsonaro.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
-     "data": "2026-12-04",
+     "data": "2026-12-05",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/mundo/3095167/irao-associacoes-de-arte-rejeitam-projeto-de-lei-que-restringe-contactos-com-estrangeiros#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "Associações de arte do Irão rejeitam um projeto de lei que restringe contactos com estrangeiros.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-05",
      "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/04/confederacao-do-desporto-de-portugal-perplexa-com-chumbo-do-fundo-de-desenvolvimento-desportivo/",
-     "sintese": "O CDP expressa perplexidade com o chumbo do Fundo Desportivo.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "url": "https://observador.pt/2026/12/05/irao-associacoes-de-arte-rejeitam-projeto-de-lei-que-restringe-contactos-com-estrangeiros/",
+     "sintese": "Associações de arte do Irão rejeitam um projeto de lei que restringe contactos com estrangeiros.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     }
    ],
    "amostra": {
     "analisadas": 19,
-    "encontradas": 117
+    "encontradas": 119
    },
    "base": {
-    "ultima": "2026-12-04 19:30",
-    "em": "2026-12-05"
+    "ultima": "2026-12-05 22:48",
+    "em": "2026-12-06"
    },
    "novas": 0,
-   "enquadramento": "A cobertura noticiosa abrange principalmente iniciativas legislativas e petições relacionadas com a proteção ambiental, direitos dos cidadãos e questões políticas, com algumas referências a eventos específicos. Embora nenhuma das notícias seja diretamente sobre a contaminação radioativa Urgeiriça, algumas abordam temas ambientais, como a regulação de resíduos e a proteção ambiental. A cobertura evoluiu ao longo de 60 dias, com um aumento de petições e projetos de lei sobre diversos temas, incluindo questões sociais e políticas. A maioria das notícias são relevantes para a Assembleia da República, mas não diretamente relacionadas com a contaminação radioativa Urgeiriça. Algumas notícias apresentam críticas ou polémicas, como a petição contra a transmissão obrigatória de touradas na RTP. Nenhuma notícia é explicitamente positiva ou favorável à questão da contaminação radioativa Urgeiriça."
+   "enquadramento": "A cobertura noticiosa de 60 dias mostra um aumento de interesse em questões políticas e sociais, incluindo petições e projetos de lei relacionados com a proteção ambiental, direitos dos cidadãos e medidas governamentais. A matéria da Assembleia da República sobre a Contaminação Radioativa Urgeiriça, embora não diretamente coberta por estas notícias, enquadra-se num contexto mais amplo de preocupações ambientais e de saúde pública. Algumas notícias destacam críticas a ações governamentais ou a falta de resposta a petições, enquanto outras reportam iniciativas legislativas e decisões parlamentares. A cobertura evolui de temas diversos para questões mais específicas, refletindo um debate público ativo sobre políticas públicas e direitos dos cidadãos."
   },
   "2026-12-09-48901-grupo-de-trabalho-de-escrut-nio-de-iniciati": {
    "titulo": "Grupo de Trabalho de Escrutínio de Iniciativas Europeias",
@@ -1438,13 +1446,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 97
+    "encontradas": 98
    },
    "base": {
     "ultima": "2026-12-05 00:15",
     "em": "2026-12-05"
    },
-   "novas": 1,
+   "novas": 2,
    "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado em vários aspetos dos direitos humanos, incluindo a condenação da Rússia pelo Tribunal Europeu dos Direitos Humanos, a condenação de violações no Irão e a discussão sobre a governação da Inteligência Artificial. Estas notícias refletem um interesse crescente em questões de direitos humanos, tanto a nível nacional como internacional. A cobertura inclui também críticas a políticas de imigração e apelos para o respeito dos direitos humanos em conflitos. A cobertura evoluiu para incluir discussões sobre a governação da IA e a proteção dos direitos humanos em zonas de conflito."
   },
   "2026-12-10-48907-plen-rio-15-00": {
@@ -2062,7 +2070,7 @@
    ],
    "amostra": {
     "analisadas": 19,
-    "encontradas": 231
+    "encontradas": 230
    },
    "base": {
     "ultima": "2026-12-05 11:04",
@@ -2652,34 +2660,46 @@
     "Comissão de Assuntos Constitucionais"
    ],
    "cobertura": {
-    "n": 52,
-    "n7": 7,
+    "n": 54,
+    "n7": 9,
     "n7ant": 11,
     "dias": 60,
     "ref": "2026-12-06",
     "metodo": "expressoes",
-    "ultima": "2026-12-04 19:30",
+    "ultima": "2026-12-05 22:48",
     "ultimas": [
+     {
+      "data": "2026-12-05",
+      "fonte": "Observador",
+      "titulo": "Irão: Associações de arte rejeitam projeto de lei que restringe contactos com estrangeiros",
+      "url": "https://observador.pt/2026/12/05/irao-associacoes-de-arte-rejeitam-projeto-de-lei-que-restringe-contactos-com-estrangeiros/"
+     },
+     {
+      "data": "2026-12-05",
+      "fonte": "Notícias ao Minuto",
+      "titulo": "Associações de arte do Irão rejeitam projeto de lei contra estrangeiros",
+      "url": "https://www.noticiasaominuto.com/mundo/3095167/irao-associacoes-de-arte-rejeitam-projeto-de-lei-que-restringe-contactos-com-estrangeiros#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     },
      {
       "data": "2026-12-04",
       "fonte": "Observador",
       "titulo": "CDP \"perplexa\" com chumbo do Fundo Desportivo",
       "url": "https://observador.pt/2026/12/04/confederacao-do-desporto-de-portugal-perplexa-com-chumbo-do-fundo-de-desenvolvimento-desportivo/"
-     },
-     {
-      "data": "2026-12-04",
-      "fonte": "Jornal de Notícias",
-      "titulo": "Supremo do Brasil analisa projeto de lei que prevê a redução da pena de Bolsonaro",
-      "url": "https://www.jn.pt/mundo/artigo/supremo-do-brasil-analisa-projeto-de-lei-que-preve-a-reducao-da-pena-de-bolsonaro/18155513"
-     },
-     {
-      "data": "2026-12-03",
-      "fonte": "Healthnews",
-      "titulo": "Parlamento aprova concurso público para escolher administrações das ULS",
-      "url": "https://healthnews.pt/2026/12/03/parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls/#utm_source=rss&utm_medium=rss&utm_campaign=parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls"
      }
     ],
     "todas": [
+     [
+      "2026-12-05 22:48",
+      "Observador",
+      "Irão: Associações de arte rejeitam projeto de lei que restringe contactos com estrangeiros",
+      "https://observador.pt/2026/12/05/irao-associacoes-de-arte-rejeitam-projeto-de-lei-que-restringe-contactos-com-estrangeiros/"
+     ],
+     [
+      "2026-12-05 22:43",
+      "Notícias ao Minuto",
+      "Associações de arte do Irão rejeitam projeto de lei contra estrangeiros",
+      "https://www.noticiasaominuto.com/mundo/3095167/irao-associacoes-de-arte-rejeitam-projeto-de-lei-que-restringe-contactos-com-estrangeiros#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
      [
       "2026-12-04 19:30",
       "Observador",
@@ -3161,14 +3181,20 @@
     ]
    },
    "cobertura": {
-    "n": 2,
-    "n7": 0,
+    "n": 3,
+    "n7": 1,
     "n7ant": 0,
     "dias": 60,
     "ref": "2026-12-06",
     "metodo": "palavras",
-    "ultima": "2026-10-07 19:04",
+    "ultima": "2026-12-06 12:55",
     "ultimas": [
+     {
+      "data": "2026-12-06",
+      "fonte": "Diário de Notícias da Madeira",
+      "titulo": "Governo da República prepara simplificação para agências, antifraude e lojas físicas no Mecanismo de Continuidade Territorial",
+      "url": "https://www.dnoticias.pt/2026/12/6/515409-governo-da-republica-prepara-simplificacao-para-agencias-antifraude-e-lojas-fisicas-no-mecanismo-de-continuidade-territorial/"
+     },
      {
       "data": "2026-10-07",
       "fonte": "JM Madeira",
@@ -3183,6 +3209,12 @@
      }
     ],
     "todas": [
+     [
+      "2026-12-06 12:55",
+      "Diário de Notícias da Madeira",
+      "Governo da República prepara simplificação para agências, antifraude e lojas físicas no Mecanismo de Continuidade Territorial",
+      "https://www.dnoticias.pt/2026/12/6/515409-governo-da-republica-prepara-simplificacao-para-agencias-antifraude-e-lojas-fisicas-no-mecanismo-de-continuidade-territorial/"
+     ],
      [
       "2026-10-07 19:04",
       "JM Madeira",
@@ -3377,34 +3409,46 @@
     "Câmara Municipal de Boticas"
    ],
    "cobertura": {
-    "n": 117,
-    "n7": 8,
+    "n": 119,
+    "n7": 10,
     "n7ant": 22,
     "dias": 60,
     "ref": "2026-12-06",
     "metodo": "expressoes",
-    "ultima": "2026-12-04 19:30",
+    "ultima": "2026-12-05 22:48",
     "ultimas": [
+     {
+      "data": "2026-12-05",
+      "fonte": "Observador",
+      "titulo": "Irão: Associações de arte rejeitam projeto de lei que restringe contactos com estrangeiros",
+      "url": "https://observador.pt/2026/12/05/irao-associacoes-de-arte-rejeitam-projeto-de-lei-que-restringe-contactos-com-estrangeiros/"
+     },
+     {
+      "data": "2026-12-05",
+      "fonte": "Notícias ao Minuto",
+      "titulo": "Associações de arte do Irão rejeitam projeto de lei contra estrangeiros",
+      "url": "https://www.noticiasaominuto.com/mundo/3095167/irao-associacoes-de-arte-rejeitam-projeto-de-lei-que-restringe-contactos-com-estrangeiros#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     },
      {
       "data": "2026-12-04",
       "fonte": "Observador",
       "titulo": "CDP \"perplexa\" com chumbo do Fundo Desportivo",
       "url": "https://observador.pt/2026/12/04/confederacao-do-desporto-de-portugal-perplexa-com-chumbo-do-fundo-de-desenvolvimento-desportivo/"
-     },
-     {
-      "data": "2026-12-04",
-      "fonte": "Jornal de Notícias",
-      "titulo": "Supremo do Brasil analisa projeto de lei que prevê a redução da pena de Bolsonaro",
-      "url": "https://www.jn.pt/mundo/artigo/supremo-do-brasil-analisa-projeto-de-lei-que-preve-a-reducao-da-pena-de-bolsonaro/18155513"
-     },
-     {
-      "data": "2026-12-04",
-      "fonte": "Observador",
-      "titulo": "Conselho geral da RTP pede à ERC parecer sobre touradas",
-      "url": "https://observador.pt/2026/12/04/conselho-geral-da-rtp-pede-a-erc-para-se-pronunciar-sobre-touradas-na-rtp-em-2027/"
      }
     ],
     "todas": [
+     [
+      "2026-12-05 22:48",
+      "Observador",
+      "Irão: Associações de arte rejeitam projeto de lei que restringe contactos com estrangeiros",
+      "https://observador.pt/2026/12/05/irao-associacoes-de-arte-rejeitam-projeto-de-lei-que-restringe-contactos-com-estrangeiros/"
+     ],
+     [
+      "2026-12-05 22:43",
+      "Notícias ao Minuto",
+      "Associações de arte do Irão rejeitam projeto de lei contra estrangeiros",
+      "https://www.noticiasaominuto.com/mundo/3095167/irao-associacoes-de-arte-rejeitam-projeto-de-lei-que-restringe-contactos-com-estrangeiros#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
      [
       "2026-12-04 19:30",
       "Observador",
@@ -5529,14 +5573,20 @@
     "Prémio"
    ],
    "cobertura": {
-    "n": 97,
-    "n7": 11,
+    "n": 98,
+    "n7": 12,
     "n7ant": 14,
     "dias": 60,
     "ref": "2026-12-06",
     "metodo": "expressoes",
-    "ultima": "2026-12-05 21:00",
+    "ultima": "2026-12-06 08:00",
     "ultimas": [
+     {
+      "data": "2026-12-06",
+      "fonte": "CNN Portugal",
+      "titulo": "Sérgio Godinho: “Memórias das Prisões no Brasil” e a luta pelos direitos humanos em palco e na na vida",
+      "url": "https://cnnportugal.iol.pt/videos/sergio-godinho-memorias-das-prisoes-no-brasil-e-a-luta-pelos-direitos-humanos-em-palco-e-na-na-vida/6b1302d30cf2c0fc744b8bb1"
+     },
      {
       "data": "2026-12-05",
       "fonte": "Público",
@@ -5548,15 +5598,15 @@
       "fonte": "Observador",
       "titulo": "Reforma do Estado ou não precisamos de governos e oposições",
       "url": "https://observador.pt/opiniao/reforma-do-estado-ou-nao-precisamos-de-governos-e-oposicoes/"
-     },
-     {
-      "data": "2026-12-04",
-      "fonte": "Jornal de Notícias",
-      "titulo": "\"Um buraco negro para os Direitos Humanos\": centro europeu de deportação de imigrantes no Ruanda gera revolta",
-      "url": "https://www.jn.pt/mundo/artigo/um-buraco-negro-para-os-direitos-humanos-centro-europeu-de-deportacao-de-imigrantes-no-ruanda-gera-revolta/18150389"
      }
     ],
     "todas": [
+     [
+      "2026-12-06 08:00",
+      "CNN Portugal",
+      "Sérgio Godinho: “Memórias das Prisões no Brasil” e a luta pelos direitos humanos em palco e na na vida",
+      "https://cnnportugal.iol.pt/videos/sergio-godinho-memorias-das-prisoes-no-brasil-e-a-luta-pelos-direitos-humanos-em-palco-e-na-na-vida/6b1302d30cf2c0fc744b8bb1"
+     ],
      [
       "2026-12-05 21:00",
       "Público",
@@ -8257,9 +8307,9 @@
     "2024/2025"
    ],
    "cobertura": {
-    "n": 231,
+    "n": 230,
     "n7": 23,
-    "n7ant": 17,
+    "n7ant": 16,
     "dias": 60,
     "ref": "2026-12-06",
     "metodo": "expressoes",
@@ -8446,12 +8496,6 @@
       "SIC Notícias",
       "Ciberataques nos EUA: piratas informáticos conseguiu infiltrar-se na infraestrutura digital da Força Aérea",
       "https://sicnoticias.pt/mundo/eua/2026-11-28-ciberataques-nos-eua-piratas-informaticos-conseguiu-infiltrar-se-na-infraestrutura-digital-da-forca-aerea-0dc98126?utm_source=sicnot&utm_medium=category&utm_campaign=WEB&utm_content=/mundo/eua/2026-11-28-ciberataques-nos-eua-piratas-informaticos-conseguiu-infiltrar-se-na-infraestrutura-digital-da-forca-aerea-0dc98126"
-     ],
-     [
-      "2026-11-28 07:48",
-      "Notícias ao Minuto",
-      "Ciberataque atinge infraestrutura digital da Força Aérea norte-americana",
-      "https://www.noticiasaominuto.com/mundo/3091634/ciberataque-atinge-infraestrutura-digital-da-forca-aerea-norte-americana#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ],
      [
       "2026-11-28 01:44",
