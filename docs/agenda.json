@@ -41,7 +41,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -75,7 +75,7 @@
     "n7": 0,
     "n7ant": 16,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "2026-11-26 18:39",
     "ultimas": [
@@ -269,7 +269,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -307,7 +307,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -344,7 +344,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -382,7 +382,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -416,7 +416,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -450,7 +450,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -487,8 +487,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-12-05T18:34+00:00",
-  "atualizadoLabel": "5 de dezembro, 18h34",
+  "atualizado": "2026-12-05T23:55+00:00",
+  "atualizadoLabel": "5 de dezembro, 23h55",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "4 de dezembro"
@@ -505,42 +505,34 @@
    "tabelas": [],
    "fundo": [
     {
-     "data": "2026-10-09",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/09/ps-quer-processos-suspensos-para-advogados-por-doenca-luto-ou-parentalidade/",
-     "sintese": "O PS propôs um projeto de lei para suspender processos judiciais em casos de doença, parentalidade ou luto, permitindo um período máximo de 120 dias. A medida visa reforçar os direitos dos advogados nestas situações.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
      "data": "2026-10-16",
      "fonte": "Notícias ao Minuto",
      "url": "https://www.noticiasaominuto.com/pais/3067821/ps-leva-ao-tc-alteracoes-ao-codigo-de-processo-penal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "O PS entregou alterações ao Código de Processo Penal ao Tribunal Constitucional, após preocupações levantadas pela Provedora de Justiça. A iniciativa visa rever alterações legislativas recentes.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "O PS leva ao Tribunal Constitucional alterações ao Código de Processo Penal, com alegações de inconstitucionalidade.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-10-16",
      "fonte": "SIC Notícias",
      "url": "https://sicnoticias.pt/pais/2026-10-16-ps-leva-alteracoes-ao-codigo-de-processo-penal-ao-tribunal-constitucional-49a5add0?utm_source=sicnot&utm_medium=content&utm_campaign=WEB&utm_content=/pais/2026-10-16-ps-leva-alteracoes-ao-codigo-de-processo-penal-ao-tribunal-constitucional-49a5add0",
-     "sintese": "O PS entregou alterações ao Código de Processo Penal ao Tribunal Constitucional, após preocupações levantadas pela Provedora de Justiça. A iniciativa visa rever alterações legislativas recentes.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "O PS leva alterações ao Código de Processo Penal ao Tribunal Constitucional, com a mesma alegação de inconstitucionalidade.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-10-16",
      "fonte": "Jornal de Negócios",
      "url": "https://www.jornaldenegocios.pt/mercados/materias-primas/petroleo/detalhe/barril-de-petroleo-brent-ultrapassa-os-110-dolares-pela-primeira-vez-desde-maio",
-     "sintese": "A Provedora de Justiça solicitou ao Tribunal Constitucional que declarasse inconstitucionais alterações ao Código de Processo Penal. A medida visa proteger os direitos dos advogados.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Barril de petróleo Brent ultrapassa os 110 dólares pela primeira vez desde maio",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-10-19",
      "fonte": "Expresso",
      "url": "https://expresso.pt/justica/2026-10-19-provedora-de-justica-junta-se-ao-ps-e-pede-inconstitucionalidade-do-novo-codigo-de-processo-penal-8b16353b",
-     "sintese": "A Provedora de Justiça solicitou ao Tribunal Constitucional que declarasse inconstitucionais alterações ao Código de Processo Penal. A iniciativa visa proteger os direitos dos advogados.",
+     "sintese": "A Provedora de Justiça junta-se ao PS e pede a inconstitucionalidade do novo Código de Processo Penal.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -548,7 +540,7 @@
      "data": "2026-10-19",
      "fonte": "ECO",
      "url": "https://eco.sapo.pt/2026/10/19/provedora-de-justica-pede-declaracao-de-inconstitucionalidade-de-alteracoes-ao-codigo-de-processo-penal/",
-     "sintese": "A Provedora de Justiça solicitou ao Tribunal Constitucional que declarasse inconstitucionais alterações ao Código de Processo Penal. A iniciativa visa proteger os direitos dos advogados.",
+     "sintese": "A Provedora de Justiça pede a declaração de inconstitucionalidade de alterações ao Código de Processo Penal.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -556,45 +548,133 @@
      "data": "2026-10-19",
      "fonte": "Renascença",
      "url": "https://rr.pt/noticia/amp/pais/2026/10/19/alteracoes-ao-codigo-de-processo-penal-seguro-deveria-ter-pedido-fiscalizacao-preventiva-diz-teresa-violante/489823/",
-     "sintese": "A Provedora de Justiça solicitou ao Tribunal Constitucional que declarasse inconstitucionais alterações ao Código de Processo Penal. A iniciativa visa proteger os direitos dos advogados.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Alterações ao Código de Processo Penal. Seguro deveria ter pedido fiscalização preventiva, diz Teresa Violante.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-10-28",
      "fonte": "Executive Digest",
      "url": "https://executivedigest.sapo.pt/senado-frances-aprova-projeto-de-lei-que-endurecer-penas-para-autores-de-disturbios/",
-     "sintese": "A Provedora de Justiça solicitou ao Tribunal Constitucional que declarasse inconstitucionais alterações ao Código de Processo Penal. A iniciativa visa proteger os direitos dos advogados.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Senado francês aprova projeto de lei que endurece penas para autores de distúrbios.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-10-28",
      "fonte": "Renascença",
      "url": "https://rr.pt/noticia/mundo/2026/10/28/franca-senado-aprova-projeto-de-lei-que-endurece-penas-para-autores-de-disturbios/491006/",
-     "sintese": "O PS propôs um projeto de lei para suspender processos judiciais em casos de doença, parentalidade ou luto, permitindo um período máximo de 120 dias. A medida visa reforçar os direitos dos advogados nestas situações.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "França. Senado aprova projeto de lei que endurece penas para autores de distúrbios.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-10-28",
      "fonte": "Diário de Notícias",
      "url": "https://www.dn.pt/internacional/senado-francs-aprova-projeto-de-lei-que-endurece-penas-para-autores-de-distrbios",
-     "sintese": "A Provedora de Justiça junta-se ao PS e pede inconstitucionalidade do novo Código de Processo Penal. A iniciativa visa proteger os direitos dos advogados.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Senado francês aprova projeto de lei que endurece penas para autores de distúrbios.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-20",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/economia/senado-dos-eua-aprova-lei-para-facilitar-realizacao-de-grandes-projetos-energeticos_n1780389",
+     "sintese": "Senado dos EUA aprova lei para facilitar a realização de grandes projetos energéticos.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-26",
+     "fonte": "CNN Portugal",
+     "url": "https://cnnportugal.iol.pt/andy-burnham/reino-unido/governo-britanico-apresenta-projeto-de-lei-para-aplicar-acordo-pos-brexit-com-a-uniao-europeia/20261126/6b07cc8b0cf294b9345ebb8a",
+     "sintese": "Governo britânico apresenta projeto de lei para aplicar acordo pós-Brexit com a União Europeia.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-27",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/11/27/chega-apresenta-projeto-de-lei-para-aplicar-iva-zero-ao-mesmo-cabaz-alimentar-de-2023/",
+     "sintese": "Chega entrega projeto de lei para aplicar IVA zero ao mesmo cabaz alimentar de 2023.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-27",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/economia/3091485/jpp-avanca-com-projeto-para-fixar-alimentos-com-iva-zero-e-recupera-lista-de-governo-de-costa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "JPP apresenta projeto de lei para aplicar IVA zero — mesmo cabaz alimentar de 2023.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/parlamento-israelita-da-passo-decisivo-para-desmantelar-reforma-judicial-de-netanyahu_n1782640",
+     "sintese": "Parlamento israelita dá passo decisivo para desmantelar reforma judicial de Netanyahu.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-02",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/pais/mai-e-diretor-nacional-da-psp-vao-ser-ouvidos-no-parlamento-sobre-cargas-policiais_n1782896",
+     "sintese": "MAI e diretor nacional da PSP vão ser ouvidos no Parlamento sobre cargas policiais.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-02",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/12/02/luis-neves-e-diretor-nacional-da-psp-vao-ser-ouvidos-no-parlamento-sobre-cargas-policiais/",
+     "sintese": "Luís Neves e diretor nacional da PSP ouvidos no Parlamento.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-02",
+     "fonte": "Expresso",
+     "url": "https://expresso.pt/internacional/2026-12-02-senado-dos-eua-aprova-projeto-de-lei-para-divulgar-mais-ficheiros-do-caso-epstein-46dcb3d3",
+     "sintese": "Senado dos EUA aprova projeto de lei para divulgar mais ficheiros do caso Epstein.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-03",
+     "fonte": "Healthnews",
+     "url": "https://healthnews.pt/2026/12/03/parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls/#utm_source=rss&utm_medium=rss&utm_campaign=parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls",
+     "sintese": "Parlamento aprova concurso público para escolher administrações das ULS.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-04",
+     "fonte": "Jornal de Notícias",
+     "url": "https://www.jn.pt/mundo/artigo/supremo-do-brasil-analisa-projeto-de-lei-que-preve-a-reducao-da-pena-de-bolsonaro/18155513",
+     "sintese": "Supremo do Brasil analisa projeto de lei que prevê a redução da pena de Bolsonaro.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-04",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/12/04/confederacao-do-desporto-de-portugal-perplexa-com-chumbo-do-fundo-de-desenvolvimento-desportivo/",
+     "sintese": "CDP 'perplexa' com chumbo do Fundo Desportivo.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     }
    ],
    "amostra": {
-    "analisadas": 10,
-    "encontradas": 53
+    "analisadas": 20,
+    "encontradas": 52
    },
    "base": {
     "ultima": "2026-12-04 19:30",
-    "em": "2026-12-05"
+    "em": "2026-12-06"
    },
    "novas": 0,
-   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em medidas legislativas relacionadas com a proteção de advogados, particularmente no contexto de direitos processuais e condições laborais. O PS propôs um projeto de lei para suspender processos judiciais em casos de doença, parentalidade ou luto, visando um período máximo de 120 dias. A Provedora de Justiça e o PS solicitaram a declaração de inconstitucionalidade de alterações ao Código de Processo Penal, indicando preocupações sobre a conformidade legal. Embora não haja notícias explicitamente favoráveis à medida, a discussão tem sido centrada em questões de proteção e direitos dos advogados."
+   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em alterações ao Código de Processo Penal, com a Provedora de Justiça a solicitar a inconstitucionalidade de algumas alterações. Embora não haja notícias diretamente sobre a proteção de advogados, a discussão sobre direitos processuais e condições laborais no âmbito da advocacia surge como um contexto relevante para a agenda da Assembleia da República. A cobertura inclui também notícias sobre projetos de lei de outros partidos políticos, como o Chega e o JPP, que abordam temas relacionados com a justiça e direitos. Não foram reportadas notícias diretamente sobre a proteção de advogados em situações de saúde e parentalidade."
   },
   "2026-12-09-48920-setor-vitivin-cola-nacional": {
    "titulo": "Setor vitivinícola nacional",
@@ -665,7 +745,7 @@
    ],
    "amostra": {
     "analisadas": 7,
-    "encontradas": 8
+    "encontradas": 7
    },
    "base": {
     "ultima": "2026-12-04 19:00",
@@ -919,7 +999,7 @@
    ],
    "amostra": {
     "analisadas": 19,
-    "encontradas": 118
+    "encontradas": 117
    },
    "base": {
     "ultima": "2026-12-04 19:30",
@@ -1101,7 +1181,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 205
+    "encontradas": 188
    },
    "base": {
     "ultima": "2026-12-04 18:04",
@@ -1358,13 +1438,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 98
+    "encontradas": 97
    },
    "base": {
     "ultima": "2026-12-05 00:15",
     "em": "2026-12-05"
    },
-   "novas": 0,
+   "novas": 1,
    "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado em vários aspetos dos direitos humanos, incluindo a condenação da Rússia pelo Tribunal Europeu dos Direitos Humanos, a condenação de violações no Irão e a discussão sobre a governação da Inteligência Artificial. Estas notícias refletem um interesse crescente em questões de direitos humanos, tanto a nível nacional como internacional. A cobertura inclui também críticas a políticas de imigração e apelos para o respeito dos direitos humanos em conflitos. A cobertura evoluiu para incluir discussões sobre a governação da IA e a proteção dos direitos humanos em zonas de conflito."
   },
   "2026-12-10-48907-plen-rio-15-00": {
@@ -1982,7 +2062,7 @@
    ],
    "amostra": {
     "analisadas": 19,
-    "encontradas": 236
+    "encontradas": 231
    },
    "base": {
     "ultima": "2026-12-05 11:04",
@@ -2164,7 +2244,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 180
+    "encontradas": 175
    },
    "base": {
     "ultima": "2026-12-04 13:34",
@@ -2462,7 +2542,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 91
+    "encontradas": 87
    },
    "base": {
     "ultima": "2026-12-04 13:34",
@@ -2496,7 +2576,7 @@
    },
    "base": {
     "ultima": "2026-11-26 18:58",
-    "em": "2026-12-05"
+    "em": "2026-12-06"
    },
    "novas": 0,
    "enquadramento": "A primeira notícia relata uma reunião de 16 autarcas no Local Summit, no Centro Cultural de Belém, onde discutiram temas como habitação, financiamento local e adaptação às alterações climáticas, a poucos meses do 50º aniversário das primeiras eleições autárquicas democráticas em Portugal. A segunda notícia menciona que, um ano após um golpe de estado, a Guiné-Bissau remarca as primeiras eleições autárquicas para Novembro de 2028 devido à falta de condições técnicas, materiais e financeiras."
@@ -2572,11 +2652,11 @@
     "Comissão de Assuntos Constitucionais"
    ],
    "cobertura": {
-    "n": 53,
+    "n": 52,
     "n7": 7,
     "n7ant": 11,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "expressoes",
     "ultima": "2026-12-04 19:30",
     "ultimas": [
@@ -2911,12 +2991,6 @@
       "ECO",
       "PS quer processos suspensos para advogados por doença, luto ou parentalidade",
       "https://eco.sapo.pt/2026/10/09/ps-quer-processos-suspensos-para-advogados-por-doenca-luto-ou-parentalidade/"
-     ],
-     [
-      "2026-10-06 06:44",
-      "RTP Notícias",
-      "Líder do Chile quer subir limite da dívida pública até 22,3 mil milhões",
-      "https://www.rtp.pt/noticias/economia/lider-do-chile-quer-subir-limite-da-divida-publica-ate-223-mil-milhoes_n1769830"
      ]
     ]
    },
@@ -2969,11 +3043,11 @@
     "DACDP"
    ],
    "cobertura": {
-    "n": 8,
+    "n": 6,
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "expressoes",
     "ultima": "2026-12-04 19:00",
     "ultimas": [
@@ -3032,18 +3106,6 @@
       "Agroportal",
       "IVDP promove formação em todo o País sobre o serviço de Vinho do Porto",
       "https://www.agroportal.pt/ivdp-promove-formacao-em-todo-o-pais-sobre-o-servico-de-vinho-do-porto/"
-     ],
-     [
-      "2026-10-06 15:40",
-      "Jornal de Negócios",
-      "Rocha substitui Marquez na liderança do WOW de 100 milhões em Gaia",
-      "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/rocha-substitui-marquez-na-lideranca-do-wow-de-100-milhoes-em-gaia"
-     ],
-     [
-      "2026-10-06 01:20",
-      "Agroportal",
-      "10 Junho: Missão de promoção une vinho do Porto e réplicas de caravelas na Suíça",
-      "https://www.agroportal.pt/10-junho-missao-de-promocao-une-vinho-do-porto-e-replicas-de-caravelas-na-suica-2/"
      ]
     ]
    },
@@ -3103,7 +3165,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "2026-10-07 19:04",
     "ultimas": [
@@ -3189,7 +3251,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3252,7 +3314,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3315,11 +3377,11 @@
     "Câmara Municipal de Boticas"
    ],
    "cobertura": {
-    "n": 118,
+    "n": 117,
     "n7": 8,
     "n7ant": 22,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "expressoes",
     "ultima": "2026-12-04 19:30",
     "ultimas": [
@@ -4044,12 +4106,6 @@
       "Público",
       "“Uma mina nunca acaba”: a Urgeiriça ainda vive sob a ameaça invisível da radiação?",
       "https://www.publico.pt/2026/10/07/p3/noticia/mina-acaba-urgeirica-vive-ameaca-invisivel-radiacao-2162346"
-     ],
-     [
-      "2026-10-06 06:44",
-      "RTP Notícias",
-      "Líder do Chile quer subir limite da dívida pública até 22,3 mil milhões",
-      "https://www.rtp.pt/noticias/economia/lider-do-chile-quer-subir-limite-da-divida-publica-ate-223-mil-milhoes_n1769830"
      ]
     ]
    },
@@ -4089,11 +4145,11 @@
    ],
    "expressoesFixas": true,
    "cobertura": {
-    "n": 205,
-    "n7": 11,
+    "n": 188,
+    "n7": 10,
     "n7ant": 38,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "expressoes",
     "ultima": "2026-12-04 18:04",
     "ultimas": [
@@ -5244,108 +5300,6 @@
       "Renascença",
       "Países do sul da Europa afinam estratégia sobre preços da energia e orçamento europeu",
       "https://rr.pt/noticia/amp/politica/2026/10/07/paises-do-sul-da-europa-afinam-estrategia-sobre-precos-da-energia-e-orcamento-europeu/488112/"
-     ],
-     [
-      "2026-10-06 22:20",
-      "Jornal de Negócios",
-      "Estados-membros puxam orçamento europeu a seu favor antes de nova \"guerra de milhões\"",
-      "https://www.jornaldenegocios.pt/economia/fundos-comunitarios/detalhe/estados-membros-puxam-orcamento-europeu-a-seu-favor-antes-de-nova-guerra-de-milhoes"
-     ],
-     [
-      "2026-10-06 16:30",
-      "Renascença",
-      "Raro consenso: eurodeputados portugueses unidos contra corte no Orçamento da UE",
-      "https://rr.pt/noticia/amp/politica/2026/10/06/raro-consenso-eurodeputados-portugueses-unidos-contra-corte-no-orcamento-da-ue/488080/"
-     ],
-     [
-      "2026-10-06 12:43",
-      "Diário de Notícias",
-      "Montenegro avisa que será intransigente com cortes no orçamento da UE e recusa “concurso de pedinchices”",
-      "https://www.dn.pt/pol%C3%ADtica/montenegro-avisa-que-ser-intransigente-com-cortes-no-oramento-da-ue-e-recusa-concurso-de-pedinchices"
-     ],
-     [
-      "2026-10-06 11:29",
-      "CNN Portugal",
-      "Montenegro avisa que será intransigente com cortes no orçamento da UE e recusa \"concurso de pedinchices\"",
-      "https://cnnportugal.iol.pt/luis-montenegro/orcamento/montenegro-avisa-que-sera-intransigente-com-cortes-no-orcamento-da-ue-e-recusa-concurso-de-pedinchices/20261006/6ac4cdaed34e53c759c7520c"
-     ],
-     [
-      "2026-10-06 11:17",
-      "Lusa",
-      "PM avisa que será intransigente com cortes no orçamento da UE e recusa “concurso de pedinchices”",
-      "https://www.lusa.pt/international/article/2026-10-06/47892045/pm-avisa-que-ser%C3%A1-intransigente-com-cortes-no-or%C3%A7amento-da-ue-e-recusa-concurso-de-pedinchices"
-     ],
-     [
-      "2026-10-06 11:00",
-      "Agroportal",
-      "Portugal defende reforço da PAC no próximo orçamento da UE",
-      "https://www.agroportal.pt/portugal-defende-reforco-da-pac-no-proximo-orcamento-da-ue/"
-     ],
-     [
-      "2026-10-06 10:59",
-      "Diário de Notícias da Madeira",
-      "PM avisa que será intransigente com cortes no orçamento da UE e recusa \"concurso de pedinchices\"",
-      "https://www.dnoticias.pt/2026/10/6/507925-pm-avisa-que-sera-intransigente-com-cortes-no-orcamento-da-ue-e-recusa-concurso-de-pedinchices/"
-     ],
-     [
-      "2026-10-06 10:58",
-      "Notícias ao Minuto",
-      "Orçamento da UE: PM não entra em \"concurso de pedinchices\", mas faz aviso",
-      "https://www.noticiasaominuto.com/economia/3062139/pm-avisa-que-sera-intransigente-com-cortes-no-orcamento-da-ue-e-recusa-concurso-de-pedinchices#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-06 10:40",
-      "Expresso",
-      "Montenegro separa aprovação do OE da lei das rendas e diz que não quer um \"concurso de pedinchice\" no orçamento da UE",
-      "https://expresso.pt/europa/2026-10-06-montenegro-separa-aprovacao-do-oe-da-lei-das-rendas-e-diz-que-nao-quer-um-concurso-de-pedinchice-no-orcamento-da-ue-85049b12?utm_source=expresso&utm_medium=content&utm_campaign=WEB&utm_content=/europa/2026-10-06-montenegro-separa-aprovacao-do-oe-da-lei-das-rendas-e-diz-que-nao-quer-um-concurso-de-pedinchice-no-orcamento-da-ue-85049b12"
-     ],
-     [
-      "2026-10-06 09:10",
-      "ECO",
-      "Von der Leyen alerta para risco de grandes cortes no orçamento da UE a longo prazo",
-      "https://eco.sapo.pt/2026/10/06/von-der-leyen-alerta-para-risco-de-grandes-cortes-no-orcamento-da-ue-a-longo-prazo/"
-     ],
-     [
-      "2026-10-06 08:01",
-      "Diário de Notícias",
-      "Montenegro discursa no Parlamento Europeu com orçamento da UE em pano de fundo",
-      "http://dinheirovivo.dn.pt/economia/montenegro-discursa-no-parlamento-europeu-com-oramento-da-ue-em-pano-de-fundo"
-     ],
-     [
-      "2026-10-06 07:52",
-      "Renascença",
-      "Von der Leyen alerta para risco de grandes cortes no orçamento da UE",
-      "https://rr.pt/noticia/mundo/2026/10/06/von-der-leyen-alerta-para-risco-de-grandes-cortes-no-orcamento-da-ue/488006/"
-     ],
-     [
-      "2026-10-06 07:42",
-      "SIC Notícias",
-      "Montenegro discursa no Parlamento Europeu em plena negociação do próximo orçamento da UE",
-      "https://sicnoticias.pt/pais/2026-10-06-montenegro-discursa-no-parlamento-europeu-em-plena-negociacao-do-proximo-orcamento-da-ue-d5186623"
-     ],
-     [
-      "2026-10-06 07:18",
-      "CNN Portugal",
-      "Montenegro discursa no Parlamento Europeu com o futuro orçamento da UE e os fundos de coesão na agenda",
-      "https://cnnportugal.iol.pt/luis-montenegro/parlamento-europeu/montenegro-discursa-no-parlamento-europeu-com-o-futuro-orcamento-da-ue-e-os-fundos-de-coesao-na-agenda/20261006/6ac492dbd34e9a786e75af84"
-     ],
-     [
-      "2026-10-06 05:15",
-      "Observador",
-      "5h. Primeiro-ministro discursa no Parlamento Europeu",
-      "https://observador.pt/programas/noticiario/as-noticias-das-5h-1572/"
-     ],
-     [
-      "2026-10-06 05:10",
-      "Correio da Manhã",
-      "Montenegro discursa hoje no Parlamento Europeu com orçamento da UE em pano de fundo",
-      "https://www.cmjornal.pt/politica/amp/montenegro-discursa-hoje-no-parlamento-europeu-com-orcamento-da-ue-em-pano-de-fundo"
-     ],
-     [
-      "2026-10-06 00:02",
-      "Observador",
-      "A Global Gateway e o Fim da Ambiguidade",
-      "https://observador.pt/opiniao/a-global-gateway-e-o-fim-da-ambiguidade/"
      ]
     ]
    },
@@ -5414,7 +5368,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "expressoes",
     "ultima": "2026-11-09 13:40",
     "ultimas": [
@@ -5520,7 +5474,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5575,14 +5529,20 @@
     "Prémio"
    ],
    "cobertura": {
-    "n": 98,
-    "n7": 10,
+    "n": 97,
+    "n7": 11,
     "n7ant": 14,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "expressoes",
-    "ultima": "2026-12-05 00:15",
+    "ultima": "2026-12-05 21:00",
     "ultimas": [
+     {
+      "data": "2026-12-05",
+      "fonte": "Público",
+      "titulo": "A “paz não tem preço” para Bukele e o Haiti está disposto a aproveitar a borla para combater os gangs",
+      "url": "https://www.publico.pt/2026/12/05/mundo/noticia/paz-nao-preco-bukele-haiti-disposto-aproveitar-borla-combater-gangs-2197323"
+     },
      {
       "data": "2026-12-05",
       "fonte": "Observador",
@@ -5594,15 +5554,15 @@
       "fonte": "Jornal de Notícias",
       "titulo": "\"Um buraco negro para os Direitos Humanos\": centro europeu de deportação de imigrantes no Ruanda gera revolta",
       "url": "https://www.jn.pt/mundo/artigo/um-buraco-negro-para-os-direitos-humanos-centro-europeu-de-deportacao-de-imigrantes-no-ruanda-gera-revolta/18150389"
-     },
-     {
-      "data": "2026-12-04",
-      "fonte": "Notícias ao Minuto",
-      "titulo": "Defensor dos direitos humanos líbio é o vencedor do Prémio Nansen",
-      "url": "https://www.noticiasaominuto.com/mundo/3094615/defensor-dos-direitos-humanos-libio-e-o-grande-vencedor-do-premio-nansen-para-os-refugiados#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      }
     ],
     "todas": [
+     [
+      "2026-12-05 21:00",
+      "Público",
+      "A “paz não tem preço” para Bukele e o Haiti está disposto a aproveitar a borla para combater os gangs",
+      "https://www.publico.pt/2026/12/05/mundo/noticia/paz-nao-preco-bukele-haiti-disposto-aproveitar-borla-combater-gangs-2197323"
+     ],
      [
       "2026-12-05 00:15",
       "Observador",
@@ -6178,18 +6138,6 @@
       "Observador",
       "CEDEAO condena Guiné-Bissau por detenção de políticos",
       "https://observador.pt/2026/10/07/tribunal-da-cedeao-condena-guine-bissau-ao-pagamento-de-76-200-euros-a-cinco-detidos/"
-     ],
-     [
-      "2026-10-06 12:08",
-      "Notícias ao Minuto",
-      "França: Comissão de Direitos Humanos \"preocupada\" com \"uso da força\"",
-      "https://www.noticiasaominuto.com/mundo/3062185/comissao-francesa-de-direitos-humanos-pede-a-governo-que-garanta-direitos-dos-estudantes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-06 10:21",
-      "Ambiente Magazine",
-      "Globaldata: empresas precisam de abordagem estruturada devido à exposição ao risco ESG nas suas operações",
-      "https://www.ambientemagazine.com/globaldata-empresa-precisam-de-abordagem-estruturada-para-lidar-com-a-exposicao-ao-risco-esg-nas-suas-operacoes/"
      ]
     ]
    },
@@ -6227,7 +6175,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6289,7 +6237,7 @@
     "n7": 10,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "2026-12-05 11:44",
     "ultimas": [
@@ -6832,7 +6780,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6867,7 +6815,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6910,7 +6858,7 @@
     "n7": 2,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "2026-12-03 03:06",
     "ultimas": [
@@ -6979,7 +6927,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7013,7 +6961,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7048,7 +6996,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7088,7 +7036,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "2026-11-12 10:57",
     "ultimas": [
@@ -7227,7 +7175,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "expressoes",
     "ultima": "2026-12-03 12:30",
     "ultimas": [
@@ -7318,7 +7266,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7363,7 +7311,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7427,7 +7375,7 @@
     "n7": 3,
     "n7ant": 10,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "expressoes",
     "ultima": "2026-12-04 15:05",
     "ultimas": [
@@ -8017,7 +7965,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8052,7 +8000,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8093,7 +8041,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8128,7 +8076,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8178,7 +8126,7 @@
     "n7": 1,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "2026-12-03 19:13",
     "ultimas": [
@@ -8309,11 +8257,11 @@
     "2024/2025"
    ],
    "cobertura": {
-    "n": 236,
+    "n": 231,
     "n7": 23,
     "n7ant": 17,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "expressoes",
     "ultima": "2026-12-05 11:04",
     "ultimas": [
@@ -9722,36 +9670,6 @@
       "Observador",
       "Mário Centeno é o novo \"Ronaldo das finanças\"?",
       "https://observador.pt/programas/e-o-vencedor-e/mario-centeno-e-o-novo-ronaldo-das-financas/"
-     ],
-     [
-      "2026-10-06 19:21",
-      "Observador",
-      "19h. Chega vai pedir debate de urgência no Parlamento para discutir bloqueio à CPI a Luís Neves",
-      "https://observador.pt/programas/noticiario/as-noticias-das-19h-2186/"
-     ],
-     [
-      "2026-10-06 18:16",
-      "Observador",
-      "18h. Macron chamou o Governo para uma reunião de emergência",
-      "https://observador.pt/programas/noticiario/noticias-das-18h/"
-     ],
-     [
-      "2026-10-06 09:41",
-      "ECO",
-      "Comissão de inquérito aos exames nacionais vai escrutinar contratos e custos da classificação digital",
-      "https://eco.sapo.pt/2026/10/06/comissao-de-inquerito-aos-exames-nacionais-vai-escrutinar-contratos-e-custos-da-classificacao-digital/"
-     ],
-     [
-      "2026-10-06 08:38",
-      "Observador",
-      "E, agora, um breve interlúdio de poesia e lugares-comuns",
-      "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/e-agora-um-breve-interludio-de-poesia-e-lugares-comuns/"
-     ],
-     [
-      "2026-10-06 02:14",
-      "Observador",
-      "2h. Ventura critica declarações de Aguiar Branco sobre CPI",
-      "https://observador.pt/programas/noticiario/as-noticias-das-2h-2432/"
      ]
     ]
    },
@@ -9781,25 +9699,25 @@
    "ligacoes": [],
    "novo": "2026-12-05",
    "cobertura": {
-    "n": 134,
+    "n": 130,
     "n7": 6,
-    "n7ant": 11,
+    "n7ant": 10,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
-    "ultima": "2026-12-04 19:21",
+    "ultima": "2026-12-04 19:02",
     "ultimas": [
-     {
-      "data": "2026-12-04",
-      "fonte": "Diário de Notícias",
-      "titulo": "Lagarde escolhida como presidente do Fórum Económico Mundial",
-      "url": "http://dinheirovivo.dn.pt/economia/lagarde-escolhida-como-presidente-do-frum-econmico-mundial"
-     },
      {
       "data": "2026-12-04",
       "fonte": "Observador",
       "titulo": "Lagarde escolhida como presidente do Fórum Económico Mundial",
       "url": "https://observador.pt/2026/12/04/lagarde-escolhida-como-presidente-do-forum-economico-mundial/"
+     },
+     {
+      "data": "2026-12-04",
+      "fonte": "Notícias ao Minuto",
+      "titulo": "Lagarde escolhida como presidente do Fórum Económico Mundial",
+      "url": "https://www.noticiasaominuto.com/economia/3094756/lagarde-escolhida-como-presidente-do-forum-economico-mundial#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      },
      {
       "data": "2026-12-04",
@@ -9810,16 +9728,16 @@
     ],
     "todas": [
      [
-      "2026-12-04 19:21",
-      "Diário de Notícias",
-      "Lagarde escolhida como presidente do Fórum Económico Mundial",
-      "http://dinheirovivo.dn.pt/economia/lagarde-escolhida-como-presidente-do-frum-econmico-mundial"
-     ],
-     [
       "2026-12-04 19:02",
       "Observador",
       "Lagarde escolhida como presidente do Fórum Económico Mundial",
       "https://observador.pt/2026/12/04/lagarde-escolhida-como-presidente-do-forum-economico-mundial/"
+     ],
+     [
+      "2026-12-04 18:44",
+      "Notícias ao Minuto",
+      "Lagarde escolhida como presidente do Fórum Económico Mundial",
+      "https://www.noticiasaominuto.com/economia/3094756/lagarde-escolhida-como-presidente-do-forum-economico-mundial#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ],
      [
       "2026-12-04 03:25",
@@ -10588,30 +10506,6 @@
       "Observador",
       "Moçambique valida estratégia para acelerar acesso à internet",
       "https://observador.pt/2026/10/07/mocambique-valida-estrategia-para-acelerar-acesso-a-internet-e-inclusao-digital/"
-     ],
-     [
-      "2026-10-06 22:30",
-      "Observador",
-      "CT da Lusa denuncia interferência editorial em Bruxelas",
-      "https://observador.pt/2026/10/06/lusa-trabalhadores-acusam-administracao-de-interferir-na-linha-editorial-ao-propor-nomes-para-delegacao-de-bruxelas/"
-     ],
-     [
-      "2026-10-06 13:00",
-      "Jornal de Negócios",
-      "Gabriel Bernardino: \"Sabendo qual é o objetivo, entende-se muito melhor quais são os riscos\"",
-      "https://www.jornaldenegocios.pt/mercados/detalhe/gabriel-bernardino-sabendo-qual-e-o-objetivo-entende-se-muito-melhor-quais-sao-os-riscos"
-     ],
-     [
-      "2026-10-06 12:03",
-      "Observador",
-      "Dono do Novo Banco compra 7% do Sabadell por 1.200 milhões",
-      "https://observador.pt/2026/10/06/dono-do-novo-banco-compra-7-do-sabadell-por-1-200-milhoes-de-euros/"
-     ],
-     [
-      "2026-10-06 09:20",
-      "Jornal de Negócios",
-      "Dono do Novo Banco compra 7% do Sabadell e quer lugar no conselho de administração",
-      "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/dono-do-novo-banco-compra-7-do-sabadell-e-quer-lugar-no-conselho-de-administracao"
      ]
     ]
    }
@@ -10664,11 +10558,11 @@
     "Direção Nacional de Investigação Criminal"
    ],
    "cobertura": {
-    "n": 180,
+    "n": 175,
     "n7": 18,
     "n7ant": 10,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "expressoes",
     "ultima": "2026-12-04 13:34",
     "ultimas": [
@@ -11741,36 +11635,6 @@
       "Jornal de Negócios",
       "PJ e procuradoria europeia em megaoperação de combate à fraude",
       "https://www.jornaldenegocios.pt/economia/justica/detalhe/pj-e-procuradoria-europeia-em-megaoperacao-de-combate-a-fraude"
-     ],
-     [
-      "2026-10-06 20:13",
-      "Observador",
-      "Chega acusa Aguiar-Branco de bloquear comissão a Luís Neves",
-      "https://observador.pt/2026/10/06/ventura-acusa-aguiar-branco-de-tentar-bloquear-comissao-de-inquerito-a-luis-neves/"
-     ],
-     [
-      "2026-10-06 18:52",
-      "ECO",
-      "Ventura volta a acusar Aguiar-Branco de tentar bloquear comissão de inquérito a Luís Neves",
-      "https://eco.sapo.pt/2026/10/06/ventura-volta-a-acusar-aguiar-branco-de-tentar-bloquear-comissao-de-inquerito-a-luis-neves/"
-     ],
-     [
-      "2026-10-06 17:51",
-      "Expresso",
-      "Ventura acusa Aguiar-Branco de tentar bloquear comissão de inquérito a Luís Neves",
-      "https://expresso.pt/partidos-politicos/2026-10-06-ventura-acusa-aguiar-branco-de-tentar-bloquear-comissao-de-inquerito-a-luis-neves-81754de9"
-     ],
-     [
-      "2026-10-06 10:10",
-      "Observador",
-      "Homem aterra avioneta em Serpa e sai de táxi",
-      "https://observador.pt/2026/10/06/avioneta-ilegal-aterrou-em-campo-agricola-em-serpa-piloto-e-ocupante-sairam-de-taxi-e-deixaram-para-tras-carteira-com-dois-mil-euros/"
-     ],
-     [
-      "2026-10-06 09:41",
-      "ECO",
-      "Comissão de inquérito aos exames nacionais vai escrutinar contratos e custos da classificação digital",
-      "https://eco.sapo.pt/2026/10/06/comissao-de-inquerito-aos-exames-nacionais-vai-escrutinar-contratos-e-custos-da-classificacao-digital/"
      ]
     ]
    },
@@ -11803,7 +11667,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11837,7 +11701,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11873,7 +11737,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11907,7 +11771,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11942,7 +11806,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11997,7 +11861,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "2026-10-13 17:58",
     "ultimas": [
@@ -12058,7 +11922,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12093,7 +11957,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12143,7 +12007,7 @@
     "n7": 1,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "2026-12-03 19:13",
     "ultimas": [
@@ -12274,11 +12138,11 @@
     "Incêndios Rurais"
    ],
    "cobertura": {
-    "n": 91,
+    "n": 87,
     "n7": 17,
     "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "expressoes",
     "ultima": "2026-12-04 13:34",
     "ultimas": [
@@ -12823,30 +12687,6 @@
       "Observador",
       "ANMP quer clarificar Prestação Social Única nos municípios",
       "https://observador.pt/2026/10/07/municipios-querem-clareza-sobre-novas-responsabilidades-na-prestacao-social-unica-e-exigem-meios-financeiros-e-humanos/"
-     ],
-     [
-      "2026-10-06 20:13",
-      "Observador",
-      "Chega acusa Aguiar-Branco de bloquear comissão a Luís Neves",
-      "https://observador.pt/2026/10/06/ventura-acusa-aguiar-branco-de-tentar-bloquear-comissao-de-inquerito-a-luis-neves/"
-     ],
-     [
-      "2026-10-06 18:52",
-      "ECO",
-      "Ventura volta a acusar Aguiar-Branco de tentar bloquear comissão de inquérito a Luís Neves",
-      "https://eco.sapo.pt/2026/10/06/ventura-volta-a-acusar-aguiar-branco-de-tentar-bloquear-comissao-de-inquerito-a-luis-neves/"
-     ],
-     [
-      "2026-10-06 17:51",
-      "Expresso",
-      "Ventura acusa Aguiar-Branco de tentar bloquear comissão de inquérito a Luís Neves",
-      "https://expresso.pt/partidos-politicos/2026-10-06-ventura-acusa-aguiar-branco-de-tentar-bloquear-comissao-de-inquerito-a-luis-neves-81754de9"
-     ],
-     [
-      "2026-10-06 09:41",
-      "ECO",
-      "Comissão de inquérito aos exames nacionais vai escrutinar contratos e custos da classificação digital",
-      "https://eco.sapo.pt/2026/10/06/comissao-de-inquerito-aos-exames-nacionais-vai-escrutinar-contratos-e-custos-da-classificacao-digital/"
      ]
     ]
    },
@@ -12880,7 +12720,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12930,7 +12770,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "2026-11-26 18:58",
     "ultimas": [
@@ -12991,7 +12831,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -13025,7 +12865,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-05",
+    "ref": "2026-12-06",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
