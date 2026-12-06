@@ -487,8 +487,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-12-06T16:18+00:00",
-  "atualizadoLabel": "6 de dezembro, 16h18",
+  "atualizado": "2026-12-06T16:43+00:00",
+  "atualizadoLabel": "6 de dezembro, 16h43",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "4 de dezembro"
@@ -2573,13 +2573,21 @@
      "data": "2026-10-10",
      "fonte": "ECO",
      "url": "https://eco.sapo.pt/2026/10/10/territorios-precisam-de-planeamento-a-longo-prazo/",
-     "sintese": "16 autarcas reuniram-se no Local Summit, no Centro Cultural de Belém, para discutir temas como habitação, financiamento local e adaptação às alterações climáticas, a poucos meses do 50º aniversário das primeiras eleições autárquicas democráticas em Portugal.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "A reunião teve lugar poucos meses antes do 50º aniversário das primeiras eleições autárquicas democráticas em Portugal.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-26",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/11/26/mundo/noticia/ano-golpe-guinebissau-remarca-eleicoes-novembro-2028-2196456",
+     "sintese": "O decreto invoca a falta de condições técnicas, materiais e financeiras e a necessidade de realizar as primeiras eleições autárquicas na Guiné-Bissau. A nova data coincide com o terceiro aniversário do golpe.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     }
    ],
    "amostra": {
-    "analisadas": 1,
+    "analisadas": 2,
     "encontradas": 2
    },
    "base": {
@@ -2587,7 +2595,7 @@
     "em": "2026-12-06"
    },
    "novas": 0,
-   "enquadramento": "A primeira notícia relata uma reunião de 16 autarcas no Local Summit, no Centro Cultural de Belém, onde discutiram temas como habitação, financiamento local e adaptação às alterações climáticas, a poucos meses do 50º aniversário das primeiras eleições autárquicas democráticas em Portugal. A segunda notícia menciona que, um ano após um golpe de estado, a Guiné-Bissau remarca as primeiras eleições autárquicas para Novembro de 2028 devido à falta de condições técnicas, materiais e financeiras."
+   "enquadramento": "16 autarcas reuniram-se no Local Summit, no Centro Cultural de Belém, para discutir habitação, financiamento local e adaptação às alterações climáticas. A reunião teve lugar poucos meses antes do 50º aniversário das primeiras eleições autárquicas democráticas em Portugal. A segunda notícia refere-se a um decreto que remarca as eleições autárquicas na Guiné-Bissau para 2028, devido à falta de condições técnicas, materiais e financeiras."
   },
   "2026-12-17-48910-plen-rio-15-00": {
    "titulo": "Plenário — 15:00",
