@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48933@ar-preview
+DTSTAMP:20261207T213033Z
+DTSTART:20261210T140000Z
+DTEND:20261210T160000Z
+SUMMARY:AR · Audição de peticionários\, relativo à Petição n.º 216
+ /XVII/1.ª - «Pela abolição/isenção da portagem no pórtico…
+LOCATION:Assembleia da República · Sala 3
+DESCRIPTION:Comissão de Infraestruturas\, Mobilidade e Habitação · Reu
+ nião n.º 6 · Sala 3\nPágina na AR: https://www.parlamento.pt/sites/co
+ m/XVIILeg/14CIMH/Paginas/default.aspx\nEmissões em direto (quando houver
+ ): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/
+ ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.asp
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

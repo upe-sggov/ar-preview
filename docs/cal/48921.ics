@@ -6,18 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48921@ar-preview
-DTSTAMP:20261207T135045Z
+DTSTAMP:20261207T213033Z
 DTSTART:20261209T100000Z
 DTEND:20261209T120000Z
 SUMMARY:AR · Comissão de Educação e Ciência
-LOCATION:Assembleia da República
-DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 61\nSínte
- se: Audiência da Federação Nacional dos Sindicatos dos Trabalhadores e
- m Funções Públicas e Sociais para exposição da situação dos Técni
- cos…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/8CEC/P
- aginas/default.aspx\nEmissões em direto (quando houver): https://canal.p
- arlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora 
- de fim indicativa\; a agenda da AR pode mudar.
+LOCATION:Assembleia da República · Sala 2
+DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 61 · Sala
+  2\nSíntese: Audiência da Federação Nacional dos Sindicatos dos Traba
+ lhadores em Funções Públicas e Sociais para exposição da situação 
+ dos Técnicos…\nPágina na AR: https://www.parlamento.pt/sites/com/XVII
+ Leg/8CEC/Paginas/default.aspx\nEmissões em direto (quando houver): https
+ ://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-previ
+ ew/\nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Paginas/default.aspx
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48923@ar-preview
-DTSTAMP:20261207T135045Z
+DTSTAMP:20261207T213033Z
 DTSTART:20261209T120000Z
 DTEND:20261209T140000Z
 SUMMARY:AR · Comissão de Saúde
-LOCATION:Assembleia da República
-DESCRIPTION:Comissão de Saúde · Reunião n.º 9\nSíntese: Após reuni
- ão ordinária da Comissão de Saúde\; Agendamentos\nPágina na AR: http
- s://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx\nEmissõ
- es em direto (quando houver): https://canal.parlamento.pt/\nAR Preview: h
- ttps://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda
-  da AR pode mudar.
+LOCATION:Assembleia da República · Sala 1
+DESCRIPTION:Comissão de Saúde · Reunião n.º 9 · Sala 1\nSíntese: Ap
+ ós reunião ordinária da Comissão de Saúde\; Agendamentos\nPágina na
+  AR: https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx
+ \nEmissões em direto (quando houver): https://canal.parlamento.pt/\nAR P
+ review: https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\;
+  a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx
 TRANSP:TRANSPARENT
 END:VEVENT

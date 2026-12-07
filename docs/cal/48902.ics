@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48902@ar-preview
-DTSTAMP:20261207T135045Z
+DTSTAMP:20261207T213033Z
 DTSTART:20261209T140000Z
 DTEND:20261209T160000Z
 SUMMARY:AR · Grupo de Trabalho - Audiências
-LOCATION:Assembleia da República
-DESCRIPTION:Grupo de Trabalho · Reunião n.º 24\nSíntese: Audiência co
- m a Federação Nacional dos Sindicatos dos Trabalhadores em Funções P
- úblicas e Sociais\nPágina na AR: https://agenda.parlamento.pt/?contentA
- nchor=48902\nEmissões em direto (quando houver): https://canal.parlament
- o.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim i
- ndicativa\; a agenda da AR pode mudar.
+LOCATION:Assembleia da República · Sala 1
+DESCRIPTION:Grupo de Trabalho · Reunião n.º 24 · Sala 1\nSíntese: Aud
+ iência com a Federação Nacional dos Sindicatos dos Trabalhadores em Fu
+ nções Públicas e Sociais\nPágina na AR: https://agenda.parlamento.pt/
+ ?contentAnchor=48902\nEmissões em direto (quando houver): https://canal.
+ parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora
+  de fim indicativa\; a agenda da AR pode mudar.
 URL:https://agenda.parlamento.pt/?contentAnchor=48902
 TRANSP:TRANSPARENT
 END:VEVENT
