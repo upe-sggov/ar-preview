@@ -6,18 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48905@ar-preview
-DTSTAMP:20261207T001045Z
+DTSTAMP:20261207T115936Z
 DTSTART:20261209T140000Z
 DTEND:20261209T160000Z
 SUMMARY:AR · Grupo de Trabalho – Criação\, modificação e extinção
   de Freguesias
-LOCATION:Assembleia da República
-DESCRIPTION:Grupo de Trabalho · Reunião n.º 12\nSíntese: Continuação
-  dos trabalhos\; Critérios associados ao fundo de financiamento das freg
- uesias\nPágina na AR: https://agenda.parlamento.pt/?contentAnchor=48905\
- nEmissões em direto (quando houver): https://canal.parlamento.pt/\nAR Pr
- eview: https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; 
- a agenda da AR pode mudar.
+LOCATION:Assembleia da República · Sala 5
+DESCRIPTION:Grupo de Trabalho · Reunião n.º 12 · Sala 5\nSíntese: Con
+ tinuação dos trabalhos\; Critérios associados ao fundo de financiament
+ o das freguesias\nPágina na AR: https://agenda.parlamento.pt/?contentAnc
+ hor=48905\nEmissões em direto (quando houver): https://canal.parlamento.
+ pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim ind
+ icativa\; a agenda da AR pode mudar.
 URL:https://agenda.parlamento.pt/?contentAnchor=48905
 TRANSP:TRANSPARENT
 END:VEVENT

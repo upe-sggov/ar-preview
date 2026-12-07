@@ -6,18 +6,19 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48896@ar-preview
-DTSTAMP:20261207T001045Z
+DTSTAMP:20261207T115936Z
 DTSTART:20261210T180000Z
 DTEND:20261210T200000Z
 SUMMARY:AR · Incêndios Rurais
-LOCATION:Assembleia da República
+LOCATION:Assembleia da República · Sala 1
 DESCRIPTION:Comissão Parlamentar de Inquérito aos Negócios dos Incêndi
- os Rurais · Reunião n.º 56\nSíntese: Após Plenário\; Audição\, ao
-  abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares
- \, do Dr. Pedro Pimpão\, na qualidade de…\nPágina na AR: https://agen
- da.parlamento.pt/?contentAnchor=48896\nEmissões em direto (quando houver
- ): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/
- ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+ os Rurais · Reunião n.º 56 · Sala 1\nSíntese: Após Plenário\; Audi
+ ção\, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Par
+ lamentares\, do Dr. Pedro Pimpão\, na qualidade de…\nPágina na AR: ht
+ tps://agenda.parlamento.pt/?contentAnchor=48896\nEmissões em direto (qua
+ ndo houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.
+ github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar
+ .
 URL:https://agenda.parlamento.pt/?contentAnchor=48896
 TRANSP:TRANSPARENT
 END:VEVENT
