@@ -488,504 +488,6 @@
   "desdeLabel": "4 de dezembro"
  },
  "fichas": {
-  "2026-12-09-48895-prote-o-de-advogados": {
-   "titulo": "Proteção de Advogados",
-   "meta": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 112 · Sala 3 · quarta, 9 dez, 09h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-16",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/pais/3067821/ps-leva-ao-tc-alteracoes-ao-codigo-de-processo-penal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "O PS leva ao Tribunal Constitucional alterações ao Código de Processo Penal, com alegações de inconstitucionalidade.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-16",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/pais/2026-10-16-ps-leva-alteracoes-ao-codigo-de-processo-penal-ao-tribunal-constitucional-49a5add0?utm_source=sicnot&utm_medium=content&utm_campaign=WEB&utm_content=/pais/2026-10-16-ps-leva-alteracoes-ao-codigo-de-processo-penal-ao-tribunal-constitucional-49a5add0",
-     "sintese": "O PS leva alterações ao Código de Processo Penal ao Tribunal Constitucional, com a mesma alegação de inconstitucionalidade.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-16",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/mercados/materias-primas/petroleo/detalhe/barril-de-petroleo-brent-ultrapassa-os-110-dolares-pela-primeira-vez-desde-maio",
-     "sintese": "Barril de petróleo Brent ultrapassa os 110 dólares pela primeira vez desde maio",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-19",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/justica/2026-10-19-provedora-de-justica-junta-se-ao-ps-e-pede-inconstitucionalidade-do-novo-codigo-de-processo-penal-8b16353b",
-     "sintese": "A Provedora de Justiça junta-se ao PS e pede a inconstitucionalidade do novo Código de Processo Penal.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-19",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/19/provedora-de-justica-pede-declaracao-de-inconstitucionalidade-de-alteracoes-ao-codigo-de-processo-penal/",
-     "sintese": "A Provedora de Justiça pede a declaração de inconstitucionalidade de alterações ao Código de Processo Penal.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-19",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/amp/pais/2026/10/19/alteracoes-ao-codigo-de-processo-penal-seguro-deveria-ter-pedido-fiscalizacao-preventiva-diz-teresa-violante/489823/",
-     "sintese": "Alterações ao Código de Processo Penal. Seguro deveria ter pedido fiscalização preventiva, diz Teresa Violante.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-28",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/senado-frances-aprova-projeto-de-lei-que-endurecer-penas-para-autores-de-disturbios/",
-     "sintese": "Senado francês aprova projeto de lei que endurece penas para autores de distúrbios.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-28",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/mundo/2026/10/28/franca-senado-aprova-projeto-de-lei-que-endurece-penas-para-autores-de-disturbios/491006/",
-     "sintese": "França. Senado aprova projeto de lei que endurece penas para autores de distúrbios.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-28",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/internacional/senado-francs-aprova-projeto-de-lei-que-endurece-penas-para-autores-de-distrbios",
-     "sintese": "Senado francês aprova projeto de lei que endurece penas para autores de distúrbios.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-20",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/economia/senado-dos-eua-aprova-lei-para-facilitar-realizacao-de-grandes-projetos-energeticos_n1780389",
-     "sintese": "Senado dos EUA aprova lei para facilitar a realização de grandes projetos energéticos.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/andy-burnham/reino-unido/governo-britanico-apresenta-projeto-de-lei-para-aplicar-acordo-pos-brexit-com-a-uniao-europeia/20261126/6b07cc8b0cf294b9345ebb8a",
-     "sintese": "Governo britânico apresenta projeto de lei para aplicar acordo pós-Brexit com a União Europeia.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/27/chega-apresenta-projeto-de-lei-para-aplicar-iva-zero-ao-mesmo-cabaz-alimentar-de-2023/",
-     "sintese": "Chega entrega projeto de lei para aplicar IVA zero ao mesmo cabaz alimentar de 2023.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/economia/3091485/jpp-avanca-com-projeto-para-fixar-alimentos-com-iva-zero-e-recupera-lista-de-governo-de-costa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "JPP apresenta projeto de lei para aplicar IVA zero — mesmo cabaz alimentar de 2023.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-30",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/parlamento-israelita-da-passo-decisivo-para-desmantelar-reforma-judicial-de-netanyahu_n1782640",
-     "sintese": "Parlamento israelita dá passo decisivo para desmantelar reforma judicial de Netanyahu.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/pais/mai-e-diretor-nacional-da-psp-vao-ser-ouvidos-no-parlamento-sobre-cargas-policiais_n1782896",
-     "sintese": "MAI e diretor nacional da PSP vão ser ouvidos no Parlamento sobre cargas policiais.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/02/luis-neves-e-diretor-nacional-da-psp-vao-ser-ouvidos-no-parlamento-sobre-cargas-policiais/",
-     "sintese": "Luís Neves e diretor nacional da PSP ouvidos no Parlamento.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/internacional/2026-12-02-senado-dos-eua-aprova-projeto-de-lei-para-divulgar-mais-ficheiros-do-caso-epstein-46dcb3d3",
-     "sintese": "Senado dos EUA aprova projeto de lei para divulgar mais ficheiros do caso Epstein.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Healthnews",
-     "url": "https://healthnews.pt/2026/12/03/parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls/#utm_source=rss&utm_medium=rss&utm_campaign=parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls",
-     "sintese": "Parlamento aprova concurso público para escolher administrações das ULS.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/mundo/artigo/supremo-do-brasil-analisa-projeto-de-lei-que-preve-a-reducao-da-pena-de-bolsonaro/18155513",
-     "sintese": "Supremo do Brasil analisa projeto de lei que prevê a redução da pena de Bolsonaro.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/04/confederacao-do-desporto-de-portugal-perplexa-com-chumbo-do-fundo-de-desenvolvimento-desportivo/",
-     "sintese": "CDP 'perplexa' com chumbo do Fundo Desportivo.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 20,
-    "encontradas": 55
-   },
-   "base": {
-    "ultima": "2026-12-04 19:30",
-    "em": "2026-12-06"
-   },
-   "novas": 2,
-   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em alterações ao Código de Processo Penal, com a Provedora de Justiça a solicitar a inconstitucionalidade de algumas alterações. Embora não haja notícias diretamente sobre a proteção de advogados, a discussão sobre direitos processuais e condições laborais no âmbito da advocacia surge como um contexto relevante para a agenda da Assembleia da República. A cobertura inclui também notícias sobre projetos de lei de outros partidos políticos, como o Chega e o JPP, que abordam temas relacionados com a justiça e direitos. Não foram reportadas notícias diretamente sobre a proteção de advogados em situações de saúde e parentalidade."
-  },
-  "2026-12-09-48920-setor-vitivin-cola-nacional": {
-   "titulo": "Setor vitivinícola nacional",
-   "meta": "Comissão de Agricultura e Pescas · Reunião n.º 75 · Sala 2 · quarta, 9 dez, 09h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-17",
-     "fonte": "SAPO Tek",
-     "url": "https://tek.sapo.pt/analises/artigos/volvo-xc90-t8-ultra-o-suv-de-sete-lugares-que-aprendeu-a-poupar-mesmo-sem-bateria/",
-     "sintese": "Volvo XC90 T8 Ultra: o SUV de sete lugares que aprendeu a poupar, mesmo sem bateria",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-17",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/boa-cama-boa-mesa/vinhos-enoturismo/tendencias-lancamentos/2026-11-03-envelhecido-no-mar-este-vinho-do-porto-mergulhou-no-atlantico-para-celebrar-camoes-e-os-descobrimentos-38cd3400?utm_source=expresso&utm_medium=root&utm_campaign=WEB&utm_content=/boa-cama-boa-mesa/vinhos-enoturismo/tendencias-lancamentos/2026-11-03-envelhecido-no-mar-este-vinho-do-porto-mergulhou-no-atlantico-para-celebrar-camoes-e-os-descobrimentos-38cd3400",
-     "sintese": "Envelhecido no mar, este vinho do Porto mergulhou no Atlântico para celebrar Camões e os Descobrimentos",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-17",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/iniciativas/artigo/assinatura-jn-anual-oferta-vinho-do-porto-30-anos-porto-cruz/18148835",
-     "sintese": "Assinatura JN Anual + OFERTA Vinho do Porto 30 Anos | Porto Cruz",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-19",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/executive-digest-talks-a-licao-de-lideranca-de-rupert-symington-quinta-geracao-de-uma-familia-que-produz-vinho-do-porto-desde-1882/",
-     "sintese": "A lição de liderança de Rupert Symington, quinta geração de uma família que produz vinho do Porto desde 1882",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/lifestyle/3094748/de-comer-e-chorar-por-mais-receita-de-tiramisu-com-vinho-do-porto#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "De comer e chorar por mais! Receita de tiramisu com vinho do Porto",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-07",
-     "fonte": "TSF",
-     "url": "https://www.tsf.pt/amp/18156317/lucky-luke-nova-aventura-junta-vinho-do-porto-uma-fadista-e-um-cavalo-a-beber-um-copinho-de-vinho",
-     "sintese": "Lucky Luke: nova aventura junta Vinho do Porto, uma fadista e \"um cavalo a beber um copinho de vinho\"",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 6,
-    "encontradas": 6
-   },
-   "base": {
-    "ultima": "2026-12-07 09:19",
-    "em": "2026-12-07"
-   },
-   "novas": 0,
-   "enquadramento": "6 notícias analisadas no Radar de Notícias; enquadramento por gerar."
-  },
-  "2026-12-09-48929-audi-o-do-ministro-das-infraestruturas-e-ha": {
-   "titulo": "Audição do Ministro das Infraestruturas e Habitação: nos termos do n.º 5 do artigo 104.º do Regimento da…",
-   "meta": "Comissão de Infraestruturas, Mobilidade e Habitação · Reunião n.º 73 · Sala 6 · quarta, 9 dez, 09h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-12-06",
-     "fonte": "Diário de Notícias da Madeira",
-     "url": "https://www.dnoticias.pt/2026/12/6/515409-governo-da-republica-prepara-simplificacao-para-agencias-antifraude-e-lojas-fisicas-no-mecanismo-de-continuidade-territorial/",
-     "sintese": "O Governo da República prepara simplificação para agências, antifraude e lojas físicas no Mecanismo de Continuidade Territorial —",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 1,
-    "encontradas": 1
-   },
-   "base": {
-    "ultima": "2026-12-06 12:55",
-    "em": "2026-12-07"
-   },
-   "novas": 0,
-   "enquadramento": "Nos últimos 60 dias, a cobertura mediática tem-se focado na gestão do património estatal e na coesão territorial, particularmente no contexto da alienação de património imobiliário e da implementação do Mecanismo de Continuidade Territorial. A primeira notícia, publicada a 6 de dezembro de 2026, indica que o Governo da República está a preparar simplificações para agências, antifraude e lojas físicas no âmbito deste mecanismo. Esta informação sugere um esforço para melhorar a eficiência e a transparência na gestão do património estatal e na implementação de políticas territoriais. Não foram reportadas críticas ou problemas específicos relacionados com a matéria em questão nesta notícia."
-  },
-  "2026-12-09-48928-reforma-do-estado-e-poder-local": {
-   "titulo": "Reforma do Estado e Poder Local",
-   "meta": "Comissão da Reforma do Estado e Poder Local · Reunião n.º 65 · Sala 5 · quarta, 9 dez, 11h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [],
-   "amostra": {
-    "analisadas": 0,
-    "encontradas": 0
-   },
-   "base": {
-    "ultima": "",
-    "em": "2026-12-05"
-   },
-   "novas": 0,
-   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
-  },
-  "2026-12-09-48919-audi-o-do-conselho-de-administra-o-da-estam": {
-   "titulo": "Audição do Conselho de Administração da ESTAMO , a requerimento do Grupo Parlamentar do L, “sobre a execução…",
-   "meta": "Comissão de Economia e Coesão Territorial · Reunião n.º 57 · quarta, 9 dez, 11h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [],
-   "amostra": {
-    "analisadas": 0,
-    "encontradas": 0
-   },
-   "base": {
-    "ultima": "",
-    "em": "2026-12-05"
-   },
-   "novas": 0,
-   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
-  },
-  "2026-12-09-48925-contamina-o-radioativa-urgeiri-a": {
-   "titulo": "Contaminação Radioativa Urgeiriça",
-   "meta": "Comissão de Ambiente e Energia · Reunião n.º 64 · Sala 9 · quarta, 9 dez, 11h30",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-16",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/sociedade/pedro-duarte-suaviza-tom-numa-altura-em-que-corre-uma-petio-a-exigir-a-sua-demisso",
-     "sintese": "Pedro Duarte suaviza o seu tom em resposta a uma petição que exige a sua demissão.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-22",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/economia/habitacao/2026-10-22-peticao-a-provedora-de-justica-pede-clarificacao-constitucional-do-limite-horario-de-manifestacoes-eafcd6cc?utm_source=sicnot&utm_medium=category&utm_campaign=WEB&utm_content=/economia/habitacao/2026-10-22-peticao-a-provedora-de-justica-pede-clarificacao-constitucional-do-limite-horario-de-manifestacoes-eafcd6cc",
-     "sintese": "Uma petição à Provedora de Justiça solicita uma clarificação constitucional do limite horário de manifestações.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-28",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/internacional/senado-francs-aprova-projeto-de-lei-que-endurece-penas-para-autores-de-distrbios",
-     "sintese": "O Senado francês aprova um projeto de lei que endurece as penas para autores de distúrbios.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-29",
-     "fonte": "RTP Notícias",
-     "url": "https://acores.rtp.pt/local/peticao-publica-defende-alteracoes-ao-plano-de-pormenor-e-salvaguarda-de-angra/",
-     "sintese": "Uma petição pública defende alterações ao Plano de Pormenor e Salvaguarda de Angra.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-30",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/peticao-que-pede-regulacao-de-rendas-e-fim-dos-despejos-ultrapassa-as-dez-mil-assinaturas-vai-ser-entregue-no-parlamento/",
-     "sintese": "Uma petição defende alterações ao Plano de Pormenor e Salvaguarda de Angra.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-06",
-     "fonte": "Diário de Notícias da Madeira",
-     "url": "https://www.dnoticias.pt/2026/11/6/511882-sindicato-dos-professores-lanca-peticao-para-exigir-cumprimento-de-compromissos/",
-     "sintese": "Uma petição pede a regulação de rendas e o fim dos despejos, ultrapassando as dez mil assinaturas.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-09",
-     "fonte": "JM Madeira",
-     "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30008917/sindicato-lanca-peticao-e-postal-de-natal-a-secretaria-de-educacao.html",
-     "sintese": "Uma petição e postal de Natal são enviados à secretária de Educação por um sindicato.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-20",
-     "fonte": "Dinheiro Vivo",
-     "url": "https://dnbrasil.dn.pt/educacao-dn-brasil/brasileira-apresenta-petio-para-tornar-cmeras-obrigatrias-em-escolas-e-creches-aps-agresso-a-aluna",
-     "sintese": "Uma petição pede câmaras obrigatórias em escolas e creches após uma agressão a uma aluna.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-21",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/tv-media/amp/peticao-contra-transmissao-obrigatoria-de-touradas-na-rtp-ja-conta-com-mais-de-44-mil-assinaturas",
-     "sintese": "Uma petição contra a transmissão obrigatória de touradas na RTP conta com mais de 44 mil assinaturas.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/andy-burnham/reino-unido/governo-britanico-apresenta-projeto-de-lei-para-aplicar-acordo-pos-brexit-com-a-uniao-europeia/20261126/6b07cc8b0cf294b9345ebb8a",
-     "sintese": "O Governo britânico apresenta um projeto de lei para aplicar o acordo pós-Brexit com a União Europeia.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/27/chega-apresenta-projeto-de-lei-para-aplicar-iva-zero-ao-mesmo-cabaz-alimentar-de-2023/",
-     "sintese": "O Chega apresenta um projeto de lei para aplicar IVA zero ao mesmo cabaz alimentar de 2023.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-01",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/12/01/sociedade/noticia/natureza-zero-ecras-direito-sesta-pediatras-lancam-peticao-2196795",
-     "sintese": "Pediatras lançam uma petição para mais natureza, zero ecrãs e direito à sesta nas escolas.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/internacional/2026-12-02-senado-dos-eua-aprova-projeto-de-lei-para-divulgar-mais-ficheiros-do-caso-epstein-46dcb3d3",
-     "sintese": "O Senado dos EUA aprova um projeto de lei para divulgar mais ficheiros do caso Epstein.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/pais/2026/12/02/pensoes-da-cga-peticao-defende-contagem-de-todo-o-tempo-de-servico/495960/",
-     "sintese": "Uma petição defende a contagem de todo o tempo de serviço nas pensões da CGA.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Healthnews",
-     "url": "https://healthnews.pt/2026/12/03/parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls/#utm_source=rss&utm_medium=rss&utm_campaign=parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls",
-     "sintese": "O Parlamento aprova um concurso público para escolher administrações das ULS.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/mundo/artigo/supremo-do-brasil-analisa-projeto-de-lei-que-preve-a-reducao-da-pena-de-bolsonaro/18155513",
-     "sintese": "O Supremo do Brasil analisa um projeto de lei que prevê a redução da pena de Bolsonaro.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-05",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/mundo/3095167/irao-associacoes-de-arte-rejeitam-projeto-de-lei-que-restringe-contactos-com-estrangeiros#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "Associações de arte do Irão rejeitam um projeto de lei contra estrangeiros.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-05",
-     "fonte": "Lusa",
-     "url": "https://www.lusa.pt/culture/article/2026-12-05/48249351/associa%C3%A7%C3%B5es-de-arte-iranianas-rejeitam-projeto-de-lei-que-restringe-contactos-com-estrangeiros",
-     "sintese": "Associações de arte iranianas rejeitam um projeto de lei que restringe contactos com estrangeiros.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-05",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/05/irao-associacoes-de-arte-rejeitam-projeto-de-lei-que-restringe-contactos-com-estrangeiros/",
-     "sintese": "Associações de arte do Irão rejeitam um projeto de lei que restringe contactos com estrangeiros.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 19,
-    "encontradas": 120
-   },
-   "base": {
-    "ultima": "2026-12-07 08:01",
-    "em": "2026-12-07"
-   },
-   "novas": 0,
-   "enquadramento": "A cobertura mediática sobre a contaminação radioativa Urgeiriça, embora não diretamente presente nas notícias listadas, é enquadrada por discussões mais amplas de proteção ambiental e petições legislativas. A Assembleia da República tem estado envolvida em debates sobre medidas ambientais, como a regulação de resíduos e a gestão de odores, conforme evidenciado por projetos de lei e petições relacionadas com o ambiente. Embora nenhuma das notícias fornecidas aborde especificamente a contaminação radioativa Urgeiriça, a cobertura geral reflete um foco contínuo em questões ambientais e de saúde pública. A lista inclui discussões sobre petições e projetos de lei que abordam a proteção ambiental, mas não detalha a contaminação radioativa específica. A cobertura evoluiu para incluir uma gama mais ampla de questões ambientais e sociais, demonstrando um interesse contínuo em políticas de sustentabilidade e bem-estar público."
-  },
   "2026-12-09-48901-grupo-de-trabalho-de-escrut-nio-de-iniciati": {
    "titulo": "Grupo de Trabalho de Escrutínio de Iniciativas Europeias",
    "meta": "Grupo de Trabalho · Reunião n.º 28 · quarta, 9 dez, 13h45",
@@ -1222,230 +724,6 @@
    "novas": 0,
    "enquadramento": "Nos últimos 60 dias, a cobertura mediática tem-se focado na saúde oral e nas propostas da Ordem dos Médicos Dentistas para melhorar o acesso e a qualidade dos cuidados. A Ordem propôs financiamento de 7,2 milhões de euros para o Orçamento do Estado de 2027, visando cheques de saúde oral, reabilitação protésica e respostas de proximidade. Esta iniciativa surge num contexto de preocupações com a saúde oral da população e procura garantir que mais pessoas tenham acesso a cuidados dentários. As notícias também mencionam a possibilidade de consignar 30% da receita do imposto sobre bebidas açucaradas para a saúde oral, reforçando ainda mais o apoio financeiro. Embora não haja críticas diretas ao Governo nesta matéria, a cobertura demonstra um esforço contínuo para melhorar a saúde oral em Portugal."
   },
-  "2026-12-09-48926-audi-o-de-peticion-rios-relator-deputado-hu": {
-   "titulo": "Audição de Peticionários (Relator: Deputado Hugo Costa (GP PS)): Petição n.º 210/XVI/1 - Defender Argea…",
-   "meta": "Comissão de Ambiente e Energia · Reunião n.º 5 · Sala 9 · quarta, 9 dez, 14h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [],
-   "amostra": {
-    "analisadas": 0,
-    "encontradas": 0
-   },
-   "base": {
-    "ultima": "",
-    "em": "2026-12-05"
-   },
-   "novas": 0,
-   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
-  },
-  "2026-12-10-48915-pr-mio-direitos-humanos-2026": {
-   "titulo": "Prémio Direitos Humanos 2026",
-   "meta": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 6 · Sala Senado · quinta, 10 dez, 12h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-09",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/mundo/2026-10-09-nobel-da-paz-para-navi-pillay-atesta-a-necessidade-e-o-valor-dos-direitos-humanos-diz-alto-comissariado-da-onu-e39d07e6",
-     "sintese": "Nobel da Paz para Navi Pillay, antiga Alta Comissária da ONU para os Direitos Humanos, realça a importância e o valor dos direitos humanos a nível global.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-13",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/10/13/sociedade/noticia/novo-director-psp-quer-policia-respeito-absoluto-direitos-humanos-2191287",
-     "sintese": "O novo director da PSP comprometeu-se a garantir o respeito absoluto pelos direitos humanos na polícia, reforçando a importância da proteção dos direitos fundamentais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-22",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/mundo/3071267/onu-alerta-ue-deportacoes-de-afegaos-podem-violar-direitos-humanos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "A ONU alertou a UE sobre possíveis violações de direitos humanos em deportações de afegãos, evidenciando a necessidade de salvaguardar os direitos fundamentais em situações de crise.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-26",
-     "fonte": "Sábado",
-     "url": "https://www.sabado.pt/portugal/detalhe/antonio-jose-seguro-felicita-lula-e-espera-reforco-da-colaboracao-pela-paz-e-direitos-humanos",
-     "sintese": "António José Seguro felicitou Lula e expressou o desejo de reforçar a colaboração pela paz e direitos humanos, demonstrando o compromisso político com a proteção dos direitos fundamentais.",
-     "natureza": "positivo",
-     "naturezaLabel": "Positiva"
-    },
-    {
-     "data": "2026-10-28",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/mundo/2026/10/29/chefe-de-direitos-humanos-da-onu-pede-que-governo-de-israel-mude-rumo/491170/",
-     "sintese": "O chefe de direitos humanos da ONU apelou ao Governo de Israel para mudar o seu rumo em relação aos direitos humanos, evidenciando a importância da defesa dos direitos fundamentais em zonas de conflito.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-30",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/videos/paises-europeus-fecharam-os-olhos-as-violacoes-de-direitos-humanos-no-irao/6ae4877f0cf22b9f89053392",
-     "sintese": "Países europeus foram criticados por fecharem os olhos às violações de direitos humanos no Irão, realçando a necessidade de uma resposta global a estas situações.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-03",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/sociedade/2026-11-03-comissao-dos-direitos-humanos-da-ordem-dos-advogados-repudia-cargas-sobre-manifestantes-pacificos-e-aponta-o-dedo-a-quem-as-decide-86ba212b",
-     "sintese": "A Comissão dos Direitos Humanos da Ordem dos Advogados repudiou cargas sobre manifestantes pacíficos e apontou o dedo a quem as decidiu, demonstrando a importância da defesa dos direitos fundamentais em situações de protesto.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-09",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/11/09/eua-boicotam-pela-segunda-vez-avaliacao-de-direitos-humanos-da-onu-sociedade-civil-pede-responsabilizacao-de-trump/",
-     "sintese": "Os EUA boicotaram a avaliação de direitos humanos da ONU, recusando submeter-se à Revisão Periódica Universal, adiando o exame de 2025 para 2026, evidenciando a complexidade da governação global dos direitos humanos.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-20",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/20/ue-ve-fosseis-captura-de-carbono-e-direitos-humanos-como-linhas-vermelhas-na-cop31/",
-     "sintese": "A UE estabeleceu os direitos humanos como linhas vermelhas na COP31, exigindo a menção ao abandono dos combustíveis fósseis e a limitação do destaque às tecnologias de captura de carbono, demonstrando o compromisso com a proteção ambiental e os direitos fundamentais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-21",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/comissario-dos-direitos-humanos-diz-que-se-assiste-a-grande-mudanca-sobre-governacao-da-ia/",
-     "sintese": "Michael O’Flaherty, Comissário dos Direitos Humanos, destacou uma grande mudança na governação da IA, evidenciando a importância de uma regulação externa para garantir os direitos humanos no contexto da inteligência artificial.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-24",
-     "fonte": "Lusa",
-     "url": "https://www.lusa.pt/lusofonia/article/2026-11-24/48183651/liga-dos-direitos-humanos-da-guin%C3%A9-bissau-apela-para-di%C3%A1logo-inclusivo-para-reparar-consequ%C3%AAncias-do-golpe-militar",
-     "sintese": "A Liga dos Direitos Humanos da Guiné-Bissau apelou a um diálogo inclusivo para reparar as consequências do golpe militar, demonstrando a importância da defesa dos direitos fundamentais em situações de instabilidade política.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-25",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/iemen-reino-unido-impoe-sancoes-aos-huthis-por-ataques-e-violacoes-dos-direitos-humanos/",
-     "sintese": "O Reino Unido impôs sanções aos Huthis no Iémen por ataques e violações dos direitos humanos, evidenciando a necessidade de responsabilização por crimes internacionais.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-12-01",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/mundo/amp/tribunal-dos-direitos-humanos-condena-russia-pelo-desaparecimento-de-criancas-na-crimeia",
-     "sintese": "O Tribunal dos Direitos Humanos condenou a Rússia pelo desaparecimento de crianças na Crimeia, reforçando a importância da proteção dos direitos fundamentais em zonas de conflito.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-01",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/mundo/tribunal-dos-direitos-humanos-condena-russia-pelo-desaparecimento-de-criancas-na-crimeia_n1782702",
-     "sintese": "O Tribunal Europeu dos Direitos Humanos condenou a Rússia pelo desaparecimento de crianças na Crimeia, reiterando a importância da proteção dos direitos fundamentais em situações de anexação territorial.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/mundo/3094052/cruz-vermelha-apela-a-respeito-por-direitos-humanos-face-a-aumento-dos-conflitos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "A Cruz Vermelha apelou ao respeito pelos direitos humanos face ao aumento dos conflitos, evidenciando a necessidade de uma resposta humanitária coordenada.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Healthnews",
-     "url": "https://healthnews.pt/2026/12/04/sociedade-portuguesa-de-literacia-em-saude-faz-da-literacia-em-saude-um-verdadeiro-foco-dos-direitos-humanos/#utm_source=rss&utm_medium=rss&utm_campaign=sociedade-portuguesa-de-literacia-em-saude-faz-da-literacia-em-saude-um-verdadeiro-foco-dos-direitos-humanos",
-     "sintese": "A Sociedade Portuguesa de Literacia em Saúde focou-se na literacia em saúde como um direito humano, reforçando a importância da educação para a proteção da saúde e dos direitos fundamentais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/mundo/artigo/um-buraco-negro-para-os-direitos-humanos-centro-europeu-de-deportacao-de-imigrantes-no-ruanda-gera-revolta/18150389",
-     "sintese": "O centro europeu de deportação de imigrantes no Ruanda foi criticado como um 'buraco negro para os Direitos Humanos', gerando revolta entre reclusos e famílias, evidenciando a importância da proteção dos direitos fundamentais em situações de migração.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-12-06",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/12/06/azul/noticia/openia-alvo-queixa-onu-impactos-climaticos-violacoes-direitos-humanos-2197267?ref=hp&cx=ultimas_1",
-     "sintese": "A OpenIA foi alvo de uma queixa na ONU por impactos climáticos e violações de direitos humanos, demonstrando a necessidade de responsabilização por danos ambientais e sociais.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-12-06",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/pais/2026-12-06-video-guardas-prisionais-em-greve-ha-20-dias-reclusos-e-familias-denunciam-violacoes-de-direitos-humanos-adc1150f",
-     "sintese": "Guardas prisionais em greve denunciaram violações de direitos humanos por reclusos e famílias, evidenciando a importância da proteção dos direitos fundamentais em instituições prisionais.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-12-07",
-     "fonte": "JM Madeira",
-     "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010882/poiares-maduro-aborda-direitos-humanos-em-conferencia-na-madeira.html",
-     "sintese": "Poiares Maduro abordou os direitos humanos numa conferência na Madeira, reforçando a importância da discussão e implementação de políticas de proteção dos direitos fundamentais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    }
-   ],
-   "amostra": {
-    "analisadas": 20,
-    "encontradas": 101
-   },
-   "base": {
-    "ultima": "2026-12-07 08:58",
-    "em": "2026-12-07"
-   },
-   "novas": 0,
-   "enquadramento": "A cobertura mediática dos últimos 60 dias revelou um panorama diversificado sobre direitos humanos, com notícias que vão desde críticas a falhas de governação até anúncios de iniciativas e condenações judiciais. Várias notícias destacaram a necessidade de reforçar a proteção dos direitos fundamentais, como a condenação da Rússia pelo Tribunal Europeu dos Direitos Humanos e a crítica à governação da IA. Outras abordaram problemas concretos, como as condições em centros de deportação e a greve de guardas prisionais. A cobertura também incluiu desenvolvimentos políticos, como a posição do Comissário dos Direitos Humanos da ONU e a colaboração entre figuras políticas. No geral, a cobertura evoluiu de denúncias de violações para anúncios de medidas de proteção e condenações judiciais."
-  },
-  "2026-12-10-48907-plen-rio-15-00": {
-   "titulo": "Plenário — 15:00",
-   "meta": "Plenário · Reunião n.º 27 · Plenário · quinta, 10 dez, 15h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [],
-   "amostra": {
-    "analisadas": 0,
-    "encontradas": 0
-   },
-   "base": {
-    "ultima": "",
-    "em": "2026-12-05"
-   },
-   "novas": 0,
-   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
-  },
   "2026-12-10-48916-audi-o-da-provedora-de-justi-a-para-apresen": {
    "titulo": "Audição da Provedora de Justiça, para apresentação do Relatório anual relativo ao ano de 2025 , bem como do…",
    "meta": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 113 · Sala 3 · quinta, 10 dez, 18h30",
@@ -1628,962 +906,6 @@
    "novas": 0,
    "enquadramento": "A cobertura mediática revela uma série de queixas e críticas dirigidas ao Governo e à Caixa Geral de Aposentações, relacionadas com a proteção dos direitos fundamentais e a gestão de pensões e subsídios. A Provedora de Justiça Luísa Neto tem solicitado informações urgentes e contestado decisões administrativas, como a redução de pensões e a falta de mecanismos de compensação para pensionistas. Embora algumas notícias apresentem pedidos de informação ou análises, a maioria reflete uma postura crítica face a políticas governamentais. A cobertura evoluiu ao longo do período, com um aumento de queixas e pedidos de intervenção, evidenciando preocupações com a proteção de direitos e a transparência na gestão pública."
   },
-  "2026-12-09-48924-refor-o-da-negocia-o-coletiva-e-pens-es": {
-   "titulo": "Reforço da negociação coletiva e pensões",
-   "meta": "Comissão de Trabalho, Segurança Social e Inclusão · Reunião n.º 80 · Sala 3 · quarta, 9 dez, 11h30",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-20",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/20/habitacao-cip-critica-minoria-ruidosa-e-diz-que-a-rua-nao-resolve-e-nao-aproxima/",
-     "sintese": "O presidente da CIP criticou a 'minoria ruidosa' responsável pelos protestos pela habitação, defendendo que a 'rua não resolve' e 'não aproxima' e alertando para o risco de 'mexer com pólvora' por 'um voto' ou 'um 'like'.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-20",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/20/trabalhadores-em-lay-off-caem-12-em-setembro-e-voltam-a-ficar-abaixo-dos-4-000/",
-     "sintese": "O número de trabalhadores em lay-off caiu 12,1% em setembro, em termos homólogos, e 15,8% face a agosto, totalizando 3.756, segundo os dados divulgados pela Segurança Social.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-25",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/emprego/detalhe/armindo-monteiro-sem-compromisso-nao-vale-a-pena-retomar-revisao-do-codigo-laboral",
-     "sintese": "Armindo Monteiro afirmou que falta 'compromisso' das partes e que 'sem sinais' nesse sentido 'não vale a pena' retomar a revisão do código laboral.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-17",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/17/da-semana-de-quatro-dias-aos-salarios-da-funcao-publica-as-propostas-da-oposicao-para-quem-trabalha/",
-     "sintese": "A oposição colocou em cima da mesa propostas como o reforço da negociação coletiva e salários da Função Pública no âmbito do Orçamento do Estado para 2027.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/justica/lex/detalhe/cristina-romariz-ia-codigo-do-trabalho-esta-pensado-num-modelo-muito-fabril",
-     "sintese": "Cristina Romariz defende uma atualização do Código do Trabalho para o modelo fabril, face à introdução da IA e potenciais despedimentos.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    }
-   ],
-   "amostra": {
-    "analisadas": 5,
-    "encontradas": 5
-   },
-   "base": {
-    "ultima": "2026-12-03 12:30",
-    "em": "2026-12-05"
-   },
-   "novas": 0,
-   "enquadramento": "A Comissão debate projetos de lei sobre negociação coletiva, pensões e reforma parcial, além de petições relacionadas com segurança social. As notícias fornecidas abordam temas como habitação, lay-off, revisão do código laboral e atualizações do Código do Trabalho relacionadas com a IA."
-  },
-  "2026-12-09-48914-transpar-ncia-fiscal-dos-membros-do-governo": {
-   "titulo": "Transparência fiscal dos membros do Governo",
-   "meta": "Comissão de Transparência e Estatuto dos Deputados · Reunião n.º 61 · Sala 4 · quarta, 9 dez, 14h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-12-01",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/12/01/sociedade/noticia/natureza-zero-ecras-direito-sesta-pediatras-lancam-peticao-2196795",
-     "sintese": "Mais natureza, zero ecrãs e direito à sesta: pediatras lançam petição — Manuel Magalhães e João Rio Martins definem cinco medidas para escolas e creches e pedem que sejam acompanhadas de financiamento, prazos de implementação e mecanismos de fiscalização.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/pais/2026/12/02/pensoes-da-cga-peticao-defende-contagem-de-todo-o-tempo-de-servico/495960/",
-     "sintese": "Petição defende contagem de todo o tempo de serviço para pensões da CGA.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/04/conselho-geral-da-rtp-pede-a-erc-para-se-pronunciar-sobre-touradas-na-rtp-em-2027/",
-     "sintese": "Conselho geral da RTP pede à ERC parecer sobre touradas. Entretanto, a petição pela não transmissão obrigatória de touradas na RTP contava às 14h00 com 90.206 assinaturas e a relativa ao regresso dos espetáculos tauromáquicos à estação pública 3.835.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-07",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/12/07/publico-brasil/noticia/tecnicos-aima-recorrem-parlamento-europeu-envio-imigrantes-ruanda-2197429",
-     "sintese": "Técnicos da AIMA recorrem ao Parlamento Europeu contra envio de imigrantes a Ruanda. Sindicato de servidores da agência de migrações de Portugal lança petição para que o Parlamento Europeu proíba a iniciativa anunciada por Alemanha, Áustria, Dinamarca, Grécia e Holanda.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 4,
-    "encontradas": 90
-   },
-   "base": {
-    "ultima": "2026-12-07 08:01",
-    "em": "2026-12-07"
-   },
-   "novas": 0,
-   "enquadramento": "A Comissão de Transparência e Estatuto dos Deputados discute a admissibilidade de uma petição que exige maior transparência fiscal dos membros do Governo. A reunião aborda também relatórios sobre o Código de Conduta dos Deputados e a imunidade parlamentar."
-  },
-  "2026-12-09-48906-plen-rio-15-00": {
-   "titulo": "Estado da União",
-   "meta": "Plenário · Reunião n.º 26 · Plenário · quarta, 9 dez, 15h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-16",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/16/direita-une-se-e-aprova-propostas-de-psd-cds-pp-e-chega-sobre-acesso-de-estrangeiros-nao-residentes-ao-sns/",
-     "sintese": "A Assembleia da República aprovou projetos de lei do PSD/CDS-PP e Chega sobre o acesso de estrangeiros não residentes ao SNS e rejeitou um projeto do BE para o fim das taxas moderadoras.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-28",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/especiais/orcamento-do-estado/2026-10-28-video-orcamento-de-2027-avanca-com-apoio-de-psd-cds-pp-e-abstencao-do-ps-2ae31ca1",
-     "sintese": "O Orçamento de 2027 avança com apoio de PSD/CDS-PP e abstenção do PS.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-18",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/oe2027-governo-obrigado-a-criar-garantia-publica-para-pagamento-de-rendas-proposta-pelo-ps/",
-     "sintese": "O Governo é obrigado a criar uma garantia pública para o pagamento de rendas, proposta pelo PS.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-24",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/24/ciencia/noticia/parlamento-chumba-proposta-pcp-financiar-apoios-emprego-cientifico-2196082",
-     "sintese": "A proposta do PCP para financiar apoios ao emprego científico foi chumbada com os votos contra de PSD e CDS e a abstenção de PS, Chega e IL.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/politica/amp/projetos-de-lei-sobre-jogo-online-chumbados-pelo-psd-e-cds-pp-no-parlamento",
-     "sintese": "Projetos de lei sobre jogo online foram chumbados pelo PSD e CDS-PP no parlamento.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/politica/3094616/projetos-de-lei-sobre-jogo-online-chumbados-pelo-psd-e-cds-pp-no-parlamento#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "Projetos de lei sobre jogo online foram chumbados pelo PSD e CDS-PP na AR.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/nacional/artigo/projetos-de-lei-sobre-jogos-online-chumbados-pelo-psd-e-cds-pp-no-parlamento/18155490",
-     "sintese": "Projetos de lei sobre jogos online foram chumbados pelo PSD e CDS-PP no Parlamento.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-06",
-     "fonte": "Açoriano Oriental",
-     "url": "https://www.acorianooriental.pt/noticia/be-acores-quer-esclarecimentos-do-ipma-protecao-civil-e-governo-regional-382696",
-     "sintese": "O BE/Açores pede audições parlamentares urgentes sobre mau tempo nos Açores.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 8,
-    "encontradas": 118
-   },
-   "base": {
-    "ultima": "2026-12-06 17:01",
-    "em": "2026-12-07"
-   },
-   "novas": 0,
-   "enquadramento": "As notícias relatam a aprovação de projetos de lei sobre o acesso de estrangeiros não residentes ao SNS, o avanço do Orçamento de 2027 com apoio de PSD/CDS-PP e a abstenção do PS, a obrigação do Governo criar uma garantia pública para o pagamento de rendas, a chumbada proposta do PCP para financiar apoios ao emprego científico, a chumbada proposta do PSD e CDS-PP sobre projetos de lei sobre jogo online, e pedidos de esclarecimentos sobre mau tempo nos Açores."
-  },
-  "2026-12-09-48930-ministra-da-sa-de-instituto-nacional-de-eme": {
-   "titulo": "Ministra da Saúde: Instituto Nacional de Emergência Médica, I.P.",
-   "meta": "Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P. · Reunião n.º 44 · Sala 6 · quarta, 9 dez, 17h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-07",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/politica/parlamento-tem-em-funcionamento-18-comissoes-e-26-grupos-de-trabalho_n1770109",
-     "sintese": "O Parlamento tem em funcionamento 18 comissões e 26 grupos de trabalho, incluindo duas comissões parlamentares de inquérito sobre o INEM e outra sobre negócios com incêndios florestais.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-23",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/23/orcamento-do-inem-aumenta-30-com-novos-seguros-obrigatorios/",
-     "sintese": "O orçamento do INEM aumenta 30% com novos seguros obrigatórios, prevendo um reforço financeiro para 330,9 milhões de euros em 2027.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-29",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/especiais/kit-de-emergencia-para-combater-o-aumento-do-custo-de-vida/",
-     "sintese": "O INEM registou mais de 6.700 casos suspeitos de AVC este ano, uma média de 26 situações por dia desde 2024.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-29",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/pais/inem-regista-uma-media-de-26-casos-suspeitos-de-avc-por-dia-este-ano_n1775224",
-     "sintese": "O INEM deverá receber 313 milhões de euros de receitas de seguros em 2027, mais 117,5 milhões do que a execução estimada para 2026.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-31",
-     "fonte": "Healthnews",
-     "url": "https://healthnews.pt/2026/10/31/inem-devera-receber-313-milhoes-de-euros-de-receitas-de-seguros-em-2027/#utm_source=rss&utm_medium=rss&utm_campaign=inem-devera-receber-313-milhoes-de-euros-de-receitas-de-seguros-em-2027",
-     "sintese": "O INEM regista uma média de 26 casos suspeitos de AVC por dia este ano, com um aumento desde 2024.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-20",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/20/protecao-civil-alerta-para-chuva-e-ventos-fortes-sobretudo-no-norte-e-centro/",
-     "sintese": "O INEM deverá receber 313 milhões de euros de receitas de seguros em 2027, segundo a nota explicativa do Ministério da Saúde sobre a proposta do Orçamento do Estado para 2027.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-23",
-     "fonte": "Healthnews",
-     "url": "https://healthnews.pt/2026/11/23/adepto-do-torreense-morreu-apos-ser-assistido-durante-o-jogo-com-o-benfica/#utm_source=rss&utm_medium=rss&utm_campaign=adepto-do-torreense-morreu-apos-ser-assistido-durante-o-jogo-com-o-benfica",
-     "sintese": "A Proteção Civil emitiu um aviso à população sobre chuva persistente e vento fortes, principalmente nas regiões Norte e Centro, podendo provocar cheias.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Observador",
-     "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2101/",
-     "sintese": "O INEM registou uma média de 26 casos suspeitos de AVC por dia em 2026, conforme noticiado anteriormente.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    }
-   ],
-   "amostra": {
-    "analisadas": 8,
-    "encontradas": 8
-   },
-   "base": {
-    "ultima": "2026-12-03 19:13",
-    "em": "2026-12-05"
-   },
-   "novas": 0,
-   "enquadramento": "O Parlamento tem em funcionamento duas comissões parlamentares de inquérito sobre o INEM, uma proposta pela Iniciativa Liberal e outra sobre negócios com incêndios florestais. O INEM registou uma média de 26 casos suspeitos de AVC por dia em 2026."
-  },
-  "2026-12-09-48911-inc-ndios-rurais": {
-   "titulo": "Incêndios Rurais",
-   "meta": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 55 · Sala 1 · quarta, 9 dez, 17h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-14",
-     "fonte": "Dinheiro Vivo",
-     "url": "https://www.dn.pt/pol%C3%ADtica/incio-da-cpi-a-lus-neves-ventura-e-aguiar-branco-divergem-sobre-bloqueios-e-livre-quer-ouvir-lder-do-chega",
-     "sintese": "Chega propõe ouvir mais de 50 pessoas na CPI a Luís Neves, incluindo António Costa e Vítor Escária, numa tentativa de aprofundar a investigação sobre falhas na resposta e prevenção de incêndios rurais.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-15",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/pol%C3%ADtica/cpi-a-lus-neves-toma-posse-entre-dvidas-sobre-incio-dos-trabalhos",
-     "sintese": "CPI a Luís Neves toma posse entre dúvidas sobre início dos trabalhos, com a comissão parlamentar a enfrentar incertezas sobre a sua implementação e a definição de prioridades de investigação.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-17",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/pais/2026-10-17-forca-aerea-transportou-tres-toneladas-de-bens-essenciais-para-a-ilha-do-corvo-274247b8-1?utm_source=sicnot&utm_medium=content&utm_campaign=WEB&utm_content=/pais/2026-10-17-forca-aerea-transportou-tres-toneladas-de-bens-essenciais-para-a-ilha-do-corvo-274247b8-1",
-     "sintese": "Força Aérea transportou três toneladas de bens essenciais para a ilha do Corvo, demonstrando a capacidade de resposta da instituição em situações de emergência, embora não diretamente relacionada com a investigação da CPI.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-23",
-     "fonte": "TSF",
-     "url": "https://www.tsf.pt/amp/18140478/chega-quer-ouvir-mais-de-50-pessoas-na-cpi-a-luis-neves-incluindo-antonio-costa-e-vitor-escaria",
-     "sintese": "Chega solicita a audição de mais de 50 pessoas na CPI a Luís Neves, incluindo figuras políticas e militares, numa estratégia para obter mais informações sobre a gestão de incêndios rurais.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-24",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/politica/amp/jpp-quer-ouvir-luis-neves-rui-pinto-antonio-costa-e-carlos-alexandre-na-cpi",
-     "sintese": "JPP propõe ouvir Luís Neves, Rui Pinto, António Costa e Carlos Alexandre na CPI, procurando esclarecimentos sobre a gestão de incêndios e a coordenação entre entidades governamentais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-25",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/parlamento/2026-10-25-marcelo-costa-montenegro-e-ate-rui-pinto-partidos-divulgam-nomes-a-serem-ouvidos-pela-cpi-a-neves-44e3c91e",
-     "sintese": "Partidos divulgam nomes a serem ouvidos pela CPI a Neves, incluindo Marcelo, Costa, Montenegro e Rui Pinto, numa tentativa de definir a agenda de investigação e garantir a participação de figuras relevantes.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-27",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/10/27/politica/noticia/cpi-luis-neves-suspensa-ate-26-novembro-costa-montenegro-vao-responder-2192802",
-     "sintese": "CPI a Luís Neves suspensa até 26 de Novembro, com a audição de Costa e Montenegro a ser adiada, devido a questões processuais e logísticas.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-31",
-     "fonte": "JM Madeira",
-     "url": "https://www.jm-madeira.pt/not%C3%ADcias/ocorr-ncias/30008293/forca-aerea-transporta-tres-doentes-entre-ilhas-da-madeira-e-dos-acores-durante-a-noite.html",
-     "sintese": "Força Aérea realiza três missões de transporte de doentes durante a noite, demonstrando a capacidade operacional da instituição em situações de emergência, embora não diretamente relacionada com a investigação da CPI.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-09",
-     "fonte": "Diário de Notícias da Madeira",
-     "url": "https://www.dnoticias.pt/2026/11/9/512198-forca-aerea-transporta-doente-urgente-entre-ilhas/",
-     "sintese": "Força Aérea transporta doente urgente entre ilhas, evidenciando a capacidade de resposta da instituição em situações críticas, embora não diretamente relacionada com a investigação da CPI.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-19",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/19/portugal-precisa-de-uma-forca-aerea-capaz-de-operar-da-superficie-para-a-orbita/",
-     "sintese": "Força Aérea e tecnologia: proposta de evolução para Força Aérea e Espacial, com o objetivo de modernizar a instituição e aumentar a sua capacidade operacional.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/politica/2026/12/02/cristina-rodrigues-e-a-relatora-da-cpi-aos-mandatos-de-luis-neves-na-pj/495957/",
-     "sintese": "Cristina Rodrigues é relatora da CPI aos mandatos de Luís Neves na PJ, demonstrando a organização interna da comissão e a atribuição de responsabilidades.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/noticiario-antena1/21h-cpi-aos-exames-nacionais-volta-a-ser-adiada_a1_1783011",
-     "sintese": "CPI aos exames nacionais adiada novamente, com a comissão parlamentar a enfrentar novos atrasos na sua agenda de investigação.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/03/ana-paula-martins-volta-a-cpi-ao-inem-ps-chega-e-il-aprovam-novo-requerimento-para-ouvir-ministra-da-saude/",
-     "sintese": "Ministra da Saúde será novamente ouvida na CPI ao INEM, procurando esclarecimentos sobre a gestão de greves e a resposta a emergências de saúde.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/forca-aerea-tem-mais-um-ano-para-entregar-estudos-do-campo-de-tiro-de-alter-do-chao",
-     "sintese": "Força Aérea tem mais um ano para entregar estudos do campo de tiro de Alter do Chão, demonstrando a continuidade de projetos de investimento e modernização.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-05",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/pais/2026-12-05-forca-aerea-vai-comprar-tres-avioes-por-mais-de-200-milhoes-de-euros-para-renovar-frota-falcon-442e6ea0",
-     "sintese": "Força Aérea investe mais de 200 milhões de euros em três novas aeronaves, demonstrando o compromisso do Governo com a modernização da instituição.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-07",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/mundo/artigo/buscas-pelos-tres-portugueses-desaparecidos-na-galiza-com-ajuda-da-forca-aerea/18156331",
-     "sintese": "Força Aérea participa nas buscas pelos três portugueses desaparecidos na Galiza, evidenciando a capacidade de resposta da instituição em situações de emergência.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    }
-   ],
-   "amostra": {
-    "analisadas": 16,
-    "encontradas": 224
-   },
-   "base": {
-    "ultima": "2026-12-07 10:15",
-    "em": "2026-12-07"
-   },
-   "novas": 0,
-   "enquadramento": "A cobertura mediática sobre a Comissão Parlamentar de Inquérito (CPI) a Luís Neves, iniciada em outubro de 2026, focou-se na seleção de testemunhas e na investigação de falhas na resposta e prevenção de incêndios rurais. Partidos políticos propuseram a audição de figuras como António Costa, Vítor Escária e Rui Pinto, enquanto a Força Aérea foi mencionada em contextos de operações de transporte e apoio. A CPI enfrentou suspensões e adiamentos, com a participação de membros do Governo como Costa e Montenegro a ser adiada até novembro. A Força Aérea, embora não diretamente criticada nesta matéria, foi referenciada em múltiplas notícias relacionadas com operações de transporte e investimentos em aeronaves."
-  },
-  "2026-12-09-48898-interven-o-de-lu-s-neves-na-pol-cia-judici": {
-   "titulo": "Intervenção de Luís Neves na Polícia Judiciária",
-   "meta": "Comissão Parlamentar de Inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram · Reunião n.º 3 · quarta, 9 dez, 18h30",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-07",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/videos/toda-a-gente-comeca-a-atribuir-intencoes-perfidas-a-parte-contraria-quando-as-pessoas-tem-direito-a-sua-opiniao-sobre-a-comissao-de-inquerito-ao-mai/6ac6bc4f0cf23b0ed4fdae71",
-     "sintese": "\"Toda a gente começa a atribuir intenções pérfidas à parte contrária, quando as pessoas têm direito à sua opinião\" sobre a comissão de inquérito ao MAI",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-14",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/politica/ventura-garante-que-cpi-e-para-manter-mesmo-que-luis-neves-deixe-o-governo_n1771625",
-     "sintese": "Ventura garante que CPI é para manter mesmo que Luís Neves deixe o Governo",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-15",
-     "fonte": "JM Madeira",
-     "url": "https://www.jm-madeira.pt/not%C3%ADcias/grelhas/30007149/junta-de-freguesia-de-sao-pedro-em-parceria-com-a-policia-judiciaria-previnem-burlas-informaticas.html",
-     "sintese": "Junta de Freguesia de São Pedro em parceria com a Polícia Judiciária previnem burlas informáticas",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-21",
-     "fonte": "Visão",
-     "url": "https://visao.pt/opiniao/ponto-de-vista/2026-10-21-policia-judiciaria-81-anos-de-servico-a-portugal/?utm_source=rss&utm_medium=rss&utm_campaign=policia-judiciaria-81-anos-de-servico-a-portugal",
-     "sintese": "Polícia Judiciária: 81 anos de serviço a Portugal",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-23",
-     "fonte": "TSF",
-     "url": "https://www.tsf.pt/politica/artigo/livre-quer-ouvir-luis-neves-ventura-e-empreiteiro-na-comissao-de-inquerito-a-pj/18140490",
-     "sintese": "Livre quer ouvir Luís Neves, Ventura e empreiteiro na comissão de inquérito à PJ",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-24",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/parlamento/2026-10-24-comissao-de-inquerito-ventura-diz-que-esta-absolutamente-disponivel-para-ser-ouvido-na-cpi-sobre-luis-neves-db76e568?utm_source=expresso&utm_medium=category&utm_campaign=WEB&utm_content=/parlamento/2026-10-24-comissao-de-inquerito-ventura-diz-que-esta-absolutamente-disponivel-para-ser-ouvido-na-cpi-sobre-luis-neves-db76e568",
-     "sintese": "Comissão de Inquérito: Ventura diz que está “absolutamente disponível” para ser ouvido na CPI sobre Luís Neves",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-26",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/cpi-a-luis-neves-ps-quer-ouvir-montenegro-costa-lucilia-gago-e-amadeu-guerra/",
-     "sintese": "CPI a Luís Neves: PS quer ouvir Montenegro, Costa, Lucília Gago e Amadeu Guerra",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-27",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/politica/3073885/cpi-de-luis-neves-chumba-audicao-de-marcelo-mas-aprova-costa-e-ventura#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "Comissão de inquérito à PJ chama Montenegro e Ventura, mas não Marcelo",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-04",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/diretor-financeiro-da-policia-judiciaria-afastado-apos-polemica-com-material-apreendido-na-operacao-pacoba/",
-     "sintese": "Diretor financeiro da Polícia Judiciária afastado após polémica com material apreendido na Operação Pacoba",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-10",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/chega/carlos-alexandre/chega-forca-audicao-do-juiz-carlos-alexandre-e-de-jornalistas-na-comissao-de-inquerito-a-luis-neves/20261110/6af36696d34e9ce6f1b43dd9",
-     "sintese": "Chega força audição do juiz Carlos Alexandre e de jornalistas na comissão de inquérito a Luís Neves",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-16",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/pais/2026-11-16-rui-manuel-simoes-almeida-e-o-novo-diretor-financeiro-da-policia-judiciaria-1ba27fb8",
-     "sintese": "Rui Manuel Simões Almeida é o novo diretor financeiro da Polícia Judiciária",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/portugal/detalhe/policia-judiciaria-investiga-morte-de-bebe-em-tanque",
-     "sintese": "Polícia Judiciária investiga morte de bebé em tanque",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-30",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/30/sociedade/noticia/comissao-inquerito-exames-vota-nova-suspensao-trabalhos-ate-5-janeiro-2196574",
-     "sintese": "Comissão de inquérito aos exames vota nova suspensão dos trabalhos até 5 de Janeiro",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "Observador",
-     "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1834/",
-     "sintese": "21h. Comissão de Inquérito ao processo de classificação dos exames nacionais suspende trabalhos até 6 de janeiro",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "Diário de Notícias da Madeira",
-     "url": "https://www.dnoticias.pt/2026/12/2/515023-comissao-de-inquerito-aos-exames-suspende-trabalhos-ate-6-de-janeiro/",
-     "sintese": "Comissão de inquérito aos exames suspende trabalhos até 6 de Janeiro",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/02/procurador-geral-da-republica-assegurou-que-investigacoes-em-curso-nao-limitam-comissao-de-inquerito-a-luis-neves/",
-     "sintese": "Procurador-geral da República assegurou que investigações em curso não limitam comissão de inquérito a Luís Neves",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/nacional/artigo/ministra-da-saude-vai-ser-novamente-ouvida-na-comissao-de-inquerito-ao-inem/18155168",
-     "sintese": "Ministra da Saúde vai ser novamente ouvida na comissão de inquérito ao INEM",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Nascer do SOL",
-     "url": "https://sol.iol.pt/politica/noticias/ministra-da-saude-volta-a-ser-ouvida-na-comissao-de-inquerito-ao-inem/20261203/6b11c43a0cf2c0fc744b88ec",
-     "sintese": "Ministra da Saúde volta a ser ouvida na comissão de inquérito ao INEM",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/pol%C3%ADtica/comisso-de-inqurito-aos-exames-suspende-trabalhos-para-no-desperdiar-tempo-durante-as-frias-do-parlamento",
-     "sintese": "Comissão de inquérito aos exames suspende trabalhos para não desperdiçar tempo durante as férias do Parlamento",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/politica/comissao-de-inquerito-ao-inem-ministra-vai-voltar-a-ser-ouvida_v1783371",
-     "sintese": "Comissão de inquérito ao INEM. Ministra vai voltar a ser ouvida",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 20,
-    "encontradas": 171
-   },
-   "base": {
-    "ultima": "2026-12-04 13:34",
-    "em": "2026-12-05"
-   },
-   "novas": 2,
-   "enquadramento": "20 notícias analisadas no Radar de Notícias; enquadramento por gerar."
-  },
-  "2026-12-10-48897-or-amentos-para-resili-ncia-nacional-e-ptrr": {
-   "titulo": "Orçamentos para Resiliência Nacional e PTRR",
-   "meta": "Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR) · Reunião n.º 19 · Sala 2 · quinta, 10 dez, 14h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-13",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/economia/mau-tempo-ministro-garante-que-foram-ja-apoiados-6000-pequenos-agricultores_n1771433",
-     "sintese": "O ministro da Agricultura e Mar voltou a defender, no parlamento, um mecanismo europeu de resseguros perante a falha no mercado de seguros agrícolas.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-13",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/13/ministro-da-agricultura-e-mar-defende-mecanismo-europeu-de-resseguros-perante-falha-no-mercado/",
-     "sintese": "O ministro da Agricultura e Mar defendeu, no parlamento, um mecanismo europeu de resseguros perante a falha no mercado de seguros agrícolas, mencionando também os desafios dos agricultores com pragas.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 2,
-    "encontradas": 2
-   },
-   "base": {
-    "ultima": "2026-10-13 17:58",
-    "em": "2026-12-05"
-   },
-   "novas": 0,
-   "enquadramento": "O ministro da Agricultura e Mar, José Manuel Fernandes, informou os deputados na Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do PTRR sobre o apoio a 6.000 pequenos agricultores devido ao mau tempo. O mesmo ministro voltou a defender, no parlamento, um mecanismo europeu de resseguros perante a falha no mercado de seguros agrícolas."
-  },
-  "2026-12-10-48913-ministra-da-sa-de-desde-mar-o-de-2024-insti": {
-   "titulo": "Ministra da Saúde, desde março de 2024: Instituto Nacional de Emergência Médica, I.P.",
-   "meta": "Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P. · Reunião n.º 45 · Sala 6 · quinta, 10 dez, 17h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-07",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/politica/parlamento-tem-em-funcionamento-18-comissoes-e-26-grupos-de-trabalho_n1770109",
-     "sintese": "Duas comissões parlamentares de inquérito sobre o INEM foram propostas pela Iniciativa Liberal, e outra sobre negócios com incêndios florestais foi agendada pelo Chega.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-23",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/23/orcamento-do-inem-aumenta-30-com-novos-seguros-obrigatorios/",
-     "sintese": "O orçamento do INEM aumenta 30% com novos seguros obrigatórios, prevendo 330,9 milhões de euros em 2027.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-29",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/especiais/kit-de-emergencia-para-combater-o-aumento-do-custo-de-vida/",
-     "sintese": "O orçamento do INEM deverá aumentar 30% em 2027, para 330,9 milhões de euros, face ao valor previsto para este ano.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-29",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/pais/inem-regista-uma-media-de-26-casos-suspeitos-de-avc-por-dia-este-ano_n1775224",
-     "sintese": "O INEM registou mais de 6.700 casos suspeitos de AVC este ano, uma média de 26 situações por dia.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-31",
-     "fonte": "Healthnews",
-     "url": "https://healthnews.pt/2026/10/31/inem-devera-receber-313-milhoes-de-euros-de-receitas-de-seguros-em-2027/#utm_source=rss&utm_medium=rss&utm_campaign=inem-devera-receber-313-milhoes-de-euros-de-receitas-de-seguros-em-2027",
-     "sintese": "O INEM deverá receber 313 milhões de euros de receitas de seguros em 2027, mais 117,5 milhões do que os 195,5 milhões de euros de execução estimada para 2026.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-20",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/20/protecao-civil-alerta-para-chuva-e-ventos-fortes-sobretudo-no-norte-e-centro/",
-     "sintese": "A Proteção Civil alerta para chuva e ventos fortes sobretudo no Norte e Centro, podendo provocar cheias.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Observador",
-     "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2101/",
-     "sintese": "O Presidente da República exige respostas imediatas no setor da saúde. A ministra da Saúde será ouvida novamente na CPI ao INEM.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 7,
-    "encontradas": 8
-   },
-   "base": {
-    "ultima": "2026-12-03 19:13",
-    "em": "2026-12-05"
-   },
-   "novas": 0,
-   "enquadramento": "Duas comissões parlamentares de inquérito sobre o INEM foram propostas pela Iniciativa Liberal, e outra sobre negócios com incêndios florestais foi agendada pelo Chega. A ministra da Saúde será ouvida novamente na CPI ao Instituto Nacional de Emergência Médica."
-  },
-  "2026-12-10-48896-inc-ndios-rurais": {
-   "titulo": "Incêndios Rurais",
-   "meta": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 56 · Sala 1 · quinta, 10 dez, 18h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-06",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/06/ventura-volta-a-acusar-aguiar-branco-de-tentar-bloquear-comissao-de-inquerito-a-luis-neves/",
-     "sintese": "O presidente do Chega, André Ventura, acusou o presidente da Assembleia da República, José Pedro Aguiar-Branco, de bloquear a comissão de inquérito aos mandatos de Luís Neves na PJ, anunciando um debate de urgência no Parlamento.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-13",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/politica/ventura-denuncia-mais-uma-tentativa-de-bloquear-comissao-de-inquerito-a-luis-neves_n1771448",
-     "sintese": "O Livre insistiu que André Ventura não tem condições para presidir à Comissão Parlamentar de Inquérito sobre Luís Neves.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-14",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/aguiar-branco/comissao-de-inquerito/aguiar-branco-quer-comissao-de-inquerito-aos-exames-nacionais-livre-de-jogos-partidarios/20261014/6acf6278d34e9a786e75c1b1",
-     "sintese": "O presidente da Assembleia da República afirmou que a comissão de inquérito aos exames nacionais deve estar livre de jogos partidários.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-18",
-     "fonte": "TSF",
-     "url": "https://www.tsf.pt/programa/entrevista-tsf-jn?ep=18031866&page=17",
-     "sintese": "Pedro Pimpão, presidente da Associação Nacional de Municípios Portugueses, foi mencionado como interveniente numa discussão sobre a gestão de incêndios rurais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-21",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/pais/politica/2026-10-21-comissao-de-inquerito-a-luis-neves-vai-ter-sala-reservada-para-consulta-de-documentos-sensiveis-8bfd3426?utm_source=sicnot&utm_medium=content&utm_campaign=WEB&utm_content=/pais/politica/2026-10-21-comissao-de-inquerito-a-luis-neves-vai-ter-sala-reservada-para-consulta-de-documentos-sensiveis-8bfd3426",
-     "sintese": "A Associação Nacional de Municípios Portugueses, representada por Pedro Pimpão, foi mencionada como parte de uma discussão sobre a gestão de incêndios rurais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-23",
-     "fonte": "TSF",
-     "url": "https://www.tsf.pt/politica/artigo/livre-quer-ouvir-luis-neves-ventura-e-empreiteiro-na-comissao-de-inquerito-a-pj/18140490",
-     "sintese": "A comissão de inquérito a Luís Neves terá uma sala reservada para consulta de documentos sensíveis.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-24",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/parlamento/2026-10-24-comissao-de-inquerito-ventura-diz-que-esta-absolutamente-disponivel-para-ser-ouvido-na-cpi-sobre-luis-neves-db76e568?utm_source=expresso&utm_medium=category&utm_campaign=WEB&utm_content=/parlamento/2026-10-24-comissao-de-inquerito-ventura-diz-que-esta-absolutamente-disponivel-para-ser-ouvido-na-cpi-sobre-luis-neves-db76e568",
-     "sintese": "O Livre solicitou a inclusão de Ventura e de um empreiteiro na comissão de inquérito à PJ.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-26",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/pais/3073064/psd-quer-ouvir-20-personalidades-na-cpi-a-neves#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "O PSD solicitou a inclusão de António Costa e Luís Neves na comissão de inquérito à PJ.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-27",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/comissao-de-inquerito-a-luis-neves-nao-vai-ouvir-marcelo-mas-chama-costa-montenegro-e-ventura/",
-     "sintese": "A comissão de inquérito a Luís Neves não irá ouvir Marcelo Rebelo de Sousa, mas irá ouvir António Costa, Luís Montenegro e André Ventura.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-10-27",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/comissao-de-inquerito/luis-neves/comissao-de-inquerito-a-luis-neves-nao-vai-ouvir-marcelo-mas-chama-costa-montenegro-e-ventura/20261027/6ae0d640d34e53c759c78392",
-     "sintese": "A comissão de inquérito a Luís Neves não irá ouvir Marcelo Rebelo de Sousa, mas irá ouvir António Costa, Luís Montenegro e André Ventura.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-04",
-     "fonte": "Agroportal",
-     "url": "https://www.agroportal.pt/pepac-2023-2027-restabelecimento-do-potencial-produtivo-incendios-rurais-7o-concurso/",
-     "sintese": "O PEPAC 2023-2027 inclui um concurso para incêndios rurais, com o 7.º Concurso a ser mencionado.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-25",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/25/mundo/noticia/parlamento-israelita-aprova-comissao-inquerito-ataques-7-outubro-2196262",
-     "sintese": "O Parlamento israelita aprovou uma comissão de inquérito sobre os ataques de 7 de Outubro, com o diploma a ser votado novamente.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-30",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/30/sociedade/noticia/comissao-inquerito-exames-vota-nova-suspensao-trabalhos-ate-5-janeiro-2196574",
-     "sintese": "A comissão de inquérito aos exames nacionais votou uma nova suspensão dos trabalhos até 5 de Janeiro.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "Observador",
-     "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1834/",
-     "sintese": "A comissão de inquérito aos exames nacionais suspendeu os trabalhos até 6 de Janeiro.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "Diário de Notícias da Madeira",
-     "url": "https://www.dnoticias.pt/2026/12/2/515023-comissao-de-inquerito-aos-exames-suspende-trabalhos-ate-6-de-janeiro/",
-     "sintese": "A comissão de inquérito aos exames suspendeu os trabalhos para não desperdiçar tempo durante as férias do Parlamento.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/02/procurador-geral-da-republica-assegurou-que-investigacoes-em-curso-nao-limitam-comissao-de-inquerito-a-luis-neves/",
-     "sintese": "O procurador-geral da República assegurou que as investigações em curso não limitam a comissão de inquérito a Luís Neves.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/nacional/artigo/ministra-da-saude-vai-ser-novamente-ouvida-na-comissao-de-inquerito-ao-inem/18155168",
-     "sintese": "A ministra da Saúde será ouvida novamente na comissão de inquérito ao INEM.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Nascer do SOL",
-     "url": "https://sol.iol.pt/politica/noticias/ministra-da-saude-volta-a-ser-ouvida-na-comissao-de-inquerito-ao-inem/20261203/6b11c43a0cf2c0fc744b88ec",
-     "sintese": "A ministra da Saúde será ouvida novamente na comissão de inquérito ao INEM.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/pol%C3%ADtica/comisso-de-inqurito-aos-exames-suspende-trabalhos-para-no-desperdiar-tempo-durante-as-frias-do-parlamento",
-     "sintese": "A comissão de inquérito aos exames suspendeu os trabalhos para não desperdiçar tempo durante as férias do Parlamento.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/politica/comissao-de-inquerito-ao-inem-ministra-vai-voltar-a-ser-ouvida_v1783371",
-     "sintese": "A ministra da Saúde será ouvida na comissão de inquérito ao INEM.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    }
-   ],
-   "amostra": {
-    "analisadas": 20,
-    "encontradas": 86
-   },
-   "base": {
-    "ultima": "2026-12-04 13:34",
-    "em": "2026-12-05"
-   },
-   "novas": 1,
-   "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado principalmente na gestão de incêndios rurais, com a Associação Nacional de Municípios Portugueses a ser um interveniente central. A comissão parlamentar, que se reúne a 10 de dezembro, visa apurar responsabilidades e identificar falhas no sistema de combate. Embora a maioria das notícias sejam relevantes para a matéria, algumas abordam outros temas parlamentares, como a comissão de inquérito a Luís Neves. Não foram encontradas notícias que critiquem diretamente a gestão de incêndios rurais nesta amostra."
-  },
-  "2026-12-11-48908-ministro-da-economia-e-da-coes-o-territoria": {
-   "titulo": "Ministro da Economia e da Coesão Territorial: 50.º Aniversário Eleições Autárquicas",
-   "meta": "Plenário · Reunião n.º 28 · Plenário · sexta, 11 dez, 10h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-10",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/10/10/territorios-precisam-de-planeamento-a-longo-prazo/",
-     "sintese": "A reunião teve lugar poucos meses antes do 50º aniversário das primeiras eleições autárquicas democráticas em Portugal.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/26/mundo/noticia/ano-golpe-guinebissau-remarca-eleicoes-novembro-2028-2196456",
-     "sintese": "O decreto invoca a falta de condições técnicas, materiais e financeiras e a necessidade de realizar as primeiras eleições autárquicas na Guiné-Bissau. A nova data coincide com o terceiro aniversário do golpe.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 2,
-    "encontradas": 2
-   },
-   "base": {
-    "ultima": "2026-11-26 18:58",
-    "em": "2026-12-06"
-   },
-   "novas": 0,
-   "enquadramento": "16 autarcas reuniram-se no Local Summit, no Centro Cultural de Belém, para discutir habitação, financiamento local e adaptação às alterações climáticas. A reunião teve lugar poucos meses antes do 50º aniversário das primeiras eleições autárquicas democráticas em Portugal. A segunda notícia refere-se a um decreto que remarca as eleições autárquicas na Guiné-Bissau para 2028, devido à falta de condições técnicas, materiais e financeiras."
-  },
   "2026-12-17-48910-plen-rio-15-00": {
    "titulo": "Plenário — 15:00",
    "meta": "Plenário · Reunião n.º 30 · Plenário · quinta, 17 dez, 15h00",
@@ -2635,19 +957,6 @@
     }
    ],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Proteção de Advogados",
-    "resumo": "A Comissão discute projetos de lei para reforçar a proteção dos advogados em situações de saúde e parentalidade. São debatidos direitos processuais e condições laborais no âmbito da advocacia.",
-    "uo": [],
-    "justificacao": "A DAPL é competente pelo apoio técnico em todas as fases do procedimento legislativo, incluindo a análise de projetos de lei e a conformidade com boas práticas de legística.",
-    "expressoes": [
-     "advogados",
-     "Código de Processo Civil",
-     "Código de Processo Penal",
-     "Projeto de Lei",
-     "Comissão de Assuntos Constitucionais"
-    ]
-   },
    "expressoes": [
     "Código de Processo Civil",
     "Código de Processo Penal",
@@ -3014,8 +1323,7 @@
       "https://eco.sapo.pt/2026/10/09/ps-quer-processos-suspensos-para-advogados-por-doenca-luto-ou-parentalidade/"
      ]
     ]
-   },
-   "varrimento": "2026-12-09-48895-prote-o-de-advogados"
+   }
   },
   {
    "tema": "Setor vitivinícola nacional",
@@ -3045,18 +1353,6 @@
     }
    ],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Setor vitivinícola nacional",
-    "resumo": "A ANDOVI apresenta preocupações sobre a situação do setor vitivinícola nacional, e discute-se a alteração do uso de aguardente vínica no Vinho do Porto.",
-    "uo": [],
-    "justificacao": "A DACDP coordena iniciativas legislativas e não legislativas envolvendo várias áreas governativas, sendo competente para apoiar a análise técnica e a coordenação de temas setoriais como o setor vitivinícola.",
-    "expressoes": [
-     "ANDOVI",
-     "Vinho do Porto",
-     "DECRETO-LEI 106/2025",
-     "DACDP"
-    ]
-   },
    "expressoes": [
     "ANDOVI",
     "Vinho do Porto",
@@ -3129,8 +1425,7 @@
       "https://tek.sapo.pt/analises/artigos/volvo-xc90-t8-ultra-o-suv-de-sete-lugares-que-aprendeu-a-poupar-mesmo-sem-bateria/"
      ]
     ]
-   },
-   "varrimento": "2026-12-09-48920-setor-vitivin-cola-nacional"
+   }
   },
   {
    "tema": "Audição do Ministro das Infraestruturas e Habitação: nos termos do n.º 5 do artigo 104.º do Regimento da…",
@@ -3165,22 +1460,6 @@
    ],
    "novo": "2026-12-05",
    "tituloRegras": true,
-   "amalia": {
-    "assunto": "alienação de património imobiliário e Mecanismo de Continuidade Territorial",
-    "resumo": "Audição do Ministro das Infraestruturas e Habitação sobre a alienação de património imobiliário e a implementação do Mecanismo de Continuidade Territorial. Questões relacionadas com a gestão do património estatal e a coesão territorial são debatidas.",
-    "uo": [
-     "DACDP",
-     "UPE"
-    ],
-    "justificacao": "A DACDP coordena iniciativas legislativas e políticas que envolvem várias áreas governativas, enquanto a UPE fornece dados estatísticos relevantes para a análise do património e da coesão territorial.",
-    "expressoes": [
-     "Ministro Infraestruturas Habitação",
-     "alienação património",
-     "Mecanismo Continuidade Territorial",
-     "Regimento Assembleia República",
-     "GP L CH DURP JPP"
-    ]
-   },
    "cobertura": {
     "n": 1,
     "n7": 1,
@@ -3205,8 +1484,7 @@
       "https://www.dnoticias.pt/2026/12/6/515409-governo-da-republica-prepara-simplificacao-para-agencias-antifraude-e-lojas-fisicas-no-mecanismo-de-continuidade-territorial/"
      ]
     ]
-   },
-   "varrimento": "2026-12-09-48929-audi-o-do-ministro-das-infraestruturas-e-ha"
+   }
   },
   {
    "tema": "Reforma do Estado e Poder Local",
@@ -3239,22 +1517,6 @@
     }
    ],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Reforma do Estado e Poder Local",
-    "resumo": "Audição sobre a resposta operacional dos bombeiros sapadores face a fenómenos meteorológicos extremos e as condições de atuação. Discussão sobre a adaptação das estruturas locais para enfrentar eventos climáticos intensificados.",
-    "uo": [
-     "DACDP",
-     "DAPL"
-    ],
-    "justificacao": "A DACDP coordena iniciativas legislativas e políticas públicas relacionadas com a reforma do Estado e Poder Local, enquanto a DAPL assegura o apoio técnico ao processo legislativo.",
-    "expressoes": [
-     "CH",
-     "Sindicato Nacional dos Bombeiros Sapadores",
-     "Ricardo Cunha",
-     "comboio de tempestades",
-     "reforma do Estado"
-    ]
-   },
    "cobertura": {
     "n": 0,
     "n7": 0,
@@ -3265,8 +1527,7 @@
     "ultima": "",
     "ultimas": [],
     "todas": []
-   },
-   "varrimento": "2026-12-09-48928-reforma-do-estado-e-poder-local"
+   }
   },
   {
    "tema": "Audição do Conselho de Administração da ESTAMO , a requerimento do Grupo Parlamentar do L, “sobre a execução…",
@@ -3302,22 +1563,6 @@
    ],
    "novo": "2026-12-05",
    "tituloRegras": true,
-   "amalia": {
-    "assunto": "Execução e revisão do contrato de concessão do Quartel da Graça",
-    "resumo": "Audição do Conselho de Administração da ESTAMO para esclarecer o estado da execução e as alterações propostas ao contrato de concessão do Quartel da Graça.",
-    "uo": [
-     "DACDP",
-     "DAPL"
-    ],
-    "justificacao": "A DACDP coordena iniciativas legislativas e a DAPL apoia o processo legislativo, sendo ambas relevantes para a análise de contratos de concessão.",
-    "expressoes": [
-     "ESTAMO",
-     "Quartel da Graça",
-     "contrato de concessão",
-     "Conselho de Administração",
-     "Diário da República"
-    ]
-   },
    "cobertura": {
     "n": 0,
     "n7": 0,
@@ -3328,8 +1573,7 @@
     "ultima": "",
     "ultimas": [],
     "todas": []
-   },
-   "varrimento": "2026-12-09-48919-audi-o-do-conselho-de-administra-o-da-estam"
+   }
   },
   {
    "tema": "Contaminação Radioativa Urgeiriça",
@@ -3363,22 +1607,6 @@
     }
    ],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Contaminação Radioativa Urgeiriça",
-    "resumo": "A Comissão de Ambiente e Energia discute petições e projetos de lei sobre proteção ambiental e contaminação radioativa. Aprovadas medidas para combater odores e regular resíduos.",
-    "uo": [
-     "DACDP",
-     "UPE"
-    ],
-    "justificacao": "A DACDP coordena iniciativas legislativas intersetoriais e a UPE fornece dados estatísticos para análise de impacto ambiental.",
-    "expressoes": [
-     "Petição",
-     "Projeto de Lei",
-     "Urgeiriça",
-     "Câmara Municipal de Boticas",
-     "Conselho para a Ação Climática"
-    ]
-   },
    "expressoes": [
     "Petição",
     "Projeto de Lei",
@@ -4136,7 +2364,6 @@
      ]
     ]
    },
-   "varrimento": "2026-12-09-48925-contamina-o-radioativa-urgeiri-a",
    "alterado": "2026-12-07"
   },
   {
@@ -5439,22 +3666,6 @@
    ],
    "novo": "2026-12-05",
    "tituloRegras": true,
-   "amalia": {
-    "assunto": "Unidade de Biometano da Gasdaterra",
-    "resumo": "Petição contra a instalação de uma unidade de biometano perto de uma aldeia em Torres Novas. Relator da audição é o deputado Hugo Costa.",
-    "uo": [
-     "DACDP",
-     "DAPL"
-    ],
-    "justificacao": "A DACDP pode coordenar iniciativas legislativas relacionadas com a proteção ambiental e ordenamento do território, enquanto a DAPL acompanha a tramitação do processo legislativo da petição.",
-    "expressoes": [
-     "Petição",
-     "Gasdaterra",
-     "Unidade de Biometano",
-     "Torres Novas",
-     "Hugo Costa"
-    ]
-   },
    "cobertura": {
     "n": 0,
     "n7": 0,
@@ -5465,8 +3676,7 @@
     "ultima": "",
     "ultimas": [],
     "todas": []
-   },
-   "varrimento": "2026-12-09-48926-audi-o-de-peticion-rios-relator-deputado-hu"
+   }
   },
   {
    "tema": "Prémio Direitos Humanos 2026",
@@ -5496,19 +3706,6 @@
     }
    ],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Prémio Direitos Humanos 2026",
-    "resumo": "Cerimónia de entrega do prémio anual que reconhece a defesa dos direitos fundamentais em Portugal. A sessão contará com a presença de figuras políticas e representantes da sociedade civil.",
-    "uo": [],
-    "justificacao": "A DACDP, enquanto responsável pelo apoio técnico ao Governo em matérias legislativas e políticas públicas, pode estar envolvida na coordenação de eventos de relevância nacional relacionados com direitos humanos e o Programa do Governo.",
-    "expressoes": [
-     "DACDP",
-     "Direitos Humanos",
-     "Prémio",
-     "cerimónia",
-     "Assembleia da República"
-    ]
-   },
    "expressoes": [
     "DACDP",
     "Direitos Humanos",
@@ -6150,8 +4347,7 @@
       "https://acores.rtp.pt/politica/direitos-humanos-nas-cadeias-bolieiro-pede-que-republica-cumpra-promessa-quanto-a-nova-cadeia-de-sao-miguel/"
      ]
     ]
-   },
-   "varrimento": "2026-12-10-48915-pr-mio-direitos-humanos-2026"
+   }
   },
   {
    "tema": "Plenário — 15:00",
@@ -6190,8 +4386,7 @@
     "ultima": "",
     "ultimas": [],
     "todas": []
-   },
-   "varrimento": "2026-12-10-48907-plen-rio-15-00"
+   }
   },
   {
    "tema": "Audição da Provedora de Justiça, para apresentação do Relatório anual relativo ao ano de 2025 , bem como do…",
@@ -7140,19 +5335,6 @@
     }
    ],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Reforço da negociação coletiva e pensões",
-    "resumo": "A Comissão debate projetos de lei sobre negociação coletiva, pensões e reforma parcial, além de petições relacionadas com segurança social.",
-    "uo": [],
-    "justificacao": "A DACDP coordena iniciativas legislativas e de governação que envolvem várias áreas governativas, incluindo a segurança social.",
-    "expressoes": [
-     "Código do Trabalho",
-     "negociação coletiva",
-     "pensões",
-     "reforma parcial",
-     "subsídio de educação especial"
-    ]
-   },
    "expressoes": [
     "Código do Trabalho"
    ],
@@ -7216,8 +5398,7 @@
       "https://eco.sapo.pt/2026/10/20/habitacao-cip-critica-minoria-ruidosa-e-diz-que-a-rua-nao-resolve-e-nao-aproxima/"
      ]
     ]
-   },
-   "varrimento": "2026-12-09-48924-refor-o-da-negocia-o-coletiva-e-pens-es"
+   }
   },
   {
    "tema": "Comissão de Saúde",
@@ -7334,23 +5515,6 @@
     }
    ],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Transparência fiscal dos membros do Governo",
-    "resumo": "A Comissão de Transparência e Estatuto dos Deputados discute a admissibilidade de uma petição que exige maior transparência fiscal dos membros do Governo. A reunião aborda também relatórios sobre o Código de Conduta dos Deputados e a imunidade parlamentar.",
-    "uo": [
-     "DACDP",
-     "DAPL",
-     "UPE"
-    ],
-    "justificacao": "A DACDP pode coordenar iniciativas legislativas relacionadas com transparência governamental, a DAPL acompanha o processo legislativo e a UPE fornece dados estatísticos relevantes para a análise.",
-    "expressoes": [
-     "Petição",
-     "transparência fiscal",
-     "imunidade parlamentar",
-     "Código de Conduta dos Deputados",
-     "Comissão de Transparência"
-    ]
-   },
    "expressoes": [
     "Petição",
     "Código de Conduta dos Deputados",
@@ -7926,8 +6090,7 @@
       "https://observador.pt/2026/10/08/camara-do-porto-recusa-pedido-da-diocese-para-al-em-seminario-na-se/"
      ]
     ]
-   },
-   "varrimento": "2026-12-09-48914-transpar-ncia-fiscal-dos-membros-do-governo"
+   }
   },
   {
    "tema": "Grupo de Trabalho – Criação, modificação e extinção de Freguesias",
@@ -8767,33 +6930,7 @@
      ]
     ]
    },
-   "varrimento": "2026-12-09-48906-plen-rio-15-00",
    "alterado": "2026-12-07",
-   "amalia": {
-    "assunto": "Estado da União",
-    "resumo": "Debate com o Governo sobre a situação política e económica da União Europeia, com foco em desafios e oportunidades. Discussão sobre políticas europeias e perspetivas futuras.",
-    "uo": [
-     "DAPL",
-     "UPE",
-     "DCIRI"
-    ],
-    "justificacao": "A DAPL assegura o apoio técnico ao processo legislativo europeu e a coordenação interministerial, enquanto a UPE fornece dados estatísticos relevantes para a análise da União Europeia e a DAPL contribui para a análise de impacto das políticas europeias.",
-    "expressoes": [
-     "Estado da União",
-     "União Europeia",
-     "debate",
-     "Governo",
-     "PSD",
-     "CH",
-     "PS",
-     "IL",
-     "L",
-     "PCP",
-     "CDS-PP",
-     "BE",
-     "JPP"
-    ]
-   },
    "expressoes": [
     "Estado da União",
     "PSD",
@@ -8860,19 +6997,6 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Instituto Nacional de Emergência Médica, I.P.",
-    "resumo": "A Comissão Parlamentar de Inquérito ao INEM suspende trabalhos para férias e elaboração de relatório, e para análise de propostas de alteração.",
-    "uo": [],
-    "justificacao": "A DAPL presta apoio técnico ao processo legislativo, incluindo comissões parlamentares de inquérito.",
-    "expressoes": [
-     "INEM",
-     "Comissão Parlamentar de Inquérito",
-     "Relatório preliminar",
-     "Regime Jurídico dos Inquéritos Parlamentares",
-     "Ministra da Saúde"
-    ]
-   },
    "cobertura": {
     "n": 8,
     "n7": 1,
@@ -8951,8 +7075,7 @@
       "https://eco.sapo.pt/2026/10/23/orcamento-do-inem-aumenta-30-com-novos-seguros-obrigatorios/"
      ]
     ]
-   },
-   "varrimento": "2026-12-09-48930-ministra-da-sa-de-instituto-nacional-de-eme"
+   }
   },
   {
    "tema": "Incêndios Rurais",
@@ -8980,22 +7103,6 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Incêndios Rurais",
-    "resumo": "Audição do antigo responsável da Força Aérea sobre a coordenação dos incêndios de 2024/2025. A CPI investiga falhas na resposta e prevenção.",
-    "uo": [
-     "DACDP",
-     "UPE"
-    ],
-    "justificacao": "A DACDP coordena iniciativas interministeriais e a UPE fornece dados estatísticos sobre incêndios.",
-    "expressoes": [
-     "CPI",
-     "Força Aérea",
-     "Incêndios Rurais",
-     "2024/2025",
-     "Regime Jurídico dos Inquéritos Parlamentares"
-    ]
-   },
    "expressoes": [
     "CPI",
     "Força Aérea",
@@ -10376,8 +8483,7 @@
       "https://www.noticiasaominuto.com/pais/3063621/livre-acusa-ventura-de-conflito-de-interesses-no-inquerito-sobre-luis-neves#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ]
     ]
-   },
-   "varrimento": "2026-12-09-48911-inc-ndios-rurais"
+   }
   },
   {
    "tema": "Conselho de Administração",
@@ -11233,22 +9339,6 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Intervenção de Luís Neves na Polícia Judiciária",
-    "resumo": "A comissão parlamentar de inquérito avalia a atuação de Luís Neves como diretor da Polícia Judiciária entre 2018 e 2026, procurando eventuais irregularidades e responsabilidades políticas. A investigação incide sobre a nomeação e tutela exercidas por membros do Governo.",
-    "uo": [
-     "DACDP",
-     "DAPL"
-    ],
-    "justificacao": "A DACDP coordena iniciativas legislativas e políticas que envolvem várias áreas governativas, podendo apoiar a análise de responsabilidades políticas. A DAPL assegura o apoio técnico ao processo legislativo e a conformidade dos textos legais, sendo relevante para a análise da conformidade dos atos de tutela.",
-    "expressoes": [
-     "Comissão de Inquérito",
-     "Polícia Judiciária",
-     "Luís Neves",
-     "Direção Nacional de Investigação Criminal",
-     "Processo Legislativo"
-    ]
-   },
    "expressoes": [
     "Comissão de Inquérito",
     "Polícia Judiciária",
@@ -12311,8 +10401,7 @@
       "https://tek.sapo.pt/noticias/negocios/artigos/milhares-de-telemoveis-empresas-fantasma-e-iva-por-pagar-o-carrossel-que-a-operacao-hermes-quer-desmontar/"
      ]
     ]
-   },
-   "varrimento": "2026-12-09-48898-interven-o-de-lu-s-neves-na-pol-cia-judici"
+   }
   },
   {
    "tema": "Audiências do Grupo Parlamentar do PCP",
@@ -12514,22 +10603,6 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Orçamentos para Resiliência Nacional e PTRR",
-    "resumo": "A comissão discute propostas de orçamento para programas de resiliência e recuperação pós-PTRR. A audição do ICNF avalia a implementação de medidas de prevenção de catástrofes.",
-    "uo": [
-     "DACDP",
-     "UPE"
-    ],
-    "justificacao": "A DACDP coordena iniciativas interministeriais e o PTRR, enquanto a UPE fornece dados estatísticos para o acompanhamento.",
-    "expressoes": [
-     "PTRR",
-     "Resiliência Nacional",
-     "ICNF",
-     "orçamentos",
-     "catástrofes naturais"
-    ]
-   },
    "cobertura": {
     "n": 2,
     "n7": 0,
@@ -12566,8 +10639,7 @@
       "https://www.rtp.pt/noticias/economia/mau-tempo-ministro-garante-que-foram-ja-apoiados-6000-pequenos-agricultores_n1771433"
      ]
     ]
-   },
-   "varrimento": "2026-12-10-48897-or-amentos-para-resili-ncia-nacional-e-ptrr"
+   }
   },
   {
    "tema": "Audiências do Grupo Parlamentar do CDS-PP",
@@ -12663,19 +10735,6 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Instituto Nacional de Emergência Médica, I.P.",
-    "resumo": "A comissão parlamentar analisa a gestão de emergências médicas e a resposta do INEM face a crises sanitárias. Discute-se a eficiência operacional e a alocação de recursos.",
-    "uo": [],
-    "justificacao": "A DAPL tem competência no apoio ao processo legislativo e acompanhamento de legislação relacionada com saúde pública e emergência.",
-    "expressoes": [
-     "INEM",
-     "comissão de inquérito",
-     "emergência médica",
-     "saúde pública",
-     "Câmara de Representantes"
-    ]
-   },
    "cobertura": {
     "n": 8,
     "n7": 1,
@@ -12754,8 +10813,7 @@
       "https://eco.sapo.pt/2026/10/23/orcamento-do-inem-aumenta-30-com-novos-seguros-obrigatorios/"
      ]
     ]
-   },
-   "varrimento": "2026-12-10-48913-ministra-da-sa-de-desde-mar-o-de-2024-insti"
+   }
   },
   {
    "tema": "Incêndios Rurais",
@@ -12783,22 +10841,6 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Incêndios Rurais",
-    "resumo": "Audição do representante da Associação Nacional de Municípios Portugueses sobre a gestão e prevenção de incêndios rurais. A comissão pretende apurar responsabilidades e identificar falhas no sistema de combate.",
-    "uo": [
-     "DACDP",
-     "UPE"
-    ],
-    "justificacao": "A DACDP coordena iniciativas legislativas e políticas públicas relacionadas com a proteção civil e a gestão de riscos, enquanto a UPE fornece dados estatísticos e indicadores relevantes para a análise do fenómeno dos incêndios.",
-    "expressoes": [
-     "Comissão de Inquérito",
-     "Associação Nacional de Municípios Portugueses",
-     "Pedro Pimpão",
-     "Incêndios Rurais",
-     "Pegada Legislativa"
-    ]
-   },
    "expressoes": [
     "Comissão de Inquérito",
     "Associação Nacional de Municípios Portugueses",
@@ -13351,8 +11393,7 @@
       "https://www.rtp.pt/noticias/mundo/cabo-verde-falha-nos-travoes-foi-a-causa-de-despiste-de-autocarro_n1771187"
      ]
     ]
-   },
-   "varrimento": "2026-12-10-48896-inc-ndios-rurais"
+   }
   },
   {
    "tema": "Grupo de Trabalho - Audição de Peticionários e Audiências",
@@ -13414,19 +11455,6 @@
    "periodo": "Manhã",
    "ligacoes": [],
    "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "50.º Aniversário Eleições Autárquicas",
-    "resumo": "Comemoração do meio século das primeiras eleições locais democráticas em Portugal. Discussão sobre o legado e os desafios futuros das autarquias.",
-    "uo": [],
-    "justificacao": "A DSSD, através da DAPL, presta apoio técnico ao processo legislativo e à coordenação interministerial, podendo envolver matérias de âmbito territorial e administrativo relevantes para as autarquias.",
-    "expressoes": [
-     "Assembleia da República",
-     "Eleições Autárquicas",
-     "Governo",
-     "Programa do Governo",
-     "Pegada Legislativa"
-    ]
-   },
    "cobertura": {
     "n": 2,
     "n7": 0,
@@ -13464,7 +11492,6 @@
      ]
     ]
    },
-   "varrimento": "2026-12-11-48908-ministro-da-economia-e-da-coes-o-territoria",
    "alterado": "2026-12-07"
   },
   {
