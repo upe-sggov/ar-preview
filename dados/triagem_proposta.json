@@ -1,51 +1,9 @@
 {
  "inicio": "2026-12-07",
  "fim": "2026-12-13",
- "recolha": "2026-12-07T21:30",
+ "recolha": "2026-12-08T06:02",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [
-  {
-   "id_ar": 48891,
-   "data": "2026-12-07",
-   "hora": "15h00",
-   "tema": "Audiências do Grupo Parlamentar da IL",
-   "orgao": "Audiências do Grupo Parlamentar da IL",
-   "interveniente": "",
-   "tipo": [
-    "Grupos Parlamentares / Partidos / DURP / Ninsc"
-   ],
-   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "15h00 – Tabaqueira\n16h30 – Os 230",
-   "ordemTrabalhos": "15h00 – Tabaqueira\n16h30 – Os 230",
-   "ligacao": "",
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "validado": false
-  },
-  {
-   "id_ar": 48884,
-   "data": "2026-12-07",
-   "hora": "10h30",
-   "tema": "Visitas guiadas ao Palácio de São Bento",
-   "orgao": "Visitas guiadas ao Palácio de São Bento",
-   "interveniente": "",
-   "tipo": [
-    "Visitas ao Palácio de S. Bento"
-   ],
-   "tipoLabel": "Visitas ao Palácio de S. Bento",
-   "resumo": "10h30 - Um grupo de 29 alunos e professores do Agrupamento de Escolas de Cascais\n14h30 - Um grupo de 29 alunos e professores do Agrupamento de Escolas de Cister, Alcobaça\n15h00 - Um grupo de 14 alunos e professores do Agrupamento de Escolas de Cister, Alcobaça\n15h30 - Um grupo de 25 alunos e profess",
-   "ordemTrabalhos": "10h30 - Um grupo de 29 alunos e professores do Agrupamento de Escolas de Cascais\n14h30 - Um grupo de 29 alunos e professores do Agrupamento de Escolas de Cister, Alcobaça\n15h00 - Um grupo de 14 alunos e professores do Agrupamento de Escolas de Cister, Alcobaça\n15h30 - Um grupo de 25 alunos e professores do Agrupamento de Escolas de Cister, Alcobaça\n16h00 - Um grupo de 30 alunos e professores do Agrupamento de Escolas de Cister, Alcobaça",
-   "ligacao": "",
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "validado": false
-  },
   {
    "id_ar": 48895,
    "data": "2026-12-09",
@@ -1119,48 +1077,64 @@
    "validado": false
   },
   {
-   "id_ar": 48864,
-   "data": "2026-12-09",
-   "hora": "11h30",
-   "tema": "Comissão de Ambiente e Energia",
-   "orgao": "Comissão de Ambiente e Energia",
+   "id_ar": 48932,
+   "data": "2026-12-07",
+   "hora": "10h00",
+   "tema": "Reunião Plenária – V Cimeira Parlamentar da Plataforma Internacional da Crimeia",
+   "orgao": "Reunião Plenária – V Cimeira Parlamentar da Plataforma Internacional da Crimeia",
    "interveniente": "",
    "tipo": [
-    "Comissões Parlamentares"
+    "Agenda do Presidente da Assembleia da República"
    ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 64",
-   "resumo": "1. Apreciação da ata n.º 62 referente à reunião de 2 de dezembro 2026:\n 2. Apreciação e votação da admissibilidade das seguintes petições:\n Petição n.º 246/XVII/2.ª – Contra a Urbanização do Parque Natural de Sintra-Cascais (13395 assinaturas) – Relator cabe ao GP CH \n Petição n.º 263/XVII/2.ª – Por",
-   "ordemTrabalhos": "1. Apreciação da ata n.º 62 referente à reunião de 2 de dezembro 2026:\n 2. Apreciação e votação da admissibilidade das seguintes petições:\n Petição n.º 246/XVII/2.ª – Contra a Urbanização do Parque Natural de Sintra-Cascais (13395 assinaturas) – Relator cabe ao GP CH \n Petição n.º 263/XVII/2.ª – Por uma resposta eficaz aos episódios recorrentes de maus odores que afetam residentes em Portugal (1 assinatura) - Relator cabe ao GP PSD \n Petição n.º 265/XVII/2.ª – A ciência avisa e a cidadania exige mais empenho na conservação do Parque Nacional da Peneda-Gerês (1841 assinaturas) - Relator cabe ao GP IL \n 3. Discussão e votação dos relatórios referentes às seguintes iniciativas legislativas:\n Projeto de Lei n.º 234/XVII/1.ª (PCP) - Determina o fim dos voos noturnos nos aeroportos nacionais; Relator: Deputado Pedro Vaz (GP PS) ;\n Projeto de Lei n.º 406/XVII/1.ª (PCP) - Cria o Programa de Acompanhamento Permanente da Contaminação Radioativa das instalações habitacionais da Urgeiriça; Relator: Deputado Hernâni Loureiro (GP PS) ;\n Projeto de Lei n.º 683/XVII/1.ª (PSD) - Altera a Lei n.º 43/2023, de 14 de agosto, para assegurar a operacionalização do Conselho para a Ação Climática; Relator: Deputado Eliseu Neves (GP CH) ;\n Projeto de Lei n.º 701/XVII/1.ª (IL) - Revoga o monopólio público na gestão de resíduos; Relator: Deputado Pedro Vaz (GP PS) ;\n Projeto de Lei n.º 727/XVII/1.ª (PCP) - Operacionaliza o Conselho para a Ação Climática, alterando a Lei n.º 43/2023, de 14 de agosto; Relator: Deputado Hernâni Loureiro (GP PS) ;\n Projeto de Lei n.º 742/XVII/1.ª (PCP) - Estabelece um sistema de preços máximos do “gás de botija” (gases de petróleo liquefeito engarrafado); Relator: Deputado Rui Rocha Pereira (GP PSD) ;\n 4. Apreciação e votação do relatório de atividades da 1.ª Sessão Legislativa;\n 5. Apreciação de propostas para o plano de atividades para a 2.ª Sessão Legislativa;\n 6. Pedido de Audiência:\n a) Câmara Municipal de Boticas relativa à concessão C100-Mina do Barroso, para poder expor as preocupações manifestadas pela população do concelho de Boticas, mais concretamente na freguesia de Covas do Barroso.\n 7. Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.aspx",
+   "tipoLabel": "Agenda do Presidente da Assembleia da República · Londres, Reino Unido",
+   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na reunião plenária da V Cimeira Parlamentar da Plataforma Internacional da Crimeia.",
+   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na reunião plenária da V Cimeira Parlamentar da Plataforma Internacional da Crimeia.",
+   "ligacao": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx",
    "uo": [],
-   "pertinencia": "Imediato",
+   "pertinencia": "Registo",
    "criterio": [
-    "comissão da área de cliente com pedidos à UPE (Ministra do Ambiente e Energia) → Imediato"
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
   },
   {
-   "id_ar": 48882,
-   "data": "2026-12-09",
-   "hora": "12h00",
-   "tema": "Comissão de Cultura, Comunicação, Juventude e Desporto",
-   "orgao": "Comissão de Cultura, Comunicação, Juventude e Desporto",
+   "id_ar": 48884,
+   "data": "2026-12-07",
+   "hora": "",
+   "tema": "Visitas guiadas ao Palácio de São Bento",
+   "orgao": "Visitas guiadas ao Palácio de São Bento",
    "interveniente": "",
    "tipo": [
-    "Comissões Parlamentares"
+    "Visitas ao Palácio de S. Bento"
    ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 60",
-   "resumo": "I PARTE \n Audiência à Associação dos Escoteiros de Portugal, sobre a atribuição do Estatuto de Utilidade Pública à Associação. \n II PARTE \n Informações.\n Apreciação e votação das atas das reuniões de 2 e 3 de dezembro de 2026\n Apreciação e votação na especialidade:\n Projeto de resolução n.º 1209/XVI",
-   "ordemTrabalhos": "I PARTE \n Audiência à Associação dos Escoteiros de Portugal, sobre a atribuição do Estatuto de Utilidade Pública à Associação. \n II PARTE \n Informações.\n Apreciação e votação das atas das reuniões de 2 e 3 de dezembro de 2026\n Apreciação e votação na especialidade:\n Projeto de resolução n.º 1209/XVII (1.ª) (CH) - Recomenda ao Governo a realização de uma auditoria abrangente à RTP e o acompanhamento reforçado do aumento de capital de 20 milhões de euros\n Projeto de resolução n.º 1250/XVII (2.ª) (PS) - Pela defesa, valorização e sustentabilidade do serviço público de rádio e de televisão\n Projeto de resolução n.º 1267/XVII (2.ª) (PSD) - Pela sustentabilidade, modernização e adequação do serviço público de media.\n Apreciação e votação do relatório da proposta de lei n.º 104XVII (1.ª) - Estabelece o regime jurídico do associativismo jovem:\n Deputado Relator: Alfredo Maia (PCP)\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia da República, do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalísticos\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia a República, do Projeto de resolução n.º 1237/XVII (2.ª) (CH) - Recomenda ao Governo a aprovação de um programa nacional de salvaguarda do vitral histórico português.\n Apreciação e votação do relatório final da petição n.º 235XVII (2.ª) - Honras de Panteão Nacional a Luísa Todi - A cantora de todas as centúrias:\n Deputada Relatora: Joana Seabra (PSD)\n Votação do projeto de voto n.º 838/XVII (2.ª) (CH) - De congratulação ao Sporting Clube de Portugal pela conquista da Taça Intercontinental de futsal.\n Votação do texto de fusão:\n Projeto de voto n.º 831/XVII (2.ª) (PSD) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial;\n Projeto de voto n.º 845/XVII (2.ª) (PS) - De saudação pela celebração dos 40 anos da classificação do Centro Histórico de Évora como Património Mundial da UNESCO;\n Projeto de voto n.º 846/XVII (2.ª) (PCP) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial pela UNESCO\n Projeto de voto n.º 850/XVII (2.ª) (CH) - De saudação pelo 40.º aniversário da inscrição do Centro Histórico de Évora na Lista do Património Mundial.\n Outros assuntos",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/12CCCJD/Paginas/default.aspx",
-   "uo": [
-    "DAPL",
-    "UPE"
-   ],
+   "tipoLabel": "Visitas ao Palácio de S. Bento",
+   "resumo": "10h30 - Um grupo de 29 alunos e professores do Agrupamento de Escolas de Cascais\n14h30 - Um grupo de 29 alunos e professores do Agrupamento de Escolas de Cister, Alcobaça\n15h00 - Um grupo de 14 alunos e professores do Agrupamento de Escolas de Cister, Alcobaça   \n15h30 - Um grupo de 25 alunos e prof",
+   "ordemTrabalhos": "10h30 - Um grupo de 29 alunos e professores do Agrupamento de Escolas de Cascais\n14h30 - Um grupo de 29 alunos e professores do Agrupamento de Escolas de Cister, Alcobaça\n15h00 - Um grupo de 14 alunos e professores do Agrupamento de Escolas de Cister, Alcobaça   \n15h30 - Um grupo de 25 alunos e professores do Agrupamento de Escolas de Cister, Alcobaça   \n16h00 - Um grupo de 30 alunos e professores do Agrupamento de Escolas de Cister, Alcobaça",
+   "ligacao": "",
+   "uo": [],
    "pertinencia": "Registo",
    "criterio": [
-    "«proposta de lei» (DAPL)",
-    "«rtp» (UPE)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 48891,
+   "data": "2026-12-07",
+   "hora": "",
+   "tema": "Audiências do Grupo Parlamentar da IL",
+   "orgao": "Audiências do Grupo Parlamentar da IL",
+   "interveniente": "",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "15h00 – Tabaqueira\n16h30 – Os 230",
+   "ordemTrabalhos": "15h00 – Tabaqueira\n16h30 – Os 230",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
     "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
