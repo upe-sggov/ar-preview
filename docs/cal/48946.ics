@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48946@ar-preview
+DTSTAMP:20261209T224606Z
+DTSTART:20261215T143000Z
+DTEND:20261215T163000Z
+SUMMARY:AR · Comissão de Assuntos Constitucionais\, Direitos\, Liberdade
+ s e Garantias
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Assuntos Constitucionais\, Direitos\, Liberdades 
+ e Garantias · Reunião n.º 7\nSíntese: Workshop sobre «Mobilidade e S
+ inistralidade Rodoviária»\, promovida pela Comissão de Infraestruturas
+ \, Mobilidade e Habitação e com a…\nPágina na AR: https://www.parlam
+ ento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx\nEmissões em dire
+ to (quando houver): https://canal.parlamento.pt/\nAR Preview: https://upe
+ -sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pod
+ e mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

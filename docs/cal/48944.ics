@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48944@ar-preview
+DTSTAMP:20261209T224606Z
+DTSTART:20261216T143000Z
+DTEND:20261216T163000Z
+SUMMARY:AR · Audiências do Grupo Parlamentar do PS
+LOCATION:Assembleia da República
+DESCRIPTION:Grupos Parlamentares / Partidos / DURP / Ninsc\nPágina na AR:
+  https://agenda.parlamento.pt/?contentAnchor=48944\nEmissões em direto (
+ quando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sgg
+ ov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mu
+ dar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48944
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
