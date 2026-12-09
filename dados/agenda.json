@@ -41,7 +41,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -75,7 +75,7 @@
     "n7": 0,
     "n7ant": 16,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "2026-11-26 18:39",
     "ultimas": [
@@ -257,7 +257,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -295,7 +295,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -332,7 +332,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -370,7 +370,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -404,7 +404,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -438,7 +438,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -497,10 +497,16 @@
     "novos": 1,
     "alterados": 1,
     "retirados": 2
+   },
+   {
+    "data": "2026-12-09",
+    "novos": 4,
+    "alterados": 0,
+    "retirados": 0
    }
   ],
-  "atualizado": "2026-12-08T19:44+00:00",
-  "atualizadoLabel": "8 de dezembro, 19h44",
+  "atualizado": "2026-12-09T03:31+00:00",
+  "atualizadoLabel": "9 de dezembro, 03h31",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "4 de dezembro"
@@ -679,7 +685,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 180
+    "encontradas": 179
    },
    "base": {
     "ultima": "2026-12-04 18:04",
@@ -1118,7 +1124,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 52
+    "encontradas": 51
    },
    "base": {
     "ultima": "2026-12-04 13:48",
@@ -1300,7 +1306,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 21
+    "encontradas": 20
    },
    "base": {
     "ultima": "2026-12-02 13:12",
@@ -1584,7 +1590,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 45
+    "encontradas": 44
    },
    "base": {
     "ultima": "2026-12-07 07:15",
@@ -2054,7 +2060,7 @@
    ],
    "amostra": {
     "analisadas": 19,
-    "encontradas": 27
+    "encontradas": 19
    },
    "base": {
     "ultima": "2026-12-07 08:00",
@@ -2304,7 +2310,7 @@
    ],
    "amostra": {
     "analisadas": 8,
-    "encontradas": 106
+    "encontradas": 105
    },
    "base": {
     "ultima": "2026-12-07 08:00",
@@ -2572,7 +2578,7 @@
    ],
    "amostra": {
     "analisadas": 8,
-    "encontradas": 34
+    "encontradas": 33
    },
    "base": {
     "ultima": "2026-12-04 12:52",
@@ -3266,7 +3272,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 258
+    "encontradas": 228
    },
    "base": {
     "ultima": "2026-12-04 16:33",
@@ -3544,11 +3550,11 @@
     "Ordem dos Advogados"
    ],
    "cobertura": {
-    "n": 52,
-    "n7": 4,
+    "n": 51,
+    "n7": 3,
     "n7ant": 6,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-08 02:24",
     "ultimas": [
@@ -3877,12 +3883,6 @@
       "Diário de Notícias da Madeira",
       "Centenário da Ordem dos Advogados",
       "https://www.dnoticias.pt/2026/10/11/508628-centenario-da-ordem-dos-advogados/"
-     ],
-     [
-      "2026-10-09 11:11",
-      "Açoriano Oriental",
-      "Bolieiro reivindica arranque do novo EP de São Miguel",
-      "https://www.acorianooriental.pt/noticia/bolieiro-reivindica-arranque-do-novo-ep-de-sao-miguel-380941"
      ]
     ]
    },
@@ -3929,11 +3929,11 @@
     "viticultores"
    ],
    "cobertura": {
-    "n": 21,
-    "n7": 1,
-    "n7ant": 0,
+    "n": 20,
+    "n7": 0,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-02 13:12",
     "ultimas": [
@@ -4076,12 +4076,6 @@
       "SIC Notícias",
       "Douro: Governo disponibiliza 12 milhões de euros a viticultores que deixaram uvas por vindimar",
       "https://sicnoticias.pt/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e?utm_source=sicnot&utm_medium=category&utm_campaign=WEB&utm_content=/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e"
-     ],
-     [
-      "2026-10-09 10:57",
-      "Notícias ao Minuto",
-      "Governo apoia viticultores do Douro com 12 milhões: Como funciona?",
-      "https://www.noticiasaominuto.com/pais/3064047/governo-apoia-viticultores-do-douro-com-12-milhoes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ]
     ]
    },
@@ -4120,11 +4114,11 @@
    "novo": "2026-12-05",
    "tituloRegras": true,
    "cobertura": {
-    "n": 10,
-    "n7": 5,
-    "n7ant": 2,
+    "n": 9,
+    "n7": 4,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-07 12:59",
     "ultimas": [
@@ -4201,12 +4195,6 @@
       "JM Madeira",
       "Chega acusa república de \"falta de vergonha\" por não cumprir modelo de continuidade territorial",
       "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30006956/chega-acusa-republica-de-falta-de-vergonha-por-nao-cumprir-modelo-de-continuidade-territorial.html"
-     ],
-     [
-      "2026-10-09 10:27",
-      "Açoriano Oriental",
-      "Orçamento do Estado 2027 para os Açores cumpre com as expectativas do Governo",
-      "https://www.acorianooriental.pt/noticia/orcamento-de-estado-2027-para-os-acores-cumpre-com-as-expectativas-do-governo-380938"
      ]
     ]
    },
@@ -4265,11 +4253,11 @@
    ],
    "expressoesFixas": true,
    "cobertura": {
-    "n": 258,
-    "n7": 10,
-    "n7ant": 25,
+    "n": 228,
+    "n7": 9,
+    "n7ant": 19,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-08 14:29",
     "ultimas": [
@@ -5660,186 +5648,6 @@
       "Observador",
       "OE 2027: o que o dinheiro não resolve",
       "https://observador.pt/opiniao/oe-2027-o-que-o-dinheiro-nao-resolve/"
-     ],
-     [
-      "2026-10-09 21:46",
-      "SIC Notícias",
-      "OE 2027: Governo podia ter ido mais longe nas medidas apresentadas?",
-      "https://sicnoticias.pt/programas/linhas-vermelhas/2026-10-09-video-oe-2027-governo-podia-ter-ido-mais-longe-nas-medidas-apresentadas--d4ba06b0?utm_source=sicnot&utm_medium=content&utm_campaign=WEB&utm_content=/programas/linhas-vermelhas/2026-10-09-video-oe-2027-governo-podia-ter-ido-mais-longe-nas-medidas-apresentadas--d4ba06b0"
-     ],
-     [
-      "2026-10-09 18:55",
-      "Jornal Económico",
-      "OE2027: Proposta não responde a principais desafios do setor automóvel, diz ACAP",
-      "https://jornaleconomico.sapo.pt/noticias/oe2027-proposta-nao-responde-a-principais-desafios-do-setor-automovel-diz-acap/"
-     ],
-     [
-      "2026-10-09 18:53",
-      "RTP Notícias",
-      "Associação Zero critica Governo por não assumir Ambiente como área estratégica",
-      "https://www.rtp.pt/noticias/pais/associacao-zero-critica-governo-por-nao-assumir-ambiente-como-area-estrategica_n1770704"
-     ],
-     [
-      "2026-10-09 17:51",
-      "RTP Notícias",
-      "OE2027. Bastonário da Ordem dos Médicos critica proposta contraditória e de retrocesso",
-      "https://www.rtp.pt/noticias/economia/oe2027-bastonario-da-ordem-dos-medicos-critica-proposta-contraditoria-e-de-retrocesso_n1770720"
-     ],
-     [
-      "2026-10-09 17:40",
-      "Sábado",
-      "Quais as medidas do OE 2027 para os jovens?",
-      "https://www.sabado.pt/video/detalhe/quais-as-medidas-do-oe-2027-para-os-jovens"
-     ],
-     [
-      "2026-10-09 17:19",
-      "ECO",
-      "Funcionários judiciais desiludidos com OE2027 e ameaçam greve",
-      "https://eco.sapo.pt/2026/10/09/funcionarios-judiciais-desiludidos-com-oe2027-e-ameacam-greve/"
-     ],
-     [
-      "2026-10-09 15:16",
-      "Healthnews",
-      "OE 2027: Adições e saúde mental com verbas reforçadas",
-      "https://healthnews.pt/2026/10/09/oe-2027-adicoes-e-saude-mental-com-verbas-reforcadas/#utm_source=rss&utm_medium=rss&utm_campaign=oe-2027-adicoes-e-saude-mental-com-verbas-reforcadas"
-     ],
-     [
-      "2026-10-09 14:52",
-      "Healthnews",
-      "OE 2027: farmacêuticos acusam Governo de não aproveitar o setor",
-      "https://healthnews.pt/2026/10/09/oe-2027-farmaceuticos-acusam-governo-de-nao-aproveitar-o-setor/#utm_source=rss&utm_medium=rss&utm_campaign=oe-2027-farmaceuticos-acusam-governo-de-nao-aproveitar-o-setor"
-     ],
-     [
-      "2026-10-09 14:29",
-      "ECO",
-      "O “bailarino” que não sabe dançar e o “professor Chibanga”: como foi o debate pós-entrega do OE",
-      "https://eco.sapo.pt/2026/10/09/o-bailarino-que-nao-sabe-dancar-e-o-professor-chibanga-como-foi-o-debate-pos-entrega-do-oe/"
-     ],
-     [
-      "2026-10-09 14:21",
-      "SIC Notícias",
-      "Habitação, propinas e pensões: o que prevê o OE 2027 para jovens e idosos?",
-      "https://sicnoticias.pt/especiais/orcamento-do-estado/2026-10-09-video-habitacao-propinas-e-pensoes-o-que-preve-o-oe-2027-para-jovens-e-idosos--3cb66d63"
-     ],
-     [
-      "2026-10-09 14:16",
-      "Observador",
-      "OE 2027. O que muda na vida dos portugueses? — Debate",
-      "https://observador.pt/programas/contra-corrente/oe-2027-o-que-muda-na-vida-dos-portugueses-debate/"
-     ],
-     [
-      "2026-10-09 14:05",
-      "ECO",
-      "OE2027. AEP lamenta falta de ambição e destaca “insuficiências” da proposta",
-      "https://eco.sapo.pt/2026/10/09/oe2027-aep-lamenta-falta-de-ambicao-e-destaca-insuficiencias-da-proposta/"
-     ],
-     [
-      "2026-10-09 14:03",
-      "Agroportal",
-      "Proposta de Orçamento do Estado 2027 desperdiça oportunidade de acelerar a transição ecológica",
-      "https://www.agroportal.pt/proposta-de-orcamento-do-estado-2027-desperdica-oportunidade-de-acelerar-a-transicao-ecologica/"
-     ],
-     [
-      "2026-10-09 14:01",
-      "RTP Notícias",
-      "AEP considera orçamento insuficiente para reforçar competitividade empresarial",
-      "https://www.rtp.pt/noticias/economia/aep-considera-orcamento-insuficiente-para-reforcar-competitividade-empresarial_n1770652"
-     ],
-     [
-      "2026-10-09 14:00",
-      "SIC Notícias",
-      "OE 2027: alterações ao IRS beneficiam sobretudo quem ganha mais",
-      "https://sicnoticias.pt/especiais/orcamento-do-estado/2026-10-09-video-oe-2027-alteracoes-ao-irs-beneficiam-sobretudo-quem-ganha-mais-2ffcfb47"
-     ],
-     [
-      "2026-10-09 10:54",
-      "Observador",
-      "OE 2027. Só mais um documento igual a todos? — Extra",
-      "https://observador.pt/programas/contra-corrente/oe-2027-so-mais-um-documento-igual-a-todos-extra/"
-     ],
-     [
-      "2026-10-09 10:50",
-      "Observador",
-      "OE 2027. APAH: \"Orçamento da saúde acaba por ser ficção\"",
-      "https://observador.pt/programas/resposta-pronta/oe-2027-apah-orcamento-da-saude-acaba-por-ser-uma-ficcao/"
-     ],
-     [
-      "2026-10-09 10:50",
-      "Observador",
-      "OE 2027. APAH: \"Orçamento da saúde acaba por ser uma ficção\"\"",
-      "https://observador.pt/programas/resposta-pronta/oe-2027-apah-orcamento-da-saude-acaba-por-ser-uma-ficcao/"
-     ],
-     [
-      "2026-10-09 10:38",
-      "Observador",
-      "OE 2027. FNE: \"Crescimento de 4,9% ainda não é suficiente\"",
-      "https://observador.pt/programas/resposta-pronta/oe-2027-fne-crescimento-de-49-ainda-nao-e-suficiente/"
-     ],
-     [
-      "2026-10-09 10:27",
-      "Açoriano Oriental",
-      "Orçamento do Estado 2027 para os Açores cumpre com as expectativas do Governo",
-      "https://www.acorianooriental.pt/noticia/orcamento-de-estado-2027-para-os-acores-cumpre-com-as-expectativas-do-governo-380938"
-     ],
-     [
-      "2026-10-09 10:22",
-      "Açoriano Oriental",
-      "Governo assume salário mínimo nos 970 euros no próximo ano",
-      "https://www.acorianooriental.pt/noticia/governo-assume-salario-minimo-nos-970-euros-no-proximo-ano-380937"
-     ],
-     [
-      "2026-10-09 10:04",
-      "ECO",
-      "“Temos a despesa corrente primária completamente controlada”, garante Montenegro",
-      "https://eco.sapo.pt/2026/10/09/primeiro-ministro-no-parlamento-depois-da-entrega-da-proposta-de-oe2027-veja-aqui/"
-     ],
-     [
-      "2026-10-09 09:00",
-      "Jornal de Negócios",
-      "Qual o alívio que vai sentir no IRS? Veja o que muda no seu caso",
-      "https://www.jornaldenegocios.pt/economia/impostos/irs/detalhe/qual-o-alivio-que-vai-sentir-no-irs-veja-o-que-muda-no-seu-caso"
-     ],
-     [
-      "2026-10-09 07:03",
-      "ECO",
-      "Riscos no OE2027: Subida de juros levaria a défice, enquanto quebra na procura interna é maior ameaça ao crescimento",
-      "https://eco.sapo.pt/2026/10/09/riscos-no-oe2027-subida-de-juros-levaria-a-defice-enquanto-quebra-na-procura-interna-e-maior-ameaca-ao-crescimento/"
-     ],
-     [
-      "2026-10-09 07:01",
-      "ECO",
-      "Como se divide o bolo do Orçamento do Estado? As maiores e menores fatias",
-      "https://eco.sapo.pt/2026/10/09/como-se-divide-o-bolo-do-orcamento-do-estado-as-maiores-e-menores-fatias/"
-     ],
-     [
-      "2026-10-09 07:01",
-      "ECO",
-      "O que o Estado ganha, o que gasta e o que lhe fica no bolso. Todas as contas do Orçamento do Estado para 2027",
-      "https://eco.sapo.pt/especiais/o-que-o-estado-ganha-o-que-gasta-e-o-que-lhe-fica-no-bolso-todas-as-contas-do-orcamento-do-estado-para-2027/"
-     ],
-     [
-      "2026-10-09 06:58",
-      "ECO",
-      "IRS, 15.º mês, pensões e apoio à habitação. É isto que o OE2027 traz para as famílias",
-      "https://eco.sapo.pt/2026/10/09/irs-15-o-mes-pensoes-e-apoio-a-habitacao-e-isto-que-o-oe2027-traz-para-as-familias/"
-     ],
-     [
-      "2026-10-09 06:58",
-      "ECO",
-      "Orçamento para 2027 assenta em investimento ambicioso e margem orçamental apertada",
-      "https://eco.sapo.pt/especiais/orcamento-para-2027-assenta-em-investimento-ambicioso-e-margem-orcamental-apertada/"
-     ],
-     [
-      "2026-10-09 06:08",
-      "Público",
-      "OE mantém saldo, mas com uma ajuda mais pequena à economia | Orçamento do Estado 2027",
-      "https://www.publico.pt/2026/10/09/economia/noticia/oe-saldo-quase-igual-ajuda-economia-2190760"
-     ],
-     [
-      "2026-10-09 06:02",
-      "Notícias ao Minuto",
-      "Chega reúne Conselho Nacional para marcar convenção e analisar OE 2027",
-      "https://www.noticiasaominuto.com/null/3063921/chega-reune-conselho-nacional-para-marcar-convencao-e-analisar-oe-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ]
     ]
    },
@@ -5878,11 +5686,11 @@
    ],
    "novo": "2026-12-05",
    "cobertura": {
-    "n": 45,
+    "n": 44,
     "n7": 4,
     "n7ant": 6,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-07 07:35",
     "ultimas": [
@@ -6169,12 +5977,6 @@
       "ECO",
       "Entrevista a Ricardo Guimarães. Edição de outubro da Advocatus",
       "https://eco.sapo.pt/2026/10/13/entrevista-a-ricardo-guimaraes-edicao-de-outubro-da-advocatus/"
-     ],
-     [
-      "2026-10-09 00:10",
-      "Público",
-      "Menos complexidade, mais inovação na contratação pública (e privada)",
-      "https://www.publico.pt/2026/10/09/opiniao/opiniao/menos-complexidade-inovacao-contratacao-publica-privada-2189512"
      ]
     ]
    },
@@ -6225,7 +6027,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-11-06 17:52",
     "ultimas": [
@@ -7112,7 +6914,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-11-23 17:32",
     "ultimas": [
@@ -7171,11 +6973,11 @@
    ],
    "expressoesFixas": true,
    "cobertura": {
-    "n": 180,
-    "n7": 6,
-    "n7ant": 38,
+    "n": 179,
+    "n7": 5,
+    "n7ant": 37,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-04 18:04",
     "ultimas": [
@@ -8272,12 +8074,6 @@
       "CNN Portugal",
       "Do ataque à soberania aos gastos em armamento. Como os partidos portugueses olham para o orçamento da UE",
       "https://cnnportugal.iol.pt/europa/uniao-europeia/do-ataque-a-soberania-aos-gastos-em-armamento-como-os-partidos-portugueses-olham-para-o-orcamento-da-ue/20261010/6ac9e6a9d34e9a786e75b9f4"
-     ],
-     [
-      "2026-10-09 13:15",
-      "Notícias ao Minuto",
-      "Primeiro-ministro admite não estar otimista sobre próximo QFP da UE",
-      "https://www.noticiasaominuto.com/null/3064152/primeiro-ministro-admite-nao-estar-otimista-sobre-proximo-qfp-da-ue#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ]
     ]
    },
@@ -8346,7 +8142,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-11-09 13:40",
     "ultimas": [
@@ -8429,11 +8225,11 @@
    "novo": "2026-12-05",
    "tituloRegras": true,
    "cobertura": {
-    "n": 20,
+    "n": 19,
     "n7": 2,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-07 16:12",
     "ultimas": [
@@ -8570,12 +8366,6 @@
       "Jornal de Notícias",
       "Junta de Tougues exige saber tudo sobre a central de biometano",
       "https://www.jn.pt/pais/artigo/junta-de-tougues-em-vila-do-conde-exige-saber-tudo-sobre-a-central-de-biometano/18138400"
-     ],
-     [
-      "2026-10-09 10:19",
-      "Ambiente Magazine",
-      "“Reduzir para Neutralizar” é a 5.ª mesa-redonda do SENAG 2026",
-      "https://www.ambientemagazine.com/reduzir-para-neutralizar-e-a-5-a-mesa-redonda-do-senag-2026/"
      ]
     ]
    },
@@ -8624,7 +8414,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-07 16:57",
     "ultimas": [
@@ -8726,7 +8516,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "2026-11-30 07:01",
     "ultimas": [
@@ -8807,11 +8597,11 @@
    "ligacoes": [],
    "novo": "2026-12-05",
    "cobertura": {
-    "n": 27,
+    "n": 7,
     "n7": 1,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-07 08:00",
     "ultimas": [
@@ -8876,126 +8666,6 @@
       "Sábado",
       "Sousa Real faltou a debate quinzenal para acompanhar gato em emergência veterinária",
       "https://www.sabado.pt/portugal/detalhe/sousa-real-faltou-a-debate-quinzenal-para-acompanhar-gato-em-emergencia-veterinaria"
-     ],
-     [
-      "2026-10-09 23:49",
-      "Observador",
-      "Das escutas à corrupção: Varandas responde a Montenegro",
-      "https://observador.pt/2026/10/09/preferia-nao-ganhar-a-ter-um-presidente-que-tivesse-sido-apanhado-em-escutas-a-corromper-arbitros-varandas-responde-a-montenegro/"
-     ],
-     [
-      "2026-10-09 19:27",
-      "SIC Notícias",
-      "Governo desafiado e PS \"sem autoridade”: lei do arrendamento e erro nas pensões dominam debate quinzenal",
-      "https://sicnoticias.pt/pais/politica/2026-10-09-video-governo-desafiado-e-ps-sem-autoridade-lei-do-arrendamento-e-erro-nas-pensoes-dominam-debate-quinzenal-bcd7ea86?utm_source=sicnot&utm_medium=root&utm_campaign=WEB&utm_content=/pais/politica/2026-10-09-video-governo-desafiado-e-ps-sem-autoridade-lei-do-arrendamento-e-erro-nas-pensoes-dominam-debate-quinzenal-bcd7ea86"
-     ],
-     [
-      "2026-10-09 17:37",
-      "TSF",
-      "Orçamento e debate quinzenal entrelaçados nos 920 dias de Montenegro",
-      "https://www.tsf.pt/programa/na-ordem-do-dia?ep=18135367"
-     ],
-     [
-      "2026-10-09 15:55",
-      "Jornal de Notícias",
-      "Luís Montenegro traz Mário Centeno para o debate quinzenal e diz que há \"saúde financeira\"",
-      "https://www.jn.pt/amp/18135253/luis-montenegro-traz-mario-centeno-para-o-debate-quinzenal-e-diz-que-ha-saude-financeira"
-     ],
-     [
-      "2026-10-09 15:36",
-      "SIC Notícias",
-      "15 minutos: um dia após entrega, Orçamento do Estado foi tema em destaque no debate quinzenal",
-      "https://sicnoticias.pt/programas/jornais-10---15---20/primeiro-jornal-15/2026-10-09-video-15-minutos-um-dia-apos-entrega-orcamento-do-estado-foi-tema-em-destaque-no-debate-quinzenal-d87ac922?utm_source=sicnot&utm_medium=content&utm_campaign=WEB&utm_content=/programas/jornais-10---15---20/primeiro-jornal-15/2026-10-09-video-15-minutos-um-dia-apos-entrega-orcamento-do-estado-foi-tema-em-destaque-no-debate-quinzenal-d87ac922"
-     ],
-     [
-      "2026-10-09 14:07",
-      "RTP Notícias",
-      "Debate quinzenal. Montenegro diz que não sobe impostos há 920 dias",
-      "https://www.rtp.pt/noticias/politica/debate-quinzenal-montenegro-diz-que-nao-sobe-impostos-ha-920-dias_v1770669"
-     ],
-     [
-      "2026-10-09 14:07",
-      "RTP Notícias",
-      "Debate quinzenal. PS levou lei do arrendamento para a discussão",
-      "https://www.rtp.pt/noticias/politica/debate-quinzenal-ps-levou-lei-do-arrendamento-para-a-discussao_v1770670"
-     ],
-     [
-      "2026-10-09 14:07",
-      "RTP Notícias",
-      "Governo \"de parabéns\" ou em \"bolha\"? Habitação e Orçamento do Estado dominam debate quinzenal",
-      "https://www.rtp.pt/noticias/politica/governo-de-parabens-ou-em-bolha-habitacao-e-orcamento-do-estado-dominam-debate-quinzenal_e1770559"
-     ],
-     [
-      "2026-10-09 13:36",
-      "SIC Notícias",
-      "“Professor Chibanga” e bate-boca entre Ventura e Montenegro aquecem debate quinzenal",
-      "https://sicnoticias.pt/especiais/orcamento-do-estado/2026-10-09-video-professor-chibanga-e-bate-boca-entre-ventura-e-montenegro-aquecem-debate-quinzenal-6815b8f9?utm_source=sicnot&utm_medium=root&utm_campaign=WEB&utm_content=/especiais/orcamento-do-estado/2026-10-09-video-professor-chibanga-e-bate-boca-entre-ventura-e-montenegro-aquecem-debate-quinzenal-6815b8f9"
-     ],
-     [
-      "2026-10-09 13:15",
-      "Observador",
-      "13h. Debate quinzenal no parlamento marcado pela proposta para o OE2027",
-      "https://observador.pt/programas/noticiario/as-noticias-das-13h-2470/"
-     ],
-     [
-      "2026-10-09 12:23",
-      "Jornal de Negócios",
-      "Erro das pensões. \"É uma questão de princípio: quem recebe indevidamente deve repor\", diz Montenegro",
-      "https://www.jornaldenegocios.pt/economia/politica/detalhe/primeiro-ministro-vai-ao-parlamento-um-dia-apos-apresentacao-do-oe2027-siga-ao-minuto"
-     ],
-     [
-      "2026-10-09 12:08",
-      "ECO",
-      "Ventura diz que erro da CGA implica corte de pensões. PM acusa Chega de “falta de seriedade”",
-      "https://eco.sapo.pt/2026/10/09/ventura-diz-que-erro-da-cga-implica-corte-de-pensoes-pm-acusa-chega-de-falta-de-seriedade/"
-     ],
-     [
-      "2026-10-09 10:04",
-      "ECO",
-      "“Temos a despesa corrente primária completamente controlada”, garante Montenegro",
-      "https://eco.sapo.pt/2026/10/09/primeiro-ministro-no-parlamento-depois-da-entrega-da-proposta-de-oe2027-veja-aqui/"
-     ],
-     [
-      "2026-10-09 09:58",
-      "Dinheiro Vivo",
-      "OE2027: Debate quinzenal em ritmo de dança lenta pré-orçamental e com referências a Mário Centeno",
-      "https://www.dn.pt/pol%C3%ADtica/oe2027-ventura-diz-que-montenegro-no-tem-grande-qualidade-para-ser-primeiro-ministro"
-     ],
-     [
-      "2026-10-09 09:58",
-      "Diário de Notícias",
-      "OE2027: Siga o debate com o primeiro-ministro na Assembleia da República",
-      "https://www.dn.pt/pol%C3%ADtica/oe2027-siga-o-debate-com-o-primeiro-ministro-na-assembleia-da-repblica"
-     ],
-     [
-      "2026-10-09 09:06",
-      "Correio da Manhã",
-      "Primeiro-ministro no Parlamento para debate quinzenal depois da entrega da proposta do OE para 2027",
-      "https://www.cmjornal.pt/politica/amp/primeiro-ministro-no-parlamento-para-debate-quinzenal-depois-da-entrega-da-proposta-do-oe-para-2027"
-     ],
-     [
-      "2026-10-09 08:43",
-      "Renascença",
-      "Veja o debate quinzenal com o primeiro-ministro em direto",
-      "https://rr.pt/noticia/pais/2026/10/09/veja-o-debate-quinzenal-com-o-primeiro-ministro-em-direto/488511/?utm_source=cxultimas"
-     ],
-     [
-      "2026-10-09 08:43",
-      "Renascença",
-      "Reveja o debate quinzenal com o primeiro-ministro",
-      "https://rr.pt/noticia/amp/pais/2026/10/09/reveja-o-debate-quinzenal-com-o-primeiro-ministro/488511/"
-     ],
-     [
-      "2026-10-09 08:27",
-      "RTP Notícias",
-      "Primeiro-ministro e oposição em debate um dia após a entrega da proposta de Orçamento do Estado para 2027",
-      "https://www.rtp.pt/noticias/politica/primeiro-ministro-e-oposicao-em-debate-um-dia-apos-a-entrega-da-proposta-de-orcamento-do-estado-para-2027_e1770559"
-     ],
-     [
-      "2026-10-09 07:51",
-      "Observador",
-      "PM vai ao Parlamento um dia após entrega de OE2027",
-      "https://observador.pt/liveblogs/primeiro-ministro-vai-ao-parlamento-para-mais-um-debate-quinzenal-um-dia-apos-a-entrega-da-proposta-de-orcamento-do-estado-para-2027/"
      ]
     ]
    },
@@ -9058,10 +8728,10 @@
    },
    "cobertura": {
     "n": 76,
-    "n7": 2,
-    "n7ant": 9,
+    "n7": 1,
+    "n7ant": 10,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "2026-12-05 11:44",
     "ultimas": [
@@ -9580,7 +9250,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "2026-12-07 16:30",
     "ultimas": [
@@ -9628,7 +9298,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9664,7 +9334,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9704,10 +9374,10 @@
    "novo": "2026-12-05",
    "cobertura": {
     "n": 3,
-    "n7": 3,
-    "n7ant": 0,
+    "n7": 2,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "2026-12-08 03:27",
     "ultimas": [
@@ -9788,7 +9458,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9823,7 +9493,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9858,7 +9528,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9893,7 +9563,47 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Sessão comemorativa dos 50 anos da Provedoria de Justiça",
+   "data": "2026-12-09",
+   "hora": "11h00",
+   "interveniente": "",
+   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala do Senado",
+   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na sessão comemorativa dos 50 anos da Provedoria de Justiça.",
+   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na sessão comemorativa dos 50 anos da Provedoria de Justiça.",
+   "orgao": "Sessão comemorativa dos 50 anos da Provedoria de Justiça",
+   "id_ar": 48941,
+   "chave": "ar-48941",
+   "dataLabel": "quarta, 9 dez",
+   "tipo": [
+    "Agenda do Presidente da Assembleia da República"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-09",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9933,7 +9643,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "2026-11-12 10:57",
     "ultimas": [
@@ -10062,7 +9772,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-03 12:30",
     "ultimas": [
@@ -10209,7 +9919,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10249,11 +9959,65 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
     "todas": []
+   }
+  },
+  {
+   "tema": "Audiência com delegação do Clube Escape Livre",
+   "data": "2026-12-09",
+   "hora": "12h00",
+   "interveniente": "",
+   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala de Visitas do PAR",
+   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, recebe em audiência uma delegação do clube Escape Livre.",
+   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, recebe em audiência uma delegação do clube Escape Livre.",
+   "orgao": "Audiência com delegação do Clube Escape Livre",
+   "id_ar": 48940,
+   "chave": "ar-48940",
+   "dataLabel": "quarta, 9 dez",
+   "tipo": [
+    "Agenda do Presidente da Assembleia da República"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-09",
+   "cobertura": {
+    "n": 1,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-09",
+    "metodo": "palavras",
+    "ultima": "2026-11-17 18:07",
+    "ultimas": [
+     {
+      "data": "2026-11-17",
+      "fonte": "Jornal de Notícias",
+      "titulo": "Clube Escape Livre leva 40 anos de promoção do Interior ao Congresso Mundial de Turismo",
+      "url": "https://www.jn.pt/pais/artigo/clube-escape-livre-leva-40-anos-de-promocao-do-interior-ao-congresso-mundial-de-turismo/18149246"
+     }
+    ],
+    "todas": [
+     [
+      "2026-11-17 18:07",
+      "Jornal de Notícias",
+      "Clube Escape Livre leva 40 anos de promoção do Interior ao Congresso Mundial de Turismo",
+      "https://www.jn.pt/pais/artigo/clube-escape-livre-leva-40-anos-de-promocao-do-interior-ao-congresso-mundial-de-turismo/18149246"
+     ]
+    ]
    }
   },
   {
@@ -10343,7 +10107,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-11-18 12:45",
     "ultimas": [
@@ -10443,7 +10207,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10478,7 +10242,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10516,11 +10280,11 @@
    "ligacoes": [],
    "novo": "2026-12-05",
    "cobertura": {
-    "n": 106,
-    "n7": 4,
+    "n": 105,
+    "n7": 3,
     "n7ant": 24,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-07 19:58",
     "ultimas": [
@@ -11173,12 +10937,6 @@
       "Observador",
       "Costa será \"principal negociador\" para orçamento da UE",
       "https://observador.pt/2026/10/11/costa-sera-principal-negociador-para-orcamento-da-ue-apos-criticas-a-proposta-irlandesa/"
-     ],
-     [
-      "2026-10-09 15:37",
-      "Notícias ao Minuto",
-      "PSD e PS mantêm apoio a recondução de Costa no Conselho Europeu",
-      "https://www.noticiasaominuto.com/pais/3064297/psd-e-ps-mantem-apoio-a-reconducao-de-costa-mesmo-se-sanchez-perder-eleicoes-espanholas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ]
     ]
    },
@@ -11218,7 +10976,47 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Reunião Plenária",
+   "data": "2026-12-09",
+   "hora": "15h00",
+   "interveniente": "",
+   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala das Sessões",
+   "resumo": "O Presidente da Assembleia da República, José Pedro Aguiar-Branco, preside à reunião Plenária.",
+   "ordemTrabalhos": "O Presidente da Assembleia da República, José Pedro Aguiar-Branco, preside à reunião Plenária.",
+   "orgao": "Reunião Plenária",
+   "id_ar": 48939,
+   "chave": "ar-48939",
+   "dataLabel": "quarta, 9 dez",
+   "tipo": [
+    "Agenda do Presidente da Assembleia da República"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-09",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11253,7 +11051,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11288,10 +11086,10 @@
    "novo": "2026-12-05",
    "cobertura": {
     "n": 210,
-    "n7": 38,
-    "n7ant": 7,
+    "n7": 35,
+    "n7ant": 9,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-08 11:50",
     "ultimas": [
@@ -12619,11 +12417,11 @@
     "combate aos incêndios"
    ],
    "cobertura": {
-    "n": 34,
+    "n": 33,
     "n7": 2,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-08 11:12",
     "ultimas": [
@@ -12844,12 +12642,6 @@
       "Diário de Notícias",
       "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
       "https://www.dn.pt/topic/comisso-parlamentar-de-inqurito-aos-negcios-dos-incndios-rurais"
-     ],
-     [
-      "2026-10-09 12:57",
-      "Jornal de Notícias",
-      "Incêndios suspeitos em Santiago do Cacém combatidos por quatro meios aéreos",
-      "https://www.jn.pt/pais/artigo/incendios-suspeitos-em-santiago-do-cacem-combatidos-por-quatro-meios-aereos/18135217"
      ]
     ]
    },
@@ -12881,11 +12673,11 @@
    "ligacoes": [],
    "novo": "2026-12-05",
    "cobertura": {
-    "n": 127,
-    "n7": 6,
-    "n7ant": 2,
+    "n": 123,
+    "n7": 5,
+    "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "2026-12-04 19:02",
     "ultimas": [
@@ -13646,32 +13438,48 @@
       "ECO",
       "CEO da PPP do Hospital de Cascais: “Candidatámo-nos” a gerir centro de saúde privado na região",
       "https://eco.sapo.pt/entrevista/ceo-da-ppp-do-hospital-de-cascais-candidatamo-nos-a-gerir-centro-de-saude-privado-na-regiao/"
-     ],
-     [
-      "2026-10-09 20:24",
-      "Observador",
-      "BE questiona Governo sobre saída da diretora da Lusa",
-      "https://observador.pt/2026/10/09/be-questiona-governo-sobre-saida-da-diretora-de-informacao-da-lusa-e-acusa-administracao-de-interferencia-editorial/"
-     ],
-     [
-      "2026-10-09 16:25",
-      "Observador",
-      "CT da Lusa denuncia ingerência editorial da administração",
-      "https://observador.pt/2026/10/09/trabalhadores-da-lusa-denunciam-a-assembleia-da-republica-e-a-erc-ingerencia-editorial/"
-     ],
-     [
-      "2026-10-09 14:23",
-      "Jornal de Notícias",
-      "Trabalhadores da Lusa denunciam ingerência editorial do Conselho de Administração",
-      "https://www.jn.pt/amp/18135267/trabalhadores-da-lusa-denunciam-ingerencia-editorial-do-conselho-de-administracao"
-     ],
-     [
-      "2026-10-09 12:23",
-      "ECO",
-      "Administração da Lusa vai reformular cláusulas do contrato de delegado internacional",
-      "https://eco.sapo.pt/2026/10/09/administracao-da-lusa-vai-reformular-clausulas-do-contrato-de-delegado-internacional/"
      ]
     ]
+   }
+  },
+  {
+   "tema": "Inauguração da árvore de Natal da Assembleia da República",
+   "data": "2026-12-09",
+   "hora": "18h00",
+   "interveniente": "",
+   "tipoLabel": "Agenda do Presidente da Assembleia da República · Átrio principal",
+   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na inauguração da árvore de Natal da Assembleia da República.",
+   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na inauguração da árvore de Natal da Assembleia da República.",
+   "orgao": "Inauguração da árvore de Natal da Assembleia da República",
+   "id_ar": 48938,
+   "chave": "ar-48938",
+   "dataLabel": "quarta, 9 dez",
+   "tipo": [
+    "Agenda do Presidente da Assembleia da República"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-09",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-09",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
    }
   },
   {
@@ -13708,10 +13516,10 @@
    ],
    "cobertura": {
     "n": 57,
-    "n7": 4,
-    "n7ant": 0,
+    "n7": 0,
+    "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-02 23:07",
     "ultimas": [
@@ -14111,7 +13919,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14146,7 +13954,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14180,7 +13988,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14216,7 +14024,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14250,7 +14058,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14285,7 +14093,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14321,7 +14129,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-11-16 13:26",
     "ultimas": [
@@ -14551,7 +14359,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14586,7 +14394,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14621,10 +14429,10 @@
    "novo": "2026-12-05",
    "cobertura": {
     "n": 210,
-    "n7": 38,
-    "n7ant": 7,
+    "n7": 35,
+    "n7ant": 9,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-08 11:50",
     "ultimas": [
@@ -15956,7 +15764,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-07 07:56",
     "ultimas": [
@@ -16171,7 +15979,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -16209,7 +16017,7 @@
     "n7": 6,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "expressoes",
     "ultima": "2026-12-08 12:03",
     "ultimas": [
@@ -16422,7 +16230,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -16456,7 +16264,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-08",
+    "ref": "2026-12-09",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
