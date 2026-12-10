@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48951@ar-preview
+DTSTAMP:20261210T073009Z
+DTSTART:20261210T090000Z
+DTEND:20261210T110000Z
+SUMMARY:AR · Encerramento da Conferência "Ethics in Public Policy: Euro-
+ Mediterranean Perspectives"
+LOCATION:Assembleia da República
+DESCRIPTION:Agenda do Presidente da Assembleia da República · Refeitóri
+ o dos Monges\nSíntese: span.EstiloCorreioEletrnico17 { font-family:"Apto
+ s"\,sans-serif\; color:windowtext\; }  span.SpellE {\nPágina na AR: http
+ s://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx\nEmissõe
+ s em direto (quando houver): https://canal.parlamento.pt/\nAR Preview: ht
+ tps://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda 
+ da AR pode mudar.
+URL:https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

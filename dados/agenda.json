@@ -41,7 +41,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -81,7 +81,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "2026-10-26 11:42",
     "ultimas": [
@@ -181,7 +181,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -213,9 +213,9 @@
    "cobertura": {
     "n": 21,
     "n7": 0,
-    "n7ant": 16,
+    "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "2026-11-26 18:39",
     "ultimas": [
@@ -395,7 +395,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -429,7 +429,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -465,7 +465,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -503,7 +503,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -537,7 +537,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -575,7 +575,7 @@
     "n7": 2,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "2026-12-09 16:06",
     "ultimas": [
@@ -651,7 +651,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -685,7 +685,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -719,7 +719,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -790,10 +790,16 @@
     "novos": 1,
     "alterados": 8,
     "retirados": 0
+   },
+   {
+    "data": "2026-12-10",
+    "novos": 4,
+    "alterados": 1,
+    "retirados": 1
    }
   ],
-  "atualizado": "2026-12-09T22:46+00:00",
-  "atualizadoLabel": "9 de dezembro, 22h46",
+  "atualizado": "2026-12-10T07:29+00:00",
+  "atualizadoLabel": "10 de dezembro, 07h29",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "4 de dezembro"
@@ -972,7 +978,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 180
+    "encontradas": 163
    },
    "base": {
     "ultima": "2026-12-04 18:04",
@@ -2378,7 +2384,7 @@
    ],
    "amostra": {
     "analisadas": 8,
-    "encontradas": 13
+    "encontradas": 9
    },
    "base": {
     "ultima": "2026-12-03 12:30",
@@ -2724,7 +2730,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 216
+    "encontradas": 213
    },
    "base": {
     "ultima": "2026-12-06 16:12",
@@ -3088,7 +3094,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 58
+    "encontradas": 57
    },
    "base": {
     "ultima": "2026-12-02 23:07",
@@ -3418,7 +3424,7 @@
    ],
    "amostra": {
     "analisadas": 19,
-    "encontradas": 26
+    "encontradas": 25
    },
    "base": {
     "ultima": "2026-12-07 10:25",
@@ -3600,7 +3606,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 238
+    "encontradas": 234
    },
    "base": {
     "ultima": "2026-12-04 16:33",
@@ -3931,6 +3937,192 @@
  },
  "destaques": [
   {
+   "tema": "Setor vitivinícola nacional",
+   "data": "2026-12-09",
+   "hora": "09h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Agricultura e Pescas · Reunião n.º 75 · Sala 5",
+   "resumo": "A ANDOVI apresenta preocupações sobre a situação do setor vitivinícola nacional, e discute-se a alteração do uso de aguardente vínica no Vinho do Porto.",
+   "ordemTrabalhos": "Informações.\n Parte I \n Audição urgente da Associação Nacional das Denominações de Origem Vitivinícolas (ANDOVI) a requerimento apresentado pelo do GP do CH «sobre a situação do setor vitivinícola nacional».\n Parte II \n Aprovação das Atas n. os 62, 63, 64 e 65, de 16, 23, 29 e 30 de setembro, e n. os 66, 67 e 68, de 6, 14 e 21 de outubro.\n Discussão e votação na especialidade do Projeto de Lei n.º 236/XVII/1.ª (JPP) – Uso exclusivo de aguardente vínica com origem e produção na RDD na beneficiação do Vinho do Porto e do Moscatel do Douro, alterando o Decreto-Lei n.º 106/2025, de 15 de setembro (e propostas de alteração apresentadas pelo GP do PSD).\n Discussão do Projeto de Resolução n.º 961/XII/1.ª(CH) – Reformular e fortalecer a PARCA para travar os desequilíbrios na cadeia alimentar humana, desde campo ao supermercado: mais transparência, justiça para quem produz e economia para quem consome.\n Distribuição e nomeação de relator do Projeto de Lei n.º 839/XVII/2.ª (CH) - Implementa o programa de Captura, Esterilização e Devolução de cães assilvestrados e prevê a realização anual de campanha nacional de esterilização; Cabe ao GP do PS.\n Informação de baixa à comissão do Projeto de Resolução n.º 1362/XII/2.ª (PSD) – Recomenda ao Governo a execução das recomendações da Comissão Técnica Independente para avaliação dos incêndios de agosto de 2025 em território de Portugal Continental. O GP do PSD pretende a sua discussão em Comissão ou em Plenário?\n Outros assuntos.",
+   "orgao": "Comissão de Agricultura e Pescas",
+   "id_ar": 48920,
+   "chave": "ar-48920",
+   "dataLabel": "quarta, 9 dez",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "comissão acompanhada pela área (Ministro da Agricultura e Mar — gabinete com quem a área já trabalhou) → Imediato",
+    "expressões de pesquisa revistas pela UPE"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-05",
+   "expressoes": [
+    "setor vitivinícola",
+    "vitivinicultura",
+    "arranque de vinha",
+    "destilação de crise",
+    "ANDOVI",
+    "viticultores"
+   ],
+   "cobertura": {
+    "n": 19,
+    "n7": 0,
+    "n7ant": 1,
+    "dias": 60,
+    "ref": "2026-12-10",
+    "metodo": "expressoes",
+    "ultima": "2026-12-02 13:12",
+    "ultimas": [
+     {
+      "data": "2026-12-02",
+      "fonte": "Agroportal",
+      "titulo": "Viticultores do Douro exigem preços justos para as uvas e medidas urgentes para salvar a viticultura duriense",
+      "url": "https://www.agroportal.pt/viticultores-do-douro-exigem-precos-justos-para-as-uvas-e-medidas-urgentes-para-salvar-a-viticultura-duriense/"
+     },
+     {
+      "data": "2026-11-23",
+      "fonte": "Jornal de Notícias",
+      "titulo": "Três vinhas dividem Prémio Vinha Douro num ano difícil para os viticultores",
+      "url": "https://www.jn.pt/pais/artigo/tres-vinhas-dividem-premio-vinha-douro-num-ano-dificil-para-os-viticultores/18151411"
+     },
+     {
+      "data": "2026-11-20",
+      "fonte": "Notícias ao Minuto",
+      "titulo": "Viticultores do Douro preparam vindima 2027 e pedem esclarecimentos",
+      "url": "https://www.noticiasaominuto.com/economia/3087457/viticultores-do-douro-preparam-vindima-2027-e-pedem-esclarecimentos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-02 13:12",
+      "Agroportal",
+      "Viticultores do Douro exigem preços justos para as uvas e medidas urgentes para salvar a viticultura duriense",
+      "https://www.agroportal.pt/viticultores-do-douro-exigem-precos-justos-para-as-uvas-e-medidas-urgentes-para-salvar-a-viticultura-duriense/"
+     ],
+     [
+      "2026-11-23 17:08",
+      "Jornal de Notícias",
+      "Três vinhas dividem Prémio Vinha Douro num ano difícil para os viticultores",
+      "https://www.jn.pt/pais/artigo/tres-vinhas-dividem-premio-vinha-douro-num-ano-dificil-para-os-viticultores/18151411"
+     ],
+     [
+      "2026-11-20 13:40",
+      "Notícias ao Minuto",
+      "Viticultores do Douro preparam vindima 2027 e pedem esclarecimentos",
+      "https://www.noticiasaominuto.com/economia/3087457/viticultores-do-douro-preparam-vindima-2027-e-pedem-esclarecimentos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-11-20 11:59",
+      "Agroportal",
+      "Viticultores do Douro preparam vindima 2027 e pedem esclarecimentos do apoio de 12ME",
+      "https://www.agroportal.pt/viticultores-do-douro-preparam-vindima-2027-e-pedem-esclarecimentos-do-apoio-de-12me/"
+     ],
+     [
+      "2026-11-20 10:24",
+      "Agroportal",
+      "Viticultores do Douro reúnem-se em plenário para debater problemas do sector e preparar novas acções",
+      "https://www.agroportal.pt/viticultores-do-douro-reunem-se-em-plenario-para-debater-problemas-do-sector-e-preparar-novas-accoes/"
+     ],
+     [
+      "2026-11-11 10:03",
+      "Ambiente Magazine",
+      "Opinião: Trabalhar hoje para garantir o amanhã",
+      "https://www.ambientemagazine.com/opiniao-trabalhar-hoje-para-garantir-o-amanha/"
+     ],
+     [
+      "2026-11-10 16:31",
+      "Agroportal",
+      "Cientistas da U.Porto ajudam viticultores a antecipar produtividade das vinhas",
+      "https://www.agroportal.pt/cientistas-da-u-porto-ajudam-viticultores-a-antecipar-produtividade-das-vinhas/"
+     ],
+     [
+      "2026-11-06 08:36",
+      "Observador",
+      "Apoio para viticultores do Douro recebeu 380 candidaturas",
+      "https://observador.pt/2026/11/06/apoio-para-os-viticultores-do-douro-recebeu-380-candidaturas/"
+     ],
+     [
+      "2026-11-06 08:25",
+      "Jornal Económico",
+      "Apoio para os viticultores do Douro recebeu 380 candidaturas, afirma ministro",
+      "https://jornaleconomico.sapo.pt/noticias/apoio-para-os-viticultores-do-douro-recebeu-380-candidaturas-afirma-ministro/"
+     ],
+     [
+      "2026-11-06 06:27",
+      "RTP Notícias",
+      "Apoio para os viticultores do Douro recebeu 380 candidaturas anunciou ministro",
+      "https://www.rtp.pt/noticias/economia/apoio-para-os-viticultores-do-douro-recebeu-380-candidaturas-anunciou-ministro_n1777265"
+     ],
+     [
+      "2026-11-06 01:48",
+      "Executive Digest",
+      "OE2027: Apoio para os viticultores do Douro recebeu 380 candidaturas — ministro",
+      "https://executivedigest.sapo.pt/oe2027-apoio-para-os-viticultores-do-douro-recebeu-380-candidaturas-ministro/"
+     ],
+     [
+      "2026-11-06 01:48",
+      "Agroportal",
+      "OE2027: Apoio para os viticultores do Douro recebeu 380 candidaturas",
+      "https://www.agroportal.pt/oe2027-apoio-para-os-viticultores-do-douro-recebeu-380-candidaturas/"
+     ],
+     [
+      "2026-10-28 11:01",
+      "Ambiente Magazine",
+      "Viticultores podem aceder mais cedo aos apoios destinados à reestruturação e conversão de vinha",
+      "https://www.ambientemagazine.com/viticultores-podem-aceder-mais-cedo-aos-apoios-destinados-a-reestruturacao-e-conversao-de-vinha/"
+     ],
+     [
+      "2026-10-27 18:00",
+      "Agroportal",
+      "Governo simplifica acesso a apoios e reforça capacidade de investimento dos viticultores",
+      "https://www.agroportal.pt/governo-simplifica-acesso-a-apoios-e-reforca-capacidade-de-investimento-dos-viticultores/"
+     ],
+     [
+      "2026-10-27 13:48",
+      "Agroportal",
+      "Governo simplifica acesso aos apoios e reforça capacidade de investimento dos viticultores",
+      "https://www.agroportal.pt/governo-simplifica-acesso-aos-apoios-e-reforca-capacidade-de-investimento-dos-viticultores/"
+     ],
+     [
+      "2026-10-27 05:00",
+      "La Vanguardia",
+      "Pardas: 30 años apostando por las variedades autóctonas de El Penedès",
+      "https://www.lavanguardia.com/comer/beber/20261027/11666182/pardas-30-anos-apostando-variedades-autoctonas-penedes.html"
+     ],
+     [
+      "2026-10-26 06:00",
+      "La Vanguardia",
+      "De ser camionera a crear su propia bodega en una zona rural de Galicia y crear el primer rosado",
+      "https://www.lavanguardia.com/comer/beber/20261026/11666284/camionera-crear-propia-bodega-zona-rural-galicia-hemos-complicado-demasiado-vino-parece-disfrutar-copa-haya-aprobar-primero-examen-cdv.html"
+     ],
+     [
+      "2026-10-16 14:57",
+      "JM Madeira",
+      "Câmara de São Vicente avança com novo apoio financeiro aos viticultores",
+      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30007252/camara-de-sao-vicente-avanca-com-novo-apoio-financeiro-aos-viticultores.html"
+     ],
+     [
+      "2026-10-15 17:42",
+      "Observador",
+      "425 candidaturas ao apoio de 12 milhões para viticultores",
+      "https://observador.pt/2026/10/15/425-candidaturas-ao-apoio-de-12-milhoes-do-governo-para-viticultores-do-douro-que-nao-escoaram-uvas-na-vindima/"
+     ]
+    ]
+   },
+   "expressoesFixas": true,
+   "expressoesRevistas": true,
+   "varrimento": "2026-12-09-48920-setor-vitivin-cola-nacional"
+  },
+  {
    "tema": "Proteção de Advogados",
    "data": "2026-12-09",
    "hora": "09h00",
@@ -3973,7 +4165,7 @@
     "n7": 4,
     "n7ant": 6,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-09 19:38",
     "ultimas": [
@@ -4317,198 +4509,6 @@
    "alterado": "2026-12-09"
   },
   {
-   "tema": "Setor vitivinícola nacional",
-   "data": "2026-12-09",
-   "hora": "09h00",
-   "interveniente": "",
-   "tipoLabel": "Comissão de Agricultura e Pescas · Reunião n.º 75 · Sala 5",
-   "resumo": "A ANDOVI apresenta preocupações sobre a situação do setor vitivinícola nacional, e discute-se a alteração do uso de aguardente vínica no Vinho do Porto.",
-   "ordemTrabalhos": "Informações.\n Parte I \n Audição urgente da Associação Nacional das Denominações de Origem Vitivinícolas (ANDOVI) a requerimento apresentado pelo do GP do CH «sobre a situação do setor vitivinícola nacional».\n Parte II \n Aprovação das Atas n. os 62, 63, 64 e 65, de 16, 23, 29 e 30 de setembro, e n. os 66, 67 e 68, de 6, 14 e 21 de outubro.\n Discussão e votação na especialidade do Projeto de Lei n.º 236/XVII/1.ª (JPP) – Uso exclusivo de aguardente vínica com origem e produção na RDD na beneficiação do Vinho do Porto e do Moscatel do Douro, alterando o Decreto-Lei n.º 106/2025, de 15 de setembro (e propostas de alteração apresentadas pelo GP do PSD).\n Discussão do Projeto de Resolução n.º 961/XII/1.ª(CH) – Reformular e fortalecer a PARCA para travar os desequilíbrios na cadeia alimentar humana, desde campo ao supermercado: mais transparência, justiça para quem produz e economia para quem consome.\n Distribuição e nomeação de relator do Projeto de Lei n.º 839/XVII/2.ª (CH) - Implementa o programa de Captura, Esterilização e Devolução de cães assilvestrados e prevê a realização anual de campanha nacional de esterilização; Cabe ao GP do PS.\n Informação de baixa à comissão do Projeto de Resolução n.º 1362/XII/2.ª (PSD) – Recomenda ao Governo a execução das recomendações da Comissão Técnica Independente para avaliação dos incêndios de agosto de 2025 em território de Portugal Continental. O GP do PSD pretende a sua discussão em Comissão ou em Plenário?\n Outros assuntos.",
-   "orgao": "Comissão de Agricultura e Pescas",
-   "id_ar": 48920,
-   "chave": "ar-48920",
-   "dataLabel": "quarta, 9 dez",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "uo": [],
-   "pertinencia": "Imediato",
-   "criterio": [
-    "comissão acompanhada pela área (Ministro da Agricultura e Mar — gabinete com quem a área já trabalhou) → Imediato",
-    "expressões de pesquisa revistas pela UPE"
-   ],
-   "periodo": "Manhã",
-   "ligacoes": [
-    {
-     "titulo": "Agenda parlamentar",
-     "url": "https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.aspx"
-    }
-   ],
-   "novo": "2026-12-05",
-   "expressoes": [
-    "setor vitivinícola",
-    "vitivinicultura",
-    "arranque de vinha",
-    "destilação de crise",
-    "ANDOVI",
-    "viticultores"
-   ],
-   "cobertura": {
-    "n": 20,
-    "n7": 0,
-    "n7ant": 1,
-    "dias": 60,
-    "ref": "2026-12-09",
-    "metodo": "expressoes",
-    "ultima": "2026-12-02 13:12",
-    "ultimas": [
-     {
-      "data": "2026-12-02",
-      "fonte": "Agroportal",
-      "titulo": "Viticultores do Douro exigem preços justos para as uvas e medidas urgentes para salvar a viticultura duriense",
-      "url": "https://www.agroportal.pt/viticultores-do-douro-exigem-precos-justos-para-as-uvas-e-medidas-urgentes-para-salvar-a-viticultura-duriense/"
-     },
-     {
-      "data": "2026-11-23",
-      "fonte": "Jornal de Notícias",
-      "titulo": "Três vinhas dividem Prémio Vinha Douro num ano difícil para os viticultores",
-      "url": "https://www.jn.pt/pais/artigo/tres-vinhas-dividem-premio-vinha-douro-num-ano-dificil-para-os-viticultores/18151411"
-     },
-     {
-      "data": "2026-11-20",
-      "fonte": "Notícias ao Minuto",
-      "titulo": "Viticultores do Douro preparam vindima 2027 e pedem esclarecimentos",
-      "url": "https://www.noticiasaominuto.com/economia/3087457/viticultores-do-douro-preparam-vindima-2027-e-pedem-esclarecimentos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     }
-    ],
-    "todas": [
-     [
-      "2026-12-02 13:12",
-      "Agroportal",
-      "Viticultores do Douro exigem preços justos para as uvas e medidas urgentes para salvar a viticultura duriense",
-      "https://www.agroportal.pt/viticultores-do-douro-exigem-precos-justos-para-as-uvas-e-medidas-urgentes-para-salvar-a-viticultura-duriense/"
-     ],
-     [
-      "2026-11-23 17:08",
-      "Jornal de Notícias",
-      "Três vinhas dividem Prémio Vinha Douro num ano difícil para os viticultores",
-      "https://www.jn.pt/pais/artigo/tres-vinhas-dividem-premio-vinha-douro-num-ano-dificil-para-os-viticultores/18151411"
-     ],
-     [
-      "2026-11-20 13:40",
-      "Notícias ao Minuto",
-      "Viticultores do Douro preparam vindima 2027 e pedem esclarecimentos",
-      "https://www.noticiasaominuto.com/economia/3087457/viticultores-do-douro-preparam-vindima-2027-e-pedem-esclarecimentos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-20 11:59",
-      "Agroportal",
-      "Viticultores do Douro preparam vindima 2027 e pedem esclarecimentos do apoio de 12ME",
-      "https://www.agroportal.pt/viticultores-do-douro-preparam-vindima-2027-e-pedem-esclarecimentos-do-apoio-de-12me/"
-     ],
-     [
-      "2026-11-20 10:24",
-      "Agroportal",
-      "Viticultores do Douro reúnem-se em plenário para debater problemas do sector e preparar novas acções",
-      "https://www.agroportal.pt/viticultores-do-douro-reunem-se-em-plenario-para-debater-problemas-do-sector-e-preparar-novas-accoes/"
-     ],
-     [
-      "2026-11-11 10:03",
-      "Ambiente Magazine",
-      "Opinião: Trabalhar hoje para garantir o amanhã",
-      "https://www.ambientemagazine.com/opiniao-trabalhar-hoje-para-garantir-o-amanha/"
-     ],
-     [
-      "2026-11-10 16:31",
-      "Agroportal",
-      "Cientistas da U.Porto ajudam viticultores a antecipar produtividade das vinhas",
-      "https://www.agroportal.pt/cientistas-da-u-porto-ajudam-viticultores-a-antecipar-produtividade-das-vinhas/"
-     ],
-     [
-      "2026-11-06 08:36",
-      "Observador",
-      "Apoio para viticultores do Douro recebeu 380 candidaturas",
-      "https://observador.pt/2026/11/06/apoio-para-os-viticultores-do-douro-recebeu-380-candidaturas/"
-     ],
-     [
-      "2026-11-06 08:25",
-      "Jornal Económico",
-      "Apoio para os viticultores do Douro recebeu 380 candidaturas, afirma ministro",
-      "https://jornaleconomico.sapo.pt/noticias/apoio-para-os-viticultores-do-douro-recebeu-380-candidaturas-afirma-ministro/"
-     ],
-     [
-      "2026-11-06 06:27",
-      "RTP Notícias",
-      "Apoio para os viticultores do Douro recebeu 380 candidaturas anunciou ministro",
-      "https://www.rtp.pt/noticias/economia/apoio-para-os-viticultores-do-douro-recebeu-380-candidaturas-anunciou-ministro_n1777265"
-     ],
-     [
-      "2026-11-06 01:48",
-      "Executive Digest",
-      "OE2027: Apoio para os viticultores do Douro recebeu 380 candidaturas — ministro",
-      "https://executivedigest.sapo.pt/oe2027-apoio-para-os-viticultores-do-douro-recebeu-380-candidaturas-ministro/"
-     ],
-     [
-      "2026-11-06 01:48",
-      "Agroportal",
-      "OE2027: Apoio para os viticultores do Douro recebeu 380 candidaturas",
-      "https://www.agroportal.pt/oe2027-apoio-para-os-viticultores-do-douro-recebeu-380-candidaturas/"
-     ],
-     [
-      "2026-10-28 11:01",
-      "Ambiente Magazine",
-      "Viticultores podem aceder mais cedo aos apoios destinados à reestruturação e conversão de vinha",
-      "https://www.ambientemagazine.com/viticultores-podem-aceder-mais-cedo-aos-apoios-destinados-a-reestruturacao-e-conversao-de-vinha/"
-     ],
-     [
-      "2026-10-27 18:00",
-      "Agroportal",
-      "Governo simplifica acesso a apoios e reforça capacidade de investimento dos viticultores",
-      "https://www.agroportal.pt/governo-simplifica-acesso-a-apoios-e-reforca-capacidade-de-investimento-dos-viticultores/"
-     ],
-     [
-      "2026-10-27 13:48",
-      "Agroportal",
-      "Governo simplifica acesso aos apoios e reforça capacidade de investimento dos viticultores",
-      "https://www.agroportal.pt/governo-simplifica-acesso-aos-apoios-e-reforca-capacidade-de-investimento-dos-viticultores/"
-     ],
-     [
-      "2026-10-27 05:00",
-      "La Vanguardia",
-      "Pardas: 30 años apostando por las variedades autóctonas de El Penedès",
-      "https://www.lavanguardia.com/comer/beber/20261027/11666182/pardas-30-anos-apostando-variedades-autoctonas-penedes.html"
-     ],
-     [
-      "2026-10-26 06:00",
-      "La Vanguardia",
-      "De ser camionera a crear su propia bodega en una zona rural de Galicia y crear el primer rosado",
-      "https://www.lavanguardia.com/comer/beber/20261026/11666284/camionera-crear-propia-bodega-zona-rural-galicia-hemos-complicado-demasiado-vino-parece-disfrutar-copa-haya-aprobar-primero-examen-cdv.html"
-     ],
-     [
-      "2026-10-16 14:57",
-      "JM Madeira",
-      "Câmara de São Vicente avança com novo apoio financeiro aos viticultores",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30007252/camara-de-sao-vicente-avanca-com-novo-apoio-financeiro-aos-viticultores.html"
-     ],
-     [
-      "2026-10-15 17:42",
-      "Observador",
-      "425 candidaturas ao apoio de 12 milhões para viticultores",
-      "https://observador.pt/2026/10/15/425-candidaturas-ao-apoio-de-12-milhoes-do-governo-para-viticultores-do-douro-que-nao-escoaram-uvas-na-vindima/"
-     ],
-     [
-      "2026-10-10 10:15",
-      "SIC Notícias",
-      "Douro: Governo disponibiliza 12 milhões de euros a viticultores que deixaram uvas por vindimar",
-      "https://sicnoticias.pt/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e?utm_source=sicnot&utm_medium=category&utm_campaign=WEB&utm_content=/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e"
-     ]
-    ]
-   },
-   "expressoesFixas": true,
-   "expressoesRevistas": true,
-   "varrimento": "2026-12-09-48920-setor-vitivin-cola-nacional"
-  },
-  {
    "tema": "Audição regimental do Ministro das Infraestruturas e Habitação — alienação de património imobiliário e continuidade territorial",
    "data": "2026-12-09",
    "hora": "09h00",
@@ -4540,10 +4540,10 @@
    "tituloRegras": true,
    "cobertura": {
     "n": 11,
-    "n7": 6,
-    "n7ant": 1,
+    "n7": 5,
+    "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-09 19:33",
     "ultimas": [
@@ -4690,11 +4690,11 @@
    ],
    "expressoesFixas": true,
    "cobertura": {
-    "n": 238,
-    "n7": 19,
-    "n7ant": 19,
+    "n": 234,
+    "n7": 15,
+    "n7ant": 13,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-09 15:20",
     "ultimas": [
@@ -6121,30 +6121,6 @@
       "Healthnews",
       "Hospital de Gaia: PS critica Governo por ausência de financiamento no OE2027",
       "https://healthnews.pt/2026/10/11/hospital-de-gaia-ps-critica-governo-por-ausencia-de-financiamento-no-oe2027/#utm_source=rss&utm_medium=rss&utm_campaign=hospital-de-gaia-ps-critica-governo-por-ausencia-de-financiamento-no-oe2027"
-     ],
-     [
-      "2026-10-10 15:47",
-      "Jornal Económico",
-      "OE2027: Carlos César diz que PS concorda com abstenção",
-      "https://jornaleconomico.sapo.pt/noticias/oe2027-carlos-cesar-diz-que-ps-concorda-com-abstencao/"
-     ],
-     [
-      "2026-10-10 15:12",
-      "Observador",
-      "15h. OE 2027. José Luís Carneiro defende abstenção do PS",
-      "https://observador.pt/programas/noticiario/as-noticias-das-15h-2481/"
-     ],
-     [
-      "2026-10-10 14:01",
-      "ECO",
-      "Carneiro promete resposta a preços da energia com propostas no OE2027",
-      "https://eco.sapo.pt/2026/10/10/carneiro-promete-resposta-a-precos-da-energia-com-propostas-no-oe2027/"
-     ],
-     [
-      "2026-10-10 00:23",
-      "Observador",
-      "OE 2027: o que o dinheiro não resolve",
-      "https://observador.pt/opiniao/oe-2027-o-que-o-dinheiro-nao-resolve/"
      ]
     ]
    },
@@ -6185,9 +6161,9 @@
    "cobertura": {
     "n": 45,
     "n7": 5,
-    "n7ant": 6,
+    "n7ant": 5,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-09 07:30",
     "ultimas": [
@@ -6530,7 +6506,7 @@
     "n7": 2,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-09 14:09",
     "ultimas": [
@@ -7435,7 +7411,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-11-23 17:32",
     "ultimas": [
@@ -7494,11 +7470,11 @@
    ],
    "expressoesFixas": true,
    "cobertura": {
-    "n": 180,
-    "n7": 6,
-    "n7ant": 37,
+    "n": 163,
+    "n7": 3,
+    "n7ant": 19,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-08 19:52",
     "ultimas": [
@@ -8499,227 +8475,10 @@
       "Correio da Manhã",
       "António Costa será \"principal negociador\" para orçamento da UE após críticas a proposta irlandesa",
       "https://www.cmjornal.pt/mundo/amp/antonio-costa-sera-principal-negociador-para-orcamento-da-ue-apos-criticas-a-proposta-irlandesa"
-     ],
-     [
-      "2026-10-10 17:48",
-      "Público",
-      "Envelope nacional sem cortes na nova proposta de compromisso para o orçamento da UE",
-      "https://www.publico.pt/2026/10/10/economia/noticia/envelope-nacional-cortes-nova-proposta-compromisso-orcamento-ue-2190942"
-     ],
-     [
-      "2026-10-10 17:45",
-      "Expresso",
-      "Portugal quer mais €900 milhões, frugais batem o pé: novo orçamento europeu ou encolhe ou não passa",
-      "https://expresso.pt/fundos-europeus/2026-10-10-portugal-quer-mais-900-milhoes-frugais-batem-o-pe-novo-orcamento-europeu-ou-encolhe-ou-nao-passa-28f1cb17-1?utm_source=expresso&utm_medium=category&utm_campaign=WEB&utm_content=/fundos-europeus/2026-10-10-portugal-quer-mais-900-milhoes-frugais-batem-o-pe-novo-orcamento-europeu-ou-encolhe-ou-nao-passa-28f1cb17-1"
-     ],
-     [
-      "2026-10-10 15:44",
-      "ECO",
-      "Portugal contemplado com 35,1 mil milhões na proposta orçamental da UE, mas exige mais 900 milhões",
-      "https://eco.sapo.pt/2026/10/10/portugal-contemplado-com-351-mil-milhoes-na-proposta-orcamental-da-ue-mas-exige-mais-900-milhoes/"
-     ],
-     [
-      "2026-10-10 15:27",
-      "RTP Notícias",
-      "Parlamento Europeu critica proposta \"pouco ambiciosa\" da Irlanda para orçamento da UE",
-      "https://www.rtp.pt/noticias/mundo/parlamento-europeu-critica-proposta-pouco-ambiciosa-da-irlanda-para-orcamento-da-ue_n1770867"
-     ],
-     [
-      "2026-10-10 14:46",
-      "TSF",
-      "Cortes de 141 mil milhões no orçamento da UE. \"Recebemos esta proposta com preocupação\"",
-      "https://www.tsf.pt/mundo/artigo/cortes-de-141-mil-milhoes-no-orcamento-da-ue-recebemos-esta-proposta-com-preocupacao/18135603"
-     ],
-     [
-      "2026-10-10 14:43",
-      "Notícias ao Minuto",
-      "Norte da Europa considera insuficiente corte no orçamento da UE",
-      "https://www.noticiasaominuto.com/economia/3064766/norte-da-europa-considera-insuficiente-corte-no-orcamento-da-ue#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-10 13:15",
-      "Jornal Económico",
-      "Parlamento Europeu critica proposta “pouco ambiciosa” da Irlanda para orçamento da UE",
-      "https://jornaleconomico.sapo.pt/noticias/parlamento-europeu-critica-proposta-pouco-ambiciosa-da-irlanda-para-orcamento-da-ue/"
-     ],
-     [
-      "2026-10-10 13:03",
-      "Notícias ao Minuto",
-      "PE critica proposta \"pouco ambiciosa\" da Irlanda para orçamento da UE",
-      "https://www.noticiasaominuto.com/economia/3064726/parlamento-europeu-critica-proposta-pouco-ambiciosa-da-irlanda-para-orcamento-da-ue#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-10 12:48",
-      "Observador",
-      "Irlanda quer poupar 141 mil milhões no orçamento da UE",
-      "https://observador.pt/2026/10/10/presidencia-irlandesa-da-ue-propoe-cortes-de-8-na-proposta-orcamental-ate-2034/"
-     ],
-     [
-      "2026-10-10 12:42",
-      "Executive Digest",
-      "Parlamento Europeu critica proposta \"pouco ambiciosa\" da Irlanda para orçamento da UE",
-      "https://executivedigest.sapo.pt/parlamento-europeu-critica-proposta-pouco-ambiciosa-da-irlanda-para-orcamento-da-ue/"
-     ],
-     [
-      "2026-10-10 11:56",
-      "ECO",
-      "Comissão e países divididos sobre cortes e prioridades no orçamento da UE. O que se segue?",
-      "https://eco.sapo.pt/2026/10/10/comissao-e-paises-divididos-sobre-cortes-e-prioridades-no-orcamento-da-ue-o-que-se-segue/"
-     ],
-     [
-      "2026-10-10 11:56",
-      "Diário de Notícias",
-      "Irlanda quer fechar orçamento da UE até ao Natal com cortes de 8%",
-      "https://www.dn.pt/internacional/irlanda-quer-fechar-oramento-da-ue-at-ao-natal-com-cortes-de-8"
-     ],
-     [
-      "2026-10-10 11:51",
-      "Executive Digest",
-      "Portugal QFP",
-      "https://executivedigest.sapo.pt/tag/portugal-qfp/"
-     ],
-     [
-      "2026-10-10 10:47",
-      "Notícias ao Minuto",
-      "Presidência irlandesa propõe cortes de 8% no orçamento da UE até 2034",
-      "https://www.noticiasaominuto.com/null/3064696/presidencia-irlandesa-propoe-cortes-de-8-no-orcamento-da-ue-ate-2034#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-10 10:32",
-      "Observador",
-      "Partidos divididos sobre orçamento da UE",
-      "https://observador.pt/2026/10/10/do-ataque-a-soberania-aos-gastos-em-armamento-assim-veem-os-partidos-o-orcamento-da-ue/"
-     ],
-     [
-      "2026-10-10 10:32",
-      "Observador",
-      "Do ataque à soberania aos gastos em armamento assim veem os partidos o orçamento da UE",
-      "https://observador.pt/2026/10/10/do-ataque-a-soberania-aos-gastos-em-armamento-assim-veem-os-partidos-o-orcamento-da-ue/"
-     ],
-     [
-      "2026-10-10 08:22",
-      "CNN Portugal",
-      "Do ataque à soberania aos gastos em armamento. Como os partidos portugueses olham para o orçamento da UE",
-      "https://cnnportugal.iol.pt/europa/uniao-europeia/do-ataque-a-soberania-aos-gastos-em-armamento-como-os-partidos-portugueses-olham-para-o-orcamento-da-ue/20261010/6ac9e6a9d34e9a786e75b9f4"
      ]
     ]
    },
    "varrimento": "2026-12-09-48901-grupo-de-trabalho-de-escrut-nio-de-iniciati"
-  },
-  {
-   "tema": "Reconhecimento de qualificações de médicos dentistas na UE",
-   "data": "2026-12-09",
-   "hora": "14h00",
-   "interveniente": "",
-   "tipoLabel": "Comissão de Assuntos Europeus · Reunião n.º 67 · Sala 8",
-   "resumo": "Audiência ao Bastonário da Ordem dos Médicos Dentistas para avaliar o impacto da proposta de diretiva europeia sobre o reconhecimento de qualificações profissionais. Discussão sobre desafios e oportunidades para os profissionais de saúde em Portugal.",
-   "ordemTrabalhos": "Parte I \n Audiência ao Bastonário da Ordem dos Médicos Dentistas, Miguel Pavão\n [no âmbito do processo de escrutínio da COM(2026) 990 – Proposta de DIRETIVA DO PARLAMENTO EUROPEU E DO CONSELHO relativa ao reconhecimento de qualificações dos nacionais de países terceiros]\n Parte II \n Informações\n Grupo de Trabalho – Escrutínio de Iniciativas Europeias\n Discussão, nos termos do n.º 1 e 2 do artigo 128.º do RAR, dos seguintes Projetos de Resolução:\n a) Projeto de Resolução n.º 1176/XVI/1.ª (L) – Recomenda ao Governo que defenda, no quadro da UE, o fim da comercialização de produtos provenientes de colonatos israelitas na Europa, em conformidade com o direito internacional\n b) Projeto de Resolução n.º 1199/XVII/1.ª (L) – Pelo fim da comercialização dos Israel Bonds na União Europeia\n Apreciação e votação de pareceres da CAE no âmbito do escrutínio de iniciativas europeias:\n a) COM(2026) 990 – Proposta de DIRETIVA DO PARLAMENTO EUROPEU E DO CONSELHO relativa ao reconhecimento de qualificações dos nacionais de países terceiros – Relatório da 10.ª CTSSI\n Autora de Parecer: Deputada Patrícia Almeida (CH)\n Iniciativa sinalizada pela CAE: Prazo de envio – 16/12/2026\n b) COM(2026) 484 – Proposta de DECISÃO DO CONSELHO relativa à celebração do Acordo-Quadro entre a União Europeia e os Estados Unidos da América sobre o intercâmbio recíproco de informações para efeitos de verificação da identidade, controlo e investigações de segurança, no que respeita aos procedimentos na fronteira e aos pedidos de autorização de viagem e de vistos – Relatório da 1.ª CACDLG\n COM(2026) 485 – Proposta de DECISÃO DO CONSELHO relativa à assinatura do Acordo-Quadro entre a União Europeia e os Estados Unidos da América sobre o intercâmbio recíproco de informações para efeitos de verificação da identidade, controlo e investigações de segurança, no que respeita aos procedimentos na fronteira e aos pedidos de autorização de viagem e de vistos – Relatório da 1.ª CACDLG\n Autor de Parecer: Deputado Jorge Miguel Teixeira (IL)\n Outros assuntos\n Apreciação e votação da ata n.º 55, de 10 de setembro de 2026",
-   "orgao": "Comissão de Assuntos Europeus",
-   "id_ar": 48918,
-   "chave": "ar-48918",
-   "dataLabel": "quarta, 9 dez",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "uo": [
-    "DACDP",
-    "DAPL",
-    "DCIRI"
-   ],
-   "pertinencia": "Imediato",
-   "criterio": [
-    "«assuntos europeus» (DACDP)",
-    "«diretiva» (DAPL)",
-    "«união europeia» (DCIRI)",
-    "comissão acompanhada pela área (apoio da UPE à DCIRI em assuntos europeus) → Imediato",
-    "dossier acompanhado: Vistos (UPE-2026-001) → Vigilância"
-   ],
-   "periodo": "Tarde",
-   "ligacoes": [
-    {
-     "titulo": "Agenda parlamentar",
-     "url": "https://www.parlamento.pt/sites/com/XVIILeg/4CAE/Paginas/default.aspx"
-    }
-   ],
-   "novo": "2026-12-05",
-   "amalia": {
-    "assunto": "Reconhecimento de qualificações de médicos dentistas na UE",
-    "resumo": "Audiência ao Bastonário da Ordem dos Médicos Dentistas para avaliar o impacto da proposta de diretiva europeia sobre o reconhecimento de qualificações profissionais. Discussão sobre desafios e oportunidades para os profissionais de saúde em Portugal.",
-    "uo": [
-     "DAPL",
-     "UPE"
-    ],
-    "justificacao": "A DAPL acompanha a tramitação legislativa da diretiva, enquanto a UPE fornece dados estatísticos sobre profissionais de saúde e impacto setorial.",
-    "expressoes": [
-     "COM(2026) 990",
-     "Diretiva Qualificações",
-     "Ordem dos Médicos Dentistas",
-     "Bastonário Miguel Pavão",
-     "Diretiva Europeia"
-    ]
-   },
-   "expressoes": [
-    "COM(2026) 990",
-    "Diretiva Qualificações",
-    "Ordem dos Médicos Dentistas",
-    "Bastonário Miguel Pavão"
-   ],
-   "cobertura": {
-    "n": 4,
-    "n7": 0,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-12-09",
-    "metodo": "expressoes",
-    "ultima": "2026-11-09 13:40",
-    "ultimas": [
-     {
-      "data": "2026-11-09",
-      "fonte": "Observador",
-      "titulo": "OE2027. Dentistas querem 7,2 milhões para saúde oral",
-      "url": "https://observador.pt/2026/11/09/oe2027-dentistas-querem-72-milhoes-para-saude-oral-e-respostas-de-proximidade/"
-     },
-     {
-      "data": "2026-11-09",
-      "fonte": "Healthnews",
-      "titulo": "Dentistas pedem 7,2 milhões ao OE2027 para tratar quem fica de fora",
-      "url": "https://healthnews.pt/2026/11/09/dentistas-pedem-72-milhoes-ao-oe2027-para-tratar-quem-fica-de-fora/#utm_source=rss&utm_medium=rss&utm_campaign=dentistas-pedem-72-milhoes-ao-oe2027-para-tratar-quem-fica-de-fora"
-     },
-     {
-      "data": "2026-11-09",
-      "fonte": "RTP Notícias",
-      "titulo": "Dentistas querem 7,2 milhões para saúde oral e respostas de proximidade",
-      "url": "https://www.rtp.pt/noticias/pais/dentistas-querem-7-2-milhoes-para-saude-oral-e-respostas-de-proximidade_n1777860"
-     }
-    ],
-    "todas": [
-     [
-      "2026-11-09 13:40",
-      "Observador",
-      "OE2027. Dentistas querem 7,2 milhões para saúde oral",
-      "https://observador.pt/2026/11/09/oe2027-dentistas-querem-72-milhoes-para-saude-oral-e-respostas-de-proximidade/"
-     ],
-     [
-      "2026-11-09 13:28",
-      "Healthnews",
-      "Dentistas pedem 7,2 milhões ao OE2027 para tratar quem fica de fora",
-      "https://healthnews.pt/2026/11/09/dentistas-pedem-72-milhoes-ao-oe2027-para-tratar-quem-fica-de-fora/#utm_source=rss&utm_medium=rss&utm_campaign=dentistas-pedem-72-milhoes-ao-oe2027-para-tratar-quem-fica-de-fora"
-     ],
-     [
-      "2026-11-09 12:58",
-      "RTP Notícias",
-      "Dentistas querem 7,2 milhões para saúde oral e respostas de proximidade",
-      "https://www.rtp.pt/noticias/pais/dentistas-querem-7-2-milhoes-para-saude-oral-e-respostas-de-proximidade_n1777860"
-     ],
-     [
-      "2026-11-09 12:55",
-      "Diário de Notícias",
-      "OE2027: Ordem dos Médicos Dentistas propõe financiamento de 7,2 milhões de euros para reforçar saúde oral",
-      "http://dinheirovivo.dn.pt/economia/oe2027-ordem-dos-mdicos-dentistas-prope-financiamento-de-72-milhes-de-euros-para-reforar-sade-oral"
-     ]
-    ]
-   },
-   "varrimento": "2026-12-09-48918-reconhecimento-de-qualifica-es-de-m-dicos-d"
   },
   {
    "tema": "Audição de peticionários — Petição n.º 210/XVI/1, contra a unidade de biometano da Gasdaterra (Torres Novas)",
@@ -8756,7 +8515,7 @@
     "n7": 3,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-09 18:50",
     "ultimas": [
@@ -8911,6 +8670,121 @@
    "varrimento": "2026-12-09-48926-audi-o-de-peticion-rios-peti-o-n-210-xvi-1"
   },
   {
+   "tema": "Reconhecimento de qualificações de médicos dentistas na UE",
+   "data": "2026-12-09",
+   "hora": "14h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Assuntos Europeus · Reunião n.º 67 · Sala 8",
+   "resumo": "Audiência ao Bastonário da Ordem dos Médicos Dentistas para avaliar o impacto da proposta de diretiva europeia sobre o reconhecimento de qualificações profissionais. Discussão sobre desafios e oportunidades para os profissionais de saúde em Portugal.",
+   "ordemTrabalhos": "Parte I \n Audiência ao Bastonário da Ordem dos Médicos Dentistas, Miguel Pavão\n [no âmbito do processo de escrutínio da COM(2026) 990 – Proposta de DIRETIVA DO PARLAMENTO EUROPEU E DO CONSELHO relativa ao reconhecimento de qualificações dos nacionais de países terceiros]\n Parte II \n Informações\n Grupo de Trabalho – Escrutínio de Iniciativas Europeias\n Discussão, nos termos do n.º 1 e 2 do artigo 128.º do RAR, dos seguintes Projetos de Resolução:\n a) Projeto de Resolução n.º 1176/XVI/1.ª (L) – Recomenda ao Governo que defenda, no quadro da UE, o fim da comercialização de produtos provenientes de colonatos israelitas na Europa, em conformidade com o direito internacional\n b) Projeto de Resolução n.º 1199/XVII/1.ª (L) – Pelo fim da comercialização dos Israel Bonds na União Europeia\n Apreciação e votação de pareceres da CAE no âmbito do escrutínio de iniciativas europeias:\n a) COM(2026) 990 – Proposta de DIRETIVA DO PARLAMENTO EUROPEU E DO CONSELHO relativa ao reconhecimento de qualificações dos nacionais de países terceiros – Relatório da 10.ª CTSSI\n Autora de Parecer: Deputada Patrícia Almeida (CH)\n Iniciativa sinalizada pela CAE: Prazo de envio – 16/12/2026\n b) COM(2026) 484 – Proposta de DECISÃO DO CONSELHO relativa à celebração do Acordo-Quadro entre a União Europeia e os Estados Unidos da América sobre o intercâmbio recíproco de informações para efeitos de verificação da identidade, controlo e investigações de segurança, no que respeita aos procedimentos na fronteira e aos pedidos de autorização de viagem e de vistos – Relatório da 1.ª CACDLG\n COM(2026) 485 – Proposta de DECISÃO DO CONSELHO relativa à assinatura do Acordo-Quadro entre a União Europeia e os Estados Unidos da América sobre o intercâmbio recíproco de informações para efeitos de verificação da identidade, controlo e investigações de segurança, no que respeita aos procedimentos na fronteira e aos pedidos de autorização de viagem e de vistos – Relatório da 1.ª CACDLG\n Autor de Parecer: Deputado Jorge Miguel Teixeira (IL)\n Outros assuntos\n Apreciação e votação da ata n.º 55, de 10 de setembro de 2026",
+   "orgao": "Comissão de Assuntos Europeus",
+   "id_ar": 48918,
+   "chave": "ar-48918",
+   "dataLabel": "quarta, 9 dez",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "DACDP",
+    "DAPL",
+    "DCIRI"
+   ],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "«assuntos europeus» (DACDP)",
+    "«diretiva» (DAPL)",
+    "«união europeia» (DCIRI)",
+    "comissão acompanhada pela área (apoio da UPE à DCIRI em assuntos europeus) → Imediato",
+    "dossier acompanhado: Vistos (UPE-2026-001) → Vigilância"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/4CAE/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-05",
+   "amalia": {
+    "assunto": "Reconhecimento de qualificações de médicos dentistas na UE",
+    "resumo": "Audiência ao Bastonário da Ordem dos Médicos Dentistas para avaliar o impacto da proposta de diretiva europeia sobre o reconhecimento de qualificações profissionais. Discussão sobre desafios e oportunidades para os profissionais de saúde em Portugal.",
+    "uo": [
+     "DAPL",
+     "UPE"
+    ],
+    "justificacao": "A DAPL acompanha a tramitação legislativa da diretiva, enquanto a UPE fornece dados estatísticos sobre profissionais de saúde e impacto setorial.",
+    "expressoes": [
+     "COM(2026) 990",
+     "Diretiva Qualificações",
+     "Ordem dos Médicos Dentistas",
+     "Bastonário Miguel Pavão",
+     "Diretiva Europeia"
+    ]
+   },
+   "expressoes": [
+    "COM(2026) 990",
+    "Diretiva Qualificações",
+    "Ordem dos Médicos Dentistas",
+    "Bastonário Miguel Pavão"
+   ],
+   "cobertura": {
+    "n": 4,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-10",
+    "metodo": "expressoes",
+    "ultima": "2026-11-09 13:40",
+    "ultimas": [
+     {
+      "data": "2026-11-09",
+      "fonte": "Observador",
+      "titulo": "OE2027. Dentistas querem 7,2 milhões para saúde oral",
+      "url": "https://observador.pt/2026/11/09/oe2027-dentistas-querem-72-milhoes-para-saude-oral-e-respostas-de-proximidade/"
+     },
+     {
+      "data": "2026-11-09",
+      "fonte": "Healthnews",
+      "titulo": "Dentistas pedem 7,2 milhões ao OE2027 para tratar quem fica de fora",
+      "url": "https://healthnews.pt/2026/11/09/dentistas-pedem-72-milhoes-ao-oe2027-para-tratar-quem-fica-de-fora/#utm_source=rss&utm_medium=rss&utm_campaign=dentistas-pedem-72-milhoes-ao-oe2027-para-tratar-quem-fica-de-fora"
+     },
+     {
+      "data": "2026-11-09",
+      "fonte": "RTP Notícias",
+      "titulo": "Dentistas querem 7,2 milhões para saúde oral e respostas de proximidade",
+      "url": "https://www.rtp.pt/noticias/pais/dentistas-querem-7-2-milhoes-para-saude-oral-e-respostas-de-proximidade_n1777860"
+     }
+    ],
+    "todas": [
+     [
+      "2026-11-09 13:40",
+      "Observador",
+      "OE2027. Dentistas querem 7,2 milhões para saúde oral",
+      "https://observador.pt/2026/11/09/oe2027-dentistas-querem-72-milhoes-para-saude-oral-e-respostas-de-proximidade/"
+     ],
+     [
+      "2026-11-09 13:28",
+      "Healthnews",
+      "Dentistas pedem 7,2 milhões ao OE2027 para tratar quem fica de fora",
+      "https://healthnews.pt/2026/11/09/dentistas-pedem-72-milhoes-ao-oe2027-para-tratar-quem-fica-de-fora/#utm_source=rss&utm_medium=rss&utm_campaign=dentistas-pedem-72-milhoes-ao-oe2027-para-tratar-quem-fica-de-fora"
+     ],
+     [
+      "2026-11-09 12:58",
+      "RTP Notícias",
+      "Dentistas querem 7,2 milhões para saúde oral e respostas de proximidade",
+      "https://www.rtp.pt/noticias/pais/dentistas-querem-7-2-milhoes-para-saude-oral-e-respostas-de-proximidade_n1777860"
+     ],
+     [
+      "2026-11-09 12:55",
+      "Diário de Notícias",
+      "OE2027: Ordem dos Médicos Dentistas propõe financiamento de 7,2 milhões de euros para reforçar saúde oral",
+      "http://dinheirovivo.dn.pt/economia/oe2027-ordem-dos-mdicos-dentistas-prope-financiamento-de-72-milhes-de-euros-para-reforar-sade-oral"
+     ]
+    ]
+   },
+   "varrimento": "2026-12-09-48918-reconhecimento-de-qualifica-es-de-m-dicos-d"
+  },
+  {
    "tema": "Prémio Direitos Humanos 2026",
    "data": "2026-12-10",
    "hora": "12h00",
@@ -8947,7 +8821,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-07 16:57",
     "ultimas": [
@@ -9049,7 +8923,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "2026-11-30 07:01",
     "ultimas": [
@@ -9132,9 +9006,9 @@
    "cobertura": {
     "n": 9,
     "n7": 3,
-    "n7ant": 2,
+    "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-09 18:54",
     "ultimas": [
@@ -9275,9 +9149,9 @@
    "cobertura": {
     "n": 77,
     "n7": 2,
-    "n7ant": 10,
+    "n7ant": 9,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "2026-12-09 14:33",
     "ultimas": [
@@ -9802,7 +9676,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "2026-12-07 16:30",
     "ultimas": [
@@ -9850,7 +9724,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9886,7 +9760,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9926,10 +9800,10 @@
    "novo": "2026-12-05",
    "cobertura": {
     "n": 3,
-    "n7": 2,
-    "n7ant": 1,
+    "n7": 1,
+    "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "2026-12-08 03:27",
     "ultimas": [
@@ -10010,7 +9884,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10045,7 +9919,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10080,42 +9954,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
-    "metodo": "palavras",
-    "ultima": "",
-    "ultimas": [],
-    "todas": []
-   }
-  },
-  {
-   "tema": "Audiências do Grupo Parlamentar do CH",
-   "data": "2026-12-09",
-   "hora": "11h00",
-   "interveniente": "",
-   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "11h00 – Comissão de Trabalhadores da Unidade Local de Saúde da Região de Aveiro (ULSRA)",
-   "ordemTrabalhos": "11h00 – Comissão de Trabalhadores da Unidade Local de Saúde da Região de Aveiro (ULSRA)",
-   "orgao": "Audiências do Grupo Parlamentar do CH",
-   "id_ar": 48936,
-   "chave": "ar-48936",
-   "dataLabel": "quarta, 9 dez",
-   "tipo": [
-    "Grupos Parlamentares / Partidos / DURP / Ninsc"
-   ],
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "periodo": "Manhã",
-   "ligacoes": [],
-   "novo": "2026-12-07",
-   "cobertura": {
-    "n": 0,
-    "n7": 0,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10155,7 +9994,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "2026-12-09 16:18",
     "ultimas": [
@@ -10175,6 +10014,213 @@
      ]
     ]
    }
+  },
+  {
+   "tema": "Audiências do Grupo Parlamentar do CH",
+   "data": "2026-12-09",
+   "hora": "11h00",
+   "interveniente": "",
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "11h00 – Comissão de Trabalhadores da Unidade Local de Saúde da Região de Aveiro (ULSRA)",
+   "ordemTrabalhos": "11h00 – Comissão de Trabalhadores da Unidade Local de Saúde da Região de Aveiro (ULSRA)",
+   "orgao": "Audiências do Grupo Parlamentar do CH",
+   "id_ar": 48936,
+   "chave": "ar-48936",
+   "dataLabel": "quarta, 9 dez",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [],
+   "novo": "2026-12-07",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-10",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Comissão de Cultura, Comunicação, Juventude e Desporto",
+   "data": "2026-12-09",
+   "hora": "11h30",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Cultura, Comunicação, Juventude e Desporto · Reunião n.º 60 · Sala 10",
+   "resumo": "I PARTE \n Audiência à Associação dos Escoteiros de Portugal, sobre a atribuição do Estatuto de Utilidade Pública à Associação. \n II PARTE \n Informações.\n Apreciação e votação das atas das reuniões de 2 e 3 de dezembro de 2026\n Apreciação e votação na especialidade:\n Projeto de resolução n.º 1209/XVI",
+   "ordemTrabalhos": "I PARTE \n Audiência à Associação dos Escoteiros de Portugal, sobre a atribuição do Estatuto de Utilidade Pública à Associação. \n II PARTE \n Informações.\n Apreciação e votação das atas das reuniões de 2 e 3 de dezembro de 2026\n Apreciação e votação na especialidade:\n Projeto de resolução n.º 1209/XVII (1.ª) (CH) - Recomenda ao Governo a realização de uma auditoria abrangente à RTP e o acompanhamento reforçado do aumento de capital de 20 milhões de euros\n Projeto de resolução n.º 1250/XVII (2.ª) (PS) - Pela defesa, valorização e sustentabilidade do serviço público de rádio e de televisão\n Projeto de resolução n.º 1267/XVII (2.ª) (PSD) - Pela sustentabilidade, modernização e adequação do serviço público de media.\n Apreciação e votação do relatório da proposta de lei n.º 104XVII (1.ª) - Estabelece o regime jurídico do associativismo jovem:\n Deputado Relator: Alfredo Maia (PCP)\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia da República, do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalísticos\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia a República, do Projeto de resolução n.º 1237/XVII (2.ª) (CH) - Recomenda ao Governo a aprovação de um programa nacional de salvaguarda do vitral histórico português.\n Apreciação e votação do relatório final da petição n.º 235XVII (2.ª) - Honras de Panteão Nacional a Luísa Todi - A cantora de todas as centúrias:\n Deputada Relatora: Joana Seabra (PSD)\n Votação do projeto de voto n.º 838/XVII (2.ª) (CH) - De congratulação ao Sporting Clube de Portugal pela conquista da Taça Intercontinental de futsal.\n Votação do texto de fusão:\n Projeto de voto n.º 831/XVII (2.ª) (PSD) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial;\n Projeto de voto n.º 845/XVII (2.ª) (PS) - De saudação pela celebração dos 40 anos da classificação do Centro Histórico de Évora como Património Mundial da UNESCO;\n Projeto de voto n.º 846/XVII (2.ª) (PCP) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial pela UNESCO\n Projeto de voto n.º 850/XVII (2.ª) (CH) - De saudação pelo 40.º aniversário da inscrição do Centro Histórico de Évora na Lista do Património Mundial.\n Outros assuntos",
+   "orgao": "Comissão de Cultura, Comunicação, Juventude e Desporto",
+   "id_ar": 48927,
+   "chave": "ar-48927",
+   "dataLabel": "quarta, 9 dez",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "DAPL",
+    "UPE"
+   ],
+   "pertinencia": "Registo",
+   "criterio": [
+    "«proposta de lei» (DAPL)",
+    "«rtp» (UPE)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/12CCCJD/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-05",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-10",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Reforço da negociação coletiva e pensões",
+   "data": "2026-12-09",
+   "hora": "11h30",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Trabalho, Segurança Social e Inclusão · Reunião n.º 80 · Sala 3",
+   "resumo": "1. Apreciação e votação das atas das reuniões n.ºs 78 e 79, de 2 e 3 de dezembro de 2026;\n 2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação ",
+   "ordemTrabalhos": "1. Apreciação e votação das atas das reuniões n.ºs 78 e 79, de 2 e 3 de dezembro de 2026;\n 2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n - Projeto de Lei n.º 370/XVII/1.ª (BE) - Reforça a negociação coletiva, repõe o princípio do tratamento mais favorável do trabalhador e revoga o regime da caducidade da contratação coletiva (24.ª alteração ao Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro) ;\n Relatora: Deputada Catarina Salgueiro (CH)\n - Projeto de Lei n.º 783/XVII/2.ª (PCP) - Cria o subsídio de alimentação no setor privado ;\n Relator: Deputado Miguel Cabrita (PS)\n 4. Discussão e votação, na especialidade, das seguintes iniciativas:\n A) Projeto de Resolução n.º 1162/XVII/2.ª (CDS-PP) - Recomenda ao Governo que introduza mecanismos de reforma a tempo parcial que permitam prolongar a vida ativa, continuar a trabalhar e a acumular rendimentos do trabalho e de pensões e Projeto de Resolução n.º 1293/XVII/2.ª (L) - Recomenda ao Governo o desenvolvimento de um modelo de reforma parcial, priorizando trabalhadores por turnos e com trabalho noturno ;\n B) Projeto de Resolução n.º 1300/XVII/2.ª (BE) - Aumento das pensões através da incorporação do suplemento extraordinário ;\n 5. Fixação da redação final, nos termos do artigo 156.º do RAR, do texto relativo ao Projeto de Resolução n.º 1283/XVII/2.ª (JPP) — Recomenda ao Governo que promova o teletrabalho sempre que possível para reduzir os encargos com combustíveis ;\n 6. Discussão e votação da admissibilidade das seguintes petições:\n - Petição n.º 268/XVII/2.ª — Pedido de Preservação do CRPG – Centro de Reabilitação Profissional e da Resposta Especializada às Pessoas com Deficiências e Incapacidades Adquiridas , da iniciativa de Ana Raquel da Silva Almeida e outros, com 3.465 assinaturas;\n Relator: Grupo Parlamentar do CH\n - Petição n.º 271/XVII/2.ª — Pela igualdade de tratamento no cálculo das pensões de aposentação entre a PSP e a GNR , da iniciativa de Alberto Mário Lima Ferreira e outros, com 2.592 assinaturas;\n Relator: Grupo Parlamentar do PS\n 7. Discussão e votação do requerimento apresentado pelo Grupo Parlamentar do PCP para audição, com carácter de urgência, da Senhora Ministra do Trabalho, Solidariedade e Segurança Social , da Senhora Secretária de Estado para a Inclusão e do Senhor Presidente do Conselho Diretivo do Instituto de Segurança Social, I.P. , sobre a demora nas respostas aos pedidos de subsídio de educação especial;\n 8. Outros assuntos.",
+   "orgao": "Comissão de Trabalho, Segurança Social e Inclusão",
+   "id_ar": 48924,
+   "chave": "ar-48924",
+   "dataLabel": "quarta, 9 dez",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "UPE"
+   ],
+   "pertinencia": "Vigilância",
+   "criterio": [
+    "«pensões» (UPE)",
+    "requerimento de audição de membro do Governo (Ministra do Trabalho; Secretária de Estado para a Inclusão) → Vigilância",
+    "expressões de pesquisa revistas pela UPE"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-05",
+   "expressoes": [
+    "negociação coletiva",
+    "contratação coletiva",
+    "Código do Trabalho"
+   ],
+   "cobertura": {
+    "n": 9,
+    "n7": 0,
+    "n7ant": 1,
+    "dias": 60,
+    "ref": "2026-12-10",
+    "metodo": "expressoes",
+    "ultima": "2026-12-03 12:30",
+    "ultimas": [
+     {
+      "data": "2026-12-03",
+      "fonte": "Jornal de Negócios",
+      "titulo": "Cristina Romariz: IA? \"Código do Trabalho está pensado num modelo muito fabril\"",
+      "url": "https://www.jornaldenegocios.pt/economia/justica/lex/detalhe/cristina-romariz-ia-codigo-do-trabalho-esta-pensado-num-modelo-muito-fabril"
+     },
+     {
+      "data": "2026-11-19",
+      "fonte": "Healthnews",
+      "titulo": "TSDT voltam à greve com concentrações em Lisboa, Madeira e Açores",
+      "url": "https://healthnews.pt/2026/11/19/tsdt-voltam-a-greve-com-concentracoes-em-lisboa-madeira-e-acores/#utm_source=rss&utm_medium=rss&utm_campaign=tsdt-voltam-a-greve-com-concentracoes-em-lisboa-madeira-e-acores"
+     },
+     {
+      "data": "2026-11-17",
+      "fonte": "ECO",
+      "titulo": "Da semana de quatro dias aos salários da Função Pública, as propostas da oposição para quem trabalha",
+      "url": "https://eco.sapo.pt/2026/11/17/da-semana-de-quatro-dias-aos-salarios-da-funcao-publica-as-propostas-da-oposicao-para-quem-trabalha/"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-03 12:30",
+      "Jornal de Negócios",
+      "Cristina Romariz: IA? \"Código do Trabalho está pensado num modelo muito fabril\"",
+      "https://www.jornaldenegocios.pt/economia/justica/lex/detalhe/cristina-romariz-ia-codigo-do-trabalho-esta-pensado-num-modelo-muito-fabril"
+     ],
+     [
+      "2026-11-19 07:08",
+      "Healthnews",
+      "TSDT voltam à greve com concentrações em Lisboa, Madeira e Açores",
+      "https://healthnews.pt/2026/11/19/tsdt-voltam-a-greve-com-concentracoes-em-lisboa-madeira-e-acores/#utm_source=rss&utm_medium=rss&utm_campaign=tsdt-voltam-a-greve-com-concentracoes-em-lisboa-madeira-e-acores"
+     ],
+     [
+      "2026-11-17 07:03",
+      "ECO",
+      "Da semana de quatro dias aos salários da Função Pública, as propostas da oposição para quem trabalha",
+      "https://eco.sapo.pt/2026/11/17/da-semana-de-quatro-dias-aos-salarios-da-funcao-publica-as-propostas-da-oposicao-para-quem-trabalha/"
+     ],
+     [
+      "2026-11-07 04:15",
+      "Observador",
+      "4h. Carneiro. Governo deve deixar renda moderada",
+      "https://observador.pt/programas/noticiario/as-noticias-das-4h-2452/"
+     ],
+     [
+      "2026-10-31 13:58",
+      "Observador",
+      "Fenprof faz queixa do Governo à Provedora de Justiça",
+      "https://observador.pt/2026/10/31/fenprof-apresenta-queixa-a-provedora-de-justica-apos-desrespeito-do-governo/"
+     ],
+     [
+      "2026-10-31 12:58",
+      "RTP Notícias",
+      "Fenprof apresenta queixa à Provedora de Justiça após \"desrespeito\" do Governo",
+      "https://www.rtp.pt/noticias/pais/fenprof-apresenta-queixa-a-provedora-de-justica-apos-desrespeito-do-governo_n1775826"
+     ],
+     [
+      "2026-10-25 16:36",
+      "Jornal de Negócios",
+      "Armindo Monteiro: “Sem compromisso não vale a pena retomar revisão do código laboral”",
+      "https://www.jornaldenegocios.pt/economia/emprego/detalhe/armindo-monteiro-sem-compromisso-nao-vale-a-pena-retomar-revisao-do-codigo-laboral"
+     ],
+     [
+      "2026-10-20 20:13",
+      "ECO",
+      "Trabalhadores em ‘lay-off’ caem 12% em setembro e voltam a ficar abaixo dos 4.000",
+      "https://eco.sapo.pt/2026/10/20/trabalhadores-em-lay-off-caem-12-em-setembro-e-voltam-a-ficar-abaixo-dos-4-000/"
+     ],
+     [
+      "2026-10-20 13:38",
+      "ECO",
+      "Habitação: CIP critica “minoria ruidosa” e diz que “a rua não resolve” e “não aproxima”",
+      "https://eco.sapo.pt/2026/10/20/habitacao-cip-critica-minoria-ruidosa-e-diz-que-a-rua-nao-resolve-e-nao-aproxima/"
+     ]
+    ]
+   },
+   "expressoesFixas": true,
+   "expressoesRevistas": true,
+   "varrimento": "2026-12-09-48924-refor-o-da-negocia-o-coletiva-e-pens-es",
+   "alterado": "2026-12-07"
   },
   {
    "tema": "Comissão de Defesa Nacional",
@@ -10209,7 +10255,7 @@
     "n7": 2,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "2026-12-08 18:53",
     "ultimas": [
@@ -10309,202 +10355,6 @@
    }
   },
   {
-   "tema": "Reforço da negociação coletiva e pensões",
-   "data": "2026-12-09",
-   "hora": "11h30",
-   "interveniente": "",
-   "tipoLabel": "Comissão de Trabalho, Segurança Social e Inclusão · Reunião n.º 80 · Sala 3",
-   "resumo": "1. Apreciação e votação das atas das reuniões n.ºs 78 e 79, de 2 e 3 de dezembro de 2026;\n 2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação ",
-   "ordemTrabalhos": "1. Apreciação e votação das atas das reuniões n.ºs 78 e 79, de 2 e 3 de dezembro de 2026;\n 2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n - Projeto de Lei n.º 370/XVII/1.ª (BE) - Reforça a negociação coletiva, repõe o princípio do tratamento mais favorável do trabalhador e revoga o regime da caducidade da contratação coletiva (24.ª alteração ao Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro) ;\n Relatora: Deputada Catarina Salgueiro (CH)\n - Projeto de Lei n.º 783/XVII/2.ª (PCP) - Cria o subsídio de alimentação no setor privado ;\n Relator: Deputado Miguel Cabrita (PS)\n 4. Discussão e votação, na especialidade, das seguintes iniciativas:\n A) Projeto de Resolução n.º 1162/XVII/2.ª (CDS-PP) - Recomenda ao Governo que introduza mecanismos de reforma a tempo parcial que permitam prolongar a vida ativa, continuar a trabalhar e a acumular rendimentos do trabalho e de pensões e Projeto de Resolução n.º 1293/XVII/2.ª (L) - Recomenda ao Governo o desenvolvimento de um modelo de reforma parcial, priorizando trabalhadores por turnos e com trabalho noturno ;\n B) Projeto de Resolução n.º 1300/XVII/2.ª (BE) - Aumento das pensões através da incorporação do suplemento extraordinário ;\n 5. Fixação da redação final, nos termos do artigo 156.º do RAR, do texto relativo ao Projeto de Resolução n.º 1283/XVII/2.ª (JPP) — Recomenda ao Governo que promova o teletrabalho sempre que possível para reduzir os encargos com combustíveis ;\n 6. Discussão e votação da admissibilidade das seguintes petições:\n - Petição n.º 268/XVII/2.ª — Pedido de Preservação do CRPG – Centro de Reabilitação Profissional e da Resposta Especializada às Pessoas com Deficiências e Incapacidades Adquiridas , da iniciativa de Ana Raquel da Silva Almeida e outros, com 3.465 assinaturas;\n Relator: Grupo Parlamentar do CH\n - Petição n.º 271/XVII/2.ª — Pela igualdade de tratamento no cálculo das pensões de aposentação entre a PSP e a GNR , da iniciativa de Alberto Mário Lima Ferreira e outros, com 2.592 assinaturas;\n Relator: Grupo Parlamentar do PS\n 7. Discussão e votação do requerimento apresentado pelo Grupo Parlamentar do PCP para audição, com carácter de urgência, da Senhora Ministra do Trabalho, Solidariedade e Segurança Social , da Senhora Secretária de Estado para a Inclusão e do Senhor Presidente do Conselho Diretivo do Instituto de Segurança Social, I.P. , sobre a demora nas respostas aos pedidos de subsídio de educação especial;\n 8. Outros assuntos.",
-   "orgao": "Comissão de Trabalho, Segurança Social e Inclusão",
-   "id_ar": 48924,
-   "chave": "ar-48924",
-   "dataLabel": "quarta, 9 dez",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "uo": [
-    "UPE"
-   ],
-   "pertinencia": "Vigilância",
-   "criterio": [
-    "«pensões» (UPE)",
-    "requerimento de audição de membro do Governo (Ministra do Trabalho; Secretária de Estado para a Inclusão) → Vigilância",
-    "expressões de pesquisa revistas pela UPE"
-   ],
-   "periodo": "Manhã",
-   "ligacoes": [
-    {
-     "titulo": "Agenda parlamentar",
-     "url": "https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx"
-    }
-   ],
-   "novo": "2026-12-05",
-   "expressoes": [
-    "negociação coletiva",
-    "contratação coletiva",
-    "Código do Trabalho"
-   ],
-   "cobertura": {
-    "n": 13,
-    "n7": 1,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-12-09",
-    "metodo": "expressoes",
-    "ultima": "2026-12-03 12:30",
-    "ultimas": [
-     {
-      "data": "2026-12-03",
-      "fonte": "Jornal de Negócios",
-      "titulo": "Cristina Romariz: IA? \"Código do Trabalho está pensado num modelo muito fabril\"",
-      "url": "https://www.jornaldenegocios.pt/economia/justica/lex/detalhe/cristina-romariz-ia-codigo-do-trabalho-esta-pensado-num-modelo-muito-fabril"
-     },
-     {
-      "data": "2026-11-19",
-      "fonte": "Healthnews",
-      "titulo": "TSDT voltam à greve com concentrações em Lisboa, Madeira e Açores",
-      "url": "https://healthnews.pt/2026/11/19/tsdt-voltam-a-greve-com-concentracoes-em-lisboa-madeira-e-acores/#utm_source=rss&utm_medium=rss&utm_campaign=tsdt-voltam-a-greve-com-concentracoes-em-lisboa-madeira-e-acores"
-     },
-     {
-      "data": "2026-11-17",
-      "fonte": "ECO",
-      "titulo": "Da semana de quatro dias aos salários da Função Pública, as propostas da oposição para quem trabalha",
-      "url": "https://eco.sapo.pt/2026/11/17/da-semana-de-quatro-dias-aos-salarios-da-funcao-publica-as-propostas-da-oposicao-para-quem-trabalha/"
-     }
-    ],
-    "todas": [
-     [
-      "2026-12-03 12:30",
-      "Jornal de Negócios",
-      "Cristina Romariz: IA? \"Código do Trabalho está pensado num modelo muito fabril\"",
-      "https://www.jornaldenegocios.pt/economia/justica/lex/detalhe/cristina-romariz-ia-codigo-do-trabalho-esta-pensado-num-modelo-muito-fabril"
-     ],
-     [
-      "2026-11-19 07:08",
-      "Healthnews",
-      "TSDT voltam à greve com concentrações em Lisboa, Madeira e Açores",
-      "https://healthnews.pt/2026/11/19/tsdt-voltam-a-greve-com-concentracoes-em-lisboa-madeira-e-acores/#utm_source=rss&utm_medium=rss&utm_campaign=tsdt-voltam-a-greve-com-concentracoes-em-lisboa-madeira-e-acores"
-     ],
-     [
-      "2026-11-17 07:03",
-      "ECO",
-      "Da semana de quatro dias aos salários da Função Pública, as propostas da oposição para quem trabalha",
-      "https://eco.sapo.pt/2026/11/17/da-semana-de-quatro-dias-aos-salarios-da-funcao-publica-as-propostas-da-oposicao-para-quem-trabalha/"
-     ],
-     [
-      "2026-11-07 04:15",
-      "Observador",
-      "4h. Carneiro. Governo deve deixar renda moderada",
-      "https://observador.pt/programas/noticiario/as-noticias-das-4h-2452/"
-     ],
-     [
-      "2026-10-31 13:58",
-      "Observador",
-      "Fenprof faz queixa do Governo à Provedora de Justiça",
-      "https://observador.pt/2026/10/31/fenprof-apresenta-queixa-a-provedora-de-justica-apos-desrespeito-do-governo/"
-     ],
-     [
-      "2026-10-31 12:58",
-      "RTP Notícias",
-      "Fenprof apresenta queixa à Provedora de Justiça após \"desrespeito\" do Governo",
-      "https://www.rtp.pt/noticias/pais/fenprof-apresenta-queixa-a-provedora-de-justica-apos-desrespeito-do-governo_n1775826"
-     ],
-     [
-      "2026-10-25 16:36",
-      "Jornal de Negócios",
-      "Armindo Monteiro: “Sem compromisso não vale a pena retomar revisão do código laboral”",
-      "https://www.jornaldenegocios.pt/economia/emprego/detalhe/armindo-monteiro-sem-compromisso-nao-vale-a-pena-retomar-revisao-do-codigo-laboral"
-     ],
-     [
-      "2026-10-20 20:13",
-      "ECO",
-      "Trabalhadores em ‘lay-off’ caem 12% em setembro e voltam a ficar abaixo dos 4.000",
-      "https://eco.sapo.pt/2026/10/20/trabalhadores-em-lay-off-caem-12-em-setembro-e-voltam-a-ficar-abaixo-dos-4-000/"
-     ],
-     [
-      "2026-10-20 13:38",
-      "ECO",
-      "Habitação: CIP critica “minoria ruidosa” e diz que “a rua não resolve” e “não aproxima”",
-      "https://eco.sapo.pt/2026/10/20/habitacao-cip-critica-minoria-ruidosa-e-diz-que-a-rua-nao-resolve-e-nao-aproxima/"
-     ],
-     [
-      "2026-10-10 15:02",
-      "Jornal de Negócios",
-      "UGT desafia Montenegro a rever acordo de salários",
-      "https://www.jornaldenegocios.pt/economia/emprego/detalhe/ugt-desafia-montenegro-a-rever-acordo-de-salarios"
-     ],
-     [
-      "2026-10-10 14:03",
-      "Observador",
-      "UGT desafia Governo a negociar salários na Concertação",
-      "https://observador.pt/2026/10/10/mario-mourao-desafia-montenegro-a-rever-acordo-de-salarios/"
-     ],
-     [
-      "2026-10-10 14:02",
-      "Expresso",
-      "UGT: Mário Mourão pede a Montenegro salário mínimo de 1000 euros, reforço da contratação coletiva e dos sindicatos",
-      "https://expresso.pt/lusa/2026-10-10-ugt-mario-mourao-pede-a-montenegro-salario-minimo-de-1000-euros-reforco-da-contratacao-coletiva-e-dos-sindicatos-a3a37c0c?utm_source=expresso&utm_medium=category&utm_campaign=WEB&utm_content=/lusa/2026-10-10-ugt-mario-mourao-pede-a-montenegro-salario-minimo-de-1000-euros-reforco-da-contratacao-coletiva-e-dos-sindicatos-a3a37c0c"
-     ],
-     [
-      "2026-10-10 13:05",
-      "Jornal Económico",
-      "Congresso da UGT: Mário Mourão desafia Montenegro a rever acordo de salários",
-      "https://jornaleconomico.sapo.pt/noticias/congresso-da-ugt-mario-mourao-desafia-montenegro-a-rever-acordo-de-salarios/"
-     ]
-    ]
-   },
-   "expressoesFixas": true,
-   "expressoesRevistas": true,
-   "varrimento": "2026-12-09-48924-refor-o-da-negocia-o-coletiva-e-pens-es",
-   "alterado": "2026-12-07"
-  },
-  {
-   "tema": "Comissão de Cultura, Comunicação, Juventude e Desporto",
-   "data": "2026-12-09",
-   "hora": "11h30",
-   "interveniente": "",
-   "tipoLabel": "Comissão de Cultura, Comunicação, Juventude e Desporto · Reunião n.º 60 · Sala 10",
-   "resumo": "I PARTE \n Audiência à Associação dos Escoteiros de Portugal, sobre a atribuição do Estatuto de Utilidade Pública à Associação. \n II PARTE \n Informações.\n Apreciação e votação das atas das reuniões de 2 e 3 de dezembro de 2026\n Apreciação e votação na especialidade:\n Projeto de resolução n.º 1209/XVI",
-   "ordemTrabalhos": "I PARTE \n Audiência à Associação dos Escoteiros de Portugal, sobre a atribuição do Estatuto de Utilidade Pública à Associação. \n II PARTE \n Informações.\n Apreciação e votação das atas das reuniões de 2 e 3 de dezembro de 2026\n Apreciação e votação na especialidade:\n Projeto de resolução n.º 1209/XVII (1.ª) (CH) - Recomenda ao Governo a realização de uma auditoria abrangente à RTP e o acompanhamento reforçado do aumento de capital de 20 milhões de euros\n Projeto de resolução n.º 1250/XVII (2.ª) (PS) - Pela defesa, valorização e sustentabilidade do serviço público de rádio e de televisão\n Projeto de resolução n.º 1267/XVII (2.ª) (PSD) - Pela sustentabilidade, modernização e adequação do serviço público de media.\n Apreciação e votação do relatório da proposta de lei n.º 104XVII (1.ª) - Estabelece o regime jurídico do associativismo jovem:\n Deputado Relator: Alfredo Maia (PCP)\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia da República, do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalísticos\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia a República, do Projeto de resolução n.º 1237/XVII (2.ª) (CH) - Recomenda ao Governo a aprovação de um programa nacional de salvaguarda do vitral histórico português.\n Apreciação e votação do relatório final da petição n.º 235XVII (2.ª) - Honras de Panteão Nacional a Luísa Todi - A cantora de todas as centúrias:\n Deputada Relatora: Joana Seabra (PSD)\n Votação do projeto de voto n.º 838/XVII (2.ª) (CH) - De congratulação ao Sporting Clube de Portugal pela conquista da Taça Intercontinental de futsal.\n Votação do texto de fusão:\n Projeto de voto n.º 831/XVII (2.ª) (PSD) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial;\n Projeto de voto n.º 845/XVII (2.ª) (PS) - De saudação pela celebração dos 40 anos da classificação do Centro Histórico de Évora como Património Mundial da UNESCO;\n Projeto de voto n.º 846/XVII (2.ª) (PCP) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial pela UNESCO\n Projeto de voto n.º 850/XVII (2.ª) (CH) - De saudação pelo 40.º aniversário da inscrição do Centro Histórico de Évora na Lista do Património Mundial.\n Outros assuntos",
-   "orgao": "Comissão de Cultura, Comunicação, Juventude e Desporto",
-   "id_ar": 48927,
-   "chave": "ar-48927",
-   "dataLabel": "quarta, 9 dez",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "uo": [
-    "DAPL",
-    "UPE"
-   ],
-   "pertinencia": "Registo",
-   "criterio": [
-    "«proposta de lei» (DAPL)",
-    "«rtp» (UPE)",
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "periodo": "Manhã",
-   "ligacoes": [
-    {
-     "titulo": "Agenda parlamentar",
-     "url": "https://www.parlamento.pt/sites/com/XVIILeg/12CCCJD/Paginas/default.aspx"
-    }
-   ],
-   "novo": "2026-12-05",
-   "cobertura": {
-    "n": 0,
-    "n7": 0,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-12-09",
-    "metodo": "palavras",
-    "ultima": "",
-    "ultimas": [],
-    "todas": []
-   }
-  },
-  {
    "tema": "Comissão de Saúde",
    "data": "2026-12-09",
    "hora": "11h35",
@@ -10537,7 +10387,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10577,7 +10427,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "2026-11-17 18:07",
     "ultimas": [
@@ -10685,7 +10535,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-11-18 12:45",
     "ultimas": [
@@ -10785,7 +10635,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10820,7 +10670,47 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Reunião Plenária",
+   "data": "2026-12-09",
+   "hora": "15h00",
+   "interveniente": "",
+   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala das Sessões",
+   "resumo": "O Presidente da Assembleia da República, José Pedro Aguiar-Branco, preside à reunião Plenária.",
+   "ordemTrabalhos": "O Presidente da Assembleia da República, José Pedro Aguiar-Branco, preside à reunião Plenária.",
+   "orgao": "Reunião Plenária",
+   "id_ar": 48939,
+   "chave": "ar-48939",
+   "dataLabel": "quarta, 9 dez",
+   "tipo": [
+    "Agenda do Presidente da Assembleia da República"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-09",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10859,10 +10749,10 @@
    "novo": "2026-12-05",
    "cobertura": {
     "n": 107,
-    "n7": 5,
-    "n7ant": 24,
+    "n7": 4,
+    "n7ant": 15,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-09 17:44",
     "ultimas": [
@@ -11546,7 +11436,7 @@
    "interveniente": "",
    "tipoLabel": "Assistências ao Plenário",
    "resumo": "15h00 - 16h15 - Um grupo de 25 alunos e professores da Escola Profissional Bento de Jesus Caraça, Seixal\n15h00 - 16h15 - Um grupo de 25 alunos e professores da Escola Secundária Conde de Monsaraz\n15h00 - 16h15 - Um grupo de 18 alunos e professores do Agrupamento de Escolas de Carcavelos, Lisboa\n15h0",
-   "ordemTrabalhos": "15h00 - 16h15 - Um grupo de 25 alunos e professores da Escola Profissional Bento de Jesus Caraça, Seixal\n15h00 - 16h15 - Um grupo de 25 alunos e professores da Escola Secundária Conde de Monsaraz\n15h00 - 16h15 - Um grupo de 18 alunos e professores do Agrupamento de Escolas de Carcavelos, Lisboa\n15h00 - 16h15 - Um grupo de 26 alunos e professores da Escola Seomara da Costa Primo, Amadora\n15h00 - 16h15 - Um grupo de 50 alunos e professores da Escola Profissional de Artes e Ofícios do Espectáculo, Lisboa\n15h00 - 16h15 - Um grupo de 50 alunos e professores da Universidade Sénior de S. Brás De Alportel, Algarve\n15h00 - 16h15 - Um grupo de 50 Cidadãos de Fornos de Algodres, Guarda\n15h00 - 16h15 - Um grupo de 25 alunos e professores do Núcleo de estudantes de Ciência Politica da Univ. do Minho, Braga\n16h30 - 18h00 - Um grupo de 53 alunos e professores do Agrupamento de Escolas de Carcavelos, Lisboa\n16h30 - 18h00 - Um grupo de 28 alunos e professores da Escola Básica e Secundária Alfredo da Silva, Barreiro",
+   "ordemTrabalhos": "15h00 - 16h15 - Um grupo de 25 alunos e professores da Escola Profissional Bento de Jesus Caraça, Seixal\n15h00 - 16h15 - Um grupo de 25 alunos e professores da Escola Secundária Conde de Monsaraz\n15h00 - 16h15 - Um grupo de 18 alunos e professores do Agrupamento de Escolas de Carcavelos, Lisboa\n15h00 - 16h15 - Um grupo de 26 alunos e professores da Escola Seomara da Costa Primo, Amadora    \n15h00 - 16h15 - Um grupo de 50 alunos e professores da Escola Profissional de Artes e Ofícios do Espectáculo, Lisboa    \n15h00 - 16h15 - Um grupo de 50 alunos e professores da Universidade Sénior de S. Brás De Alportel, Algarve\n15h00 - 16h15 - Um grupo de 50 Cidadãos de Fornos de Algodres, Guarda\n15h00 - 16h15 - Um grupo de 25 alunos e professores do Núcleo de estudantes de Ciência Politica da Univ. do Minho, Braga\n16h30 - 18h00 - Um grupo de 53 alunos e professores do Agrupamento de Escolas de Carcavelos, Lisboa\n16h30 - 18h00 - Um grupo de 28 alunos e professores da Escola Básica e Secundária Alfredo da Silva, Barreiro",
    "orgao": "Assistências à Sessão Plenária",
    "id_ar": 48889,
    "chave": "ar-48889",
@@ -11566,52 +11456,13 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
     "todas": []
-   }
-  },
-  {
-   "tema": "Reunião Plenária",
-   "data": "2026-12-09",
-   "hora": "15h00",
-   "interveniente": "",
-   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala das Sessões",
-   "resumo": "O Presidente da Assembleia da República, José Pedro Aguiar-Branco, preside à reunião Plenária.",
-   "ordemTrabalhos": "O Presidente da Assembleia da República, José Pedro Aguiar-Branco, preside à reunião Plenária.",
-   "orgao": "Reunião Plenária",
-   "id_ar": 48939,
-   "chave": "ar-48939",
-   "dataLabel": "quarta, 9 dez",
-   "tipo": [
-    "Agenda do Presidente da Assembleia da República"
-   ],
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "periodo": "Tarde",
-   "ligacoes": [
-    {
-     "titulo": "Agenda parlamentar",
-     "url": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
-    }
-   ],
-   "novo": "2026-12-09",
-   "cobertura": {
-    "n": 0,
-    "n7": 0,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-12-09",
-    "metodo": "palavras",
-    "ultima": "",
-    "ultimas": [],
-    "todas": []
-   }
+   },
+   "alterado": "2026-12-10"
   },
   {
    "tema": "Audiências do Grupo Parlamentar do PSD",
@@ -11641,7 +11492,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11675,11 +11526,11 @@
    "ligacoes": [],
    "novo": "2026-12-05",
    "cobertura": {
-    "n": 216,
-    "n7": 41,
-    "n7ant": 9,
+    "n": 213,
+    "n7": 24,
+    "n7ant": 24,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-09 17:49",
     "ultimas": [
@@ -12980,24 +12831,6 @@
       "SIC Notícias",
       "INEM confirma óbitos de três homens submersos em poço em Loulé",
       "https://sicnoticias.pt/pais/2026-10-12-video-inem-confirma-obitos-de-tres-homens-submersos-em-poco-em-loule-c41d7147"
-     ],
-     [
-      "2026-10-10 18:00",
-      "Jornal de Negócios",
-      "Explicador: O que é uma CPI?",
-      "https://www.jornaldenegocios.pt/multimedia/explicadores/detalhe/explicador-o-que-e-uma-cpi"
-     ],
-     [
-      "2026-10-10 15:00",
-      "Jornal de Negócios",
-      "O que é e para que serve uma Comissão Parlamentar de Inquérito?",
-      "https://www.jornaldenegocios.pt/economia/politica/detalhe/o-que-e-e-para-que-serve-uma-comissao-parlamentar-de-inquerito"
-     ],
-     [
-      "2026-10-10 10:13",
-      "Healthnews",
-      "Dois anos de Amadeu Guerra: os processos da saúde",
-      "https://healthnews.pt/2026/10/10/dois-anos-de-amadeu-guerra-os-processos-da-saude/#utm_source=rss&utm_medium=rss&utm_campaign=dois-anos-de-amadeu-guerra-os-processos-da-saude"
      ]
     ]
    },
@@ -13047,7 +12880,7 @@
     "n7": 3,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-09 13:53",
     "ultimas": [
@@ -13282,6 +13115,46 @@
    "varrimento": "2026-12-09-48911-inc-ndios-rurais"
   },
   {
+   "tema": "Inauguração da árvore de Natal da Assembleia da República",
+   "data": "2026-12-09",
+   "hora": "18h00",
+   "interveniente": "",
+   "tipoLabel": "Agenda do Presidente da Assembleia da República · Átrio principal",
+   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na inauguração da árvore de Natal da Assembleia da República.",
+   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na inauguração da árvore de Natal da Assembleia da República.",
+   "orgao": "Inauguração da árvore de Natal da Assembleia da República",
+   "id_ar": 48938,
+   "chave": "ar-48938",
+   "dataLabel": "quarta, 9 dez",
+   "tipo": [
+    "Agenda do Presidente da Assembleia da República"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-09",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-10",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
    "tema": "Conselho de Administração",
    "data": "2026-12-09",
    "hora": "18h00",
@@ -13309,10 +13182,10 @@
    "novo": "2026-12-05",
    "cobertura": {
     "n": 124,
-    "n7": 6,
-    "n7ant": 3,
+    "n7": 4,
+    "n7ant": 5,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "2026-12-09 16:23",
     "ultimas": [
@@ -14085,46 +13958,6 @@
    "alterado": "2026-12-09"
   },
   {
-   "tema": "Inauguração da árvore de Natal da Assembleia da República",
-   "data": "2026-12-09",
-   "hora": "18h00",
-   "interveniente": "",
-   "tipoLabel": "Agenda do Presidente da Assembleia da República · Átrio principal",
-   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na inauguração da árvore de Natal da Assembleia da República.",
-   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na inauguração da árvore de Natal da Assembleia da República.",
-   "orgao": "Inauguração da árvore de Natal da Assembleia da República",
-   "id_ar": 48938,
-   "chave": "ar-48938",
-   "dataLabel": "quarta, 9 dez",
-   "tipo": [
-    "Agenda do Presidente da Assembleia da República"
-   ],
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "periodo": "Tarde",
-   "ligacoes": [
-    {
-     "titulo": "Agenda parlamentar",
-     "url": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
-    }
-   ],
-   "novo": "2026-12-09",
-   "cobertura": {
-    "n": 0,
-    "n7": 0,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-12-09",
-    "metodo": "palavras",
-    "ultima": "",
-    "ultimas": [],
-    "todas": []
-   }
-  },
-  {
    "tema": "Intervenção de Luís Neves na Polícia Judiciária",
    "data": "2026-12-09",
    "hora": "18h30",
@@ -14157,11 +13990,11 @@
     "Luís Neves enquanto diretor"
    ],
    "cobertura": {
-    "n": 58,
+    "n": 57,
     "n7": 1,
     "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-08 21:15",
     "ultimas": [
@@ -14526,12 +14359,6 @@
       "Público",
       "Aguiar-Branco rejeita conflito de interesses de Ventura na comissão de inquérito a Luís Neves",
       "https://www.publico.pt/2026/10/13/politica/noticia/aguiarbranco-rejeita-conflito-interesses-ventura-comissao-inquerito-luis-neves-2191196"
-     ],
-     [
-      "2026-10-10 06:15",
-      "Público",
-      "Ventura a presidir à CPI a Luís Neves será uma “cruzada”: “Faz-nos temer o pior”",
-      "https://www.publico.pt/2026/10/10/politica/noticia/ventura-presidir-cpi-luis-neves-sera-cruzada-faznos-temer-pior-2190559"
      ]
     ]
    },
@@ -14568,7 +14395,47 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Encerramento da Conferência \"Ethics in Public Policy: Euro-Mediterranean Perspectives\"",
+   "data": "2026-12-10",
+   "hora": "09h00",
+   "interveniente": "",
+   "tipoLabel": "Agenda do Presidente da Assembleia da República · Refeitório dos Monges",
+   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \nspan.SpellE {\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na sessão de encerramento da conferência \" Ethics in Public Policy : Euro- Mediterranean Perspect",
+   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \nspan.SpellE {\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na sessão de encerramento da conferência \" Ethics in Public Policy : Euro- Mediterranean Perspectives \", organizada pelo Conselho Nacional de Ética para as Ciências da Vida (CNECV).",
+   "orgao": "Encerramento da Conferência \"Ethics in Public Policy: Euro-Mediterranean Perspectives\"",
+   "id_ar": 48951,
+   "chave": "ar-48951",
+   "dataLabel": "quinta, 10 dez",
+   "tipo": [
+    "Agenda do Presidente da Assembleia da República"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-10",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14602,7 +14469,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14637,7 +14504,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14671,7 +14538,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14707,7 +14574,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14741,13 +14608,131 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
     "todas": []
    },
    "alterado": "2026-12-04"
+  },
+  {
+   "tema": "Audiência com o Núncio Apostólico",
+   "data": "2026-12-10",
+   "hora": "11h00",
+   "interveniente": "",
+   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala de Visitas do PAR",
+   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, recebe em audiência o Núncio Apostólico.",
+   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, recebe em audiência o Núncio Apostólico.",
+   "orgao": "Audiência com o Núncio Apostólico",
+   "id_ar": 48950,
+   "chave": "ar-48950",
+   "dataLabel": "quinta, 10 dez",
+   "tipo": [
+    "Agenda do Presidente da Assembleia da República"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-10",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-10",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Cerimónia de entrega do Prémio de Direitos Humanos",
+   "data": "2026-12-10",
+   "hora": "12h00",
+   "interveniente": "",
+   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala do Senado",
+   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na cerimónia de entrega do Prémio de Direitos Humanos da Assembleia da República.",
+   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na cerimónia de entrega do Prémio de Direitos Humanos da Assembleia da República.",
+   "orgao": "Cerimónia de entrega do Prémio de Direitos Humanos",
+   "id_ar": 48949,
+   "chave": "ar-48949",
+   "dataLabel": "quinta, 10 dez",
+   "tipo": [
+    "Agenda do Presidente da Assembleia da República"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-10",
+   "cobertura": {
+    "n": 3,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-10",
+    "metodo": "palavras",
+    "ultima": "2026-11-25 07:24",
+    "ultimas": [
+     {
+      "data": "2026-11-25",
+      "fonte": "Observador",
+      "titulo": "Poeta angolana Ana Paula Tavares recebe Prémio Camões 2025",
+      "url": "https://observador.pt/2026/11/25/poeta-angolana-ana-paula-tavares-recebe-esta-quarta-feira-premio-camoes-2025/"
+     },
+     {
+      "data": "2026-11-24",
+      "fonte": "ECO",
+      "titulo": "O mérito é muito bonito, desde que não sirva para nada",
+      "url": "https://eco.sapo.pt/opiniao/o-merito-e-muito-bonito-desde-que-nao-sirva-para-nada/"
+     },
+     {
+      "data": "2026-11-17",
+      "fonte": "Healthnews",
+      "titulo": "Prémio Inovação em Saúde entregue esta terça-feira na Faculdade de Medicina de Lisboa",
+      "url": "https://healthnews.pt/2026/11/17/premio-inovacao-em-saude-entregue-esta-terca-feira-na-faculdade-de-medicina-de-lisboa/#utm_source=rss&utm_medium=rss&utm_campaign=premio-inovacao-em-saude-entregue-esta-terca-feira-na-faculdade-de-medicina-de-lisboa"
+     }
+    ],
+    "todas": [
+     [
+      "2026-11-25 07:24",
+      "Observador",
+      "Poeta angolana Ana Paula Tavares recebe Prémio Camões 2025",
+      "https://observador.pt/2026/11/25/poeta-angolana-ana-paula-tavares-recebe-esta-quarta-feira-premio-camoes-2025/"
+     ],
+     [
+      "2026-11-24 08:45",
+      "ECO",
+      "O mérito é muito bonito, desde que não sirva para nada",
+      "https://eco.sapo.pt/opiniao/o-merito-e-muito-bonito-desde-que-nao-sirva-para-nada/"
+     ],
+     [
+      "2026-11-17 12:03",
+      "Healthnews",
+      "Prémio Inovação em Saúde entregue esta terça-feira na Faculdade de Medicina de Lisboa",
+      "https://healthnews.pt/2026/11/17/premio-inovacao-em-saude-entregue-esta-terca-feira-na-faculdade-de-medicina-de-lisboa/#utm_source=rss&utm_medium=rss&utm_campaign=premio-inovacao-em-saude-entregue-esta-terca-feira-na-faculdade-de-medicina-de-lisboa"
+     ]
+    ]
+   }
   },
   {
    "tema": "Audiências do Grupo Parlamentar do CH",
@@ -14781,7 +14766,8 @@
     "ultima": "",
     "ultimas": [],
     "todas": []
-   }
+   },
+   "retirado": "2026-12-10"
   },
   {
    "tema": "Orçamentos para Resiliência Nacional e PTRR",
@@ -14812,7 +14798,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-11-16 13:26",
     "ultimas": [
@@ -15042,7 +15028,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -15077,7 +15063,47 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Reunião Plenária",
+   "data": "2026-12-10",
+   "hora": "15h00",
+   "interveniente": "",
+   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala das Sessões",
+   "resumo": "O Presidente da Assembleia da República, José Pedro Aguiar-Branco, preside à reunião Plenária.",
+   "ordemTrabalhos": "O Presidente da Assembleia da República, José Pedro Aguiar-Branco, preside à reunião Plenária.",
+   "orgao": "Reunião Plenária",
+   "id_ar": 48948,
+   "chave": "ar-48948",
+   "dataLabel": "quinta, 10 dez",
+   "tipo": [
+    "Agenda do Presidente da Assembleia da República"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-10",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -15111,11 +15137,11 @@
    "ligacoes": [],
    "novo": "2026-12-05",
    "cobertura": {
-    "n": 216,
-    "n7": 41,
-    "n7ant": 9,
+    "n": 213,
+    "n7": 24,
+    "n7ant": 24,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-09 17:49",
     "ultimas": [
@@ -16416,24 +16442,6 @@
       "SIC Notícias",
       "INEM confirma óbitos de três homens submersos em poço em Loulé",
       "https://sicnoticias.pt/pais/2026-10-12-video-inem-confirma-obitos-de-tres-homens-submersos-em-poco-em-loule-c41d7147"
-     ],
-     [
-      "2026-10-10 18:00",
-      "Jornal de Negócios",
-      "Explicador: O que é uma CPI?",
-      "https://www.jornaldenegocios.pt/multimedia/explicadores/detalhe/explicador-o-que-e-uma-cpi"
-     ],
-     [
-      "2026-10-10 15:00",
-      "Jornal de Negócios",
-      "O que é e para que serve uma Comissão Parlamentar de Inquérito?",
-      "https://www.jornaldenegocios.pt/economia/politica/detalhe/o-que-e-e-para-que-serve-uma-comissao-parlamentar-de-inquerito"
-     ],
-     [
-      "2026-10-10 10:13",
-      "Healthnews",
-      "Dois anos de Amadeu Guerra: os processos da saúde",
-      "https://healthnews.pt/2026/10/10/dois-anos-de-amadeu-guerra-os-processos-da-saude/#utm_source=rss&utm_medium=rss&utm_campaign=dois-anos-de-amadeu-guerra-os-processos-da-saude"
      ]
     ]
    },
@@ -16484,7 +16492,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-07 07:56",
     "ultimas": [
@@ -16699,7 +16707,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -16733,11 +16741,11 @@
    "ligacoes": [],
    "novo": "2026-12-05",
    "cobertura": {
-    "n": 26,
-    "n7": 8,
+    "n": 25,
+    "n7": 7,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "expressoes",
     "ultima": "2026-12-09 10:36",
     "ultimas": [
@@ -16910,12 +16918,6 @@
       "ECO",
       "Mais de um terço das câmaras municipais sem maioria fez acordos para governar",
       "https://eco.sapo.pt/2026/10/12/mais-de-um-terco-das-camaras-municipais-sem-maioria-fez-acordos-para-governar/"
-     ],
-     [
-      "2026-10-10 11:55",
-      "ECO",
-      "Territórios precisam de planeamento a longo prazo",
-      "https://eco.sapo.pt/2026/10/10/territorios-precisam-de-planeamento-a-longo-prazo/"
      ]
     ]
    },
@@ -16956,7 +16958,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -16990,7 +16992,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-09",
+    "ref": "2026-12-10",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
