@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48970@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261215T134500Z
+DTEND:20261215T154500Z
+SUMMARY:AR · Comissão de Defesa Nacional
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Defesa Nacional · Reunião n.º 53\nSíntese: Di
+ stribuição e nomeação de relator da seguinte iniciativa europeia\; Pr
+ ograma de trabalho da Comissão Europeia para 2027: União Europeia…\nP
+ ágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/3CDN/Paginas/de
+ fault.aspx\nEmissões em direto (quando houver): https://canal.parlamento
+ .pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim in
+ dicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/3CDN/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

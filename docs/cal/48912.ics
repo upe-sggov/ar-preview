@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48912@ar-preview
-DTSTAMP:20261210T073009Z
+DTSTAMP:20261211T021208Z
 DTSTART:20261218T100000Z
 DTEND:20261218T120000Z
-SUMMARY:AR · Plenário — 10:00
+SUMMARY:AR · Academia de Amadores de Música
 LOCATION:Assembleia da República · Sala das Sessões
 DESCRIPTION:Plenário · Reunião n.º 31 · Plenário\nGoverno: Governo (
- intervenção prevista)\nSíntese: Eleições para entidades externas\; P
- etição n.º 129/XVI/1.ª\nPágina na AR: https://agenda.parlamento.pt/?
- contentAnchor=48912\nEmissões em direto (quando houver): https://canal.p
- arlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora 
- de fim indicativa\; a agenda da AR pode mudar.
+ intervenção prevista)\nSíntese: 10:00\; Eleições para entidades exte
+ rnas\nPágina na AR: https://agenda.parlamento.pt/?contentAnchor=48912\nE
+ missões em direto (quando houver): https://canal.parlamento.pt/\nAR Prev
+ iew: https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a 
+ agenda da AR pode mudar.
 URL:https://agenda.parlamento.pt/?contentAnchor=48912
 TRANSP:TRANSPARENT
 END:VEVENT

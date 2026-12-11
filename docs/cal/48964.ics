@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48964@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:AR · Processo DOP Azeite de Murça
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Agricultura e Pescas · Reunião n.º 76\nSíntes
+ e: Audição conjunta com carácter de urgência à AOTAD – Associaçã
+ o dos Olivicultores de Trás-os-Montes e Alto Douro\, APPITAD – Associa
+ ção de…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/7
+ CAPes/Paginas/default.aspx\nEmissões em direto (quando houver): https://
+ canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/
+ \nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.asp
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

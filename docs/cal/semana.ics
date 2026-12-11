@@ -3,308 +3,37 @@ VERSION:2.0
 PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:AR Preview · 7 a 13 de dezembro de 2026
+X-WR-CALNAME:AR Preview · 14 a 20 de dezembro de 2026
 BEGIN:VEVENT
-UID:ar-48920@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T090000Z
-DTEND:20261209T110000Z
-SUMMARY:AR · Setor vitivinícola nacional
-LOCATION:Assembleia da República · Sala 5
-DESCRIPTION:Comissão de Agricultura e Pescas · Reunião n.º 75 · Sala 
- 5\nSíntese: Audição urgente da Associação Nacional das Denominaçõe
- s de Origem Vitivinícolas (ANDOVI) a requerimento apresentado pelo do GP
-  do CH «sobre…\nPágina na AR: https://www.parlamento.pt/sites/com/XVI
- ILeg/7CAPes/Paginas/default.aspx\nEmissões em direto (quando houver): ht
- tps://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-pr
- eview/\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.asp
- x
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48895@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T090000Z
-DTEND:20261209T110000Z
-SUMMARY:AR · Proteção de Advogados
-LOCATION:Assembleia da República · Sala 3
-DESCRIPTION:Comissão de Assuntos Constitucionais\, Direitos\, Liberdades 
- e Garantias · Reunião n.º 112 · Sala 3\nSíntese: Distribuição de i
- niciativas legislativas: nomeação de relatores e deliberação sobre co
- nsultas a promover\nPágina na AR: https://www.parlamento.pt/sites/com/XV
- IILeg/1CACDLG/Paginas/default.aspx\nEmissões em direto (quando houver): 
- https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-
- preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.as
- px
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48929@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T090000Z
-DTEND:20261209T110000Z
-SUMMARY:AR · Audição regimental do Ministro das Infraestruturas e Habit
- ação — alienação de património imobiliário e continuidade territo
- rial
-LOCATION:Assembleia da República · Sala 6
-DESCRIPTION:Comissão de Infraestruturas\, Mobilidade e Habitação · Reu
- nião n.º 73 · Sala 6\nGoverno: Ministro das Infraestruturas e Habitaç
- ão\nSíntese: Audição sobre «alienação de património imobiliário
- » a requerimento do GP CH e DURP JPP sobre «Mecanismo de Continuidade T
- erritorial»\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/
- 14CIMH/Paginas/default.aspx\nEmissões em direto (quando houver): https:/
- /canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview
- /\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.asp
- x
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48934@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T100000Z
-DTEND:20261209T120000Z
-SUMMARY:AR · Audição do Conselho das Finanças Públicas
-LOCATION:Assembleia da República · Sala 7
-DESCRIPTION:Comissão de Orçamento\, Finanças e Administração Pública
-  · Reunião n.º 150 · Sala 7\nSíntese: Prof.ª Nazaré da Costa Cabra
- l – Presidente\; Dra. Patrícia Semião – Vogal Executiva\nPágina na
-  AR: https://www.parlamento.pt/sites/com/XVIILeg/5COFAP/Paginas/default.a
- spx\nEmissões em direto (quando houver): https://canal.parlamento.pt/\nA
- R Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim indicativ
- a\; a agenda da AR pode mudar.
-URL:https://www.parlamento.pt/sites/com/XVIILeg/5COFAP/Paginas/default.asp
- x
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48928@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T110000Z
-DTEND:20261209T130000Z
-SUMMARY:AR · Audição do Sindicato Nacional dos Bombeiros Sapadores e pe
- tição sobre contratação pública
-LOCATION:Assembleia da República · Sala 4
-DESCRIPTION:Comissão da Reforma do Estado e Poder Local · Reunião n.º 
- 65 · Sala 4\nSíntese: Parte I – 11h00\; Audição do Presidente do Si
- ndicato Nacional dos Bombeiros Sapadores\, Ricardo Cunha\, a requerimento
-  do CH \, «sobre a…\nPágina na AR: https://www.parlamento.pt/sites/co
- m/XVIILeg/13CREPL/Paginas/default.aspx\nEmissões em direto (quando houve
- r): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io
- /ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://www.parlamento.pt/sites/com/XVIILeg/13CREPL/Paginas/default.as
- px
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48919@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T110000Z
-DTEND:20261209T130000Z
-SUMMARY:AR · Audição do Conselho de Administração da ESTAMO (requerim
- ento do L)
-LOCATION:Assembleia da República · Auditório António de Almeida Santos
-DESCRIPTION:Comissão de Economia e Coesão Territorial · Reunião n.º 5
- 7 · Auditório António de Almeida Santos\nPágina na AR: https://www.pa
- rlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx\nEmissões em di
- reto (quando houver): https://canal.parlamento.pt/\nAR Preview: https://u
- pe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR p
- ode mudar.
-URL:https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48924@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T113000Z
-DTEND:20261209T133000Z
-SUMMARY:AR · Reforço da negociação coletiva e pensões
-LOCATION:Assembleia da República · Sala 3
-DESCRIPTION:Comissão de Trabalho\, Segurança Social e Inclusão · Reuni
- ão n.º 80 · Sala 3\nSíntese: Apreciação e votação das atas das re
- uniões n.ºs 78 e 79\, de 2 e 3 de dezembro de 2026\nPágina na AR: http
- s://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx\nEmi
- ssões em direto (quando houver): https://canal.parlamento.pt/\nAR Previe
- w: https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a ag
- enda da AR pode mudar.
-URL:https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.as
- px
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48925@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T114500Z
-DTEND:20261209T134500Z
-SUMMARY:AR · Contaminação Radioativa Urgeiriça
-LOCATION:Assembleia da República · Sala 9
-DESCRIPTION:Comissão de Ambiente e Energia · Reunião n.º 64 · Sala 9\
- nSíntese: Apreciação da ata n.º 62 referente à reunião de 2 de deze
- mbro 2026\; Apreciação e votação da admissibilidade das seguintes pet
- ições\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/11CAE
- ne/Paginas/default.aspx\nEmissões em direto (quando houver): https://can
- al.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nH
- ora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.as
- px
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48901@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T134500Z
-DTEND:20261209T154500Z
-SUMMARY:AR · Grupo de Trabalho de Escrutínio de Iniciativas Europeias
-LOCATION:Assembleia da República · Sala 8
-DESCRIPTION:Grupo de Trabalho · Reunião n.º 28 · Sala 8\nSíntese: Pro
- postas de deliberação\nPágina na AR: https://agenda.parlamento.pt/?con
- tentAnchor=48901\nEmissões em direto (quando houver): https://canal.parl
- amento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de 
- fim indicativa\; a agenda da AR pode mudar.
-URL:https://agenda.parlamento.pt/?contentAnchor=48901
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48926@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T140000Z
-DTEND:20261209T160000Z
-SUMMARY:AR · Audição de peticionários — Petição n.º 210/XVI/1\, c
- ontra a unidade de biometano da Gasdaterra (Torres Novas)
-LOCATION:Assembleia da República · Sala 9
-DESCRIPTION:Comissão de Ambiente e Energia · Reunião n.º 5 · Sala 9\n
- Síntese: Audição de Peticionários (Relator: Deputado Hugo Costa (GP P
- S)): Petição n.º 210/XVI/1 - Defender Argea (Torres Novas): Não à Un
- idade de…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/1
- 1CAEne/Paginas/default.aspx\nEmissões em direto (quando houver): https:/
- /canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview
- /\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.as
- px
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48918@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T140000Z
-DTEND:20261209T160000Z
-SUMMARY:AR · Reconhecimento de qualificações de médicos dentistas na U
- E
-LOCATION:Assembleia da República · Sala 8
-DESCRIPTION:Comissão de Assuntos Europeus · Reunião n.º 67 · Sala 8\n
- Síntese: Audiência ao Bastonário da Ordem dos Médicos Dentistas\, Mig
- uel Pavão\; [no âmbito do processo de escrutínio da COM(2026) 990 – 
- Proposta de…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILe
- g/4CAE/Paginas/default.aspx\nEmissões em direto (quando houver): https:/
- /canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview
- /\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://www.parlamento.pt/sites/com/XVIILeg/4CAE/Paginas/default.aspx
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48914@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T140000Z
-DTEND:20261209T160000Z
-SUMMARY:AR · Transparência fiscal dos membros do Governo
-LOCATION:Assembleia da República · Sala 4
-DESCRIPTION:Comissão de Transparência e Estatuto dos Deputados · Reuni
- ão n.º 61 · Sala 4\nSíntese: Deliberação sobre a admissibilidade da
-  Petição n. º 276/XVII/2.ª - Petição pela transparência fiscal dos
-  membros do Governo\nPágina na AR: https://www.parlamento.pt/sites/com/X
- VIILeg/15CTED/Paginas/default.aspx\nEmissões em direto (quando houver): 
- https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-
- preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://www.parlamento.pt/sites/com/XVIILeg/15CTED/Paginas/default.asp
- x
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48906@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T150000Z
-DTEND:20261209T170000Z
-SUMMARY:AR · Debate com o Governo sobre o Estado da União
-LOCATION:Assembleia da República · Sala das Sessões
-DESCRIPTION:Plenário · Reunião n.º 26 · Plenário\nGoverno: Governo (
- intervenção prevista)\nSíntese: 15:00\; Debate com a participação do
-  Governo sobre o Estado da União\, conforme previsto na alínea d) do n.
- º 1 do artigo 4.º da Lei relativa…\nPágina na AR: https://agenda.par
- lamento.pt/?contentAnchor=48906\nEmissões em direto (quando houver): htt
- ps://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-pre
- view/\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://agenda.parlamento.pt/?contentAnchor=48906
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48930@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T170000Z
-DTEND:20261209T190000Z
-SUMMARY:AR · Ministra da Saúde: Instituto Nacional de Emergência Médic
- a\, I.P.
-LOCATION:Assembleia da República · Sala 6
-DESCRIPTION:Comissão Parlamentar de Inquérito ao Instituto Nacional de E
- mergência Médica\, I.P. · Reunião n.º 44 · Sala 6\nGoverno: Ministr
- a da Saúde · Ministra da Saúde Ana Paula Martins\nSíntese: Deliberaç
- ão sobre a suspensão dos trabalhos da Comissão entre o dia 11 de dezem
- bro de 2026 e 5 de janeiro de 2027\, por ocasião do Natal e…\nPágina 
- na AR: https://agenda.parlamento.pt/?contentAnchor=48930\nEmissões em di
- reto (quando houver): https://canal.parlamento.pt/\nAR Preview: https://u
- pe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR p
- ode mudar.
-URL:https://agenda.parlamento.pt/?contentAnchor=48930
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48911@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T170000Z
-DTEND:20261209T190000Z
-SUMMARY:AR · Incêndios Rurais
-LOCATION:Assembleia da República · Sala 1
-DESCRIPTION:Comissão Parlamentar de Inquérito aos Negócios dos Incêndi
- os Rurais · Reunião n.º 55 · Sala 1\nSíntese: Audição\, ao abrigo 
- do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares\, do Ma
- jor-General Paulo Guerra\, na qualidade de Anterior…\nPágina na AR: ht
- tps://agenda.parlamento.pt/?contentAnchor=48911\nEmissões em direto (qua
- ndo houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.
- github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar
- .
-URL:https://agenda.parlamento.pt/?contentAnchor=48911
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48898@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261209T183000Z
-DTEND:20261209T203000Z
-SUMMARY:AR · Intervenção de Luís Neves na Polícia Judiciária
+UID:ar-48954@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261215T140000Z
+DTEND:20261215T160000Z
+SUMMARY:AR · Ministro de Estado e dos Negócios Estrangeiros: Audição d
+ o Ministro dos Negócios Estrangeiros
 LOCATION:Assembleia da República
-DESCRIPTION:Comissão Parlamentar de Inquérito para avaliação da interv
- enção de Luís Neves enquanto diretor da Polícia Judiciária durante t
- odos os seus mandatos (2018-2026) e eventual responsabilidade de membros 
- do Governo que o nomearam e tutelaram · Reunião n.º 3\nSíntese: Aprec
- iação dos pedidos de documentação controvertidos\; Definição da met
- odologia de calendarização das audições\nPágina na AR: https://agend
- a.parlamento.pt/?contentAnchor=48898\nEmissões em direto (quando houver)
- : https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/a
- r-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://agenda.parlamento.pt/?contentAnchor=48898
+DESCRIPTION:Comissão de Negócios Estrangeiros e Comunidades Portuguesas 
+ · Reunião n.º 51\nGoverno: Ministro de Estado e dos Negócios Estrange
+ iros\nSíntese: Audição regimental\nPágina na AR: https://www.parlamen
+ to.pt/sites/com/XVIILeg/2CNECP/Paginas/default.aspx\nEmissões em direto 
+ (quando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sg
+ gov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode m
+ udar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/2CNECP/Paginas/default.asp
+ x
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ar-48915@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261210T120000Z
-DTEND:20261210T140000Z
-SUMMARY:AR · Prémio Direitos Humanos 2026
-LOCATION:Assembleia da República · Sala Senado
+UID:ar-48946@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261215T143000Z
+DTEND:20261215T163000Z
+SUMMARY:AR · Sinistralidade Rodoviária
+LOCATION:Assembleia da República
 DESCRIPTION:Comissão de Assuntos Constitucionais\, Direitos\, Liberdades 
- e Garantias · Reunião n.º 6 · Sala Senado\nSíntese: Cerimónia de en
- trega do Prémio Direitos Humanos 2026\nPágina na AR: https://www.parlam
+ e Garantias · Reunião n.º 7\nSíntese: Workshop sobre «Mobilidade e S
+ inistralidade Rodoviária»\, promovida pela Comissão de Infraestruturas
+ \, Mobilidade e Habitação e com a…\nPágina na AR: https://www.parlam
  ento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx\nEmissões em dire
  to (quando houver): https://canal.parlamento.pt/\nAR Preview: https://upe
  -sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pod
@@ -314,130 +43,173 @@ URL:https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.as
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ar-48933@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261210T140000Z
-DTEND:20261210T160000Z
-SUMMARY:AR · Audição de peticionários\, relativo à Petição n.º 216
- /XVII/1.ª - «Pela abolição/isenção da portagem no pórtico…
-LOCATION:Assembleia da República · Sala 3
-DESCRIPTION:Comissão de Infraestruturas\, Mobilidade e Habitação · Reu
- nião n.º 6 · Sala 3\nPágina na AR: https://www.parlamento.pt/sites/co
- m/XVIILeg/14CIMH/Paginas/default.aspx\nEmissões em direto (quando houver
- ): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/
- ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.asp
+UID:ar-48964@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:AR · Processo DOP Azeite de Murça
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Agricultura e Pescas · Reunião n.º 76\nSíntes
+ e: Audição conjunta com carácter de urgência à AOTAD – Associaçã
+ o dos Olivicultores de Trás-os-Montes e Alto Douro\, APPITAD – Associa
+ ção de…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/7
+ CAPes/Paginas/default.aspx\nEmissões em direto (quando houver): https://
+ canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/
+ \nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.asp
  x
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ar-48897@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261210T140000Z
-DTEND:20261210T160000Z
-SUMMARY:AR · Orçamentos para Resiliência Nacional e PTRR
-LOCATION:Assembleia da República · Sala 2
-DESCRIPTION:Comissão Eventual para a Resiliência Nacional\, Prevenção 
- de Catástrofes Naturais e Acompanhamento do Portugal Transformação\, R
- ecuperação e Resiliência (PTRR) · Reunião n.º 19 · Sala 2\nSíntes
- e: Apreciação e votação das propostas de orçamentos\; Audição do I
- nstituto da Conservação da Natureza e das Florestas (ICNF) no âmbito d
- o…\nPágina na AR: https://agenda.parlamento.pt/?contentAnchor=48897\nE
- missões em direto (quando houver): https://canal.parlamento.pt/\nAR Prev
- iew: https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a 
- agenda da AR pode mudar.
-URL:https://agenda.parlamento.pt/?contentAnchor=48897
+UID:ar-48965@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:AR · Reforma das Pensões em Portugal
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Trabalho\, Segurança Social e Inclusão · Reuni
+ ão n.º 81\nSíntese: Audição no âmbito da apresentação do relatór
+ io «Reformar as Pensões em Portugal: Por um Sistema Sustentável\, Adeq
+ uado e Justo - um Contrato…\nPágina na AR: https://www.parlamento.pt/s
+ ites/com/XVIILeg/10CTSSI/Paginas/default.aspx\nEmissões em direto (quand
+ o houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.gi
+ thub.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.as
+ px
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ar-48907@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261210T150000Z
-DTEND:20261210T170000Z
-SUMMARY:AR · Debate quinzenal com o Primeiro-Ministro
-LOCATION:Assembleia da República · Sala das Sessões
-DESCRIPTION:Plenário · Reunião n.º 27 · Plenário\nGoverno: Primeiro-
- Ministro · Primeiro-Ministro\, previsto na alínea a\nSíntese: 15:00\; 
- Debate com o Primeiro-Ministro\nPágina na AR: https://agenda.parlamento.
- pt/?contentAnchor=48907\nEmissões em direto (quando houver): https://can
- al.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nH
- ora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://agenda.parlamento.pt/?contentAnchor=48907
+UID:ar-48973@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261215T153000Z
+DTEND:20261215T173000Z
+SUMMARY:AR · Grupo de Trabalho de Escrutínio de Iniciativas Europeias
+LOCATION:Assembleia da República
+DESCRIPTION:Grupo de Trabalho · Reunião n.º 29\nSíntese: Propostas de 
+ deliberação\nPágina na AR: https://agenda.parlamento.pt/?contentAnchor
+ =48973\nEmissões em direto (quando houver): https://canal.parlamento.pt/
+ \nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim indica
+ tiva\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48973
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ar-48913@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261210T170000Z
-DTEND:20261210T190000Z
-SUMMARY:AR · Ministra da Saúde\, desde março de 2024: Instituto Naciona
- l de Emergência Médica\, I.P.
-LOCATION:Assembleia da República · Sala 6
-DESCRIPTION:Comissão Parlamentar de Inquérito ao Instituto Nacional de E
- mergência Médica\, I.P. · Reunião n.º 45 · Sala 6\nGoverno: Ministr
- a da Saúde\, desde março de 2024 · Secretária de Estado da Gestão da
-  Saúde\, de abril de 2024 a junho de 2025\nSíntese: Definição dos tra
- balhos futuros da Comissão\; Audições\, ao abrigo do n.º 1 do artigo 
- 16.º do Regime Jurídico dos Inquéritos Parlamentares\nPágina na AR: h
- ttps://agenda.parlamento.pt/?contentAnchor=48913\nEmissões em direto (qu
- ando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov
- .github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode muda
- r.
-URL:https://agenda.parlamento.pt/?contentAnchor=48913
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48896@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261210T180000Z
-DTEND:20261210T200000Z
-SUMMARY:AR · Incêndios Rurais
-LOCATION:Assembleia da República · Sala 1
-DESCRIPTION:Comissão Parlamentar de Inquérito aos Negócios dos Incêndi
- os Rurais · Reunião n.º 56 · Sala 1\nSíntese: Após Plenário\; Audi
- ção\, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Par
- lamentares\, do Dr. Pedro Pimpão\, na qualidade de…\nPágina na AR: ht
- tps://agenda.parlamento.pt/?contentAnchor=48896\nEmissões em direto (qua
- ndo houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.
- github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar
- .
-URL:https://agenda.parlamento.pt/?contentAnchor=48896
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-48916@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261210T183000Z
-DTEND:20261210T203000Z
-SUMMARY:AR · Audição da Provedora de Justiça\, para apresentação do 
- Relatório anual relativo ao ano de 2025 \, bem como do…
-LOCATION:Assembleia da República · Sala 3
+UID:ar-48947@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261216T090000Z
+DTEND:20261216T110000Z
+SUMMARY:AR · Segurança Informática e Cibersegurança
+LOCATION:Assembleia da República
 DESCRIPTION:Comissão de Assuntos Constitucionais\, Direitos\, Liberdades 
- e Garantias · Reunião n.º 113 · Sala 3\nPágina na AR: https://www.pa
- rlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx\nEmissões em 
- direto (quando houver): https://canal.parlamento.pt/\nAR Preview: https:/
- /upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR
-  pode mudar.
+ e Garantias · Reunião n.º 114\nSíntese: Distribuição de iniciativas
+  legislativas: nomeação de relatores e deliberação sobre consultas a 
+ promover\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/1CAC
+ DLG/Paginas/default.aspx\nEmissões em direto (quando houver): https://ca
+ nal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\n
+ Hora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.as
  px
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ar-48908@ar-preview
-DTSTAMP:20261210T073009Z
-DTSTART:20261211T100000Z
-DTEND:20261211T120000Z
-SUMMARY:AR · Ministro da Economia e da Coesão Territorial: 50.º Anivers
- ário Eleições Autárquicas
+UID:ar-48968@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261216T110000Z
+DTEND:20261216T130000Z
+SUMMARY:AR · Regulamentação do jogo online e combate ao jogo ilegal
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Economia e Coesão Territorial · Reunião n.º 5
+ 8\nSíntese: Informações gerais\; Anúncio e distribuição de iniciati
+ vas: nomeação de relatores e deliberação sobre consultas a promover\n
+ Página na AR: https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/
+ default.aspx\nEmissões em direto (quando houver): https://canal.parlamen
+ to.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim 
+ indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-48952@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261216T120000Z
+DTEND:20261216T140000Z
+SUMMARY:AR · Ação Climática e Arborização Urbana
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Ambiente e Energia · Reunião n.º 65\nSíntese:
+  Apreciação da ata n.º 63 referente à reunião de 9 de dezembro 2026\
+ ; Apreciação e votação do relatório da Petição n.º 15/XVII/1.ª
+ …\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/P
+ aginas/default.aspx\nEmissões em direto (quando houver): https://canal.p
+ arlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora 
+ de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-48909@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261216T150000Z
+DTEND:20261216T170000Z
+SUMMARY:AR · Ministro das Infraestruturas e Habitação: Infraestruturas 
+ e Habitação
 LOCATION:Assembleia da República · Sala das Sessões
-DESCRIPTION:Plenário · Reunião n.º 28 · Plenário\nGoverno: Ministro 
- da Economia e da Coesão Territorial\nSíntese: 10:00\; Sessão Plenária
-  Comemorativa do 50.º Aniversário das Primeiras Eleições Autárquicas
-  em Democracia\nPágina na AR: https://agenda.parlamento.pt/?contentAncho
- r=48908\nEmissões em direto (quando houver): https://canal.parlamento.pt
- /\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim indic
- ativa\; a agenda da AR pode mudar.
-URL:https://agenda.parlamento.pt/?contentAnchor=48908
+DESCRIPTION:Plenário · Reunião n.º 29 · Plenário\nGoverno: Ministro 
+ das Infraestruturas e Habitação\nSíntese: 15:00\; Debate setorial com 
+ a presença ao abrigo do Artigo 224.º-B do Regimento\nPágina na AR: htt
+ ps://agenda.parlamento.pt/?contentAnchor=48909\nEmissões em direto (quan
+ do houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.g
+ ithub.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48909
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-48959@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261217T140000Z
+DTEND:20261217T160000Z
+SUMMARY:AR · Audição de Peticionários (Relator: Deputada Sónia Margar
+ ida Fernandes (GP PSD)): Petição n.º 214/XVI/1 - Pelo…
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Ambiente e Energia · Reunião n.º 6\nPágina na
+  AR: https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.
+ aspx\nEmissões em direto (quando houver): https://canal.parlamento.pt/\n
+ AR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim indicati
+ va\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-48910@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261217T150000Z
+DTEND:20261217T170000Z
+SUMMARY:AR · Influência dos casinos e do jogo online em Portugal
+LOCATION:Assembleia da República · Sala das Sessões
+DESCRIPTION:Plenário · Reunião n.º 30 · Plenário\nGoverno: Governo (
+ intervenção prevista)\nSíntese: 15:00\; Interpelação ao Governo n.º
+  7/XVII/2.ª (L)\nPágina na AR: https://agenda.parlamento.pt/?contentAnc
+ hor=48910\nEmissões em direto (quando houver): https://canal.parlamento.
+ pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim ind
+ icativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48910
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-48912@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261218T100000Z
+DTEND:20261218T120000Z
+SUMMARY:AR · Academia de Amadores de Música
+LOCATION:Assembleia da República · Sala das Sessões
+DESCRIPTION:Plenário · Reunião n.º 31 · Plenário\nGoverno: Governo (
+ intervenção prevista)\nSíntese: 10:00\; Eleições para entidades exte
+ rnas\nPágina na AR: https://agenda.parlamento.pt/?contentAnchor=48912\nE
+ missões em direto (quando houver): https://canal.parlamento.pt/\nAR Prev
+ iew: https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a 
+ agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48912
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

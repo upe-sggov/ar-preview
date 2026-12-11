@@ -6,18 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48910@ar-preview
-DTSTAMP:20261210T073009Z
+DTSTAMP:20261211T021208Z
 DTSTART:20261217T150000Z
 DTEND:20261217T170000Z
-SUMMARY:AR · Plenário — 15:00 Interpelação ao Governo n.º 7/XVII/2.
- ª (L) A influência dos casinos e do jogo online em Portugal Interp
+SUMMARY:AR · Influência dos casinos e do jogo online em Portugal
 LOCATION:Assembleia da República · Sala das Sessões
 DESCRIPTION:Plenário · Reunião n.º 30 · Plenário\nGoverno: Governo (
- intervenção prevista)\nSíntese: (ao abrigo do art.º 227.º do Regimen
- to)\; ABERTURA\nPágina na AR: https://agenda.parlamento.pt/?contentAncho
- r=48910\nEmissões em direto (quando houver): https://canal.parlamento.pt
- /\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim indic
- ativa\; a agenda da AR pode mudar.
+ intervenção prevista)\nSíntese: 15:00\; Interpelação ao Governo n.º
+  7/XVII/2.ª (L)\nPágina na AR: https://agenda.parlamento.pt/?contentAnc
+ hor=48910\nEmissões em direto (quando houver): https://canal.parlamento.
+ pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim ind
+ icativa\; a agenda da AR pode mudar.
 URL:https://agenda.parlamento.pt/?contentAnchor=48910
 TRANSP:TRANSPARENT
 END:VEVENT

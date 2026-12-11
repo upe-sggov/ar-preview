@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48959@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261217T140000Z
+DTEND:20261217T160000Z
+SUMMARY:AR · Audição de Peticionários (Relator: Deputada Sónia Margar
+ ida Fernandes (GP PSD)): Petição n.º 214/XVI/1 - Pelo…
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Ambiente e Energia · Reunião n.º 6\nPágina na
+  AR: https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.
+ aspx\nEmissões em direto (quando houver): https://canal.parlamento.pt/\n
+ AR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim indicati
+ va\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

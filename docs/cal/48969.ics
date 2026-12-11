@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48969@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261215T143000Z
+DTEND:20261215T163000Z
+SUMMARY:AR · Comissão de Transparência e Estatuto dos Deputados
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Transparência e Estatuto dos Deputados · Reuni
+ ão n.º 62\nSíntese: Distribuição do parecer setorial sobre o Program
+ a de Trabalho da Comissão Europeia para 2027 – Autor(a) do parecer a i
+ ndicar pelo Grupo…\nPágina na AR: https://www.parlamento.pt/sites/com/
+ XVIILeg/15CTED/Paginas/default.aspx\nEmissões em direto (quando houver):
+  https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar
+ -preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/15CTED/Paginas/default.asp
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

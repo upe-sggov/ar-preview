@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48965@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:AR · Reforma das Pensões em Portugal
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Trabalho\, Segurança Social e Inclusão · Reuni
+ ão n.º 81\nSíntese: Audição no âmbito da apresentação do relatór
+ io «Reformar as Pensões em Portugal: Por um Sistema Sustentável\, Adeq
+ uado e Justo - um Contrato…\nPágina na AR: https://www.parlamento.pt/s
+ ites/com/XVIILeg/10CTSSI/Paginas/default.aspx\nEmissões em direto (quand
+ o houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.gi
+ thub.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

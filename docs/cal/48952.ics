@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48952@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261216T120000Z
+DTEND:20261216T140000Z
+SUMMARY:AR · Ação Climática e Arborização Urbana
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Ambiente e Energia · Reunião n.º 65\nSíntese:
+  Apreciação da ata n.º 63 referente à reunião de 9 de dezembro 2026\
+ ; Apreciação e votação do relatório da Petição n.º 15/XVII/1.ª
+ …\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/P
+ aginas/default.aspx\nEmissões em direto (quando houver): https://canal.p
+ arlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora 
+ de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

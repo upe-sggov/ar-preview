@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48954@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261215T140000Z
+DTEND:20261215T160000Z
+SUMMARY:AR · Ministro de Estado e dos Negócios Estrangeiros: Audição d
+ o Ministro dos Negócios Estrangeiros
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Negócios Estrangeiros e Comunidades Portuguesas 
+ · Reunião n.º 51\nGoverno: Ministro de Estado e dos Negócios Estrange
+ iros\nSíntese: Audição regimental\nPágina na AR: https://www.parlamen
+ to.pt/sites/com/XVIILeg/2CNECP/Paginas/default.aspx\nEmissões em direto 
+ (quando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sg
+ gov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode m
+ udar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/2CNECP/Paginas/default.asp
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

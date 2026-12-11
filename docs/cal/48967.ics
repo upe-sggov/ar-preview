@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48967@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261216T113000Z
+DTEND:20261216T133000Z
+SUMMARY:AR · Comissão de Trabalho\, Segurança Social e Inclusão
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Trabalho\, Segurança Social e Inclusão · Reuni
+ ão n.º 82\nSíntese: Comunicação de baixa à Comissão e distribuiç
+ ão de iniciativas - designação do Deputado relator e deliberação sob
+ re a submissão a apreciação…\nPágina na AR: https://www.parlamento.
+ pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx\nEmissões em direto (q
+ uando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggo
+ v.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mud
+ ar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

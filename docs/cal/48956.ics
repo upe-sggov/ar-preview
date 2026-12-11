@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48956@ar-preview
+DTSTAMP:20261211T021208Z
+DTSTART:20261215T140000Z
+DTEND:20261215T160000Z
+SUMMARY:AR · Grupo de Trabalho – Pagamento dos retroativos aos enfermei
+ ros
+LOCATION:Assembleia da República
+DESCRIPTION:Grupo de Trabalho · Reunião n.º 1\nSíntese: Definição da
+  metodologia dos trabalhos\nPágina na AR: https://agenda.parlamento.pt/?
+ contentAnchor=48956\nEmissões em direto (quando houver): https://canal.p
+ arlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora 
+ de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48956
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

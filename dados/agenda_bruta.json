@@ -1,836 +1,9 @@
 {
- "inicio": "2026-12-07",
- "fim": "2026-12-13",
- "recolha": "2026-12-10T07:29",
+ "inicio": "2026-12-14",
+ "fim": "2026-12-20",
+ "recolha": "2026-12-11T00:47",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [
-  {
-   "id_ar": 48915,
-   "data": "2026-12-10",
-   "hora": "12h00",
-   "tema": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
-   "orgao": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 6 · Sala Senado",
-   "resumo": "Cerimónia de entrega do Prémio Direitos Humanos 2026.",
-   "ordemTrabalhos": "Cerimónia de entrega do Prémio Direitos Humanos 2026.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48897,
-   "data": "2026-12-10",
-   "hora": "14h00",
-   "tema": "Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR)",
-   "orgao": "Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR)",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 19 · Sala 2",
-   "resumo": "I Parte \n Apreciação e votação das propostas de orçamentos;\n Outros assuntos.\n II Parte\n Audição do Instituto da Conservação da Natureza e das Florestas (ICNF), no âmbito do programa de Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e ",
-   "ordemTrabalhos": "I Parte \n Apreciação e votação das propostas de orçamentos;\n Outros assuntos.\n II Parte\n Audição do Instituto da Conservação da Natureza e das Florestas (ICNF), no âmbito do programa de Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR)\n Delegação:                                                                               \n Nuno Banza - Presidente do Conselho Diretivo",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48933,
-   "data": "2026-12-10",
-   "hora": "14h00",
-   "tema": "Comissão de Infraestruturas, Mobilidade e Habitação",
-   "orgao": "Comissão de Infraestruturas, Mobilidade e Habitação",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 6 · Sala 3",
-   "resumo": "Audição de peticionários, relativo à Petição n.º 216/XVII/1.ª - «Pela abolição/isenção da portagem no pórtico da A33 – Nó da Quinta da Queimada (Charneca de Caparica)»",
-   "ordemTrabalhos": "Audição de peticionários, relativo à Petição n.º 216/XVII/1.ª - «Pela abolição/isenção da portagem no pórtico da A33 – Nó da Quinta da Queimada (Charneca de Caparica)»",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48903,
-   "data": "2026-12-10",
-   "hora": "14h00",
-   "tema": "Grupo de Trabalho - Audiências",
-   "orgao": "Grupo de Trabalho - Audiências",
-   "interveniente": "",
-   "tipo": [
-    "Grupo de Trabalho"
-   ],
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 25 · Sala 1",
-   "resumo": "Audiência com a Federação das Associações de Dadores de Sangue.",
-   "ordemTrabalhos": "Audiência com a Federação das Associações de Dadores de Sangue.",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48907,
-   "data": "2026-12-10",
-   "hora": "15h00",
-   "tema": "Plenário — 15:00",
-   "orgao": "Plenário",
-   "interveniente": "",
-   "tipo": [
-    "Plenário"
-   ],
-   "tipoLabel": "Plenário · Reunião n.º 27 · Plenário",
-   "resumo": "ORDEM DO DIA  \n 15:00 \n 1 - Debate quinzenal com o Primeiro-Ministro, ao abrigo da alínea a) do n.º 2 do artigo 224.º-A do Regimento.\n Debate com o Primeiro-Ministro \n [alínea a) do n.º 2 do art.º 224.º-A do Regimento]\n Intervenção inicial PM \n 10 m      \n Perguntas dos Partidos \n Respostas do PM \n ",
-   "ordemTrabalhos": "ORDEM DO DIA  \n 15:00 \n 1 - Debate quinzenal com o Primeiro-Ministro, ao abrigo da alínea a) do n.º 2 do artigo 224.º-A do Regimento.\n Debate com o Primeiro-Ministro \n [alínea a) do n.º 2 do art.º 224.º-A do Regimento]\n Intervenção inicial PM \n 10 m      \n Perguntas dos Partidos \n Respostas do PM \n Total Ronda \n CH \n 10 m \n 10 m \n 20 m \n PS \n 9 m 30 \n 9 m 30 \n 19 m \n IL \n 6 m \n 6 m \n 12 m \n L \n 5 m \n 5 m \n 10 m \n PCP \n 4 m \n 4 m \n 8 m \n BE \n 2 m \n 2 m \n 4 m \n PAN \n 2 m \n 2 m \n 4 m \n JPP \n 2 m \n 2 m \n 4 m \n CDS-PP \n 3 m 30 \n 3 m 30 \n 7 m \n PSD \n 12 m 30 \n 12 m 30 \n 25 m \n    Total \n 123 m \n Notas: \n Cada GP e os DURP dispõem de um tempo global para efetuar as suas perguntas, podendo dividi-lo nos termos do n.º 3 do artigo 224.º-A, através  de um ou mais Deputados, numa única ronda.\n Cada pergunta é seguida, de imediato, pela resposta do Governo.\n Não há cedência de tempos ao Governo (Súmula CL 8/XVI), exceto do partido que está a colocar perguntas, nessa ronda.\n 2 - Debate preparatório do Conselho Europeu com a participação do Primeiro-Ministro, previsto na alínea a) do n.º 1 do artigo 4.º da Lei relativa ao acompanhamento, apreciação e pronúncia pela Assembleia da República no âmbito do processo de construção da União Europeia.\n Debates europeus com o Governo \n (ao abrigo do artigo 225.º do Regimento)\n Intervenção inicial GOV \n 5 m      \n Perguntas dos Partidos \n Respostas do GOV \n Total Ronda \n PSD \n 5 m \n 5 m \n 10 m \n CH \n 4 m 30 \n 4 m 30 \n 9 m \n PS \n 4 m 30 \n 4 m 30 \n 9 m \n IL \n 3 m 30 \n 3 m 30 \n 7 m \n L \n 3 m \n 3 m \n 6 m \n PCP \n 2 m 30 \n 2 m 30 \n 5 m \n CDS-PP \n 2 m 30 \n 2 m 30 \n 5 m \n BE \n 1 m 30 \n 1 m 30 \n 3 m \n PAN \n 1 m 30 \n 1 m 30 \n 3 m \n JPP \n 1 m 30 \n 1 m 30 \n 3 m \n   Total \n 65 m \n Intervenções por ordem decrescente de representatividade, numa ronda única.  \n 3 - Votações Regimentais",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48913,
-   "data": "2026-12-10",
-   "hora": "17h00",
-   "tema": "Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P.",
-   "orgao": "Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P.",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 45 · Sala 6",
-   "resumo": "Parte I \n Definição dos trabalhos futuros da Comissão;\n Outros assuntos.\n Parte II \n Audições, ao abrigo do n.º 1 do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares : \n - Cristina Vaz Tomé , na qualidade de Secretária de Estado da Gestão da Saúde, de abril de 2024 a junho de 2025\n - Ana ",
-   "ordemTrabalhos": "Parte I \n Definição dos trabalhos futuros da Comissão;\n Outros assuntos.\n Parte II \n Audições, ao abrigo do n.º 1 do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares : \n - Cristina Vaz Tomé , na qualidade de Secretária de Estado da Gestão da Saúde, de abril de 2024 a junho de 2025\n - Ana Paula Martins , Ana Paula Martins, na qualidade de Ministra da Saúde, desde março de 2024",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48896,
-   "data": "2026-12-10",
-   "hora": "18h00",
-   "tema": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
-   "orgao": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 56 · Sala 1",
-   "resumo": "Após Plenário \n Audição, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, do Dr. Pedro Pimpão, na qualidade de representante da Associação Nacional de Municípios Portugueses",
-   "ordemTrabalhos": "Após Plenário \n Audição, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, do Dr. Pedro Pimpão, na qualidade de representante da Associação Nacional de Municípios Portugueses",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48898,
-   "data": "2026-12-10",
-   "hora": "18h30",
-   "tema": "Comissão Parlamentar de Inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram",
-   "orgao": "Comissão Parlamentar de Inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 3",
-   "resumo": "1. Apreciação dos pedidos de documentação controvertidos.\n 2. Definição da metodologia de calendarização das audições.\n 3. Análise de procedimentos de acesso a documentação.\n 4. Outros assuntos.",
-   "ordemTrabalhos": "1. Apreciação dos pedidos de documentação controvertidos.\n 2. Definição da metodologia de calendarização das audições.\n 3. Análise de procedimentos de acesso a documentação.\n 4. Outros assuntos.",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48916,
-   "data": "2026-12-10",
-   "hora": "18h30",
-   "tema": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
-   "orgao": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 113 · Sala 3",
-   "resumo": "Audição da Provedora de Justiça, para apresentação do Relatório anual relativo ao ano de 2025 , bem como do relatório de 2025 do Mecanismo Nacional de Prevenção da Tortura, no âmbito do Protocolo Facultativo à Convenção contra a Tortura e outras Penas ou Tratamentos Cruéis, Desumanos ou Degradantes,",
-   "ordemTrabalhos": "Audição da Provedora de Justiça, para apresentação do Relatório anual relativo ao ano de 2025 , bem como do relatório de 2025 do Mecanismo Nacional de Prevenção da Tortura, no âmbito do Protocolo Facultativo à Convenção contra a Tortura e outras Penas ou Tratamentos Cruéis, Desumanos ou Degradantes, nos termos do n.º 3 do artigo 238.º do RAR e nos termos do artigo 23.º do Estatuto do Provedor de Justiça.\n Delegação: \n A Provedora de Justiça, Luísa Neto\n O Provedor Adjunto, João Lázaro\n O Coordenador do Mecanismo Nacional de Prevenção, Miguel Feldmann\n A Chefe do Gabinete, Sofia Nascimento Rodrigues",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48945,
-   "data": "2026-12-10",
-   "hora": "09h00",
-   "tema": "Audiências do Grupo Parlamentar do PSD",
-   "orgao": "Audiências do Grupo Parlamentar do PSD",
-   "interveniente": "",
-   "tipo": [
-    "Grupos Parlamentares / Partidos / DURP / Ninsc"
-   ],
-   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "9h00 – Associação dos Profissionais em Regime de Amas\n10h00 – Bastonário da Ordem dos Advogados\n10h00 – Movimento Cuidar dos Cuidadores Informais\n10h00 – Associação Portuguesa de Bibliotecários, Arquivistas, Profissionais da Informação e Documentação\n11h00 – Grupo de peticionários da Petição pública",
-   "ordemTrabalhos": "9h00 – Associação dos Profissionais em Regime de Amas\n10h00 – Bastonário da Ordem dos Advogados\n10h00 – Movimento Cuidar dos Cuidadores Informais\n10h00 – Associação Portuguesa de Bibliotecários, Arquivistas, Profissionais da Informação e Documentação\n11h00 – Grupo de peticionários da Petição pública \"Por um prazo máximo legal para a definição do projeto de vida das crianças e jovens em acolhimento”\n11h00 – Prótoiro - Federação Portuguesa das Associações Taurinas\n14h00 – ESNA Startup Ecosystem Outlook 2026",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48937,
-   "data": "2026-12-10",
-   "hora": "10h00",
-   "tema": "Audiências do Grupo Parlamentar do CH",
-   "orgao": "Audiências do Grupo Parlamentar do CH",
-   "interveniente": "",
-   "tipo": [
-    "Grupos Parlamentares / Partidos / DURP / Ninsc"
-   ],
-   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "10h00 – Associação dos Profissionais em Regime de Amas (APRA)\n10h00 – Associação Nacional de Profissionais de Administração de Condomínio (ANPAC)\n11h00 – Associação Sócio Profissional dos Faroleiros (ASPFA)\n11h00 – Sindicato Nacional dos Quadros e Técnicos Bancários\n12h00 – Federação Portuguesa de N",
-   "ordemTrabalhos": "10h00 – Associação dos Profissionais em Regime de Amas (APRA)\n10h00 – Associação Nacional de Profissionais de Administração de Condomínio (ANPAC)\n11h00 – Associação Sócio Profissional dos Faroleiros (ASPFA)\n11h00 – Sindicato Nacional dos Quadros e Técnicos Bancários\n12h00 – Federação Portuguesa de Nadadores Salvadores (FEPONS)\n12h00 – Associação \"A Nossa Causa\"\n13h00 – Instituto +Liberdade\n14h00 – Associação Portuguesa de Apostas e Jogos (APAJO)",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48880,
-   "data": "2026-12-10",
-   "hora": "10h00",
-   "tema": "Audiências do Grupo Parlamentar do PS",
-   "orgao": "Audiências do Grupo Parlamentar do PS",
-   "interveniente": "",
-   "tipo": [
-    "Grupos Parlamentares / Partidos / DURP / Ninsc"
-   ],
-   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "10h00 - Filipa Osório - Instituto + Liberdade\n10h00 - Signatários do Memorando Especialistas Universidade Técnica do Porto\n11h00 - Associação dos Profissionais no Regime de Amas (APRA)",
-   "ordemTrabalhos": "10h00 - Filipa Osório - Instituto + Liberdade\n10h00 - Signatários do Memorando Especialistas Universidade Técnica do Porto\n11h00 - Associação dos Profissionais no Regime de Amas (APRA)",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48892,
-   "data": "2026-12-10",
-   "hora": "10h00",
-   "tema": "Audiências do Grupo Parlamentar da IL",
-   "orgao": "Audiências do Grupo Parlamentar da IL",
-   "interveniente": "",
-   "tipo": [
-    "Grupos Parlamentares / Partidos / DURP / Ninsc"
-   ],
-   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "10h00 – Juliet Cristino – Petição 137\n11h30 – Sindicato Unificado da Segurança Privada",
-   "ordemTrabalhos": "10h00 – Juliet Cristino – Petição 137\n11h30 – Sindicato Unificado da Segurança Privada",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48710,
-   "data": "2026-12-10",
-   "hora": "09h30",
-   "tema": "Audiências do Grupo Parlamentar do PCP",
-   "orgao": "Audiências do Grupo Parlamentar do PCP",
-   "interveniente": "",
-   "tipo": [
-    "Grupos Parlamentares / Partidos / DURP / Ninsc"
-   ],
-   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "09h30 - Associação Nacional de Estudantes de Medicina (ANEM)",
-   "ordemTrabalhos": "09h30 - Associação Nacional de Estudantes de Medicina (ANEM)",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48754,
-   "data": "2026-12-10",
-   "hora": "14h00",
-   "tema": "Audiências do Grupo Parlamentar do CDS-PP",
-   "orgao": "Audiências do Grupo Parlamentar do CDS-PP",
-   "interveniente": "",
-   "tipo": [
-    "Grupos Parlamentares / Partidos / DURP / Ninsc"
-   ],
-   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "14h00 - Federação Nacional de Entidades de Reabilitação de Doentes Mentais (FNERDM)",
-   "ordemTrabalhos": "14h00 - Federação Nacional de Entidades de Reabilitação de Doentes Mentais (FNERDM)",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48887,
-   "data": "2026-12-10",
-   "hora": "10h30",
-   "tema": "Visitas guiadas ao Palácio de São Bento",
-   "orgao": "Visitas guiadas ao Palácio de São Bento",
-   "interveniente": "",
-   "tipo": [
-    "Visitas ao Palácio de S. Bento"
-   ],
-   "tipoLabel": "Visitas ao Palácio de S. Bento",
-   "resumo": "10h30 - Um grupo de 30 cidadãos da Junta de Freguesia do Lavre\n11h00 - Um grupo de 22 cidadãos da Junta de Freguesia da Landeira\n11h30 - Um grupo de 30 cidadãos do Conselho Nacional de Ética para as Ciências da Vida",
-   "ordemTrabalhos": "10h30 - Um grupo de 30 cidadãos da Junta de Freguesia do Lavre\n11h00 - Um grupo de 22 cidadãos da Junta de Freguesia da Landeira\n11h30 - Um grupo de 30 cidadãos do Conselho Nacional de Ética para as Ciências da Vida",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48904,
-   "data": "2026-12-11",
-   "hora": "09h00",
-   "tema": "Grupo de Trabalho - Audição de Peticionários e Audiências",
-   "orgao": "Grupo de Trabalho - Audição de Peticionários e Audiências",
-   "interveniente": "",
-   "tipo": [
-    "Grupo de Trabalho"
-   ],
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 25 · Sala 6",
-   "resumo": "Audição dos primeiros subscritores da Petição n.º 129/XVII/1 – Contra a violência sobre as mulheres \n Relatora: Deputada Paula Santos (PCP)\n Subscritores \n Francisca de Magalhães Barros\n Dr. Rui Pereira\n Dra. Isabel Aguiar Branco\nDra. Clara Sottomayor Renato Castro",
-   "ordemTrabalhos": "Audição dos primeiros subscritores da Petição n.º 129/XVII/1 – Contra a violência sobre as mulheres \n Relatora: Deputada Paula Santos (PCP)\n Subscritores \n Francisca de Magalhães Barros\n Dr. Rui Pereira\n Dra. Isabel Aguiar Branco\nDra. Clara Sottomayor Renato Castro",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48908,
-   "data": "2026-12-11",
-   "hora": "10h00",
-   "tema": "Plenário — 10:00 Sessão Plenária Comemorativa do 50.º Aniversário das Primeiras Eleições Autárquicas em Democracia",
-   "orgao": "Plenário",
-   "interveniente": "",
-   "tipo": [
-    "Plenário"
-   ],
-   "tipoLabel": "Plenário · Reunião n.º 28 · Plenário",
-   "resumo": "ORDEM DO DIA  \n 10:00 \n Sessão Plenária Comemorativa do 50.º Aniversário das Primeiras Eleições Autárquicas em Democracia\n Tempos: 5m a cada Grupo Parlamentar e 3m aos DURP, pela seguinte ordem: JPP,\nPAN, BE, CDS-PP, PCP, L, IL, PS, CH e PSD;\n 5m ao Presidente da Associação Nacional de Freguesias;\n ",
-   "ordemTrabalhos": "ORDEM DO DIA  \n 10:00 \n Sessão Plenária Comemorativa do 50.º Aniversário das Primeiras Eleições Autárquicas em Democracia\n Tempos: 5m a cada Grupo Parlamentar e 3m aos DURP, pela seguinte ordem: JPP,\nPAN, BE, CDS-PP, PCP, L, IL, PS, CH e PSD;\n 5m ao Presidente da Associação Nacional de Freguesias;\n 5m ao Presidente da Associação Nacional de Assembleias Municipais;\n 5m ao Presidente da Associação Nacional de Municípios Portugueses; e\n 5m ao Ministro da Economia e da Coesão Territorial \n 10m ao Presidente da Assembleia da República",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48837,
-   "data": "2026-12-11",
-   "hora": "15h00",
-   "tema": "Audiências do Grupo Parlamentar do PCP",
-   "orgao": "Audiências do Grupo Parlamentar do PCP",
-   "interveniente": "",
-   "tipo": [
-    "Grupos Parlamentares / Partidos / DURP / Ninsc"
-   ],
-   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "15h00 - Sociedade Portuguesa de Enfermagem de Saúde Mental (ASPESM)",
-   "ordemTrabalhos": "15h00 - Sociedade Portuguesa de Enfermagem de Saúde Mental (ASPESM)",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48764,
-   "data": "2026-12-11",
-   "hora": "11h00",
-   "tema": "Audiências do Grupo Parlamentar do CDS-PP",
-   "orgao": "Audiências do Grupo Parlamentar do CDS-PP",
-   "interveniente": "",
-   "tipo": [
-    "Grupos Parlamentares / Partidos / DURP / Ninsc"
-   ],
-   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "11h00 - Comissão de Utentes do Litoral Alentejano",
-   "ordemTrabalhos": "11h00 - Comissão de Utentes do Litoral Alentejano",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48938,
-   "data": "2026-12-09",
-   "hora": "18h00",
-   "tema": "Inauguração da árvore de Natal da Assembleia da República",
-   "orgao": "Inauguração da árvore de Natal da Assembleia da República",
-   "interveniente": "",
-   "tipo": [
-    "Agenda do Presidente da Assembleia da República"
-   ],
-   "tipoLabel": "Agenda do Presidente da Assembleia da República · Átrio principal",
-   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na inauguração da árvore de Natal da Assembleia da República.",
-   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na inauguração da árvore de Natal da Assembleia da República.",
-   "ligacao": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48939,
-   "data": "2026-12-09",
-   "hora": "15h00",
-   "tema": "Reunião Plenária",
-   "orgao": "Reunião Plenária",
-   "interveniente": "",
-   "tipo": [
-    "Agenda do Presidente da Assembleia da República"
-   ],
-   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala das Sessões",
-   "resumo": "O Presidente da Assembleia da República, José Pedro Aguiar-Branco, preside à reunião Plenária.",
-   "ordemTrabalhos": "O Presidente da Assembleia da República, José Pedro Aguiar-Branco, preside à reunião Plenária.",
-   "ligacao": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48940,
-   "data": "2026-12-09",
-   "hora": "12h00",
-   "tema": "Audiência com delegação do Clube Escape Livre",
-   "orgao": "Audiência com delegação do Clube Escape Livre",
-   "interveniente": "",
-   "tipo": [
-    "Agenda do Presidente da Assembleia da República"
-   ],
-   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala de Visitas do PAR",
-   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, recebe em audiência uma delegação do clube Escape Livre.",
-   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, recebe em audiência uma delegação do clube Escape Livre.",
-   "ligacao": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48941,
-   "data": "2026-12-09",
-   "hora": "11h00",
-   "tema": "Sessão comemorativa dos 50 anos da Provedoria de Justiça",
-   "orgao": "Sessão comemorativa dos 50 anos da Provedoria de Justiça",
-   "interveniente": "",
-   "tipo": [
-    "Agenda do Presidente da Assembleia da República"
-   ],
-   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala do Senado",
-   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na sessão comemorativa dos 50 anos da Provedoria de Justiça.",
-   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na sessão comemorativa dos 50 anos da Provedoria de Justiça.",
-   "ligacao": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48886,
-   "data": "2026-12-09",
-   "hora": "",
-   "tema": "Visitas guiadas ao Palácio de São Bento",
-   "orgao": "Visitas guiadas ao Palácio de São Bento",
-   "interveniente": "",
-   "tipo": [
-    "Visitas ao Palácio de S. Bento"
-   ],
-   "tipoLabel": "Visitas ao Palácio de S. Bento",
-   "resumo": "10h30 - Um grupo de 25 alunos e professores do Agrupamento de Escolas S. Brás Alportel\n11h00 - Um grupo de 25 alunos e professores do Agrupamento de Escolas S. Brás Alportel\n11h30 - Um grupo de 25 alunos e professores do Núcleo de Estudantes de Ciência Política da Universidade do Minho, Braga",
-   "ordemTrabalhos": "10h30 - Um grupo de 25 alunos e professores do Agrupamento de Escolas S. Brás Alportel\n11h00 - Um grupo de 25 alunos e professores do Agrupamento de Escolas S. Brás Alportel\n11h30 - Um grupo de 25 alunos e professores do Núcleo de Estudantes de Ciência Política da Universidade do Minho, Braga",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48889,
-   "data": "2026-12-09",
-   "hora": "",
-   "tema": "Assistências à Sessão Plenária",
-   "orgao": "Assistências à Sessão Plenária",
-   "interveniente": "",
-   "tipo": [
-    "Assistências ao Plenário"
-   ],
-   "tipoLabel": "Assistências ao Plenário",
-   "resumo": "15h00 - 16h15 - Um grupo de 25 alunos e professores da Escola Profissional Bento de Jesus Caraça, Seixal\n15h00 - 16h15 - Um grupo de 25 alunos e professores da Escola Secundária Conde de Monsaraz\n15h00 - 16h15 - Um grupo de 18 alunos e professores do Agrupamento de Escolas de Carcavelos, Lisboa\n15h0",
-   "ordemTrabalhos": "15h00 - 16h15 - Um grupo de 25 alunos e professores da Escola Profissional Bento de Jesus Caraça, Seixal\n15h00 - 16h15 - Um grupo de 25 alunos e professores da Escola Secundária Conde de Monsaraz\n15h00 - 16h15 - Um grupo de 18 alunos e professores do Agrupamento de Escolas de Carcavelos, Lisboa\n15h00 - 16h15 - Um grupo de 26 alunos e professores da Escola Seomara da Costa Primo, Amadora    \n15h00 - 16h15 - Um grupo de 50 alunos e professores da Escola Profissional de Artes e Ofícios do Espectáculo, Lisboa    \n15h00 - 16h15 - Um grupo de 50 alunos e professores da Universidade Sénior de S. Brás De Alportel, Algarve\n15h00 - 16h15 - Um grupo de 50 Cidadãos de Fornos de Algodres, Guarda\n15h00 - 16h15 - Um grupo de 25 alunos e professores do Núcleo de estudantes de Ciência Politica da Univ. do Minho, Braga\n16h30 - 18h00 - Um grupo de 53 alunos e professores do Agrupamento de Escolas de Carcavelos, Lisboa\n16h30 - 18h00 - Um grupo de 28 alunos e professores da Escola Básica e Secundária Alfredo da Silva, Barreiro",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48831,
-   "data": "2026-12-09",
-   "hora": "",
-   "tema": "Audiências do Grupo Parlamentar do PS",
-   "orgao": "Audiências do Grupo Parlamentar do PS",
-   "interveniente": "",
-   "tipo": [
-    "Grupos Parlamentares / Partidos / DURP / Ninsc"
-   ],
-   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "10h00 - Sindicato Nacional dos Quadros e Técnicos Bancários (SNQTB)\n14h00 - Comissão de Trabalhadores da ULS Região de Aveiro",
-   "ordemTrabalhos": "10h00 - Sindicato Nacional dos Quadros e Técnicos Bancários (SNQTB)\n14h00 - Comissão de Trabalhadores da ULS Região de Aveiro",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48935,
-   "data": "2026-12-09",
-   "hora": "",
-   "tema": "Audiências do Grupo Parlamentar do PSD",
-   "orgao": "Audiências do Grupo Parlamentar do PSD",
-   "interveniente": "",
-   "tipo": [
-    "Grupos Parlamentares / Partidos / DURP / Ninsc"
-   ],
-   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "15h30 – Comissão de Trabalhadores da ULS Região de Aveiro",
-   "ordemTrabalhos": "15h30 – Comissão de Trabalhadores da ULS Região de Aveiro",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48920,
-   "data": "2026-12-09",
-   "hora": "09h00",
-   "tema": "Comissão de Agricultura e Pescas",
-   "orgao": "Comissão de Agricultura e Pescas",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 75 · Sala 5",
-   "resumo": "Informações.\n Parte I \n Audição urgente da Associação Nacional das Denominações de Origem Vitivinícolas (ANDOVI) a requerimento apresentado pelo do GP do CH «sobre a situação do setor vitivinícola nacional».\n Parte II \n Aprovação das Atas n. os 62, 63, 64 e 65, de 16, 23, 29 e 30 de setembro, e n. o",
-   "ordemTrabalhos": "Informações.\n Parte I \n Audição urgente da Associação Nacional das Denominações de Origem Vitivinícolas (ANDOVI) a requerimento apresentado pelo do GP do CH «sobre a situação do setor vitivinícola nacional».\n Parte II \n Aprovação das Atas n. os 62, 63, 64 e 65, de 16, 23, 29 e 30 de setembro, e n. os 66, 67 e 68, de 6, 14 e 21 de outubro.\n Discussão e votação na especialidade do Projeto de Lei n.º 236/XVII/1.ª (JPP) – Uso exclusivo de aguardente vínica com origem e produção na RDD na beneficiação do Vinho do Porto e do Moscatel do Douro, alterando o Decreto-Lei n.º 106/2025, de 15 de setembro (e propostas de alteração apresentadas pelo GP do PSD).\n Discussão do Projeto de Resolução n.º 961/XII/1.ª(CH) – Reformular e fortalecer a PARCA para travar os desequilíbrios na cadeia alimentar humana, desde campo ao supermercado: mais transparência, justiça para quem produz e economia para quem consome.\n Distribuição e nomeação de relator do Projeto de Lei n.º 839/XVII/2.ª (CH) - Implementa o programa de Captura, Esterilização e Devolução de cães assilvestrados e prevê a realização anual de campanha nacional de esterilização; Cabe ao GP do PS.\n Informação de baixa à comissão do Projeto de Resolução n.º 1362/XII/2.ª (PSD) – Recomenda ao Governo a execução das recomendações da Comissão Técnica Independente para avaliação dos incêndios de agosto de 2025 em território de Portugal Continental. O GP do PSD pretende a sua discussão em Comissão ou em Plenário?\n Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48929,
-   "data": "2026-12-09",
-   "hora": "09h00",
-   "tema": "Comissão de Infraestruturas, Mobilidade e Habitação",
-   "orgao": "Comissão de Infraestruturas, Mobilidade e Habitação",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 73 · Sala 6",
-   "resumo": "Audição do Ministro das Infraestruturas e Habitação:\n nos termos do n.º 5 do artigo 104.º do Regimento da Assembleia da República\n a requerimento do GP L, sobre «alienação de património imobiliário»\n a requerimento do GP CH e DURP JPP, sobre «Mecanismo de Continuidade Territorial»",
-   "ordemTrabalhos": "Audição do Ministro das Infraestruturas e Habitação:\n nos termos do n.º 5 do artigo 104.º do Regimento da Assembleia da República\n a requerimento do GP L, sobre «alienação de património imobiliário»\n a requerimento do GP CH e DURP JPP, sobre «Mecanismo de Continuidade Territorial»",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48895,
-   "data": "2026-12-09",
-   "hora": "09h00",
-   "tema": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
-   "orgao": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 112 · Sala 3",
-   "resumo": "1. Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n2. Distribuição de iniciativas europeias;\n3. Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n a) Projeto de Lei n.º 804/XVII/2.ª (PSD) – Reforça a proteção dos",
-   "ordemTrabalhos": "1. Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n2. Distribuição de iniciativas europeias;\n3. Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n a) Projeto de Lei n.º 804/XVII/2.ª (PSD) – Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco ; Projeto de Lei n.º 805/XVII/2.ª (PS) – Altera o Código de Processo Civil e o Código de Processo Penal, reforçando os direitos dos Advogados em caso de doença grave ou exercício dos direitos de parentalidade, bem como à 3ª alteração ao Decreto-Lei n.º 131/2009, de 1 de junho, na sua redação em vigor e Projeto de Lei n.º 820/XVII/2.ª (PCP) – Regula as relações de trabalho no exercício profissional da advocacia e reforça a proteção social dos advogados na parentalidade, na doença, na gravidez de risco e no luto, procede à terceira alteração ao Decreto-Lei n.º 131/2009, de 1 de junho, e altera o Código de Processo Civil ;\nRelatora: Deputada Idalina Durães (CH)\nb) Projeto de Lei n.º 726/XVII/1.ª (CH) – Altera o regime indemnizatório aplicável ao excesso de legítima defesa perante condutas violentas ou gravemente ameaçadoras;\n Relatora: Deputada Inês Sousa Real (PAN)\n 4. Discussão, nos termos dos n.ºs 1 e 2 do artigo 128.º do RAR, do Projeto de Resolução n.º 1286 XVII 2.ª (CH) - Recomenda ao Governo que incentive a proteção e valorização dos técnicos de migração da AIMA, I. P., e inicie a negociação de uma carreira especial ;  \n 5. Apreciação e votação do parecer sobre o sentido e alcance do artigo 102.º, n.º 4 do RAR na sequência de audições de titulares de administração local e outros, aprovadas na Comissão de Ambiente e Energia;\nRelatora: Deputada Inês de Sousa Real (PAN)\n 6. Apreciação e votação, nos termos dos n.ºs 3 e 4 do artigo 126.º do RAR, do parecer sobre o recurso apresentado pelo DURP do BE da não admissão do Projeto de Lei n.º 850/XVII/2.ª (BE) - Repõe em vigor a isenção temporária de IVA sobre produtos alimentares, dando cumprimento ao Orçamento do Estado para 2027 (terceira alteração à Lei n.º 17/2023, de 14 de abril);\n Relator: Deputado Hugo Carneiro (PSD)\n 7. Apreciação e votação do relatório sobre a iniciativa europeia COM(2026)1037 - Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à digitalização da gestão de processos no domínio do regresso, da readmissão e da reintegração, e que altera os Regulamentos (UE) 2018/1726, (UE) 2018/1860, (UE) 2019/817 e (UE) 2019/818 do Parlamento Europeu e do Conselho;\n Relator: Deputado Rui Rocha (IL)\n 8. Admissão e distribuição de petições;\n 9. Discussão e votação dos seguintes relatórios finais de petições:\n a) Petição n.º 88/XVI/1.ª - “Bombeiros Voluntários, que futuro?”;\nRelator: Deputado Francisco José Martins (PSD)\nb) Petição n.º 160/XVII/1.ª - Acesso a redes sociais - pelo direito à privacidade digital;\nRelator: Deputado Filipe Sousa (JPP) – apresentação do relatório seguida de debate sobre a petição, nos termos do artigo 24.º-A do Regime Jurídico do Exercício do Direito de Petição, e votação do relatório final;\nc) Petição n.º 153/XVII/1.ª – Revisão do regime jurídico do crime de omissão de auxílio\nRelatora: Deputada Inês de Sousa Real (PAN);\n 10. Anúncio de projetos de voto e discussão e votação, nos termos dos n.ºs 7, 8 e 10 do artigo 75.º do RAR, dos seguintes Projetos de Voto:\n a) 782/XVII/2 (CDS-PP) - Pela actuação da Polícia de Segurança Pública na reposição da legalidade e na defesa da ordem pública, na Praça D. João I, no Porto ;\n b) 781/XVII/2 (BE) - De solidariedade com os manifestantes em defesa do direito da habitação na Praça D. João I, no Porto ; 788/XVII/2 (L) - De solidariedade com os manifestantes pelo direito à habitação na sequência da ofensiva policial na Praça D. João I, no Porto;\n c) 827/XVII/2 (PSD) - De saudação pelo Dia Internacional para a Eliminação da Violência contra as Mulheres;   828/XVII/2 (PS) – De saudação ao Dia Internacional para a Eliminação da Violência contra as Mulheres e 853/XVII/2 (L) - Dia Internacional para a Eliminação da Violência contra as Mulheres; \nd) 829/XVII/2 (PS) – De saudação ao Dia Internacional da Memória Trans e 854/XVII/2 (L) - Dia Internacional da Memória Trans; \n e) 834/XVII/2 (CH) – De saudação à Associação Humanitária dos Bombeiros Voluntários de Miranda do Corvo pelo seu 80.º Aniversário ;\n f) 844/XVII/2 (CH) – De congratulação à Associação Humanitária dos Bombeiros Voluntários de Sabrosa pelo seu 135.º aniversário ;\n 11. Apresentação do relatório da visita da Subcomissão para a Reinserção Social e Assuntos Prisionais ao Estabelecimento Prisional de Lisboa, realizada no passado dia 6 de outubro – em representação da Subcomissão, Deputado Cristóvão Norte (PSD);\n 12. Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48921,
-   "data": "2026-12-09",
-   "hora": "10h00",
-   "tema": "Comissão de Educação e Ciência",
-   "orgao": "Comissão de Educação e Ciência",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 61 · Sala 2",
-   "resumo": "Aprovação da proposta de Ordem do Dia\n Audiência da Federação Nacional dos Sindicatos dos Trabalhadores em Funções Públicas e Sociais para exposição da situação dos Técnicos Especializados e Técnicos Superiores da Rede Pública de Ensino - concurso de vinculação à carreira de Técnico Superior: exposi",
-   "ordemTrabalhos": "Aprovação da proposta de Ordem do Dia\n Audiência da Federação Nacional dos Sindicatos dos Trabalhadores em Funções Públicas e Sociais para exposição da situação dos Técnicos Especializados e Técnicos Superiores da Rede Pública de Ensino - concurso de vinculação à carreira de Técnico Superior: exposição e proposta – 10h00\n Audiência do Movimento Cidadão Diferente para exposição sobre a aplicação do Decreto-Lei n.º 208/2026, de 3 de novembro , altera o Decreto-Lei n.º 54/2018 , de 6 de julho, que estabelece o regime jurídico da educação inclusiva – Recursos, SNAI e prioridades nas matrículas - 10h45 \n Aprovação das atas das reuniões anteriores\n Comunicações da Presidente\n Discussão e votação do relatório do Projeto de Lei n.º 814/XVII/2.ª (PCP) - Eliminação das propinas, taxas e emolumentos no Ensino Superior Público \n Deputada relatora: Aida Carvalho (PS)\n Discussão e votação do relatório do Projeto de Lei n.º 815/XVII/2.ª (PCP) - Alargamento da rede pública de Educação Pré-Escolar \n Deputada relatora: Inês Barroso (PSD)\n Discussão e votação do relatório do Projeto de Lei n.º 816/XVII/2.ª (PCP) - Criação de uma rede pública de creches\n Deputado relator: Rui Fernandes (CH)\n Discussão e votação do relatório da Proposta de Lei n.º 91/XVII/1.ª (ALRAM) - «Pela majoração do financiamento da Universidade da Madeira e da Universidade dos Açores e acesso a apoios europeus, através da alteração à Lei n.º 37/2003, de 22 de agosto, que estabelece as bases do financiamento do ensino superior»\n Deputado relator: Paulo Núncio (CDS-PP)\n Discussão do Projeto de Resolução n.º 913/XVII/1.ª (JPP) - Recomenda ao Governo da República a celebração de um contrato-programa plurianual para o financiamento estrutural da Universidade da Madeira e a consagração de uma majoração destinada a compensar os custos da insularidade\n Discussão e votação do Projeto de Voto n.º 779/XVII/2.ª (PSD) - De congratulação pela Conquista da medalha de prata da Equipa portuguesa de robótica industrial no Mundial WorldSkills em Xangai\n Apreciação e votação da admissibilidade da Petição n.º 254/XVII/2.ª – Pela exatidão e integridade dos dados pessoais dos pais nos sistemas de informação escolares (INOVAR) \n Baixou à Comissão em 09/10\n º Peticionário: Andrei Levitschi\n º de assinaturas: 5\n Outros assuntos\n Datas das próximas reuniões",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48922,
-   "data": "2026-12-09",
-   "hora": "10h00",
-   "tema": "Comissão de Saúde",
-   "orgao": "Comissão de Saúde",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 69 · Sala 1",
-   "resumo": "1. Audição do Presidente da Comissão de Combate à Fraude no Serviço Nacional de Saúde, a requerimento do CH , para apresentação do balanço da primeira fase de atividade e prestação de esclarecimentos.\n 2. Discussão e votação da ata n.º 68, relativa à reunião de 2 de dezembro.\n 3. Definição da metodo",
-   "ordemTrabalhos": "1. Audição do Presidente da Comissão de Combate à Fraude no Serviço Nacional de Saúde, a requerimento do CH , para apresentação do balanço da primeira fase de atividade e prestação de esclarecimentos.\n 2. Discussão e votação da ata n.º 68, relativa à reunião de 2 de dezembro.\n 3. Definição da metodologia de apreciação na especialidade do Projeto de Lei n.º 823/XVII/2.ª (IL) - «Novas regras de designação dos membros dos órgãos de administração dos estabelecimentos de saúde do SNS (6.ª alteração ao Decreto-Lei n.º 52/2022, de 4 de agosto, e 8.ª alteração ao Decreto-Lei n.º 71/2007, de 27 de março)».\n 4. Discussão e votação, na especialidade, do Projeto de Lei n.º 709/XVII/1.ª (PSD/CDS-PP) - «Alteração ao Estatuto da Ordem dos Médicos - Regime jurídico dos estágios de formação profissional em medicina para nacionais dos países da CPLP».\n 5. Discussão e votação na especialidade das Apreciações Parlamentares n.º 15/XVII/1.ª (L, PCP, BE) e n.º 19/XVII/2.ª (PS) – Decreto-Lei n.º 143/2026, de 16 de julho - Aprova a orgânica do INEM - Instituto Nacional de Emergência Médica, IP.\n 6. Discussão e votação, na especialidade, do Projeto de Resolução 727/XVII/1.ª (CH) - «Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de Gâmetas e a consolidação do estatuto e instrumentos de regulação do Conselho Nacional de Procriação Medicamente Assistida».\n 7. Deliberação sobre a admissibilidade da Petição n.º 275/XVII/2.ª - «Pela integração obrigatória de Psicólogos Clínicos nas Juntas Médicas de Avaliação de Incapacidade».\n (174 assinaturas)\n Indicação de autor do relatório cabe ao GP CH\n 8. Apresentação do relatório sobre a reunião da SANT ICM, subordinada ao tema «Lessons Learnt from the COVID-19 Pandemic: Strengthening EU Health Resilience and Preparedness for Future Global Health Crises».\n 9. Deliberação sobre o pedido de parecer à Comissão, ao abrigo do n.º 5 do artigo 2.º do Regulamento das Regras e Procedimentos para Cedência de Espaços da Assembleia da República na Organização de Eventos Promovidos por Entidades Externas, relativo à realização pela RD-Portugal, União das Associações das Doenças Raras de Portugal, da sessão de apresentação da plataforma AccelRare na Assembleia da República, no dia 24 de fevereiro de 2027.\n 10. Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48934,
-   "data": "2026-12-09",
-   "hora": "10h00",
-   "tema": "Comissão de Orçamento, Finanças e Administração Pública",
-   "orgao": "Comissão de Orçamento, Finanças e Administração Pública",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 150 · Sala 7",
-   "resumo": "Audição do Conselho das Finanças Públicas no âmbito da apreciação, na especialidade, da Proposta de Lei n.º 96/XVII/1.ª - Altera os Estatutos do Conselho das Finanças Públicas;\n Prof.ª Nazaré da Costa Cabral – Presidente;\n Dra. Patrícia Semião – Vogal Executiva;\n Dra. Noémia Goulart – Vogal.\n Discus",
-   "ordemTrabalhos": "Audição do Conselho das Finanças Públicas no âmbito da apreciação, na especialidade, da Proposta de Lei n.º 96/XVII/1.ª - Altera os Estatutos do Conselho das Finanças Públicas;\n Prof.ª Nazaré da Costa Cabral – Presidente;\n Dra. Patrícia Semião – Vogal Executiva;\n Dra. Noémia Goulart – Vogal.\n Discussão e votação do Projeto de Lei n.º 295/XVII/1.ª (PS) – Estabelece um regime fiscal de apoio ao regresso de pensionistas emigrantes, alterando o Código do IRS ;\n Discussão e votação do Projeto de Lei n.º 681/XVII/1.ª (CH) – Prevê a isenção de 50% dos rendimentos em sede de IRS sobre os rendimentos da Categoria A, B e H, referentes a emigrantes portugueses que regressem e se tornem residentes em Portugal;\n Discussão e votação do requerimento apresentado pelo GP PS para Pedido ao Governo da lista de bens alimentares considerada na estimativa de impacto orçamental da aplicação do IVA Zero;\n Discussão e votação do requerimento apresentado pelo GP PS Pedido de análise à UTAO da atualização dos quadros do Relatório do Orçamento do Estado para 2027 após a especialidade;\n Discussão e votação da Proposta de Lei n.º 90/XVII/1 (GOV) - Autoriza o Governo a alterar o artigo 63.º D da Lei Geral Tributária;\n Ponto de situação de auditorias solicitadas, relativas aos anos de 2023 e 2024, nos termos do n.º 3 do artigo 71.º da Lei de Enquadramento Orçamental, aprovada em anexo à Lei n.º 151/2015, de 11 de setembro;\n Auditorias a solicitar, relativas ao ano de 2025, nos termos do n.º 3 do artigo 71.º da Lei de Enquadramento Orçamental, aprovada em anexo à Lei n.º 151/2015, de 11 de setembro;\n Discussão e votação do relatório da Proposta de Lei n.º 68/XVII/1.ª (ALRAA) – Altera a Lei Orgânica n.º 2/2013, de 2 de setembro, que aprova a Lei das Finanças das Regiões Autónomas;\nRelator: Francisco Gomes (CH);\n Discussão e votação do requerimento apresentado pelo GP IL para solicitação de avaliação económica e orçamental da substituição da tributação progressiva dos rendimentos do trabalho e das pensões por um imposto pessoal progressivo sobre a despesa - IRS Zero;\n Fixação da redação final da Proposta de Lei n.º 110/XVII/2.ª - Aprova o Orçamento do Estado para 2027;\n Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/5COFAP/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48919,
-   "data": "2026-12-09",
-   "hora": "11h00",
-   "tema": "Comissão de Economia e Coesão Territorial",
-   "orgao": "Comissão de Economia e Coesão Territorial",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 57 · Auditório António de Almeida Santos",
-   "resumo": "Parte I \n Audição do Conselho de Administração da ESTAMO , a requerimento do Grupo Parlamentar do L, “sobre a execução e revisão do contrato de concessão do Quartel da Graça.”\n Delegação: \n Ricardo de Oliveira e Sousa, Presidente do Conselho de Administração\n Nelson Inácio, Vice-Presidente do Consel",
-   "ordemTrabalhos": "Parte I \n Audição do Conselho de Administração da ESTAMO , a requerimento do Grupo Parlamentar do L, “sobre a execução e revisão do contrato de concessão do Quartel da Graça.”\n Delegação: \n Ricardo de Oliveira e Sousa, Presidente do Conselho de Administração\n Nelson Inácio, Vice-Presidente do Conselho de Administração;\n Maria João Rocha, Vogal do Conselho de Administração;\n Rui Torres, Chefe de Gabinete do Presidente do Conselho de Administração.\n Parte II \n Informações gerais;\n Apreciação e votação da ata da reunião n. o 72, de 2 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover:\n Projeto de Lei n.º 828/XVII/2.ª (L) - Cria um mecanismo automático de ajustamento do ISP e garante a sua repercussão nos preços;\nRelator – GP PSD\n Baixou na especialidade o Projeto de Resolução 1080/XVII/1.ª (PSD) - Recomenda ao Governo que promova a revisão do Regime Jurídico dos Jogos e Apostas Online, reforçando os instrumentos de combate ao jogo ilegal, a proteção dos jogadores e a identificação da\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores;\n Apreciação e votação dos relatórios das seguintes iniciativas europeias:\n COM(2026)590 - Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo aos contratos públicos e às concessões, que revoga as Diretivas 2014/23/UE, 2014/24/UE e 2014/25/UE e altera os Regulamentos (CE) n.º 1370/2007, (UE) 2023/1542, (UE) 2024/1157, (UE) 2024/1252, (UE) 2024/1735, (UE) 2024/1781, (UE) 2024/2847, (UE) 2024/3110 e (UE) 2025/40 e as Diretivas 2008/98/CE, (UE) 2019/882, (UE) 2022/2381, (UE) 2023/1791 e (UE) 2024/1760 (Regulamento Contratos Públicos);\n Relator: Deputado Leandro Ferreira Luís (PSD)\n COM(2026)660 - COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES: Reforçar o alcance mundial da união: uma nova visão estratégica para as regiões ultraperiféricas da EU;\n Relator: Deputado Pedro Tavares (CH);\n Apreciação do Relatório da deslocação aos Estados Unidos da América no âmbito da diplomacia económica\n Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48928,
-   "data": "2026-12-09",
-   "hora": "11h00",
-   "tema": "Comissão da Reforma do Estado e Poder Local",
-   "orgao": "Comissão da Reforma do Estado e Poder Local",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 65 · Sala 4",
-   "resumo": "Parte I – 11h00 \n 1. Audição do Presidente do Sindicato Nacional dos Bombeiros Sapadores, Ricardo Cunha, a requerimento do CH , «sobre a reposta operacional no contexto do “comboio de tempestades” e as condições de atuação dos bombeiros sapadores»;\n Parte II – 12h00 \n 2. Apreciação e votação da ata ",
-   "ordemTrabalhos": "Parte I – 11h00 \n 1. Audição do Presidente do Sindicato Nacional dos Bombeiros Sapadores, Ricardo Cunha, a requerimento do CH , «sobre a reposta operacional no contexto do “comboio de tempestades” e as condições de atuação dos bombeiros sapadores»;\n Parte II – 12h00 \n 2. Apreciação e votação da ata n.º 64, referente à reunião do dia 02 de dezembro;\n 3. Deliberação sobre a admissibilidade da petição:\n - Petição n.º 274/XVII/2.ª -Pela Modernização, Transparência e Eficiência da Contratação Pública através de Fiscalização Digital e Sistemas de Auditoria Assistida por Inteligência Artificial;\n 4. Discussão e votação do relatório da iniciativa COM(2026)1037 - «Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à digitalização da gestão de processos no domínio do regresso, da readmissão e da reintegração, e que altera os Regulamentos (UE) 2018/1726, (UE) 2018/1860, (UE) 2019/817 e (UE) 2019/818 do Parlamento Europeu e do Conselho»\n Deputada relatora: Filipa Pinto (L);\n (Prazo para envio do relatório à CAE 11 de dezembro)\n 5. Discussão e votação do Relatório do Projeto de Lei n.º 583/XVII/1.ª (PSD) - «Elevação da Povoação de Alvorninha à categoria de Vila Histórica»\n Deputado relator: Bruno Nunes (CH);\n 6. Discussão e votação do Relatório do Projeto de Lei n.º 640/XVII/1.ª (PSD) – «Elevação da Povoação de Vermoil à Categoria de Vila»\n Deputada relatora: Eurídice Pereira (PS);\n 7. Informação da baixa à Comissão do Projeto de Resolução n.º 1344/XVII/2.ª (JPP) - «Recomenda ao Governo a criação de um novo regime excecional e Transitório de integração na carreira de bombeiro sapador de trabalhadores recrutados noutras carreiras da administração local»;\n 8. Informação da baixa à Comissão do Projeto de Resolução n.º 1372/XVII/2.ª (PSD) - «Consagra o dia 12 de dezembro como Dia Nacional do Poder Local»;\n 9. Informação de baixa à Comissão, em conexão, para conhecimento, do Projeto de Lei n.º 831/XVII/2.ª (CH) - «Define o regime de horário de trabalho dos bombeiros sapadores das autarquias locais e reconhece a profissão como de risco e de desgaste rápido, bem como o regime de aposentação ou reforma»;\n (Comissão de Trabalho, Segurança Social e Inclusão - Comissão competente)\n 10. Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/13CREPL/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48927,
-   "data": "2026-12-09",
-   "hora": "11h30",
-   "tema": "Comissão de Cultura, Comunicação, Juventude e Desporto",
-   "orgao": "Comissão de Cultura, Comunicação, Juventude e Desporto",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 60 · Sala 10",
-   "resumo": "I PARTE \n Audiência à Associação dos Escoteiros de Portugal, sobre a atribuição do Estatuto de Utilidade Pública à Associação. \n II PARTE \n Informações.\n Apreciação e votação das atas das reuniões de 2 e 3 de dezembro de 2026\n Apreciação e votação na especialidade:\n Projeto de resolução n.º 1209/XVI",
-   "ordemTrabalhos": "I PARTE \n Audiência à Associação dos Escoteiros de Portugal, sobre a atribuição do Estatuto de Utilidade Pública à Associação. \n II PARTE \n Informações.\n Apreciação e votação das atas das reuniões de 2 e 3 de dezembro de 2026\n Apreciação e votação na especialidade:\n Projeto de resolução n.º 1209/XVII (1.ª) (CH) - Recomenda ao Governo a realização de uma auditoria abrangente à RTP e o acompanhamento reforçado do aumento de capital de 20 milhões de euros\n Projeto de resolução n.º 1250/XVII (2.ª) (PS) - Pela defesa, valorização e sustentabilidade do serviço público de rádio e de televisão\n Projeto de resolução n.º 1267/XVII (2.ª) (PSD) - Pela sustentabilidade, modernização e adequação do serviço público de media.\n Apreciação e votação do relatório da proposta de lei n.º 104XVII (1.ª) - Estabelece o regime jurídico do associativismo jovem:\n Deputado Relator: Alfredo Maia (PCP)\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia da República, do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalísticos\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia a República, do Projeto de resolução n.º 1237/XVII (2.ª) (CH) - Recomenda ao Governo a aprovação de um programa nacional de salvaguarda do vitral histórico português.\n Apreciação e votação do relatório final da petição n.º 235XVII (2.ª) - Honras de Panteão Nacional a Luísa Todi - A cantora de todas as centúrias:\n Deputada Relatora: Joana Seabra (PSD)\n Votação do projeto de voto n.º 838/XVII (2.ª) (CH) - De congratulação ao Sporting Clube de Portugal pela conquista da Taça Intercontinental de futsal.\n Votação do texto de fusão:\n Projeto de voto n.º 831/XVII (2.ª) (PSD) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial;\n Projeto de voto n.º 845/XVII (2.ª) (PS) - De saudação pela celebração dos 40 anos da classificação do Centro Histórico de Évora como Património Mundial da UNESCO;\n Projeto de voto n.º 846/XVII (2.ª) (PCP) - De saudação pelos 40 anos da classificação do Centro Histórico de Évora como Património Mundial pela UNESCO\n Projeto de voto n.º 850/XVII (2.ª) (CH) - De saudação pelo 40.º aniversário da inscrição do Centro Histórico de Évora na Lista do Património Mundial.\n Outros assuntos",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/12CCCJD/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48924,
-   "data": "2026-12-09",
-   "hora": "11h30",
-   "tema": "Comissão de Trabalho, Segurança Social e Inclusão",
-   "orgao": "Comissão de Trabalho, Segurança Social e Inclusão",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 80 · Sala 3",
-   "resumo": "1. Apreciação e votação das atas das reuniões n.ºs 78 e 79, de 2 e 3 de dezembro de 2026;\n 2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação ",
-   "ordemTrabalhos": "1. Apreciação e votação das atas das reuniões n.ºs 78 e 79, de 2 e 3 de dezembro de 2026;\n 2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n - Projeto de Lei n.º 370/XVII/1.ª (BE) - Reforça a negociação coletiva, repõe o princípio do tratamento mais favorável do trabalhador e revoga o regime da caducidade da contratação coletiva (24.ª alteração ao Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro) ;\n Relatora: Deputada Catarina Salgueiro (CH)\n - Projeto de Lei n.º 783/XVII/2.ª (PCP) - Cria o subsídio de alimentação no setor privado ;\n Relator: Deputado Miguel Cabrita (PS)\n 4. Discussão e votação, na especialidade, das seguintes iniciativas:\n A) Projeto de Resolução n.º 1162/XVII/2.ª (CDS-PP) - Recomenda ao Governo que introduza mecanismos de reforma a tempo parcial que permitam prolongar a vida ativa, continuar a trabalhar e a acumular rendimentos do trabalho e de pensões e Projeto de Resolução n.º 1293/XVII/2.ª (L) - Recomenda ao Governo o desenvolvimento de um modelo de reforma parcial, priorizando trabalhadores por turnos e com trabalho noturno ;\n B) Projeto de Resolução n.º 1300/XVII/2.ª (BE) - Aumento das pensões através da incorporação do suplemento extraordinário ;\n 5. Fixação da redação final, nos termos do artigo 156.º do RAR, do texto relativo ao Projeto de Resolução n.º 1283/XVII/2.ª (JPP) — Recomenda ao Governo que promova o teletrabalho sempre que possível para reduzir os encargos com combustíveis ;\n 6. Discussão e votação da admissibilidade das seguintes petições:\n - Petição n.º 268/XVII/2.ª — Pedido de Preservação do CRPG – Centro de Reabilitação Profissional e da Resposta Especializada às Pessoas com Deficiências e Incapacidades Adquiridas , da iniciativa de Ana Raquel da Silva Almeida e outros, com 3.465 assinaturas;\n Relator: Grupo Parlamentar do CH\n - Petição n.º 271/XVII/2.ª — Pela igualdade de tratamento no cálculo das pensões de aposentação entre a PSP e a GNR , da iniciativa de Alberto Mário Lima Ferreira e outros, com 2.592 assinaturas;\n Relator: Grupo Parlamentar do PS\n 7. Discussão e votação do requerimento apresentado pelo Grupo Parlamentar do PCP para audição, com carácter de urgência, da Senhora Ministra do Trabalho, Solidariedade e Segurança Social , da Senhora Secretária de Estado para a Inclusão e do Senhor Presidente do Conselho Diretivo do Instituto de Segurança Social, I.P. , sobre a demora nas respostas aos pedidos de subsídio de educação especial;\n 8. Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48917,
-   "data": "2026-12-09",
-   "hora": "11h30",
-   "tema": "Comissão de Defesa Nacional",
-   "orgao": "Comissão de Defesa Nacional",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 52 · Sala 8",
-   "resumo": "1 – Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n - Projeto de Lei n.º 806/XVII/2.ª (PCP) - Autoridade Marítima Nacional;\n Relator: Deputado José Lago Gonçalves (PSD)\n - Projeto de Lei n.º 807/XVII/2.ª (PCP) - Aprova a orgânica da Polícia Marítima;\n Relator: Deputa",
-   "ordemTrabalhos": "1 – Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n - Projeto de Lei n.º 806/XVII/2.ª (PCP) - Autoridade Marítima Nacional;\n Relator: Deputado José Lago Gonçalves (PSD)\n - Projeto de Lei n.º 807/XVII/2.ª (PCP) - Aprova a orgânica da Polícia Marítima;\n Relator: Deputado Raúl Melo (CH)\n 2 – Fixação da redação final nos termos do disposto nos artigos 156.º e 128.º, n.º 6, do RAR, do texto final relativo ao Projeto de Resolução n. o 1259/XVII/2.ª (L) – Recomenda ao Governo o aumento do valor da pensão dos antigos combatentes e a revisão do complemento especial de pensão;\n 3 – Deliberação sobre a admissibilidade da Petição n.º 219/XVII/1.ª - «Escrutínio parlamentar urgente ao Ministro da Defesa sobre o negócio das fragatas italianas, incluindo reprimenda pública e pedido de desculpas pela utilização indevida do cargo em ação judicial sobre matéria pública», com base no parecer da 1.ª Comissão;\n 4 - Apreciação e votação das atas n. os 49, 50 e 51/XVII/2.ª, correspondentes às reuniões de 20 de outubro, 5 de novembro e 2 de dezembro de 2026;\n 5 – Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/3CDN/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48923,
-   "data": "2026-12-09",
-   "hora": "11h35",
-   "tema": "Comissão de Saúde",
-   "orgao": "Comissão de Saúde",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 9 · Sala 1",
-   "resumo": "Após reunião ordinária da Comissão de Saúde \n Agendamentos.\n Apreciação da exposição apresentada à Comissão de Saúde pelo Professor Rui Vasconcelos Guimarães.\n Apreciação de pedidos de audiência.\n Apreciação da solicitação da UNITE – Parliamentarians Network for Global Health.\n Outros assuntos.",
-   "ordemTrabalhos": "Após reunião ordinária da Comissão de Saúde \n Agendamentos.\n Apreciação da exposição apresentada à Comissão de Saúde pelo Professor Rui Vasconcelos Guimarães.\n Apreciação de pedidos de audiência.\n Apreciação da solicitação da UNITE – Parliamentarians Network for Global Health.\n Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48925,
-   "data": "2026-12-09",
-   "hora": "11h45",
-   "tema": "Comissão de Ambiente e Energia",
-   "orgao": "Comissão de Ambiente e Energia",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 64 · Sala 9",
-   "resumo": "1. Apreciação da ata n.º 62 referente à reunião de 2 de dezembro 2026:\n 2. Apreciação e votação da admissibilidade das seguintes petições:\n Petição n.º 246/XVII/2.ª – Contra a Urbanização do Parque Natural de Sintra-Cascais (13395 assinaturas) – Relator cabe ao GP CH \n Petição n.º 263/XVII/2.ª – Por",
-   "ordemTrabalhos": "1. Apreciação da ata n.º 62 referente à reunião de 2 de dezembro 2026:\n 2. Apreciação e votação da admissibilidade das seguintes petições:\n Petição n.º 246/XVII/2.ª – Contra a Urbanização do Parque Natural de Sintra-Cascais (13395 assinaturas) – Relator cabe ao GP CH \n Petição n.º 263/XVII/2.ª – Por uma resposta eficaz aos episódios recorrentes de maus odores que afetam residentes em Portugal (1 assinatura) - Relator cabe ao GP PSD \n Petição n.º 265/XVII/2.ª – A ciência avisa e a cidadania exige mais empenho na conservação do Parque Nacional da Peneda-Gerês (1841 assinaturas) - Relator cabe ao GP IL \n 3. Discussão e votação dos relatórios referentes às seguintes iniciativas legislativas:\n Projeto de Lei n.º 234/XVII/1.ª (PCP) - Determina o fim dos voos noturnos nos aeroportos nacionais; Relator: Deputado Pedro Vaz (GP PS) ;\n Projeto de Lei n.º 406/XVII/1.ª (PCP) - Cria o Programa de Acompanhamento Permanente da Contaminação Radioativa das instalações habitacionais da Urgeiriça; Relator: Deputado Hernâni Loureiro (GP PS) ;\n Projeto de Lei n.º 683/XVII/1.ª (PSD) - Altera a Lei n.º 43/2023, de 14 de agosto, para assegurar a operacionalização do Conselho para a Ação Climática; Relator: Deputado Eliseu Neves (GP CH) ;\n Projeto de Lei n.º 701/XVII/1.ª (IL) - Revoga o monopólio público na gestão de resíduos; Relator: Deputado Pedro Vaz (GP PS) ;\n Projeto de Lei n.º 727/XVII/1.ª (L) - Operacionaliza o Conselho para a Ação Climática, alterando a Lei n.º 43/2023, de 14 de agosto; Relator: Deputado Hernâni Loureiro (GP PS) ;\n Projeto de Lei n.º 742/XVII/1.ª (PCP) - Estabelece um sistema de preços máximos do “gás de botija” (gases de petróleo liquefeito engarrafado); Relator: Deputado Rui Rocha Pereira (GP PSD) ;\n 4. Apreciação e votação do relatório de atividades da 1.ª Sessão Legislativa;\n 5. Apreciação de propostas para o plano de atividades para a 2.ª Sessão Legislativa;\n 6. Pedido de Audiência:\n a) Câmara Municipal de Boticas relativa à concessão C100-Mina do Barroso, para poder expor as preocupações manifestadas pela população do concelho de Boticas, mais concretamente na freguesia de Covas do Barroso.\n b) H/Advisores, representantes da Savannah Resources, solicita uma auscultação da empresa promotora sobre o Projeto Lítio do Barroso, para uma apreciação parlamentar mais abrangente do projeto.\n 7. Apreciação e votação dos requerimentos:\n a) Requerimento do GP do PS para audição do Instituto Português do Mar e da Atmosfera, I.P. (IPMA) sobre as cheias de 5 de dezembro de 2026 na ilha de São Miguel, Açores \n b) Requerimento do GP CH para audição com carácter de urgência do Presidente do Governo Regional dos Açores, José Manuel Bolieiro, do Presidente da Câmara Municipal de Lagoa, Frederico Sousa, do Presidente da Câmara Municipal da Ribeira Grande, Jaime Vieira, o Presidente da Autoridade Nacional de Emergência e Proteção Civil, José Manuel Moura, o Presidente da Liga de Bombeiros Portugueses, António Nunes e o Presidente do Instituto Português do Mar e da Atmosfera (IPMA), José Silva, por causa das cheias de 5 de dezembro de 2026 na ilha de São Miguel, Açores. \n 8. Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48901,
-   "data": "2026-12-09",
-   "hora": "13h45",
-   "tema": "Grupo de Trabalho de Escrutínio de Iniciativas Europeias",
-   "orgao": "Grupo de Trabalho de Escrutínio de Iniciativas Europeias",
-   "interveniente": "",
-   "tipo": [
-    "Grupo de Trabalho"
-   ],
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 28 · Sala 8",
-   "resumo": "Informações;\n Propostas de deliberação;\n Outros assuntos.",
-   "ordemTrabalhos": "Informações;\n Propostas de deliberação;\n Outros assuntos.",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48902,
-   "data": "2026-12-09",
-   "hora": "14h00",
-   "tema": "Grupo de Trabalho - Audiências",
-   "orgao": "Grupo de Trabalho - Audiências",
-   "interveniente": "",
-   "tipo": [
-    "Grupo de Trabalho"
-   ],
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 24 · Sala 1",
-   "resumo": "Audiência com a Federação Nacional dos Sindicatos dos Trabalhadores em Funções Públicas e Sociais.",
-   "ordemTrabalhos": "Audiência com a Federação Nacional dos Sindicatos dos Trabalhadores em Funções Públicas e Sociais.",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48926,
-   "data": "2026-12-09",
-   "hora": "14h00",
-   "tema": "Comissão de Ambiente e Energia",
-   "orgao": "Comissão de Ambiente e Energia",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 5 · Sala 9",
-   "resumo": "Audição de Peticionários (Relator: Deputado Hugo Costa (GP PS)): Petição n.º 210/XVI/1 - Defender Argea (Torres Novas): Não à Unidade de Biometano da Gasdaterra junto à aldeia (3876 assinaturas)",
-   "ordemTrabalhos": "Audição de Peticionários (Relator: Deputado Hugo Costa (GP PS)): Petição n.º 210/XVI/1 - Defender Argea (Torres Novas): Não à Unidade de Biometano da Gasdaterra junto à aldeia (3876 assinaturas)",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48918,
-   "data": "2026-12-09",
-   "hora": "14h00",
-   "tema": "Comissão de Assuntos Europeus",
-   "orgao": "Comissão de Assuntos Europeus",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 67 · Sala 8",
-   "resumo": "Parte I \n Audiência ao Bastonário da Ordem dos Médicos Dentistas, Miguel Pavão\n [no âmbito do processo de escrutínio da COM(2026) 990 – Proposta de DIRETIVA DO PARLAMENTO EUROPEU E DO CONSELHO relativa ao reconhecimento de qualificações dos nacionais de países terceiros]\n Parte II \n Informações\n Gru",
-   "ordemTrabalhos": "Parte I \n Audiência ao Bastonário da Ordem dos Médicos Dentistas, Miguel Pavão\n [no âmbito do processo de escrutínio da COM(2026) 990 – Proposta de DIRETIVA DO PARLAMENTO EUROPEU E DO CONSELHO relativa ao reconhecimento de qualificações dos nacionais de países terceiros]\n Parte II \n Informações\n Grupo de Trabalho – Escrutínio de Iniciativas Europeias\n Discussão, nos termos do n.º 1 e 2 do artigo 128.º do RAR, dos seguintes Projetos de Resolução:\n a) Projeto de Resolução n.º 1176/XVI/1.ª (L) – Recomenda ao Governo que defenda, no quadro da UE, o fim da comercialização de produtos provenientes de colonatos israelitas na Europa, em conformidade com o direito internacional\n b) Projeto de Resolução n.º 1199/XVII/1.ª (L) – Pelo fim da comercialização dos Israel Bonds na União Europeia\n Apreciação e votação de pareceres da CAE no âmbito do escrutínio de iniciativas europeias:\n a) COM(2026) 990 – Proposta de DIRETIVA DO PARLAMENTO EUROPEU E DO CONSELHO relativa ao reconhecimento de qualificações dos nacionais de países terceiros – Relatório da 10.ª CTSSI\n Autora de Parecer: Deputada Patrícia Almeida (CH)\n Iniciativa sinalizada pela CAE: Prazo de envio – 16/12/2026\n b) COM(2026) 484 – Proposta de DECISÃO DO CONSELHO relativa à celebração do Acordo-Quadro entre a União Europeia e os Estados Unidos da América sobre o intercâmbio recíproco de informações para efeitos de verificação da identidade, controlo e investigações de segurança, no que respeita aos procedimentos na fronteira e aos pedidos de autorização de viagem e de vistos – Relatório da 1.ª CACDLG\n COM(2026) 485 – Proposta de DECISÃO DO CONSELHO relativa à assinatura do Acordo-Quadro entre a União Europeia e os Estados Unidos da América sobre o intercâmbio recíproco de informações para efeitos de verificação da identidade, controlo e investigações de segurança, no que respeita aos procedimentos na fronteira e aos pedidos de autorização de viagem e de vistos – Relatório da 1.ª CACDLG\n Autor de Parecer: Deputado Jorge Miguel Teixeira (IL)\n Outros assuntos\n Apreciação e votação da ata n.º 55, de 10 de setembro de 2026",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/4CAE/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48914,
-   "data": "2026-12-09",
-   "hora": "14h00",
-   "tema": "Comissão de Transparência e Estatuto dos Deputados",
-   "orgao": "Comissão de Transparência e Estatuto dos Deputados",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 61 · Sala 4",
-   "resumo": "1 – Apreciação e votação da ata 60, correspondente à reunião da Comissão de 2 de dezembro de 2026;\n 2 – Deliberação sobre a admissibilidade da Petição n. º 276/XVII/2.ª - Petição pela transparência fiscal dos membros do Governo \n 3 – Apreciação e votação de parecer(es) sobre levantamento de imunidad",
-   "ordemTrabalhos": "1 – Apreciação e votação da ata 60, correspondente à reunião da Comissão de 2 de dezembro de 2026;\n 2 – Deliberação sobre a admissibilidade da Petição n. º 276/XVII/2.ª - Petição pela transparência fiscal dos membros do Governo \n 3 – Apreciação e votação de parecer(es) sobre levantamento de imunidade parlamentar (matéria reservada) - Autor do parecer: Deputado José Barreira Soares (CH);\n 4 – Apreciação e votação do relatório sobre a aplicação do Código de Conduta dos Deputados à Assembleia da República (matéria reservada) - Relator: Deputado Rui Rocha (IL);\n 5 – Apreciação e votação do relatório sobre a aplicação do Código de Conduta dos Deputados à Assembleia da República (matéria reservada) - Relatora: Deputada Andreia Neto (PSD);\n 6 – Apreciação e votação do relatório sobre a aplicação do Código de Conduta dos Deputados à Assembleia da República (matéria reservada) - Relatora: Deputada Nuna Menezes (PSD);\n 7 – Apreciação e votação do relatório sobre a aplicação do Código de Conduta dos Deputados à Assembleia da República (matéria reservada) - Relator: Deputado Rui Rocha (IL);\n 8 – Outros assuntos",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/15CTED/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48905,
-   "data": "2026-12-09",
-   "hora": "14h15",
-   "tema": "Grupo de Trabalho – Criação, modificação e extinção de Freguesias",
-   "orgao": "Grupo de Trabalho – Criação, modificação e extinção de Freguesias",
-   "interveniente": "",
-   "tipo": [
-    "Grupo de Trabalho"
-   ],
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 12 · Sala 5",
-   "resumo": "Continuação dos trabalhos;\n Critérios associados ao fundo de financiamento das freguesias;\n Outros assuntos.",
-   "ordemTrabalhos": "Continuação dos trabalhos;\n Critérios associados ao fundo de financiamento das freguesias;\n Outros assuntos.",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48906,
-   "data": "2026-12-09",
-   "hora": "15h00",
-   "tema": "Plenário — 15:00",
-   "orgao": "Plenário",
-   "interveniente": "",
-   "tipo": [
-    "Plenário"
-   ],
-   "tipoLabel": "Plenário · Reunião n.º 26 · Plenário",
-   "resumo": "ORDEM DO DIA  \n 15:00 \n 1 - Debate com a participação do Governo, sobre o Estado da União, conforme previsto na alínea d) do n.º 1 do artigo 4.º da Lei relativa ao acompanhamento, apreciação e pronúncia pela Assembleia da República no âmbito do processo de construção da União Europeia (Lei n.º 43/20",
-   "ordemTrabalhos": "ORDEM DO DIA  \n 15:00 \n 1 - Debate com a participação do Governo, sobre o Estado da União, conforme previsto na alínea d) do n.º 1 do artigo 4.º da Lei relativa ao acompanhamento, apreciação e pronúncia pela Assembleia da República no âmbito do processo de construção da União Europeia (Lei n.º 43/2006, de 25 de agosto).\n Debates europeus com o Governo \n (ao abrigo do artigo 225.º do Regimento)\n Intervenção inicial GOV \n 5 m      \n Perguntas dos Partidos \n Respostas do GOV \n Total Ronda \n PSD \n 5 m \n 5 m \n 10 m \n CH \n 4 m 30 \n 4 m 30 \n 9 m \n PS \n 4 m 30 \n 4 m 30 \n 9 m \n IL \n 3 m 30 \n 3 m 30 \n 7 m \n L \n 3 m \n 3 m \n 6 m \n PCP \n 2 m 30 \n 2 m 30 \n 5 m \n CDS-PP \n 2 m 30 \n 2 m 30 \n 5 m \n BE \n 1 m 30 \n 1 m 30 \n 3 m \n PAN \n 1 m 30 \n 1 m 30 \n 3 m \n JPP \n 1 m 30 \n 1 m 30 \n 3 m \n   Total \n 65 m \n Intervenções por ordem decrescente de representatividade, numa ronda única.  \n 2 -  Proposta de Lei n.º 106/XVII/1.ª (GOV) \n Cria a contribuição de solidariedade temporária sobre o setor petrolífero\n Projeto de Lei n.º 790/XVII/2.ª (CH) \n Cria uma bonificação extraordinária e temporária de 25 cêntimos por litro, no preço final de venda ao público, sobre os combustíveis líquidos rodoviários\n Projeto de Lei n.º 861/XVII/2.ª (PCP) \n Contribuição Extraordinária sobre os Lucros dos Grupos Económicos e Financeiros\n Projeto de Lei n.º 862/XVII/2.ª (L) \n Cria a contribuição permanente de solidariedade sobre os lucros excedentários do setor petrolífero\n Projeto de Lei n.º 863/XVII/2.ª (PAN) \n Cria a contribuição de solidariedade climática sobre os lucros excedentários do setor energético, de caráter permanente, e afeta a respectiva receita à transição energética justa e ao combate à pobreza energética\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH* \n 5 m \n PS \n 5 m \n IL \n 3 m \n L* \n 3 m \n PCP* \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 3 - Projeto de Lei n.º 804/XVII/2.ª (PSD) \n Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco \n Projeto de Lei n.º 805/XVII/2.ª (PS) \n Altera o Código de Processo Civil e o Código de Processo Penal, reforçando os direitos dos Advogados em caso de doença grave ou exercício dos direitos de parentalidade, bem como à 3ª alteração ao Decreto-Lei n.º 131/2009, de 1 de junho, na sua redação em vigor \n Projeto de Lei n.º 820/XVII/2.ª (PCP) \n Regula as relações de trabalho no exercício profissional da advocacia e reforça a proteção social dos advogados na parentalidade, na doença, na gravidez de risco e no luto, procede à terceira alteração ao Decreto-Lei n.º 131/2009, de 1 de junho, e altera o Código de Processo Civil \n Projeto de Lei n.º 830/XVII/2.ª (L) \n Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez \n Projeto de Lei n.º 832/XVII/2.ª (CH) \n Consagra o Direito aos Advogados ao Adiamento de Atos Processuais, procedendo ao alargamento do prazo concedido em situações de paternidade, casamento, adoção, doença e luto \n Projeto de Lei n.º 841/XVII/2.ª (PAN) \n Garante a advogados e solicitadores o direito a suspender prazos e a adiar atos processuais na parentalidade, na doença, nas complicações da gravidez e no luto \n Projeto de Lei n.º 849/XVII/2.ª (BE) \n Aproxima os direitos de advogadas e advogados aos direitos reconhecidos a todos os trabalhadores em situação de doença, incapacidade, luto e parentalidade (Altera o Decreto-Lei n.º 131/2009, de 01 de junho, que consagra o direito dos advogados ao adiamento de atos processuais em que devam intervir em caso de maternidade, paternidade e luto e regula o respetivo exercício) \n Tempos \n GOV \n 6 m \n PSD* ** \n 6 m \n CH* \n 5 m \n PS* \n 5 m \n IL \n 3 m \n L* \n 3 m \n PCP* \n 3 m \n CDS-PP \n 3 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 4 - Proposta de Lei n.º 68/XVII/1.ª (ALRAA) \n Altera a Lei Orgânica n.º 2/2013, de 2 de setembro, que aprova a Lei das Finanças das Regiões Autónomas\n Projeto de Resolução n.º 1342/XVII/2.ª (JPP) \n Recomenda ao Governo a apresentação de uma proposta de revisão da Lei das Finanças das Regiões Autónomas que tenha em conta os custos da insularidade e da dupla insularidade\n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP* \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 5 - Relatório da Comissão Técnica Independente sobre os Incêndios \n Debate sobre Relatórios de outras entidades \n (artigo 242.º do Regimento)\n DEBATE \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 31 m \n Nota: Os debates sobre os relatórios da autoria do Governo são abertos e encerrados por este, que dispõe de 6 minutos em cada uma das fases.",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48930,
-   "data": "2026-12-09",
-   "hora": "17h00",
-   "tema": "Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P.",
-   "orgao": "Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P.",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 44 · Sala 6",
-   "resumo": "I Parte \n Deliberação sobre a suspensão dos trabalhos da Comissão entre o dia 11 de dezembro de 2026 e 5 de janeiro de 2027, por ocasião do Natal e do Ano Novo e de modo a permitir ao Deputado relator a elaboração do relatório preliminar, nos termos do artigo 11.º do Regime Jurídico dos Inquéritos P",
-   "ordemTrabalhos": "I Parte \n Deliberação sobre a suspensão dos trabalhos da Comissão entre o dia 11 de dezembro de 2026 e 5 de janeiro de 2027, por ocasião do Natal e do Ano Novo e de modo a permitir ao Deputado relator a elaboração do relatório preliminar, nos termos do artigo 11.º do Regime Jurídico dos Inquéritos Parlamentares, conjugado com o n.º 2 do artigo do 49.º do Regimento da Assembleia da República;\n Deliberação sobre a suspensão dos trabalhos da Comissão entre de 7 e 25 de janeiro de 2027, de modo a assegurar o tempo necessário à apresentação e subsequente análise de eventuais propostas de alteração ao relatório preliminar, nos termos do artigo 11.º do Regime Jurídico dos Inquéritos Parlamentares;\n Outros assuntos.\n II Parte \n Audições, ao abrigo do n.º 1 do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares : \n - Ana Sofia Santos , na qualidade de assessora de imprensa do Gabinete da Ministra da Saúde;\n - Jorge Salgueiro Mendes , na qualidade de Ex Chefe de Gabinete da Ministra da Saúde Ana Paula Martins.",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48911,
-   "data": "2026-12-09",
-   "hora": "17h00",
-   "tema": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
-   "orgao": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 55 · Sala 1",
-   "resumo": "17h00 \n Audição, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, do Major-General Paulo Guerra, na qualidade de Anterior Diretor do Gabinete Coordenador de Missão no âmbito dos Incêndios Rurais da Força Aérea à data dos incêndios de 2024/2025.",
-   "ordemTrabalhos": "17h00 \n Audição, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, do Major-General Paulo Guerra, na qualidade de Anterior Diretor do Gabinete Coordenador de Missão no âmbito dos Incêndios Rurais da Força Aérea à data dos incêndios de 2024/2025.",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48900,
-   "data": "2026-12-09",
-   "hora": "18h00",
-   "tema": "Conselho de Administração",
-   "orgao": "Conselho de Administração",
-   "interveniente": "",
-   "tipo": [
-    "Conselho de Administração"
-   ],
-   "tipoLabel": "Conselho de Administração · Reunião n.º 32 · Sala 7",
-   "resumo": "(Após Sessão Plenária)\n 1 - Informações                           \n 2 - Apreciação da Ata 31/XVII/2ª Sessão (25 novembro)  \n 3 - Informação 419/DC/2026 - Aquisição de serviços de “conservação e restauro de um par de consolas e uma secretária com tampo de pele”\n 4 - Informação 420/DC/2026 - Tapetes d",
-   "ordemTrabalhos": "(Após Sessão Plenária)\n 1 - Informações                           \n 2 - Apreciação da Ata 31/XVII/2ª Sessão (25 novembro)  \n 3 - Informação 419/DC/2026 - Aquisição de serviços de “conservação e restauro de um par de consolas e uma secretária com tampo de pele”\n 4 - Informação 420/DC/2026 - Tapetes de Arraiolos para a sala de jantar do PAR e Salão Nobre do Palácio de São Bento\n 5 - Informação 113/DRHF/2025 - Formação | Goodhabitz - Aquisição de serviços de formação em plataforma online (2027)\n 6 - Informação 426/DC/2026 - Manifestação de necessidades: aquisição de apólices de seguros para a Assembleia da República\n 7 - Informação 425/DC/2026 - Contratação dos serviços da Lusa nacional e Lusofonia para o período de 2027 a 2029\n 8 - Informação 172/DPI/2026 - Coleção “Missão: Democracia” - Balanço editorial e de circulação e edição para oferta a escolas com 2.º e 3.º ciclos e bibliotecas municipais\n 9 - Informação 422/DC/2026 - Aquisição de Relatório Prévio e Estudo Prévio da intervenção de requalificação e valorização dos sistemas de áudio, iluminação e acústica da Sala das Sessões e Sala do Senado\n 10 - Informação 246/DRHF/2026 - Procedimentos concursais Categorias Superiores (assessor parlamentar sénior e assistente operacional parlamentar principal) - Atualização do número de vagas\n 11 - Informação 253/DRHF/2026 - Cedência de interesse público | Conselho dos Julgados de Paz | Técnica Superior Marta Cristina da Fonseca Bastos Rocha\n 12 - Informação /DRHF/2026 - Proposta de nomeação de Renata Bernardo da Silva para Chefe da DGF\n 13 - Informação /DRHF/2026 - Proposta de nomeação de Vitor Santos para Chefe da DVCP \n 14 - Informação 134/DVCP/2026 - Parecer técnico sobre o pedido de empréstimo da Fundação Manuel Cargaleiro\n 15 - Informação 130/DGC/2026 - Prestação de serviços de mudanças na Assembleia da República - 2025 a 2028 – Reafectação da verba do 3º ano contratual\n 16 - Informação 14/GCA/2026 - Plano de Prevenção de Riscos de Gestão, incluindo os Riscos de Corrupção e Infrações Conexas da Assembleia da República - Revisão 2026\n 17 - Informação 424/DC/2026 - Me-CDPD | Pedido de autorização para afetação de verba à contratação de serviços especializados\n 18 - Informação /DGF/2026 - Uniformização de critérios para atribuição de abonos a trabalho político na participação de Deputados nas sessões do Parlamento dos Jovens\n 19 – Outros assuntos\n 20 - Aprovação da Ata em minuta para imediata produção de efeitos das deliberações",
-   "ligacao": ""
-  },
-  {
-   "id_ar": 48948,
-   "data": "2026-12-10",
-   "hora": "15h00",
-   "tema": "Reunião Plenária",
-   "orgao": "Reunião Plenária",
-   "interveniente": "",
-   "tipo": [
-    "Agenda do Presidente da Assembleia da República"
-   ],
-   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala das Sessões",
-   "resumo": "O Presidente da Assembleia da República, José Pedro Aguiar-Branco, preside à reunião Plenária.",
-   "ordemTrabalhos": "O Presidente da Assembleia da República, José Pedro Aguiar-Branco, preside à reunião Plenária.",
-   "ligacao": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48949,
-   "data": "2026-12-10",
-   "hora": "12h00",
-   "tema": "Cerimónia de entrega do Prémio de Direitos Humanos",
-   "orgao": "Cerimónia de entrega do Prémio de Direitos Humanos",
-   "interveniente": "",
-   "tipo": [
-    "Agenda do Presidente da Assembleia da República"
-   ],
-   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala do Senado",
-   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na cerimónia de entrega do Prémio de Direitos Humanos da Assembleia da República.",
-   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na cerimónia de entrega do Prémio de Direitos Humanos da Assembleia da República.",
-   "ligacao": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48950,
-   "data": "2026-12-10",
-   "hora": "11h00",
-   "tema": "Audiência com o Núncio Apostólico",
-   "orgao": "Audiência com o Núncio Apostólico",
-   "interveniente": "",
-   "tipo": [
-    "Agenda do Presidente da Assembleia da República"
-   ],
-   "tipoLabel": "Agenda do Presidente da Assembleia da República · Sala de Visitas do PAR",
-   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, recebe em audiência o Núncio Apostólico.",
-   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, recebe em audiência o Núncio Apostólico.",
-   "ligacao": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
-  },
-  {
-   "id_ar": 48951,
-   "data": "2026-12-10",
-   "hora": "09h00",
-   "tema": "Encerramento da Conferência \"Ethics in Public Policy: Euro-Mediterranean Perspectives\"",
-   "orgao": "Encerramento da Conferência \"Ethics in Public Policy: Euro-Mediterranean Perspectives\"",
-   "interveniente": "",
-   "tipo": [
-    "Agenda do Presidente da Assembleia da República"
-   ],
-   "tipoLabel": "Agenda do Presidente da Assembleia da República · Refeitório dos Monges",
-   "resumo": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \nspan.SpellE {\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na sessão de encerramento da conferência \" Ethics in Public Policy : Euro- Mediterranean Perspect",
-   "ordemTrabalhos": "span.EstiloCorreioEletrnico17 {\nfont-family:\"Aptos\",sans-serif;\ncolor:windowtext;\n} \nspan.SpellE {\n} \ndiv.WordSection1 {\n} \n} O Presidente da Assembleia da República, José Pedro Aguiar-Branco, participa na sessão de encerramento da conferência \" Ethics in Public Policy : Euro- Mediterranean Perspectives \", organizada pelo Conselho Nacional de Ética para as Ciências da Vida (CNECV).",
-   "ligacao": "https://www.parlamento.pt/sites/PARXVIL/Agenda/Paginas/default.aspx"
-  }
- ],
- "futuro": [
   {
    "id_ar": 48775,
    "data": "2026-12-14",
@@ -844,6 +17,51 @@
    "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
    "resumo": "12h00 - Associação Nacional do Ramo Automóvel (ARAN)",
    "ordemTrabalhos": "12h00 - Associação Nacional do Ramo Automóvel (ARAN)",
+   "ligacao": ""
+  },
+  {
+   "id_ar": 48970,
+   "data": "2026-12-15",
+   "hora": "13h45",
+   "tema": "Comissão de Defesa Nacional",
+   "orgao": "Comissão de Defesa Nacional",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 53",
+   "resumo": "Distribuição e nomeação de relator da seguinte iniciativa europeia: \nPrograma de trabalho da Comissão Europeia para 2027: União Europeia – Pela defesa mútua» ( COM(2026)710 );  \n[Relator a designar pelo GP do PSD]\n Fixação da redação final nos termos do disposto nos artigos 156.º e 128.º, n.º 6, do ",
+   "ordemTrabalhos": "Distribuição e nomeação de relator da seguinte iniciativa europeia: \nPrograma de trabalho da Comissão Europeia para 2027: União Europeia – Pela defesa mútua» ( COM(2026)710 );  \n[Relator a designar pelo GP do PSD]\n Fixação da redação final nos termos do disposto nos artigos 156.º e 128.º, n.º 6, do RAR, do texto final relativo ao Projeto de Resolução n. o 1259/XVII/2.ª (L) – Recomenda ao Governo o aumento do valor da pensão dos antigos combatentes e a revisão do complemento especial de pensão;\n Deliberação sobre a admissibilidade da Petição n.º 219/XVII/1.ª - «Escrutínio parlamentar urgente ao Ministro da Defesa sobre o negócio das fragatas italianas, incluindo reprimenda pública e pedido de desculpas pela utilização indevida do cargo em ação judicial sobre matéria pública», com base no parecer da Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias (1.ª);\n Apreciação e votação da ata n.º 52/XVII/2.ª, correspondente à reunião de 9 de dezembro de 2026;\n Outros assuntos.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/3CDN/Paginas/default.aspx"
+  },
+  {
+   "id_ar": 48954,
+   "data": "2026-12-15",
+   "hora": "14h00",
+   "tema": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
+   "orgao": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 51",
+   "resumo": "Audição regimental do Ministro de Estado e dos Negócios Estrangeiros.",
+   "ordemTrabalhos": "Audição regimental do Ministro de Estado e dos Negócios Estrangeiros.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/2CNECP/Paginas/default.aspx"
+  },
+  {
+   "id_ar": 48956,
+   "data": "2026-12-15",
+   "hora": "14h00",
+   "tema": "Grupo de Trabalho – Pagamento dos retroativos aos enfermeiros",
+   "orgao": "Grupo de Trabalho – Pagamento dos retroativos aos enfermeiros",
+   "interveniente": "",
+   "tipo": [
+    "Grupo de Trabalho"
+   ],
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 1",
+   "resumo": "1. Definição da metodologia dos trabalhos.\n 2. Outros assuntos.",
+   "ordemTrabalhos": "1. Definição da metodologia dos trabalhos.\n 2. Outros assuntos.",
    "ligacao": ""
   },
   {
@@ -862,6 +80,96 @@
    "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx"
   },
   {
+   "id_ar": 48969,
+   "data": "2026-12-15",
+   "hora": "14h30",
+   "tema": "Comissão de Transparência e Estatuto dos Deputados",
+   "orgao": "Comissão de Transparência e Estatuto dos Deputados",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 62",
+   "resumo": "1 – Apreciação e votação da ata 61, correspondente à reunião da Comissão de 9 de dezembro de 2026;\n 2 – Distribuição do parecer setorial sobre o Programa de Trabalho da Comissão Europeia para 2027 – Autor(a) do parecer a indicar pelo Grupo Parlamentar do CH;\n 3 – Apreciação e votação do relatório so",
+   "ordemTrabalhos": "1 – Apreciação e votação da ata 61, correspondente à reunião da Comissão de 9 de dezembro de 2026;\n 2 – Distribuição do parecer setorial sobre o Programa de Trabalho da Comissão Europeia para 2027 – Autor(a) do parecer a indicar pelo Grupo Parlamentar do CH;\n 3 – Apreciação e votação do relatório sobre a aplicação do Código de Conduta dos Deputados à Assembleia da República (matéria reservada) - Relatora: Deputada Nuna Menezes (PSD);\n 4 – Outros assuntos.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/15CTED/Paginas/default.aspx"
+  },
+  {
+   "id_ar": 48961,
+   "data": "2026-12-15",
+   "hora": "15h00",
+   "tema": "Comissão de Saúde",
+   "orgao": "Comissão de Saúde",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 24",
+   "resumo": "Audição dos peticionários da Petição n.º 237/XVII/2.ª - «Pela transparência, equidade e justiça no processo de escolha de vagas da formação especializada do Internato Médico 2026». (a confirmar)\n Deputada Relatora: Mariana Vieira da Silva (PS).",
+   "ordemTrabalhos": "Audição dos peticionários da Petição n.º 237/XVII/2.ª - «Pela transparência, equidade e justiça no processo de escolha de vagas da formação especializada do Internato Médico 2026». (a confirmar)\n Deputada Relatora: Mariana Vieira da Silva (PS).",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx"
+  },
+  {
+   "id_ar": 48964,
+   "data": "2026-12-15",
+   "hora": "15h00",
+   "tema": "Comissão de Agricultura e Pescas",
+   "orgao": "Comissão de Agricultura e Pescas",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 76",
+   "resumo": "Informações.\n Parte I \n Audição conjunta com carácter de urgência à AOTAD – Associação dos Olivicultores de Trás-os-Montes e Alto Douro, APPITAD – Associação de Agricultores de Portugal, Cooperativa de Olivicultores de Valpaços e a Cooperativa Agrícola dos Olivicultores de Murça, a requerimento apre",
+   "ordemTrabalhos": "Informações.\n Parte I \n Audição conjunta com carácter de urgência à AOTAD – Associação dos Olivicultores de Trás-os-Montes e Alto Douro, APPITAD – Associação de Agricultores de Portugal, Cooperativa de Olivicultores de Valpaços e a Cooperativa Agrícola dos Olivicultores de Murça, a requerimento apresentado pelo GP do PSD «no âmbito do processo da DOP \"Azeite de Murça\"».\n Audição urgente do Diretor-Geral da Direção-Geral de Agricultura e Desenvolvimento Rural (DGADR), a requerimento do GP do CH , «sobre o processo de criação da Denominação de Origem Protegida (DOP) “Azeite de Murça”», a requerimento do GP do PSD «no âmbito do processo da DOP \"Azeite de Murça\"» e a requerimento do GP do PS «sobre o processo de criação da DOP “Azeite de Murça”».\n Parte II \n Aprovação das Atas n. os 69 e 70, de 29 e 30 de outubro.\n Discussão e votação na especialidade do Projeto de Lei n.º 236/XVII/1.ª (JPP) – Uso exclusivo de aguardente vínica com origem e produção na RDD na beneficiação do Vinho do Porto e do Moscatel do Douro, alterando o Decreto-Lei n.º 106/2025, de 15 de setembro (e propostas de alteração apresentadas pelo GP do PSD).\n Relatório da visita da Comissão de Agricultura e Pescas ao Instituto dos Vinhos do Douro e do Porto, I.P.(IVDP) – Delegação do Porto.\n Discussão e votação do requerimento apresentado pelo GP do CH para «Audição da Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM), da Cooperativa dos Armadores de Pesca do Barlavento, C.R.L. (Barlapescas) e da Associação de Armadores de Pesca de Sagres (AAPS), sobre a problemática da atividade aquícola no Algarve».\n Baixa à comissão na especialidade:\n– Proposta de Lei n.º 80/XVII/1.ª (GOV) – Proposta de lei que autoriza o Governo a estabelecer um regime de regularização das explorações pecuárias e atividades autónomas ou complementares de gestão de efluentes pecuários, ao abrigo do Novo Regime do Exercício da Atividade Pecuária.\n– Projeto de Resolução n.º 1349/XVII/2.ª (JPP) – Recomenda ao Governo a criação de um programa de apoio à regularização e à adequação ambiental das pequenas e médias explorações pecuárias.\n– Projeto de Resolução n.º 1356/XVII/2.ª (L) – Recomenda a valorização dos efluentes agropecuários para apoiar a transição energética.\n– Proposta de Lei n.º 73/XVII/1.ª (GOV) – Autoriza o Governo a alterar o Decreto-Lei n.º 35/2019, de 11 de março, que estabelece o regime sancionatório aplicável ao exercício da atividade da pesca comercial marítima.\n– Projeto de Resolução n.º 1357/XVII/2.ª (L) – Recomenda o apoio à modernização e digitalização do sistema nacional de controlo e vigilância das pescas.\n– Projeto de Resolução n.º 1358/XVII/2.ª (CH) – Pelo reforço dos meios humanos, materiais e operacionais da inspeção das pescas.\n Outros assuntos.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.aspx"
+  },
+  {
+   "id_ar": 48965,
+   "data": "2026-12-15",
+   "hora": "15h00",
+   "tema": "Comissão de Trabalho, Segurança Social e Inclusão",
+   "orgao": "Comissão de Trabalho, Segurança Social e Inclusão",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 81",
+   "resumo": "I Parte \n Audição da Ministra do Trabalho, Solidariedade e Segurança Social, Maria do Rosário Palma Ramalho, no âmbito da apresentação do relatório «Reformar as Pensões em Portugal: Por um Sistema Sustentável, Adequado e Justo - um Contrato entre Gerações», conforme requerimentos do DURP do BE , do ",
+   "ordemTrabalhos": "I Parte \n Audição da Ministra do Trabalho, Solidariedade e Segurança Social, Maria do Rosário Palma Ramalho, no âmbito da apresentação do relatório «Reformar as Pensões em Portugal: Por um Sistema Sustentável, Adequado e Justo - um Contrato entre Gerações», conforme requerimentos do DURP do BE , do GP do CH e do GP do PS ;",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx"
+  },
+  {
+   "id_ar": 48973,
+   "data": "2026-12-15",
+   "hora": "15h30",
+   "tema": "Grupo de Trabalho de Escrutínio de Iniciativas Europeias",
+   "orgao": "Grupo de Trabalho de Escrutínio de Iniciativas Europeias",
+   "interveniente": "",
+   "tipo": [
+    "Grupo de Trabalho"
+   ],
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 29",
+   "resumo": "Informações;\n Propostas de deliberação;\n Outros assuntos.",
+   "ordemTrabalhos": "Informações;\n Propostas de deliberação;\n Outros assuntos.",
+   "ligacao": ""
+  },
+  {
+   "id_ar": 48955,
+   "data": "2026-12-15",
+   "hora": "16h00",
+   "tema": "Grupo de Trabalho – Acesso de estrangeiros não residentes ao SNS",
+   "orgao": "Grupo de Trabalho – Acesso de estrangeiros não residentes ao SNS",
+   "interveniente": "",
+   "tipo": [
+    "Grupo de Trabalho"
+   ],
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 1",
+   "resumo": "1. Definição da metodologia dos trabalhos.\n 2. Outros assuntos.",
+   "ordemTrabalhos": "1. Definição da metodologia dos trabalhos.\n 2. Outros assuntos.",
+   "ligacao": ""
+  },
+  {
    "id_ar": 48947,
    "data": "2026-12-16",
    "hora": "09h00",
@@ -872,8 +180,8 @@
     "Comissões Parlamentares"
    ],
    "tipoLabel": "Comissões Parlamentares · Reunião n.º 114",
-   "resumo": "1. Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n 2. Distribuição de iniciativas europeias;\n 3. Discussão e votação do relatório sobre o Projeto de Lei 726/XVII/1 (CH) – Altera o regime indemnizatório aplicável ao excesso de legítima defesa",
-   "ordemTrabalhos": "1. Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n 2. Distribuição de iniciativas europeias;\n 3. Discussão e votação do relatório sobre o Projeto de Lei 726/XVII/1 (CH) – Altera o regime indemnizatório aplicável ao excesso de legítima defesa perante condutas violentas ou gravemente ameaçadoras ;\nRelatora: Deputada Inês Sousa Real (PAN);\n 4. Discussão e votação na especialidade da Proposta de Lei n.º 87/XVII/1 (GOV) – Transpõe a Diretiva (UE) 2022/2381, relativa à melhoria do equilíbrio de género nos cargos dirigentes de empresas cotadas e a outras medidas conexas ;\n 5. Discussão, nos termos dos n. os 1 e 2 do artigo 128.º do RAR, do Projeto de Resolução 1286 XVII 2 (CH) - Recomenda ao Governo que incentive a proteção e valorização dos técnicos de migração da AIMA, I. P., e inicie a negociação de uma carreira especial ;\n 6 . Discussão e votação na especialidade dos projetos de resolução n. os 1317/XVII/2 (CDS-PP) - Recomenda ao Governo o reforço da reflexão ética e das garantias que assegurem o primado da Pessoa humana na utilização da inteligência artificial, que foi discutido na generalidade em 3 de dezembro e baixou para discussão e votação na especialidade à Comissão em 4 de dezembro e 1352/XVII/2 (L) – Recomenda medidas para proteger as pessoas contra deepfakes e conteúdos íntimos não consentidos gerados ou manipulados por inteligência artificial; \n 7. Apreciação e votação dos pareceres sobre:\n a) o sentido e alcance do artigo 102.º, n.º 4 do RAR na sequência de audições de titulares de administração local e outros, aprovadas na Comissão de Ambiente e Energia\nRelatora: Deputada Inês de Sousa Real (PAN);\n b) Relatório anual de Atividades 2025 da Provedoria de Justiça e Relatório de 2025 do Mecanismo Nacional de Prevenção da Tortura \nRelatora: Deputada Vanessa Barata (CH);\n 8. Apreciação e votação dos requerimentos apresentados pelo GP do CH , para audição da Ministra da Justiça e do Coordenador do Centro Nacional de Cibersegurança, sobre o ataque informático ao site da Plataforma Digital da Justiça e pelo GP do PS , para audição, com carácter de urgência, do Ministro da Presidência, da Ministra da Justiça, e do Coordenador do Centro Nacional de Cibersegurança sobre a vaga de ataques informáticos a sítios de internet de entidades públicas;\n 9. Admissão e distribuição de petições;\n 10. Discussão e votação do relatório final da Petição n.º 160/XVII/1.ª - Acesso a redes sociais - pelo direito à privacidade digital\n Relator: Deputado Filipe Sousa (JPP): apresentação do relatório seguida de debate sobre a petição, nos termos do artigo 24.º-A do Regime Jurídico do Exercício do Direito de Petição, e votação do relatório final;\n 11. Anúncio de projetos de voto e discussão e votação, nos termos dos n.ºs 7, 8 e 10 do artigo 75.º do RAR, dos seguintes Projetos de Voto:\n a) 782/XVII/2 (CDS-PP) - Pela actuação da Polícia de Segurança Pública na reposição da legalidade e na defesa da ordem pública, na Praça D. João I, no Porto ;\nb) 829/XVII/2 (PS) – De saudação ao Dia Internacional da Memória Trans e 854/XVII/2 (L) – Dia Internacional da Memória Trans ;\nc) 834/XVII/2 (PS) – De saudação à Associação Humanitária dos Bombeiros Voluntários de Miranda do Corvo pelo seu 80.º Aniversário ;\nd) 847/XVII/2 (IL) – De condenação da ocupação de um prédio na Rua dos Fanqueiros, em Lisboa ;\n 12. Adoção do Projeto de voto da Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias de solidariedade para com as mulheres no Afeganistão, por ocasião do Dia Internacional dos Direitos Humanos;\n 13. Apresentação do relatório da visita da Subcomissão para a Reinserção Social e Assuntos Prisionais ao Estabelecimento Prisional de Lisboa, realizada no passado dia 6 de outubro – em representação da Subcomissão, Deputado Cristóvão Norte (PSD);\n 14. Outros assuntos.",
+   "resumo": "I PARTE\n 1. Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n2. Distribuição de iniciativas europeias;\n3. Discussão e votação do relatório sobre o Projeto de Lei 726/XVII/1 (CH) – Altera o regime indemnizatório aplicável ao excesso de legítima",
+   "ordemTrabalhos": "I PARTE\n 1. Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n2. Distribuição de iniciativas europeias;\n3. Discussão e votação do relatório sobre o Projeto de Lei 726/XVII/1 (CH) – Altera o regime indemnizatório aplicável ao excesso de legítima defesa perante condutas violentas ou gravemente ameaçadoras ;\nRelatora: Deputada Inês Sousa Real (PAN)\n4. Discussão e votação na especialidade da Proposta de Lei n.º 87/XVII/1 (GOV) – Transpõe a Diretiva (UE) 2022/2381, relativa à melhoria do equilíbrio de género nos cargos dirigentes de empresas cotadas e a outras medidas conexas ;\n5. Discussão, nos termos dos n. os 1 e 2 do artigo 128.º do RAR, do Projeto de Resolução 1286 XVII 2 (CH) - Recomenda ao Governo que incentive a proteção e valorização dos técnicos de migração da AIMA, I. P., e inicie a negociação de uma carreira especial ;\n6 . Discussão e votação na especialidade dos projetos de resolução n.ºs 1317/XVII/2 (CDS-PP) - Recomenda ao Governo o reforço da reflexão ética e das garantias que assegurem o primado da Pessoa humana na utilização da inteligência artificial, que foi discutido na generalidade em 3 de dezembro e baixou para discussão e votação na especialidade à Comissão em 4 de dezembro e 1352/XVII/2 (L) – Recomenda medidas para proteger as pessoas contra deepfakes e conteúdos íntimos não consentidos gerados ou manipulados por inteligência artificial;\n 7. Apreciação e votação dos pareceres sobre o sentido e alcance do artigo 102.º, n.º 4 do RAR na sequência de audições de titulares de administração local e outros, aprovadas na Comissão de Ambiente e Energia\nRelatora: Deputada Inês de Sousa Real (PAN);\n8. Apreciação e votação dos requerimentos apresentados pelo GP do CH , para audição da Ministra da Justiça e do Coordenador do Centro Nacional de Cibersegurança, sobre o ataque informático ao site da Plataforma Digital da Justiça e pelo GP do PS , para audição, com carácter de urgência, do Ministro da Presidência, da Ministra da Justiça, e do Coordenador do Centro Nacional de Cibersegurança sobre a vaga de ataques informáticos a sítios de internet de entidades públicas;\n9. Admissão e distribuição de petições;\n10. Discussão e votação do relatório final da Petição n.º 160/XVII/1.ª - Acesso a redes sociais - pelo direito à privacidade digital\n Relator: Deputado Filipe Sousa (JPP): apresentação do relatório seguida de debate sobre a petição, nos termos do artigo 24.º-A do Regime Jurídico do Exercício do Direito de Petição, e votação do relatório final;\n11. Anúncio de projetos de voto e discussão e votação, nos termos dos n.ºs 7, 8 e 10 do artigo 75.º do RAR, dos seguintes Projetos de Voto:\n a) 782/XVII/2 (CDS-PP) - Pela actuação da Polícia de Segurança Pública na reposição da legalidade e na defesa da ordem pública, na Praça D. João I, no Porto ;\nb) 829/XVII/2 (PS) – De saudação ao Dia Internacional da Memória Trans e 854/XVII/2 (L) – Dia Internacional da Memória Trans ;\nc) 834/XVII/2 (PS) – De saudação à Associação Humanitária dos Bombeiros Voluntários de Miranda do Corvo pelo seu 80.º Aniversário; Projeto de Voto 860/XVII/2 (CH) - De saudação pelos 80 anos da Associação Humanitária de Bombeiros Voluntários de Miranda do Corvo e  861/XVII/2 (PSD) - De saudação à Associação Humanitária dos Bombeiros Voluntários de Miranda do Corvo pelo seu 80.º Aniversário \nd) 847/XVII/2 (IL) – De condenação da ocupação de um prédio na Rua dos Fanqueiros, em Lisboa ;\ne) 858/XVII/2 (PSD) - De saudação pelo Dia Internacional dos Direitos Humanos ;\n 12. Adoção do Projeto de voto da Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias de solidariedade para com as mulheres no Afeganistão, por ocasião do Dia Internacional dos Direitos Humanos;\n13. Apresentação do relatório da visita da Subcomissão para a Reinserção Social e Assuntos Prisionais ao Estabelecimento Prisional de Lisboa, realizada no passado dia 6 de outubro – em representação da Subcomissão, Deputado Cristóvão Norte (PSD);\n14. Outros assuntos.\n II PARTE \n 11H30 \n Audição da Provedora de Justiça, para apresentação do Relatório anual relativo ao ano de 2025 , bem como do relatório de 2025 do Mecanismo Nacional de Prevenção da Tortura, no âmbito do Protocolo Facultativo à Convenção contra a Tortura e outras Penas ou Tratamentos Cruéis, Desumanos ou Degradantes, nos termos do n.º 3 do artigo 238.º do RAR e nos termos do artigo 23.º do Estatuto do Provedor de Justiça.\n Delegação\n A Provedora de Justiça, Luísa Neto\nO Provedor Adjunto, João Lázaro\nO Coordenador do Mecanismo Nacional de Prevenção, Miguel Feldmann\nA Chefe do Gabinete, Sofia Nascimento Rodrigues",
    "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx"
   },
   {
@@ -890,6 +198,66 @@
    "resumo": "",
    "ordemTrabalhos": "",
    "ligacao": ""
+  },
+  {
+   "id_ar": 48968,
+   "data": "2026-12-16",
+   "hora": "11h00",
+   "tema": "Comissão de Economia e Coesão Territorial",
+   "orgao": "Comissão de Economia e Coesão Territorial",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 58",
+   "resumo": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 73, de 9 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover:\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores:\n - COM(2026)710 - COMUNICAÇÃO DA CO",
+   "ordemTrabalhos": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 73, de 9 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover:\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores:\n - COM(2026)710 - COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Programa de trabalho da Comissão para 2027 União Europeia — pela defesa mútua;\nRelator – GP PS\n - COM(2026)1100 - Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à promoção de práticas comerciais leais das empresas face aos consumidores no mercado único fora de linha e digital, e que revoga a Diretiva 2005/29/CE (Regulamento Equidade Digital);\nRelator – GP PSD\n - COM(2026)1120 - Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à cooperação entre as autoridades nacionais e a Comissão na aplicação da legislação de proteção dos consumidores na União, que altera a Diretiva (UE) 2019/1937 e os Regulamentos (CE) n.º 261/2004, (CE) n.º 1107/2006, (CE) n.º 1008/2008, (UE) n.º 1177/2010, (UE) n.º 181/2011, (UE) n.º 1024/2012, (UE) 2018/302 e (UE) 2021/782 e que revoga o Regulamento (UE) 2017/2394;\nRelator – GP CH\n Apreciação e votação das notas de admissibilidade das seguintes petições:\n - Petição nº 284/XVII/2.ª - Fiscalização da instalação de equipamentos de climatização — certificação dos técnicos e registos das intervenções (1 assinatura);\n - Petição nº 280/XVII/2.ª - Fim ao financiamento do jogo pelo Contribuinte (72 assinaturas);\n Apreciação e votação na especialidade do Projeto de Resolução n.º 1080/XVII/1.ª(PSD) - Recomenda ao Governo que promova a revisão do Regime Jurídico dos Jogos e Apostas Online, reforçando os instrumentos de combate ao jogo ilegal, a proteção dos jogadores e a identificação da oferta legalmente autorizada ;\n Apreciação e votação do requerimento apresentado pelo Grupo Parlamentar do PS, para audição conjunta do Ministro da Economia e da Coesão Territorial e da Ministra da Saúde “sobre a regulação do jogo online, o combate ao jogo ilegal e a prevenção dos comportamentos aditivos”, em conjunto com a Comissão de Saúde;\n Outros assuntos.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx"
+  },
+  {
+   "id_ar": 48967,
+   "data": "2026-12-16",
+   "hora": "11h30",
+   "tema": "Comissão de Trabalho, Segurança Social e Inclusão",
+   "orgao": "Comissão de Trabalho, Segurança Social e Inclusão",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 82",
+   "resumo": "1. Apreciação e votação da ata da reunião n.º 80, de 9 de dezembro de 2026;\n 2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios",
+   "ordemTrabalhos": "1. Apreciação e votação da ata da reunião n.º 80, de 9 de dezembro de 2026;\n 2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n - Projeto de Lei n.º 489/XVII/1.ª (L) - Estabelece o dever de o Governo proceder ao levantamento e divulgação anual e atempada dos dados referentes a creches e a amas do Instituto de Segurança Social ;\n    Relatora : Deputada Mariana Leitão (IL)\n - Projeto de Lei n.º 621/XVII/1.ª (PAN) ­- Aprova o regime de faltas justificadas ao trabalho por motivo de morte ou assistência a animal de companhia ;\n    Relatora: Deputada Catarina Salgueiro (CH)\n - Projeto de Lei n.º 684/XVII/1.ª (JPP) - Estabelece um regime especial de antecipação da idade de acesso à pensão de velhice e de aposentação para residentes nas Regiões Autónomas dos Açores e da Madeira ;\n    Relator: Deputado Francisco José Martins (PSD)\n - Projeto de Lei n.º 831/XVII/2.ª (CH) - Define o regime de horário de trabalho dos bombeiros sapadores das autarquias locais e reconhece a profissão como de risco e de desgaste rápido, bem como o regime de aposentação ou reforma ;\n    Relator: Deputado João Antunes dos Santos (PSD)\n 4. Discussão e votação na especialidade da Apreciação Parlamentar n.º 18/XVII/1.ª (L, PCP e BE) — Decreto-Lei n.º 166/2026, de 13 de agosto “No uso da autorização legislativa concedida pela Lei n.º 36/2026, de 27 de julho, cria a prestação social única no âmbito do subsistema de solidariedade” e respetivas propostas de alteração;\n 5. Discussão e votação, na especialidade, do Projeto de Resolução n.º 1351/XVII/2.ª (PSD) - Pelo reforço dos rendimentos, com enfoque no salário mínimo e no salário médio ;\n 6. Discussão e votação, nos termos dos n.ºs 8 e 9 do artigo 75.º do RAR, do Projeto de Voto n.º 849/XVII/2.ª (CH) - De saudação pelo Dia Internacional das Pessoas com Deficiência ;\n 7. Discussão e votação da admissibilidade da Petição n.º 272/XVII/2.ª — Pela falta justificada e remunerada para todos os trabalhadores que queiram votar em dia de eleições e/ou referendos , da iniciativa de Daniel Alexandre Lopes Resende, com 285 assinaturas;\n  Relator: Grupo Parlamentar do PSD\n 8. Discussão e votação dos relatórios sobre as seguintes petições:\n - Petição n.º 201/XVII/1.ª — Baixa Médica a 100% para Doentes Oncológicos - Justiça Social , da iniciativa de Cristina José Guedelha Morais e outros (123 assinaturas);\n   Relatora: Deputada Isabel Mendes Lopes (L)\n - Petição n.º 236/XVII/2.ª - Revisão do Artigo 166º-A do Código do Trabalho (Teletrabalho) , da iniciativa de Marisa Sofia Lopes Teixeira e outros (114 assinaturas);\n    Relator: Deputado Fabian Figueiredo (BE)\n 9. Outros assuntos.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx"
+  },
+  {
+   "id_ar": 48952,
+   "data": "2026-12-16",
+   "hora": "12h00",
+   "tema": "Comissão de Ambiente e Energia",
+   "orgao": "Comissão de Ambiente e Energia",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 65",
+   "resumo": "1. Apreciação da ata n.º 63 referente à reunião de 9 de dezembro 2026:\n 2. Apreciação e votação do relatório da Petição n.º 15/XVII/1.ª - Uniformização do selo nas embalagens para reciclar (Deputado Relator – Raúl Melo (GP CH)\n 3. Discussão e votação dos relatórios referentes às seguintes iniciativa",
+   "ordemTrabalhos": "1. Apreciação da ata n.º 63 referente à reunião de 9 de dezembro 2026:\n 2. Apreciação e votação do relatório da Petição n.º 15/XVII/1.ª - Uniformização do selo nas embalagens para reciclar (Deputado Relator – Raúl Melo (GP CH)\n 3. Discussão e votação dos relatórios referentes às seguintes iniciativas legislativas:\n a) Projeto de Lei n.º 683/XVII/1.ª (PSD) - Altera a Lei n.º 43/2023, de 14 de agosto, para assegurar a operacionalização do Conselho para a Ação Climática; Relator: Deputado Eliseu Neves (GP CH);\n b) Projeto de Lei n.º 711/XVII/1.ª (PS) - Clarifica o regime de seleção dos membros do Conselho de Ação Climática, procedendo à 1.ª alteração da Lei n.º 43/2023, de 14 de agosto; Relator: Deputada Bárbara do Amaral Correia (GP PSD);\n c) Projeto de Lei n.º 715/XVII/1.ª (BE) - Corredores verdes - Cria o Programa Nacional de Arborização e Espaços Verdes Urbanos e estabelece metas vinculativas de coberto arbóreo e de acessibilidade a espaços verdes para adaptação das cidades ao calor extremo; Relator: Deputado Hugo Patrício Oliveira (GP PSD);\n d) Projeto de Lei n.º 727/XVII/1.ª (L) - Operacionaliza o Conselho para a Ação Climática, alterando a Lei n.º 43/2023, de 14 de agosto; Relator: Deputado Hernâni Loureiro (GP PS);\n e) Projeto de Lei n.º 743/XVII/1.ª (PCP) - Fixa um preço de referência para combater a especulação e reduzir os preços dos combustíveis; Relator: Deputado Bernardo Pessanha (GP CH);\n 4. Apreciação de propostas para o plano de atividades para a 2.ª Sessão Legislativa;\n 5. Apreciação e votação do pedido de audiência apresentado por Associação Futuro do Barroso no âmbito do projeto da mina de lítio do Barroso.\n 6. Outros assuntos.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.aspx"
+  },
+  {
+   "id_ar": 48963,
+   "data": "2026-12-16",
+   "hora": "14h00",
+   "tema": "Comissão de Saúde",
+   "orgao": "Comissão de Saúde",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 25",
+   "resumo": "Audição dos peticionários da Petição n.º 234/XVII/2.ª - «Pelo acesso universal e gratuito a terapias essenciais para crianças com necessidades especiais». \n Deputada Relatora: Liliana Fidalgo (PSD).",
+   "ordemTrabalhos": "Audição dos peticionários da Petição n.º 234/XVII/2.ª - «Pelo acesso universal e gratuito a terapias essenciais para crianças com necessidades especiais». \n Deputada Relatora: Liliana Fidalgo (PSD).",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx"
   },
   {
    "id_ar": 48943,
@@ -910,15 +278,15 @@
    "id_ar": 48909,
    "data": "2026-12-16",
    "hora": "15h00",
-   "tema": "Plenário — 15:00",
+   "tema": "Plenário — 15:00 Debate setorial com a presença do Ministro das Infraestruturas e Habitação, ao abrigo do Artigo 224.º-B",
    "orgao": "Plenário",
    "interveniente": "",
    "tipo": [
     "Plenário"
    ],
    "tipoLabel": "Plenário · Reunião n.º 29 · Plenário",
-   "resumo": "ORDEM DO DIA \n 15:00 \n 1 - Debate setorial com a presença do Ministro das Infraestruturas e Habitação, ao abrigo do Artigo 224.º-B do Regimento.\n Debate setorial com os ministros \n (ao abrigo do artigo 224.º-B do Regimento)\n Intervenção inicial do Ministro \n 10 m     \n Perguntas dos Partidos \n Respo",
-   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n 1 - Debate setorial com a presença do Ministro das Infraestruturas e Habitação, ao abrigo do Artigo 224.º-B do Regimento.\n Debate setorial com os ministros \n (ao abrigo do artigo 224.º-B do Regimento)\n Intervenção inicial do Ministro \n 10 m     \n Perguntas dos Partidos \n Respostas do Ministro \n Total Ronda \n PSD * \n 12 m 30 \n 12 m 30 \n 25 m \n CH \n 10 m \n 10 m \n 20 m \n PS \n 9 m 30 \n 9 m 30 \n 19 m \n IL \n 6 m \n 6 m \n 12 m \n L \n 5 m \n 5 m \n 10 m \n PCP \n 4 m \n 4 m \n 8 m \n CDS-PP \n 3 m 30 \n 3 m 30 \n 7 m \n BE \n 2 m \n 2 m \n 4 m \n PAN \n 2 m \n 2 m \n 4 m \n JPP \n 2 m \n 2 m \n 4 m \n    Total \n 123 m \n Notas: \n *Abertura da fase de debate pela pergunta deste partido (alternância prevista no n.º 7 do artigo 224.º-B). Seguem-se os restantes partidos, ordem decrescente de representatividade.\n Cada GP e os DURP dispõem de um tempo global para efetuar as suas perguntas, podendo dividi-lo nos termos do n.º 3 do artigo 224.º-B, através de um ou mais Deputados.\n Cada pergunta é seguida, de imediato, pela resposta do Governo.\n Não há cedência de tempos ao Governo (Súmula CL 8/XVI), exceto do partido que está a colocar perguntas, nessa ronda.",
+   "resumo": "ORDEM DO DIA \n 15:00 \n  Debate setorial com a presença do Ministro das Infraestruturas e Habitação, ao abrigo do Artigo 224.º-B do Regimento\n Debate setorial com os ministros \n (ao abrigo do artigo 224.º-B do Regimento)\n Intervenção inicial do Ministro \n 10 m     \n Perguntas dos Partidos \n Respostas",
+   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n  Debate setorial com a presença do Ministro das Infraestruturas e Habitação, ao abrigo do Artigo 224.º-B do Regimento\n Debate setorial com os ministros \n (ao abrigo do artigo 224.º-B do Regimento)\n Intervenção inicial do Ministro \n 10 m     \n Perguntas dos Partidos \n Respostas do Ministro \n Total Ronda \n PSD  \n 12 m 30 \n 12 m 30 \n 25 m \n CH \n 10 m \n 10 m \n 20 m \n PS \n 9 m 30 \n 9 m 30 \n 19 m \n IL \n 6 m \n 6 m \n 12 m \n L \n 5 m \n 5 m \n 10 m \n PCP \n 4 m \n 4 m \n 8 m \n CDS-PP \n 3 m 30 \n 3 m 30 \n 7 m \n BE * \n 2 m \n 2 m \n 4 m \n PAN \n 2 m \n 2 m \n 4 m \n JPP \n 2 m \n 2 m \n 4 m \n    Total \n 123 m \n Notas: \n *Abertura da fase de debate pela pergunta deste partido (alternância prevista no n.º 7 do artigo 224.º-B). Seguem-se os restantes partidos, ordem decrescente de representatividade.\n Cada GP e os DURP dispõem de um tempo global para efetuar as suas perguntas, podendo dividi-lo nos termos do n.º 3 do artigo 224.º-B, através de um ou mais Deputados.\n Cada pergunta é seguida, de imediato, pela resposta do Governo.\n Não há cedência de tempos ao Governo (Súmula CL 8/XVI), exceto do partido que está a colocar perguntas, nessa ronda.",
    "ligacao": ""
   },
   {
@@ -950,6 +318,36 @@
    "resumo": "16h00 - Comissão de Cidadãos de negócios Estrangeiros e Comunidades Portuguesas d’os 230",
    "ordemTrabalhos": "16h00 - Comissão de Cidadãos de negócios Estrangeiros e Comunidades Portuguesas d’os 230",
    "ligacao": ""
+  },
+  {
+   "id_ar": 48959,
+   "data": "2026-12-17",
+   "hora": "14h00",
+   "tema": "Comissão de Ambiente e Energia",
+   "orgao": "Comissão de Ambiente e Energia",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 6",
+   "resumo": "Audição de Peticionários (Relator: Deputada Sónia Margarida Fernandes (GP PSD)): Petição n.º 214/XVI/1 - Pelo Fim do Sistema “Volta” e pela Criação de um Modelo Justo de Gestão de Embalagens (34668 assinaturas)",
+   "ordemTrabalhos": "Audição de Peticionários (Relator: Deputada Sónia Margarida Fernandes (GP PSD)): Petição n.º 214/XVI/1 - Pelo Fim do Sistema “Volta” e pela Criação de um Modelo Justo de Gestão de Embalagens (34668 assinaturas)",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/11CAEne/Paginas/default.aspx"
+  },
+  {
+   "id_ar": 48962,
+   "data": "2026-12-17",
+   "hora": "14h00",
+   "tema": "Comissão de Saúde",
+   "orgao": "Comissão de Saúde",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 26",
+   "resumo": "Audição dos peticionários da Petição n.º 239/XVII/2.ª - «Pelo acesso universal e gratuito a terapias essenciais para crianças com necessidades especiais». \n Deputada Relatora: Sofia Machado Fernandes (PSD).",
+   "ordemTrabalhos": "Audição dos peticionários da Petição n.º 239/XVII/2.ª - «Pelo acesso universal e gratuito a terapias essenciais para crianças com necessidades especiais». \n Deputada Relatora: Sofia Machado Fernandes (PSD).",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx"
   },
   {
    "id_ar": 48910,
@@ -992,10 +390,12 @@
     "Plenário"
    ],
    "tipoLabel": "Plenário · Reunião n.º 31 · Plenário",
-   "resumo": "ORDEM DO DIA  \n 10:00 \n 1 - Eleições para entidades externas.   \n 2 - Petição n.º 129/XVI/1.ª     \n Pela manutenção e salvaguarda da ACADEMIA DE AMADORES DE MÚSICA\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L \n 2 m \n PCP \n 2 m \n CDS-PP \n 2 m \n BE \n 1 m \n PAN \n ",
-   "ordemTrabalhos": "ORDEM DO DIA  \n 10:00 \n 1 - Eleições para entidades externas.   \n 2 - Petição n.º 129/XVI/1.ª     \n Pela manutenção e salvaguarda da ACADEMIA DE AMADORES DE MÚSICA\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L \n 2 m \n PCP \n 2 m \n CDS-PP \n 2 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 3 - Petição n.º 141/XVI/1.ª   \n 8 de janeiro-Dia Nacional da Comunicação\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L \n 2 m \n PCP \n 2 m \n CDS-PP \n 2 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 4 -   Petição n.º 18/XVII/1.ª \n Reconhecimento do Estado da Palestina\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L \n 2 m \n PCP \n 2 m \n CDS-PP \n 2 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 5 -  Petição n.º 247/XV/2.ª \n Pela implementação imediata de CED (Captura, Esterilização e Devolução) em matilhas de cães errantes e de uma Estratégia Nacional para os Animais Errantes\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L \n 2 m \n PCP \n 2 m \n CDS-PP \n 2 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 6 -   Petição n.º 24/XVII/1.ª \n Pelo apuramento de responsabilidades políticas e criminais do caso de maus-tratos a 73 animais em Foz Côa\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L \n 2 m \n PCP \n 2 m \n CDS-PP \n 2 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 7 -  Petição n.º 14/XVII/1.ª   \n Estatuto do Cuidador Informal: Direitos para Todos\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L \n 2 m \n PCP \n 2 m \n CDS-PP \n 2 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 8 -  Petição n.º 106/XVI/1.ª \n Pela valorização dos Bombeiros Sapadores e da sua carreira\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L \n 2 m \n PCP \n 2 m \n CDS-PP \n 2 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 9 -  Votações Regimentais",
+   "resumo": "ORDEM DO DIA  \n 10:00 \n 1 - Eleições para entidades externas \n 2 - Petição n.º 129/XVI/1.ª     \n Pela manutenção e salvaguarda da ACADEMIA DE AMADORES DE MÚSICA\n Projeto de Resolução n.º 1361/XVII/2.ª (CH) \n Recomenda ao Governo que garanta, com recurso ao património imobiliário público, instalações",
+   "ordemTrabalhos": "ORDEM DO DIA  \n 10:00 \n 1 - Eleições para entidades externas \n 2 - Petição n.º 129/XVI/1.ª     \n Pela manutenção e salvaguarda da ACADEMIA DE AMADORES DE MÚSICA\n Projeto de Resolução n.º 1361/XVII/2.ª (CH) \n Recomenda ao Governo que garanta, com recurso ao património imobiliário público, instalações definitivas para a Academia de Amadores de Música, em Lisboa\n Projeto de Resolução n.º 1383/XVII/2.ª (PCP) \n Garantia da atividade da Academia Amadores da Música\n Projeto de Resolução n.º 1387/XVII/2.ª (PS) \n Recomenda ao governo que promova as diligências necessárias à continuidade da atividade da Academia de Amadores de Música (AAM)\n Projeto de Resolução n.º 1391/XVII/2.ª (PAN) \n Pela salvaguarda da Academia de Amadores de Música\n Projeto de Resolução n.º 1393/XVII/2.ª (L) \n Pela salvaguarda da Academia de Amadores de Música\n Projeto de Resolução n.º 1404/XVII/2.ª (BE) \n Pela salvaguarda da Academia de Amadores de Música e pelo financiamento atempado do ensino artístico especializado\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH* \n 2 m 30 \n PS* \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 3 - Petição n.º 141/XVI/1.ª   \n 8 de janeiro-Dia Nacional da Comunicação\n Projeto de Resolução n.º 389/XVII/1.ª (CH) \n Consagração do Dia Nacional da Comunicação\n Projeto de Resolução n.º 1382/XVII/2.ª (PS) \n Recomenda ao Governo a valorização da comunicação, a sensibilização para as suas perturbações e o reforço das respostas no âmbito das políticas de saúde\n Projeto de Resolução n.º 1390/XVII/2.ª (PAN) \n Procede à consagração do Dia Nacional da Comunicação\n Projeto de Resolução n.º 1394/XVII/2.ª (L) \n Recomenda ao Governo a Instituição do Dia Nacional da Comunicação\n Projeto de Resolução n.º 1400/XVII/2.ª (PCP) \n Recomenda ao Governo medidas para concretizar o direito ao acesso à informação e à comunicação das pessoas com deficiência\n Projeto de Resolução n.º 1403/XVII/2.ª (BE) \n Consagra o dia 8 de janeiro como Dia Nacional da Comunicação e recomenda o reforço das respostas públicas às perturbações da comunicação\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH* \n 2 m 30 \n PS* \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 4 -   Petição n.º 18/XVII/1.ª \n Reconhecimento do Estado da Palestina\n Projeto de Resolução n.º 1360/XVII/2.ª (CH) \n Recomenda ao Governo que se abstenha de novos compromissos diplomáticos relativos à independência palestiniana até que se verifiquem genuínas condições para uma solução de dois Estados, a coexistência e a paz\n Projeto de Resolução n.º 1380/XVII/2.ª (PCP) \n Medidas políticas necessárias face ao reconhecimento do Estado da Palestina\n Projeto de Resolução n.º 1381/XVII/2.ª (PS) \n Recomenda ao Governo a adoção de medidas de apoio ao povo palestiniano e à garantia do reconhecimento do seu Estado\n Projeto de Resolução n.º 1389/XVII/2.ª (PAN) \n Pelo fim de relações comerciais com territórios ilegalmente ocupados na Palestina e cumprimento dos mandados de captura emitidos pelo Tribunal Penal Internacional contra altos funcionários israelitas\n Projeto de Resolução n.º 1395/XVII/2.ª (L) \n Recomenda a criação de um Fundo Internacional para a Reconstrução da Faixa de Gaza\n Projeto de Resolução n.º 1373/XVII/2.ª (BE) \n Recomenda ao Governo que aplique e defenda sanções a Israel pela violência dos colonos e pela ocupação ilegal do território palestiniano\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH \n 2 m 30 \n PS* \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 5 -  Petição n.º 247/XV/2.ª \n Pela implementação imediata de CED (Captura, Esterilização e Devolução) em matilhas de cães errantes e de uma Estratégia Nacional para os Animais Errantes\n   Petição n.º 24/XVII/1.ª \n Pelo apuramento de responsabilidades políticas e criminais do caso de maus-tratos a 73 animais em Foz Côa\n Projeto de Lei n.º 839/XVII/2.ª (CH) \n Implementa o programa de Captura, Esterilização e Devolução de cães assilvestrados e prevê a realização anual de campanha nacional de esterilização\n Projeto de Lei n.º 853/XVII/2.ª (PAN) \n Pela proteção do animal comunitário\n Projeto de Lei n.º 854/XVII/2.ª (PAN) \n Cria a Rede de Bem-Estar Animal\n Projeto de Lei n.º 855/XVII/2.ª (L) \n Alarga, de forma excecional e temporária, os programas CED (Captura, Esterilização, Devolução) a cães errantes\n Projeto de Resolução n.º 1397/XVII/2.ª (L) \n Recomenda o reforço da fiscalização e da gestão em rede dos Centros de Recolha Oficial de animais de companhia \n Projeto de Resolução n.º 1399/XVII/2.ª (PCP) \n Campanha Nacional de Esterilização e Devolução de Cães Errantes\n Projeto de Resolução n.º 1401/XVII/2.ª (BE) \n Pela prevenção do abandono e apoio a quem cuida dos animais\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH* \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 6 -  Petição n.º 14/XVII/1.ª   \n Estatuto do Cuidador Informal: Direitos para Todos\n Projeto de Lei n.º 856/XVII/2.ª (L) \n Reconhece o direito de todos os cuidadores informais ao subsídio de apoio e ao exercício de atividade profissional\n Projeto de Lei n.º 858/XVII/2.ª (BE) \n Reforça os direitos dos cuidadores informais\n Projeto de Resolução n.º 1013/XVII/1.ª (CH) \n Recomenda ao Governo a adoção de medidas urgentes de dignificação, proteção social e justiça contributiva dos cuidadores informais\n Projeto de Resolução n.º 1343/XVII/2.ª (JPP) \n Recomenda ao Governo que assegure, em 2027, oito horas mensais de descanso aos cuidadores informais principais de pessoas idosas dependentes, com substituição gratuita no domicílio\n Projeto de Resolução n.º 1374/XVII/2.ª (PSD) \n Pelo reforço dos apoios e valorização dos cuidadores informais\n Projeto de Resolução n.º 1384/XVII/2.ª (PS) \n Melhora os critérios de reconhecimento dos cuidadores informais, promovendo uma intervenção integrada ao longo do seu percurso\n Projeto de Resolução n.º 1392/XVII/2.ª (PAN) \n Pela revisão do Estatuto do Cuidador Informal e pelo reforço dos direitos e apoios aos cuidadores e ex-cuidadores informais\n Projeto de Resolução n.º 1398/XVII/2.ª (PCP) \n Pelo reforço do apoio aos Cuidadores Informais\n DEBATE \n Tempos \n GOV \n 3 m \n PSD* \n 3 m \n CH* \n 2 m 30 \n PS* \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP* \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 7 - Petição n.º 106/XVI/1.ª \n Pela valorização dos Bombeiros Sapadores e da sua carreira\n Projeto de Lei n.º 831/XVII/2.ª (CH) \n Define o regime de horário de trabalho dos bombeiros sapadores das autarquias locais e reconhece a profissão como de risco e de desgaste rápido, bem como o regime de aposentação ou reforma\n Projeto de Lei n.º 857/XVII/2.ª (L) \n Reduz a idade de aposentação dos bombeiros sapadores e municipais\n Projeto de Lei n.º 859/XVII/2.ª (BE) \n Reconhece a profissão de bombeiro como de risco e desgaste rápido e valoriza a carreira dos bombeiros profissionais\n Projeto de Resolução n.º 1367/XVII/2.ª (JPP) \n Recomenda ao Governo que apresente um plano de harmonização das carreiras e remunerações dos bombeiros profissionais e assegure o seu financiamento\n Projeto de Resolução n.º 1386/XVII/2.ª (PCP) \n Pela valorização da carreira dos Bombeiros Sapadores e pelo reconhecimento como profissão de risco e desgaste rápido\n Projeto de Resolução n.º 1402/XVII/2.ª (BE) \n Pela revisão da carreira dos bombeiros sapadores\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH* \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP* \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 8 -  Votações Regimentais",
    "ligacao": ""
-  },
+  }
+ ],
+ "futuro": [
   {
    "id_ar": 48931,
    "data": "2027-01-07",
