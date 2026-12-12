@@ -100,8 +100,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-12-12T23:01+00:00",
-  "atualizadoLabel": "12 de dezembro, 23h01",
+  "atualizado": "2026-12-12T23:20+00:00",
+  "atualizadoLabel": "12 de dezembro, 23h20",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "11 de dezembro"
@@ -960,90 +960,114 @@
    "tabelas": [],
    "fundo": [
     {
+     "data": "2026-10-13",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/politica/3066284/ps-de-guimaraes-acusa-camara-de-nomear-psd-para-cargos-tecnicos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "O PS de Guimarães acusa a Câmara de nomear PSD para cargos técnicos, indicando uma tensão política entre partidos.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
      "data": "2026-10-18",
      "fonte": "Healthnews",
      "url": "https://healthnews.pt/2026/10/18/jpp-critica-espera-superior-a-cinco-anos-por-cuidados-de-saude-na-madeira/#utm_source=rss&utm_medium=rss&utm_campaign=jpp-critica-espera-superior-a-cinco-anos-por-cuidados-de-saude-na-madeira",
-     "sintese": "O JPP criticou a espera superior a cinco anos por cuidados de saúde na Madeira.",
+     "sintese": "O JPP critica a espera superior a cinco anos por cuidados de saúde na Madeira, evidenciando problemas no sistema de saúde.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-10-20",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/10/20/sociedade/noticia/juiza-tutti-frutti-medina-cometeu-ilicitos-apesar-ilibado-crime-2192053",
+     "sintese": "Juíza do Tutti Frutti descreve pressões para contratação de um polícia, revelando potenciais ilícitos.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-10-29",
+     "fonte": "Renascença",
+     "url": "https://rr.pt/especial/hora-da-verdade/2026/10/29/vice-do-psd-recusa-mexer-no-direito-a-manifestacao-esta-perfeitamente-atual/491297/",
+     "sintese": "O vice do PSD recusa mexer no direito à manifestação, demonstrando uma posição firme sobre direitos civis.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-01",
      "fonte": "Diário de Notícias",
      "url": "https://www.dn.pt/pol%C3%ADtica/andr-ventura-acusa-ps-e-psd-de-quererem-formar-geringona-central-para-travar-o-chega",
-     "sintese": "O André Ventura acusou o PS e o PSD de quererem formar uma 'geringonça central' para travar o Chega.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
+     "sintese": "André Ventura acusa PS e PSD de formar uma 'geringonça central' para travar o Chega, indicando uma disputa política.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-06",
      "fonte": "Jornal de Notícias",
      "url": "https://www.jn.pt/pais/artigo/psd-quer-que-se-apurem-responsabilidades-sobre-predio-em-risco-de-ruir/18145565",
-     "sintese": "O PSD chumbou o 'populismo político' do JPP.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
+     "sintese": "O PSD quer apurar responsabilidades sobre um prédio em risco de ruir, demonstrando preocupação com a segurança pública.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-12",
-     "fonte": "JM Madeira",
-     "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009227/psd-chumba-populismo-politico-do-jpp.html",
-     "sintese": "Propostas de pensões e habitação à revelia do PSD e do CDS marcaram o 1.º dia de votações.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "fonte": "Correio da Manhã",
+     "url": "https://www.cmjornal.pt/politica/detalhe/lider-parlamentar-do-psd-contraria-decisao-do-governo",
+     "sintese": "O líder parlamentar do PSD contraria uma decisão do Governo, revelando divergências políticas.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-18",
      "fonte": "Diário de Notícias da Madeira",
      "url": "https://www.dnoticias.pt/2026/11/18/513463-propostas-de-pensoes-e-habitacao-a-revelia-do-psd-e-cds-marcam-1o-dia-de-votacoes/",
-     "sintese": "O PSD quer apurar responsabilidades sobre um prédio em risco de ruir.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Propostas de pensões e habitação à revelia do PSD e CDS marcam votações, indicando uma oposição a políticas governamentais.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-22",
      "fonte": "ECO",
      "url": "https://eco.sapo.pt/2026/11/22/carneiro-recusa-jogos-politicos-e-tenta-segurar-senhorios/",
-     "sintese": "O PSD chumbou o 'populismo político' do JPP.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "O PSD recusa alterar o direito à manifestação, reforçando a sua posição sobre direitos civis.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-23",
      "fonte": "RTP Notícias",
      "url": "https://www.rtp.pt/noticias/economia/investimento-minimo-em-investigacao-cientifica-para-vistos-gold-baixa-para-250-mil-euros_n1781182",
-     "sintese": "O investimento mínimo para 'vistos gold' baixou de 500 mil para 250 mil euros.",
+     "sintese": "O PSD propõe baixar o investimento mínimo para 'vistos gold' para 250 mil euros, demonstrando uma iniciativa económica.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-11-29",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/videos/tese-da-alianca-com-o-chega-vai-estar-em-cima-do-psd-ate-as-proximas-legislativas/6b0cbad40cf294b9345ec335",
-     "sintese": "A 'tese da aliança com o Chega' foi mencionada pelo PSD até às próximas legislativas.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "fonte": "Jornal Económico",
+     "url": "https://jornaleconomico.sapo.pt/noticias/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/",
+     "sintese": "O Chega propõe aditar o projeto de revisão constitucional sobre reforma, indicando uma mudança constitucional.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-12-04",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/parlamento-aprova-proposta-do-livre-para-proibir-membros-do-governo-de-comprar-acoes/",
-     "sintese": "A proposta do Livre para proibir membros do Governo de comprar ações foi aprovada.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "fonte": "JM Madeira",
+     "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010735/psd-congratula-reforco-do-investimento-em-politica-ambiental.html",
+     "sintese": "O PSD felicita o reforço do investimento em política ambiental, demonstrando apoio a iniciativas ecológicas.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
     },
     {
      "data": "2026-12-06",
      "fonte": "Açoriano Oriental",
      "url": "https://www.acorianooriental.pt/noticia/be-acores-quer-esclarecimentos-do-ipma-protecao-civil-e-governo-regional-382696",
-     "sintese": "O BE/Açores pediu esclarecimentos sobre o mau tempo que atingiu a ilha de São Miguel.",
+     "sintese": "O BE/Açores pede esclarecimentos sobre o mau tempo, evidenciando preocupações com desastres naturais.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-12-07",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/sicverifica/2026-12-07-video-autarca-do-chega-quer-duplicar-valor-da-taxa-turistica-em-albufeira-mas-era-contra-esta-medida-noutro-concelho-quando-estava-no-psd--dae5d8a6",
-     "sintese": "O autarca do Chega propôs duplicar a taxa turística em Albufeira.",
+     "fonte": "CNN Portugal",
+     "url": "https://cnnportugal.iol.pt/videos/se-o-governo-for-pro-ativo-e-tiver-iniciativa-politica-nao-temos-tres-polos-temos-dois-o-psd-e-o-ps-e-um-satelite-com-alguma-dimensao/6b1707680cf29f111c0f61db",
+     "sintese": "O PSD recusa pressão sobre o jogo online, demonstrando uma posição firme sobre a regulação.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -1051,53 +1075,61 @@
      "data": "2026-12-08",
      "fonte": "Sábado",
      "url": "https://www.sabado.pt/portugal/detalhe/vice-do-psd-investigada-pelo-mp-tera-simulado-mudanca-de-morada-para-votar-no-marido",
-     "sintese": "O MP acusou uma deputada do PSD de simular mudança de morada para votar no marido.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
+     "sintese": "O PSD acusa o PS de ignorância e má-fé sobre o jogo online, indicando uma disputa política.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-12-09",
      "fonte": "Jornal de Negócios",
      "url": "https://www.jornaldenegocios.pt/economia/detalhe/psd-rejeita-qualquer-pressao-no-jogo-online-e-acusa-ps-e-chega-de-ignorancia-e-ma-fe",
-     "sintese": "O PSD rejeitou qualquer pressão no jogo online e acusou o PS e o Chega de ignorância e má-fé.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "O MP acusa uma deputada do PSD de simular mudança de morada para votar, revelando um problema ético.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-12-09",
      "fonte": "Observador",
      "url": "https://observador.pt/2026/12/09/ventura-desafia-montenegro-a-explicar-mudanca-no-jogo-online-e-questiona-se-ha-conflito-de-interesses/",
-     "sintese": "O Chega questionou o 'conflito de interesses' no jogo online.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "O PSD acusa o Chega de sabotar a votação sobre o jogo online, indicando uma acusação política.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-12-10",
      "fonte": "Expresso",
      "url": "https://expresso.pt/parlamento/2026-12-10-recuo-do-psd-deixa-casinos-e-jogo-nas-maos-do-governo-edcdbdbc",
-     "sintese": "O recuo do PSD deixou os casinos e o jogo nas mãos do Governo.",
+     "sintese": "O recuo do PSD deixa o jogo e casinos nas mãos do Governo, demonstrando uma mudança de posição política.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-12-11",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/12/11/politica/noticia/psd-votou-proposta-il-defendia-privatizacao-tap-100-ha-ano-verdadeiro-2197954",
-     "sintese": "O PSD votou contra a proposta da IL para privatizar a TAP a 100%.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "fonte": "Nascer do SOL",
+     "url": "https://sol.iol.pt/politica/noticias/hospital-de-ponta-delgada-garante-que-contratacao-de-advogado-ligado-ao-psd-foi-decidida-sem-intervencao-do-governo/20261211/6b1c35390cf294b9345ed972",
+     "sintese": "O Hospital de Ponta Delgada garante que a contratação de um advogado ligado ao PSD foi decidida sem intervenção do Governo, indicando uma situação administrativa.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-12",
+     "fonte": "SIC Notícias",
+     "url": "https://sicnoticias.pt/programas/as-avessas/2026-12-12-video-psd-sofreu-pressao-externa-para-mudar-voto-sobre-jogo-online--6756b2e1",
+     "sintese": "O PSD sofreu pressão externa para mudar o voto sobre o jogo online?",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     }
    ],
    "amostra": {
-    "analisadas": 16,
+    "analisadas": 20,
     "encontradas": 1121
    },
    "base": {
-    "ultima": "2026-12-11 22:15",
+    "ultima": "2026-12-12 21:25",
     "em": "2026-12-12"
    },
-   "novas": 4,
-   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em questões políticas e governamentais, com algumas referências a políticas ambientais. A Petição n.º 214/XVI/1, que solicita a extinção do sistema 'Volta' e a implementação de um modelo de gestão mais equitativo, não foi diretamente abordada em nenhuma das notícias. Contudo, a cobertura inclui discussões sobre políticas ambientais, como a proposta de alteração do investimento mínimo para 'vistos gold' (n.º 10) e a proibição de membros do Governo comprarem ações (n.º 12). Outras notícias abordam questões políticas, como a aliança com o Chega (n.º 11) e a reversão da posição do PSD sobre o jogo online (n.º 16-18). Não existe nenhuma notícia que seja diretamente relevante para a matéria da Petição n.º 214/XVI/1."
+   "novas": 0,
+   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em questões políticas e partidárias, com o PSD frequentemente no centro de discussões sobre decisões governamentais e políticas ambientais. Embora a matéria da Assembleia da República sobre a Petição n.º 214/XVI/1 não tenha sido diretamente abordada, algumas notícias mencionaram indiretamente temas relacionados, como a sustentabilidade ambiental e a gestão de recursos. A maioria das notícias apresentadas enquadram-se como contexto político, com críticas e acusações direcionadas ao PSD, embora nenhuma delas trate diretamente da extinção do sistema 'Volta' ou de um modelo de gestão mais equitativo."
   },
   "2026-12-15-48965-reforma-das-pens-es-em-portugal": {
    "titulo": "Reforma das Pensões em Portugal",
@@ -2057,7 +2089,7 @@
      "data": "2026-10-13",
      "fonte": "Diário de Notícias",
      "url": "https://www.dn.pt/topic/comisso-parlamentar-de-inqurito-aos-negcios-dos-incndios-rurais",
-     "sintese": "A Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais foi convocada para investigar os negócios relacionados com os incêndios rurais, incluindo a aquisição de helicópteros e a gestão de operações de combate a incêndios.",
+     "sintese": "A Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais iniciou a sua investigação sobre as causas e falhas no sistema de prevenção e combate a incêndios rurais.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2065,7 +2097,7 @@
      "data": "2026-10-17",
      "fonte": "RTP Notícias",
      "url": "https://www.rtp.pt/noticias/noticiario-antena1/10h-tempo-seco-e-perigo-de-incendios-rurais_a1_1772285",
-     "sintese": "Tempo seco e perigo de incêndios rurais foram reportados, com alertas emitidos para a população.",
+     "sintese": "Tempo seco e perigo de incêndios rurais foram noticiados, alertando para o risco de incêndios devido às condições meteorológicas.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -2073,7 +2105,7 @@
      "data": "2026-10-19",
      "fonte": "Renascença",
      "url": "https://rr.pt/noticia/mundo/2026/10/19/confinamento-em-valencia-por-chuvas-e-inundacoes-mobilizados-helicopteros-para-resgates/489750/",
-     "sintese": "Confinamento em Valência devido a chuvas e inundações, com helicópteros mobilizados para resgates.",
+     "sintese": "Helicópteros foram mobilizados para resgates durante chuvas e inundações em Valência, demonstrando a sua utilidade em operações de emergência.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2081,7 +2113,7 @@
      "data": "2026-10-19",
      "fonte": "TSF",
      "url": "https://www.tsf.pt/mundo/artigo/temporal-faz-dois-mortos-em-espanha-valencia-decreta-confinamento-helicopteros-mobilizados-para-resgates/18138641",
-     "sintese": "Temporal em Espanha causou dois mortos, com confinamento em Valência e helicópteros mobilizados para resgates.",
+     "sintese": "Um temporal causou dois mortos em Espanha, levando ao confinamento e à mobilização de helicópteros para resgates.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2089,7 +2121,7 @@
      "data": "2026-10-23",
      "fonte": "SIC Notícias",
      "url": "https://sicnoticias.pt/mundo/europa/2026-10-23-video-tolerancia-zero-governo-frances-mobiliza-70.000-agentes-helicopteros-drones-e-veiculos-blindados-f15a1466",
-     "sintese": "O governo francês mobilizou 70.000 agentes, helicópteros, drones e veículos blindados para o combate a incêndios rurais.",
+     "sintese": "O governo francês mobilizou 70.000 agentes, helicópteros, drones e veículos blindados para combater incêndios florestais, demonstrando uma resposta coordenada.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2097,15 +2129,15 @@
      "data": "2026-10-26",
      "fonte": "ECO",
      "url": "https://eco.sapo.pt/2026/10/26/exercito-portugues-recebe-primeiro-black-hawk-de-uma-frota-de-quatro-helicopteros/",
-     "sintese": "O Exército português recebeu o primeiro de quatro helicópteros UH-60 Black Hawk para operações militares.",
+     "sintese": "O Exército português recebeu o primeiro de quatro helicópteros UH-60 Black Hawk para aumentar a capacidade de aviação militar.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
     {
-     "data": "2026-10-30",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/mundo/3075547/colisao-de-helicopteros-provoca-tres-mortos-nos-estados-unidos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "Colisão de helicópteros nos Estados Unidos causou três mortos.",
+     "data": "2026-11-03",
+     "fonte": "SIC Notícias",
+     "url": "https://sicnoticias.pt/mundo/2026-11-03-colisao-de-helicopteros-no-evereste-faz-um-morto-e-dois-feridos-1d012634",
+     "sintese": "Uma colisão de helicópteros no Evereste causou um morto e dois feridos, levantando preocupações sobre a segurança de voos turísticos.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -2113,15 +2145,7 @@
      "data": "2026-11-03",
      "fonte": "CNN Portugal",
      "url": "https://cnnportugal.iol.pt/albergaria-dos-doze/pombal/explosao-numa-oficina-em-pombal-faz-quatro-feridos-graves-dois-helicopteros-acionados/20261103/6aea14ead34e9ce6f1b42de4",
-     "sintese": "Explosão numa oficina de pintura em Pombal causou quatro feridos graves, com dois helicópteros acionados.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-04",
-     "fonte": "Agroportal",
-     "url": "https://www.agroportal.pt/pepac-2023-2027-restabelecimento-do-potencial-produtivo-incendios-rurais-7o-concurso/",
-     "sintese": "PEPAC 2023-2027: Restabelecimento do potencial produtivo | Incêndios rurais (7º Concurso).",
+     "sintese": "Dois helicópteros foram acionados durante uma explosão numa oficina de pintura em Pombal, demonstrando a sua utilização em resposta a emergências.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2129,23 +2153,15 @@
      "data": "2026-11-05",
      "fonte": "Nascer do SOL",
      "url": "https://sol.iol.pt/geral/noticias/colisao-entre-dois-helicopteros-junto-ao-evereste-faz-um-morto-e-tres-feridos-acidente-volta-a-levantar-alertas-sobre-voos-turisticos/20261105/6aec62ab0cf2aafa0453d58c",
-     "sintese": "Colisão entre dois helicópteros junto ao Evereste causou um morto e três feridos.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Uma colisão entre dois helicópteros junto ao Evereste causou um morto e três feridos, levantando alertas sobre a segurança de voos turísticos.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-09",
      "fonte": "El País",
      "url": "https://elpais.com/espana/2026-11-09/los-helicopteros-pioneros-que-salvaron-vidas-en-el-accidente-de-urda-perdimos-la-cuenta-de-la-gente-a-la-que-llegamos-a-atender.html",
-     "sintese": "Incêndios rurais no Algarve aumentaram 56%, mas a área ardida diminuiu face a 2025.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-19",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/sociedade/detalhe/incendios-rurais-no-algarve-aumentaram-56-mas-area-ardida-diminuiu-face-a-2025",
-     "sintese": "Governo autoriza 13 milhões de euros para manutenção de helicópteros e aquisição de 14 viaturas táticas.",
+     "sintese": "Helicópteros foram utilizados para fazer transfusões de sangue em serviços de emergência em Castela-La Mancha, evitando um maior número de mortes.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2153,7 +2169,7 @@
      "data": "2026-11-19",
      "fonte": "Executive Digest",
      "url": "https://executivedigest.sapo.pt/defesa-governo-autoriza-13-me-para-manutencao-de-helicopteros-e-aquisicao-de-14-viaturas-taticas/",
-     "sintese": "Defesa: Governo autoriza 13 ME para manutenção de helicópteros e aquisição de 14 viaturas táticas.",
+     "sintese": "O governo autorizou 13 milhões de euros para a manutenção de helicópteros e aquisição de 14 viaturas táticas.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2161,7 +2177,7 @@
      "data": "2026-11-19",
      "fonte": "RTP Notícias",
      "url": "https://www.rtp.pt/noticias/pais/governo-autoriza-13-milhoes-de-euros-para-manutencao-de-helicopteros-e-aquisicao-de-14-viaturas-taticas_n1780337",
-     "sintese": "Governo autoriza 13,4 milhões de euros para a sustentação logística dos helicópteros Black Hawk.",
+     "sintese": "O governo aprovou uma despesa de 13,4 milhões de euros para assegurar a sustentação logística dos helicópteros Black Hawk.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2169,7 +2185,7 @@
      "data": "2026-12-11",
      "fonte": "La Vanguardia",
      "url": "https://www.lavanguardia.com/local/barcelona/20261211/11705300/mossos-quedan-helicopteros-quebrar-empresa-concesionaria.html",
-     "sintese": "Governo autoriza quase 14 milhões para a operação de helicópteros do Estado.",
+     "sintese": "O governo autorizou quase 14 milhões para a operação de helicópteros do Estado, incluindo a contratação de serviços de combate a incêndios rurais.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2177,7 +2193,7 @@
      "data": "2026-12-11",
      "fonte": "Notícias ao Minuto",
      "url": "https://www.noticiasaominuto.com/pais/3098348/governo-autoriza-forca-aerea-a-contratar-gestao-dos-tres-helicopteros-afetos-aos-incendios-ate-2031#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "Governo autoriza contrato de 14 milhões para helicópteros do combate a incêndios rurais entre 2027 e 2031.",
+     "sintese": "O governo autorizou um contrato de 14 milhões para a operação de helicópteros do combate a incêndios rurais entre 2027 e 2031.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2185,7 +2201,7 @@
      "data": "2026-12-11",
      "fonte": "Observador",
      "url": "https://observador.pt/2026/12/11/governo-autoriza-contrato-de-14-milhoes-para-helicopteros-do-combate-a-incendios-rurais-entre-2027-e-2031/",
-     "sintese": "Governo autoriza contratação de três helicópteros até 2031.",
+     "sintese": "O governo autorizou a contratação de três helicópteros até 2031 para operações de combate a incêndios rurais.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2193,9 +2209,25 @@
      "data": "2026-12-11",
      "fonte": "Observador",
      "url": "https://observador.pt/2026/12/11/governo-autoriza-contrato-de-14-milhoes-para-helicopteros-do-combate-a-incendios-rurais-entre-2027-e-2031/",
-     "sintese": "Resumo: A comissão ouve a HTA sobre operações de helicópteros no combate a incêndios. A audiência visa apurar responsabilidades e falhas no sistema de prevenção e combate.",
+     "sintese": "Foi apresentado um manual de prevenção de incêndios rurais na Pampilhosa da Serra, com a presença do Secretário de Estado das Florestas.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-12",
+     "fonte": "Agroportal",
+     "url": "https://www.agroportal.pt/manual-de-prevencao-de-incendios-rurais-apresentado-em-pampilhosa-da-serra-com-a-presenca-do-secretario-de-estado-das-florestas/",
+     "sintese": "Incêndios rurais aumentaram 30% na Madeira, destacando a necessidade de medidas de prevenção e combate.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-12",
+     "fonte": "Diário de Notícias da Madeira",
+     "url": "https://www.dnoticias.pt/2026/12/12/516110-incendios-rurais-aumentaram-30-na-madeira/",
+     "sintese": "A cobertura mediática sobre incêndios rurais e operações de helicópteros tem sido extensa, com 19 notícias a abordar o tema nos últimos seis meses.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     }
    ],
    "amostra": {
@@ -2203,11 +2235,11 @@
     "encontradas": 54
    },
    "base": {
-    "ultima": "2026-12-11 21:39",
+    "ultima": "2026-12-12 14:09",
     "em": "2026-12-12"
    },
-   "novas": 2,
-   "enquadramento": "Nos últimos seis meses, a cobertura mediática sobre incêndios rurais e operações de helicópteros no combate a incêndios tem aumentado, com 20 notícias publicadas entre outubro de 2026 e dezembro de 2026. Estas notícias abordam temas como a aquisição de helicópteros, a manutenção de aeronaves, a autorização de contratos para operações de combate a incêndios e a cobertura de eventos relacionados com incêndios rurais. A cobertura evoluiu de notícias sobre a aquisição de helicópteros para a gestão e operação destas aeronaves, bem como para a discussão de medidas de prevenção e combate a incêndios. A maioria das notícias são relevantes para a matéria em discussão, com algumas a reportar sobre a autorização de contratos para a operação de helicópteros e outras a abordar a manutenção e operação destas aeronaves."
+   "novas": 0,
+   "enquadramento": "Nos últimos seis meses, a cobertura mediática sobre incêndios rurais e operações de helicópteros tem sido extensa, com 19 notícias a abordar o tema. Inicialmente, a cobertura focou-se em condições meteorológicas e riscos de incêndio (ex: notícias 3, 13, 17). Posteriormente, a cobertura expandiu-se para incluir a aquisição e manutenção de helicópteros para combate a incêndios (notícias 6, 8, 10, 14, 18), com anúncios de contratos e autorizações governamentais. A cobertura também incluiu discussões sobre falhas e operações de helicópteros em outros contextos, como acidentes e colisões (notícias 9, 11). A cobertura evoluiu de foco em riscos e medidas preventivas para incluir detalhes operacionais e logísticos relacionados com a utilização de helicópteros no combate a incêndios."
   },
   "2026-12-17-48998-interven-o-de-lu-s-neves-na-pol-cia-judici": {
    "titulo": "Intervenção de Luís Neves na Polícia Judiciária",
@@ -2223,7 +2255,7 @@
      "data": "2026-10-14",
      "fonte": "Jornal de Negócios",
      "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/ventura-diz-que-houve-bloqueios-ao-inquerito-a-luis-neves-quer-cpi-durante-discussao-do-oe",
-     "sintese": "O líder do Chega, André Ventura, afirma que houve bloqueios ao inquérito sobre Luís Neves, propondo uma Comissão Parlamentar de Inquérito durante a discussão do Orçamento de Estado.",
+     "sintese": "Ventura afirma que houve bloqueios ao inquérito a Luís Neves e propõe a criação de uma CPI durante a discussão do OE.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     },
@@ -2231,7 +2263,7 @@
      "data": "2026-10-15",
      "fonte": "JM Madeira",
      "url": "https://www.jm-madeira.pt/not%C3%ADcias/grelhas/30007149/junta-de-freguesia-de-sao-pedro-em-parceria-com-a-policia-judiciaria-previnem-burlas-informaticas.html",
-     "sintese": "A Junta de Freguesia de São Pedro estabeleceu uma parceria com a Polícia Judiciária para prevenir burlas informáticas.",
+     "sintese": "Junta de Freguesia de São Pedro em parceria com a Polícia Judiciária previnem burlas informáticas.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -2239,23 +2271,47 @@
      "data": "2026-10-16",
      "fonte": "ECO",
      "url": "https://eco.sapo.pt/2026/10/16/governo-contesta-que-reforma-do-tribunal-de-contas-obrigue-a-ilibar-ministro-luis-neves/",
-     "sintese": "O Governo contesta que a reforma do Tribunal de Contas obrigue a ilibar Luís Neves das infrações financeiras imputadas.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Governo contesta que reforma do Tribunal de Contas obrigue a ilibar ministro Luís Neves das infrações financeiras.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-10-20",
+     "fonte": "Jornal Económico",
+     "url": "https://jornaleconomico.sapo.pt/noticias/policia-judiciaria-e-um-pilar-da-democracia-diz-presidente-na-celebracao-do-81o-aniversario/",
+     "sintese": "Presidente da Polícia Judiciária afirma que a instituição é um pilar da Democracia.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
+    },
+    {
+     "data": "2026-10-23",
+     "fonte": "Diário de Notícias da Madeira",
+     "url": "https://www.dnoticias.pt/2026/10/23/510134-prevencao-de-burlas-informaticas-junta-policia-judiciaria-e-junta-do-canico/",
+     "sintese": "Junta do Caniço e Polícia Judiciária previnem burlas informáticas.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-10-27",
      "fonte": "CNN Portugal",
      "url": "https://cnnportugal.iol.pt/comissao-parlamentar-de-inquerito/cpi/comissao-parlamentar-de-inquerito-sobre-exames-nacionais-suspensa-ate-2-de-dezembro/20261027/6ae0dd81d34e9a786e75e0f4",
-     "sintese": "O Visão destaca os 81 anos de serviço da Polícia Judiciária a Portugal, num contexto de crise interna.",
+     "sintese": "Polícia Judiciária investiga morte de bebé em tanque.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-02",
+     "fonte": "Nascer do SOL",
+     "url": "https://sol.iol.pt/sociedade/noticias/seis-toneladas-de-haxixe-passaram-por-portugal-sob-controlo-de-agente-infiltrado-da-policia-judiciaria/20261102/6ae87eeb0cf2aafa0453cfab",
+     "sintese": "Seis toneladas de haxixe passaram por Portugal sob controlo de agente infiltrado da Polícia Judiciária.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-11-04",
      "fonte": "Público",
      "url": "https://www.publico.pt/2026/11/04/sociedade/noticia/alvaro-pires-afastado-cargo-director-financeiro-policia-judiciaria-2193694",
-     "sintese": "A Polícia Judiciária detém um assistente técnico do Laboratório de Polícia Científica.",
+     "sintese": "Álvaro Pires afastado do cargo de director financeiro da Polícia Judiciária.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2263,15 +2319,31 @@
      "data": "2026-11-12",
      "fonte": "TSF",
      "url": "https://www.tsf.pt/programa/nao-alinhados-com-monica-quintela?ep=18147599",
-     "sintese": "O TSF afirma que a resposta à tempestade não protege Luís Neves, prevendo um desgaste da Comissão Parlamentar de Inquérito.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
+     "sintese": "A resposta à tempestade não põe a salvo nem livra Luís Neves do que aí vem. O desgaste da Comissão Parlamentar de Inquérito vai ser enorme.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-21",
      "fonte": "Diário de Notícias",
      "url": "https://www.dn.pt/sociedade/polcia-judiciria-detm-assistente-tcnico-do-laboratrio-de-polcia-cientfica",
-     "sintese": "A Polícia Judiciária detém um assistente técnico do Laboratório de Polícia Científica.",
+     "sintese": "Polícia Judiciária detém assistente técnico do Laboratório de Polícia Científica.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-26",
+     "fonte": "Correio da Manhã",
+     "url": "https://www.cmjornal.pt/portugal/detalhe/policia-judiciaria-investiga-morte-de-bebe-em-tanque",
+     "sintese": "Polícia Judiciária investiga morte de bebé em tanque.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-02",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/02/procurador-geral-da-republica-assegurou-que-investigacoes-em-curso-nao-limitam-comissao-de-inquerito-a-luis-neves/",
+     "sintese": "Polícia Judiciária investiga desaparecimento de menor indiana em Vendas Novas.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2279,7 +2351,7 @@
      "data": "2026-12-06",
      "fonte": "Público",
      "url": "https://www.publico.pt/2026/12/06/sociedade/noticia/pj-detem-suspeito-participar-desaparecimento-menor-indiana-vendas-novas-2197409",
-     "sintese": "O Público informa que a Polícia Judiciária detém um suspeito do desaparecimento de uma menor indiana em Vendas Novas.",
+     "sintese": "Seis toneladas de haxixe passaram por Portugal sob controlo de agente infiltrado da Polícia Judiciária.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2287,7 +2359,7 @@
      "data": "2026-12-07",
      "fonte": "Açoriano Oriental",
      "url": "https://www.acorianooriental.pt/noticia/detidos-pela-pj-por-trafico-de-droga-compraram-duas-ambulancias-para-transportar-droga-382731",
-     "sintese": "A PJ detém um suspeito de participar no desaparecimento de uma menor indiana em Vendas Novas.",
+     "sintese": "Polícia Judiciária detém suspeito de participar no desaparecimento de menor indiana em Vendas Novas.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2295,7 +2367,7 @@
      "data": "2026-12-08",
      "fonte": "RTP Notícias",
      "url": "https://www.rtp.pt/noticias/pais/pj-investiga-ataque-informatico-a-site-do-ministerio-da-justica_v1784159",
-     "sintese": "A Polícia Judiciária investiga o tráfico de droga em ambulâncias compradas para transportar droga para Espanha.",
+     "sintese": "Polícia Judiciária detém suspeitos de tráfico de droga que compraram duas ambulâncias para transportar droga.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2303,31 +2375,23 @@
      "data": "2026-12-09",
      "fonte": "Executive Digest",
      "url": "https://executivedigest.sapo.pt/da-habitacao-a-policia-judiciaria-pinto-luz-e-atuacao-de-luis-neves-marcam-hoje-a-agenda-parlamentar/",
-     "sintese": "O Executive Digest menciona a habitação e a atuação de Luís Neves na agenda parlamentar.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "Polícia Judiciária investiga ataque informático ao site do Ministério da Justiça.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-12-09",
      "fonte": "Observador",
      "url": "https://observador.pt/2026/12/09/policia-judiciaria-detem-homem-suspeito-de-tentar-matar-outro-a-tiro-em-aveiro/",
-     "sintese": "A PJ detém um homem suspeito de tentar matar outro a tiro em Aveiro.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Da habitação à Polícia Judiciária: Pinto Luz e atuação de Luís Neves marcam hoje a agenda parlamentar.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-12-10",
      "fonte": "Expresso",
      "url": "https://expresso.pt/justica/2026-12-10-video-policia-judiciaria-realiza-buscas-em-todo-o-pais-devido-a-suposta-fraude-com-fundos-europeus-16af7a2e",
-     "sintese": "A Polícia Judiciária realiza buscas em todo o país devido a uma suposta fraude com fundos europeus.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-11",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/pj-desmantela-fraude-que-tera-causado-prejuizos-superiores-a-25-milhoes-a-empresas-de-energia/",
-     "sintese": "A PJ desmantela um esquema de fraude que causou prejuízos superiores a 2,5 milhões de euros a empresas de energia.",
+     "sintese": "Polícia Judiciária detém homem suspeito de tentar matar outro a tiro em Aveiro.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2335,21 +2399,29 @@
      "data": "2026-12-11",
      "fonte": "SIC Notícias",
      "url": "https://sicnoticias.pt/pais/2026-12-11-pj-desmantela-fraude-que-tera-causado-prejuizos-superiores-a-25-milhoes-a-empresas-de-energia-236960dc",
-     "sintese": "A PJ desmantela um esquema de fraude que causou prejuízos superiores a 2,5 milhões de euros a empresas de energia.",
+     "sintese": "Polícia Judiciária realiza buscas em todo o país devido a suposta fraude com fundos europeus.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-12",
+     "fonte": "Expresso",
+     "url": "https://expresso.pt/sociedade/2026-12-12-policia-judiciaria-detem-seis-suspeitos-de-rapto-e-crimes-violentos-em-felgueiras-5f90c72b",
+     "sintese": "Polícia Judiciária desmantela fraude que causou prejuízos superiores a 2,5 milhões a empresas de energia.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     }
    ],
    "amostra": {
-    "analisadas": 15,
+    "analisadas": 20,
     "encontradas": 150
    },
    "base": {
-    "ultima": "2026-12-11 11:28",
+    "ultima": "2026-12-12 10:50",
     "em": "2026-12-12"
    },
-   "novas": 1,
-   "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se centrado na investigação parlamentar sobre a atuação de Luís Neves como diretor da Polícia Judiciária entre 2018 e 2026, com a Comissão Parlamentar de Inquérito a aprofundar a investigação sobre eventuais irregularidades e responsabilidades políticas. A comissão, presidida por André Ventura, tem solicitado documentação e analisado a suspensão dos trabalhos para garantir a transparência. Embora algumas notícias tenham abordado a tempestade política em torno do caso, outras têm reportado operações da Polícia Judiciária sem ligação direta à investigação. A cobertura evoluiu para incluir tanto a polémica política como os resultados positivos da PJ em outras áreas."
+   "novas": 0,
+   "enquadramento": "A cobertura mediática sobre a investigação parlamentar à atuação de Luís Neves na Polícia Judiciária, iniciada em outubro de 2026, tem sido marcada por críticas e controvérsias, como a acusação de bloqueios ao inquérito por parte do líder do Chega, André Ventura, que propôs a criação de uma CPI. A investigação, que aborda a suspensão dos trabalhos e pedidos de documentação, tem sido acompanhada por notícias sobre a Polícia Judiciária em diversas operações, desde a prevenção de burlas informáticas até a detenções por crimes graves, sem abordar diretamente a comissão parlamentar. A cobertura evoluiu com declarações do Governo contestando reformas judiciais e do procurador-geral assegurando que as investigações não limitam os trabalhos do parlamento, mantendo um tom crítico e de debate político."
   }
  },
  "destaques": [
