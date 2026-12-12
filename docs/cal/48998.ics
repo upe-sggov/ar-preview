@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48998@ar-preview
+DTSTAMP:20261212T014356Z
+DTSTART:20261217T120000Z
+DTEND:20261217T140000Z
+SUMMARY:AR · Intervenção de Luís Neves na Polícia Judiciária
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão Parlamentar de Inquérito para avaliação da interv
+ enção de Luís Neves enquanto diretor da Polícia Judiciária durante t
+ odos os seus mandatos (2018-2026) e eventual responsabilidade de membros 
+ do Governo que o nomearam e tutelaram · Reunião n.º 5\nSíntese: Delib
+ eração sobre suspensão dos trabalhos da Comissão\; Votação de pedid
+ os de documentação\nPágina na AR: https://agenda.parlamento.pt/?conten
+ tAnchor=48998\nEmissões em direto (quando houver): https://canal.parlame
+ nto.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim
+  indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48998
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

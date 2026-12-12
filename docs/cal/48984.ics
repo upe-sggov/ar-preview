@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48984@ar-preview
+DTSTAMP:20261212T014356Z
+DTSTART:20261217T140000Z
+DTEND:20261217T160000Z
+SUMMARY:AR · Comissão de Educação e Ciência
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 33\nSínte
+ se: Audiência a grupo de docentes e investigadores da Universidade da Ma
+ ia (UMAIA)\, com intervenção na formação de professores de Educação
+ …\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Pagi
+ nas/default.aspx\nEmissões em direto (quando houver): https://canal.parl
+ amento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de 
+ fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

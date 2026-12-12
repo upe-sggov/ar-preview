@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48985@ar-preview
+DTSTAMP:20261212T014356Z
+DTSTART:20261216T141500Z
+DTEND:20261216T161500Z
+SUMMARY:AR · Comissão de Educação e Ciência
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 32\nSínte
+ se: Audiência a docentes da Universidade Técnica do Porto titulares do 
+ título de especialista para expor preocupações e propostas relativas a
+ os…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Pa
+ ginas/default.aspx\nEmissões em direto (quando houver): https://canal.pa
+ rlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora d
+ e fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48982@ar-preview
+DTSTAMP:20261212T014356Z
+DTSTART:20261216T100000Z
+DTEND:20261216T120000Z
+SUMMARY:AR · Isenção de mais-valias no reinvestimento imobiliário
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Orçamento\, Finanças e Administração Pública
+  · Reunião n.º 153\nSíntese: Audição da Autoridade Tributária e Ad
+ uaneira no âmbito da apreciação\, na especialidade\, da Projeto de Lei
+  712/XVII/1.ª (IL) – Procede à…\nPágina na AR: https://www.parlame
+ nto.pt/sites/com/XVIILeg/5COFAP/Paginas/default.aspx\nEmissões em direto
+  (quando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-s
+ ggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode 
+ mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/5COFAP/Paginas/default.asp
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

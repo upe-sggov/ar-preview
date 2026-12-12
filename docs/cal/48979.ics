@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48979@ar-preview
+DTSTAMP:20261212T014356Z
+DTSTART:20261215T183000Z
+DTEND:20261215T203000Z
+SUMMARY:AR · Audição do Secretário de Estado do Tesouro e das Finança
+ s e Secretário de Estado do Orçamento
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Orçamento\, Finanças e Administração Pública
+  · Reunião n.º 152\nPágina na AR: https://www.parlamento.pt/sites/com
+ /XVIILeg/5COFAP/Paginas/default.aspx\nEmissões em direto (quando houver)
+ : https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/a
+ r-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/5COFAP/Paginas/default.asp
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

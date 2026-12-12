@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48996@ar-preview
+DTSTAMP:20261212T014356Z
+DTSTART:20261217T140000Z
+DTEND:20261217T160000Z
+SUMMARY:AR · Audição da personalidade indigitada para o cargo de Direto
+ r do Serviço de Informações de Segurança \, Gil…
+LOCATION:Assembleia da República
+DESCRIPTION:Comissões de Assuntos Constitucionais\, Direitos\, Liberdades
+  e Garantias e de Defesa Nacional (audição conjunta)\nPágina na AR: ht
+ tps://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx\nE
+ missões em direto (quando houver): https://canal.parlamento.pt/\nAR Prev
+ iew: https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a 
+ agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

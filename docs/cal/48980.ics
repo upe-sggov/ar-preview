@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48980@ar-preview
+DTSTAMP:20261212T014356Z
+DTSTART:20261215T140000Z
+DTEND:20261215T160000Z
+SUMMARY:AR · Grupo de Trabalho - Parlamento dos Jovens
+LOCATION:Assembleia da República
+DESCRIPTION:Grupo de Trabalho · Reunião n.º 9\nSíntese: Definição da
+  metodologia a adotar na distribuição das Sessões Distritais e Regiona
+ is pelos grupos parlamentares\nPágina na AR: https://agenda.parlamento.p
+ t/?contentAnchor=48980\nEmissões em direto (quando houver): https://cana
+ l.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHo
+ ra de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48980
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

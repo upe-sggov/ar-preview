@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48987@ar-preview
+DTSTAMP:20261212T014356Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:AR · Comissão de Cultura\, Comunicação\, Juventude e Desporto
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Cultura\, Comunicação\, Juventude e Desporto ·
+  Reunião n.º 61\nSíntese: Projeto de resolução n.º 1377/XVII (2.ª)
+  (CH) - Recomenda ao Governo que promova a preparação de uma candidatur
+ a da arte-xávega a…\nPágina na AR: https://www.parlamento.pt/sites/co
+ m/XVIILeg/12CCCJD/Paginas/default.aspx\nEmissões em direto (quando houve
+ r): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io
+ /ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/12CCCJD/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

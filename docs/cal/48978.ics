@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48978@ar-preview
+DTSTAMP:20261212T014356Z
+DTSTART:20261215T110000Z
+DTEND:20261215T130000Z
+SUMMARY:AR · Incêndios Rurais
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão Parlamentar de Inquérito aos Negócios dos Incêndi
+ os Rurais · Reunião n.º 57\nSíntese: Deliberação sobre a eventual s
+ uspensão dos trabalhos da Comissão de 17 de dezembro de 2026 a 4 de jan
+ eiro de 2027\nPágina na AR: https://agenda.parlamento.pt/?contentAnchor=
+ 48978\nEmissões em direto (quando houver): https://canal.parlamento.pt/\
+ nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim indicat
+ iva\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48978
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

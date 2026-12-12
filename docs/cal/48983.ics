@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48983@ar-preview
+DTSTAMP:20261212T014356Z
+DTSTART:20261215T143000Z
+DTEND:20261215T163000Z
+SUMMARY:AR · Sinistralidade rodoviária
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Infraestruturas\, Mobilidade e Habitação · Reu
+ nião n.º 2\nSíntese: Workshop Mobilidade e Sinistralidade\; A Comissã
+ o de Infraestruturas\, Mobilidade e Habitação promove um a workshop sob
+ re “Mobilidade e…\nPágina na AR: https://www.parlamento.pt/sites/com
+ /XVIILeg/14CIMH/Paginas/default.aspx\nEmissões em direto (quando houver)
+ : https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/a
+ r-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.asp
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

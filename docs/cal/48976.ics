@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48976@ar-preview
+DTSTAMP:20261212T014356Z
+DTSTART:20261216T100000Z
+DTEND:20261216T120000Z
+SUMMARY:AR · Segurança Ferroviária e Transportes
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Infraestruturas\, Mobilidade e Habitação · Reu
+ nião n.º 74\nSíntese: Informações Gerais\; Apreciação e votação 
+ das atas n.º 72 e 73\, referentes às reuniões dos dias 02 e 09 de deze
+ mbro de 2026\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/
+ 14CIMH/Paginas/default.aspx\nEmissões em direto (quando houver): https:/
+ /canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview
+ /\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.asp
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

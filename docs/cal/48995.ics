@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-48995@ar-preview
+DTSTAMP:20261212T014356Z
+DTSTART:20261218T100000Z
+DTEND:20261218T120000Z
+SUMMARY:AR · Assistências à Sessão Plenária
+LOCATION:Assembleia da República
+DESCRIPTION:Assistências ao Plenário\nPágina na AR: https://agenda.parl
+ amento.pt/?contentAnchor=48995\nEmissões em direto (quando houver): http
+ s://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-prev
+ iew/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=48995
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
