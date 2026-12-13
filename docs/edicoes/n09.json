@@ -98,10 +98,16 @@
     "novos": 30,
     "alterados": 4,
     "retirados": 0
+   },
+   {
+    "data": "2026-12-13",
+    "novos": 2,
+    "alterados": 0,
+    "retirados": 0
    }
   ],
-  "atualizado": "2026-12-13T07:26+00:00",
-  "atualizadoLabel": "13 de dezembro, 07h26",
+  "atualizado": "2026-12-13T22:45+00:00",
+  "atualizadoLabel": "13 de dezembro, 22h45",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "11 de dezembro"
@@ -680,13 +686,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 152
+    "encontradas": 158
    },
    "base": {
     "ultima": "2026-12-10 18:54",
     "em": "2026-12-11"
    },
-   "novas": 1,
+   "novas": 7,
    "enquadramento": "Nos últimos meses, a cobertura mediática tem-se focado intensamente nas negociações do Quadro Financeiro Plurianual (QFP) 2028-2034 da União Europeia, com Portugal a desempenhar um papel central. Inicialmente, as notícias destacaram divergências entre os Estados-membros, particularmente com os países frugais, e a necessidade de um acordo para evitar atrasos nas negociações. O Primeiro-Ministro António Costa tem sido o principal interveniente, apresentando propostas revistas e tentando conciliar posições divergentes. A cobertura evoluiu de críticas e avisos sobre potenciais cortes no orçamento para anúncios de novas tentativas de negociação e a dependência da reeleição de Costa em relação a um acordo sobre o orçamento. Apesar de alguns avanços, a situação permanece complexa, com notícias recentes a indicarem que as negociações serão adiadas para o próximo ano."
   },
   "2026-12-16-48968-regulamenta-o-do-jogo-online-e-combate-ao-j": {
@@ -1122,13 +1128,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 1080
+    "encontradas": 1088
    },
    "base": {
     "ultima": "2026-12-12 21:25",
     "em": "2026-12-12"
    },
-   "novas": 0,
+   "novas": 7,
    "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em questões políticas e partidárias, com o PSD frequentemente no centro de discussões sobre decisões governamentais e políticas ambientais. Embora a matéria da Assembleia da República sobre a Petição n.º 214/XVI/1 não tenha sido diretamente abordada, algumas notícias mencionaram indiretamente temas relacionados, como a sustentabilidade ambiental e a gestão de recursos. A maioria das notícias apresentadas enquadram-se como contexto político, com críticas e acusações direcionadas ao PSD, embora nenhuma delas trate diretamente da extinção do sistema 'Volta' ou de um modelo de gestão mais equitativo."
   },
   "2026-12-15-48965-reforma-das-pens-es-em-portugal": {
@@ -2232,13 +2238,13 @@
    ],
    "amostra": {
     "analisadas": 18,
-    "encontradas": 52
+    "encontradas": 53
    },
    "base": {
     "ultima": "2026-12-12 14:09",
     "em": "2026-12-12"
    },
-   "novas": 0,
+   "novas": 1,
    "enquadramento": "Nos últimos seis meses, a cobertura mediática sobre incêndios rurais e operações de helicópteros tem sido extensa, com 19 notícias a abordar o tema. Inicialmente, a cobertura focou-se em condições meteorológicas e riscos de incêndio (ex: notícias 3, 13, 17). Posteriormente, a cobertura expandiu-se para incluir a aquisição e manutenção de helicópteros para combate a incêndios (notícias 6, 8, 10, 14, 18), com anúncios de contratos e autorizações governamentais. A cobertura também incluiu discussões sobre falhas e operações de helicópteros em outros contextos, como acidentes e colisões (notícias 9, 11). A cobertura evoluiu de foco em riscos e medidas preventivas para incluir detalhes operacionais e logísticos relacionados com a utilização de helicópteros no combate a incêndios."
   },
   "2026-12-17-48998-interven-o-de-lu-s-neves-na-pol-cia-judici": {
@@ -2779,34 +2785,70 @@
    ],
    "expressoesFixas": true,
    "cobertura": {
-    "n": 152,
-    "n7": 16,
+    "n": 158,
+    "n7": 22,
     "n7ant": 10,
     "dias": 60,
     "ref": "2026-12-13",
     "metodo": "expressoes",
-    "ultima": "2026-12-10 23:54",
+    "ultima": "2026-12-13 18:39",
     "ultimas": [
      {
-      "data": "2026-12-10",
-      "fonte": "Jornal de Negócios",
-      "titulo": "Parlamento Europeu vai continuar a trabalhar em acordo sobre próximo orçamento da UE",
-      "url": "https://www.jornaldenegocios.pt/economia/amp/parlamento-europeu-vai-continuar-a-trabalhar-em-acordo-sobre-proximo-orcamento-da-ue"
+      "data": "2026-12-13",
+      "fonte": "Jornal Económico",
+      "titulo": "Seguro critica líderes europeus por falta de coesão no orçamento europeu",
+      "url": "https://jornaleconomico.sapo.pt/noticias/seguro-critica-lideres-europeus-por-falta-de-coesao-no-orcamento-europeu/"
      },
      {
-      "data": "2026-12-10",
-      "fonte": "Notícias ao Minuto",
-      "titulo": "Meloni defende veto ao orçamento da UE para proteger interesses da Itália",
-      "url": "https://www.noticiasaominuto.com/mundo/3097575/meloni-defende-veto-ao-orcamento-da-ue-para-proteger-interesses-da-italia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+      "data": "2026-12-13",
+      "fonte": "Jornal Económico",
+      "titulo": "Le Pen diz que Macron não tem “legitimidade” para assinar acordo sobre orçamento da UE",
+      "url": "https://jornaleconomico.sapo.pt/noticias/le-pen-diz-que-macron-nao-tem-legitimidade-para-assinar-acordo-sobre-orcamento-da-ue/"
      },
      {
-      "data": "2026-12-10",
-      "fonte": "Notícias ao Minuto",
-      "titulo": "Orçamento da UE. Montenegro reconhece cenário \"muito complexo\"",
-      "url": "https://www.noticiasaominuto.com/pais/3097538/montenegro-admite-negociacao-muito-complexa-do-proximo-orcamento-da-ue#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+      "data": "2026-12-13",
+      "fonte": "Observador",
+      "titulo": "Le Pen: PR francês sem \"legitimidade\" para orçamento europeu",
+      "url": "https://observador.pt/2026/12/13/le-pen-defende-que-presidente-frances-esta-sem-legitimidade-para-assinar-acordo-sobre-orcamento-plurianual-europeu/"
      }
     ],
     "todas": [
+     [
+      "2026-12-13 18:39",
+      "Jornal Económico",
+      "Seguro critica líderes europeus por falta de coesão no orçamento europeu",
+      "https://jornaleconomico.sapo.pt/noticias/seguro-critica-lideres-europeus-por-falta-de-coesao-no-orcamento-europeu/"
+     ],
+     [
+      "2026-12-13 17:25",
+      "Jornal Económico",
+      "Le Pen diz que Macron não tem “legitimidade” para assinar acordo sobre orçamento da UE",
+      "https://jornaleconomico.sapo.pt/noticias/le-pen-diz-que-macron-nao-tem-legitimidade-para-assinar-acordo-sobre-orcamento-da-ue/"
+     ],
+     [
+      "2026-12-13 16:23",
+      "Observador",
+      "Le Pen: PR francês sem \"legitimidade\" para orçamento europeu",
+      "https://observador.pt/2026/12/13/le-pen-defende-que-presidente-frances-esta-sem-legitimidade-para-assinar-acordo-sobre-orcamento-plurianual-europeu/"
+     ],
+     [
+      "2026-12-13 16:04",
+      "ECO",
+      "Macron “sem legitimidade” para assinar orçamento da UE",
+      "https://eco.sapo.pt/2026/12/13/macron-sem-legitimidade-para-assinar-orcamento-da-ue/"
+     ],
+     [
+      "2026-12-13 15:46",
+      "Notícias ao Minuto",
+      "Macron \"sem legitimidade\" para assinar acordo sobre orçamento da UE",
+      "https://www.noticiasaominuto.com/mundo/3098860/pr-frances-sem-legitimidade-para-assinar-acordo-sobre-orcamento-da-ue-le-pen#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-12-13 15:22",
+      "Correio da Manhã",
+      "Le Pen considera que Macron não tem \"legitimidade\" para assinar acordo sobre orçamento da UE",
+      "https://www.cmjornal.pt/mundo/detalhe/le-pen-considera-que-macron-nao-tem-legitimidade-para-assinar-acordo-sobre-orcamento-da-ue"
+     ],
      [
       "2026-12-10 23:54",
       "Jornal de Negócios",
@@ -5609,34 +5651,76 @@
     ]
    },
    "cobertura": {
-    "n": 1080,
-    "n7": 125,
+    "n": 1088,
+    "n7": 133,
     "n7ant": 99,
     "dias": 60,
     "ref": "2026-12-13",
     "metodo": "palavras",
-    "ultima": "2026-12-12 21:25",
+    "ultima": "2026-12-13 16:56",
     "ultimas": [
      {
-      "data": "2026-12-12",
-      "fonte": "SIC Notícias",
-      "titulo": "PSD sofreu \"pressão externa\" para mudar voto sobre jogo online?",
-      "url": "https://sicnoticias.pt/programas/as-avessas/2026-12-12-video-psd-sofreu-pressao-externa-para-mudar-voto-sobre-jogo-online--6756b2e1"
+      "data": "2026-12-13",
+      "fonte": "Público",
+      "titulo": "Ventura diz que mandatos “são do partido”, Nunes lembra “Cristinas” e seus “tachos”",
+      "url": "https://www.publico.pt/2026/12/13/politica/noticia/ventura-mandatos-sao-partido-nunes-lembra-cristinas-tachos-2198165"
      },
      {
-      "data": "2026-12-12",
-      "fonte": "SIC Notícias",
-      "titulo": "João Miguel Tavares sobre polémica dos jogos online: \"O caso cheira muito mal e foi o PSD que pôs lá muitos cheirinhos desagradáveis\"",
-      "url": "https://sicnoticias.pt/curtas/2026-12-12-video-joao-miguel-tavares-sobre-polemica-dos-jogos-online-o-caso-cheira-muito-mal-e-foi-o-psd-que-pos-la-muitos-cheirinhos-desagradaveis-c9bdd59e"
-     },
-     {
-      "data": "2026-12-12",
+      "data": "2026-12-13",
       "fonte": "Observador",
-      "titulo": "Ensino. PSD teme bloqueio, PS e Chega estão disponíveis",
-      "url": "https://observador.pt/programas/explicador/ensino-psd-teme-bloqueio-ps-e-chega-estao-disponiveis/"
+      "titulo": "O Chega transformou-se numa seita de André Ventura?",
+      "url": "https://observador.pt/programas/e-o-vencedor-e/o-chega-transformou-se-numa-seita-de-andre-ventura/"
+     },
+     {
+      "data": "2026-12-13",
+      "fonte": "Notícias ao Minuto",
+      "titulo": "PSD/Lisboa promove debate sobre futuro das pensões e quer \"diálogo\"",
+      "url": "https://www.noticiasaominuto.com/pais/3098795/psdlisboa-promove-debate-sobre-futuro-das-pensoes-e-quer-dialogo-interpartidario-sobre-o-tema#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      }
     ],
     "todas": [
+     [
+      "2026-12-13 16:56",
+      "Público",
+      "Ventura diz que mandatos “são do partido”, Nunes lembra “Cristinas” e seus “tachos”",
+      "https://www.publico.pt/2026/12/13/politica/noticia/ventura-mandatos-sao-partido-nunes-lembra-cristinas-tachos-2198165"
+     ],
+     [
+      "2026-12-13 11:30",
+      "Observador",
+      "O Chega transformou-se numa seita de André Ventura?",
+      "https://observador.pt/programas/e-o-vencedor-e/o-chega-transformou-se-numa-seita-de-andre-ventura/"
+     ],
+     [
+      "2026-12-13 10:53",
+      "Notícias ao Minuto",
+      "PSD/Lisboa promove debate sobre futuro das pensões e quer \"diálogo\"",
+      "https://www.noticiasaominuto.com/pais/3098795/psdlisboa-promove-debate-sobre-futuro-das-pensoes-e-quer-dialogo-interpartidario-sobre-o-tema#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-12-13 10:16",
+      "JM Madeira",
+      "PSD enaltece papel do poder local democrático no 50ºAniversário das primeiras eleições autárquicas em Portugal",
+      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30011274/psd-enaltece-papel-do-poder-local-democratico-no-50aniversario-das-primeiras-eleicoes-autarquicas-em-portugal.html"
+     ],
+     [
+      "2026-12-13 09:37",
+      "Diário de Notícias da Madeira",
+      "PSD assinala 50 anos das primeiras eleições autárquicas e enaltece papel do Poder Local Democrático em Portugal",
+      "https://www.dnoticias.pt/2026/12/13/516159-psd-assinala-50-anos-das-primeiras-eleicoes-autarquicas-e-enaltece-papel-do-poder-local-democratico-em-portugal/"
+     ],
+     [
+      "2026-12-13 07:16",
+      "Público",
+      "Teresa Violante: “Preocupa-me que o Chega seja interlocutor tanto da oposição como do Governo”",
+      "https://www.publico.pt/2026/12/13/politica/entrevista/teresa-violante-preocupame-chega-interlocutor-tanto-oposicao-governo-2198020"
+     ],
+     [
+      "2026-12-12 23:25",
+      "Observador",
+      "André Ventura perdido no país da tabuada",
+      "https://observador.pt/opiniao/andre-ventura-perdido-no-pais-da-tabuada/"
+     ],
      [
       "2026-12-12 21:25",
       "SIC Notícias",
@@ -5650,7 +5734,7 @@
       "https://sicnoticias.pt/curtas/2026-12-12-video-joao-miguel-tavares-sobre-polemica-dos-jogos-online-o-caso-cheira-muito-mal-e-foi-o-psd-que-pos-la-muitos-cheirinhos-desagradaveis-c9bdd59e"
      ],
      [
-      "2026-12-12 12:13",
+      "2026-12-12 11:13",
       "Observador",
       "Ensino. PSD teme bloqueio, PS e Chega estão disponíveis",
       "https://observador.pt/programas/explicador/ensino-psd-teme-bloqueio-ps-e-chega-estao-disponiveis/"
@@ -5666,6 +5750,12 @@
       "Observador",
       "22h. Marques Mendes lidera novo Conselho Superior da FPF",
       "https://observador.pt/programas/noticiario/as-noticias-das-22h-1914/"
+     ],
+     [
+      "2026-12-11 20:16",
+      "Jornal de Negócios",
+      "Marques Mendes vai presidir ao Conselho Superior da Federação Portuguesa de Futebol",
+      "https://www.jornaldenegocios.pt/empresas/detalhe/marques-mendes-vai-presidir-ao-conselho-superior-da-federacao-portuguesa-de-futebol"
      ],
      [
       "2026-12-11 20:04",
@@ -6510,8 +6600,8 @@
      [
       "2026-12-05 11:05",
       "Expresso",
-      "O PSD disse uma coisa, no dia seguinte fez outra e o Fundo de Desenvolvimento Desportivo vindo das apostas não foi aprovado",
-      "https://tribuna.expresso.pt/modalidades/2026-12-05-o-psd-disse-uma-coisa-no-dia-seguinte-fez-outra-e-o-fundo-de-desenvolvimento-desportivo-vindo-das-apostas-nao-foi-aprovado-e5cd9efc"
+      "Num dia o PSD disse uma coisa, no seguinte fez outra e o Fundo de Desenvolvimento Desportivo não foi aprovado no Parlamento",
+      "https://tribuna.expresso.pt/modalidades/2026-12-05-num-dia-o-psd-disse-uma-coisa-no-seguinte-fez-outra-e-o-fundo-de-desenvolvimento-desportivo-nao-foi-aprovado-no-parlamento-e5cd9efc"
      ],
      [
       "2026-12-05 11:05",
@@ -6522,8 +6612,8 @@
      [
       "2026-12-05 11:05",
       "Expresso",
-      "Num dia o PSD disse uma coisa, no seguinte fez outra e o Fundo de Desenvolvimento Desportivo não foi aprovado no Parlamento",
-      "https://tribuna.expresso.pt/modalidades/2026-12-05-num-dia-o-psd-disse-uma-coisa-no-seguinte-fez-outra-e-o-fundo-de-desenvolvimento-desportivo-nao-foi-aprovado-no-parlamento-e5cd9efc"
+      "O PSD disse uma coisa, no dia seguinte fez outra e o Fundo de Desenvolvimento Desportivo vindo das apostas não foi aprovado",
+      "https://tribuna.expresso.pt/modalidades/2026-12-05-o-psd-disse-uma-coisa-no-dia-seguinte-fez-outra-e-o-fundo-de-desenvolvimento-desportivo-vindo-das-apostas-nao-foi-aprovado-e5cd9efc"
      ],
      [
       "2026-12-05 10:31",
@@ -7988,54 +8078,6 @@
       "Observador",
       "Pacheco de Amorim: \"Se PSD não quer fazer coligação à direita, é melhor que desapareça\"",
       "https://observador.pt/2026/11/21/pacheco-de-amorim-se-psd-nao-quer-fazer-coligacao-a-direita-e-melhor-que-despareca/"
-     ],
-     [
-      "2026-11-21 16:59",
-      "Observador",
-      "\"PSD perdeu uma grande oportunidade. Agora, o tempo acabou\"",
-      "https://observador.pt/2026/11/21/bruno-nunes-psd-perdeu-uma-grande-oportunidade-agora-o-tempo-acabou/"
-     ],
-     [
-      "2026-11-21 16:54",
-      "RTP Notícias",
-      "Chega acusa PSD de sequestrar autonomia (áudio)",
-      "https://madeira.rtp.pt/politica/chega-acusa-psd-de-sequestrar-autonomia-audio/"
-     ],
-     [
-      "2026-11-21 16:31",
-      "Expresso",
-      "PSD acusa PS e Chega de \"desfigurarem\" Orçamento: resultado será \"pior ensino\" e mais impostos para 700 mil",
-      "https://expresso.pt/orcamento-do-estado/orcamento-do-estado-2027/2026-11-21-psd-acusa-ps-e-chega-de-desfigurarem-orcamento-resultado-sera-pior-ensino-e-mais-impostos-para-700-mil-a6e97d9d"
-     ],
-     [
-      "2026-11-21 16:23",
-      "Observador",
-      "Bruno Nunes: \"O PSD tem sido pouco de direita\"",
-      "https://observador.pt/programas/atualidade/bruno-nunes-o-psd-tem-sido-pouco-de-direita/"
-     ],
-     [
-      "2026-11-21 15:59",
-      "Observador",
-      "Bruno Nunes: \"PSD perdeu uma grande oportunidade. Agora, o tempo acabou\"",
-      "https://observador.pt/2026/11/21/bruno-nunes-psd-perdeu-uma-grande-oportunidade-agora-o-tempo-acabou/"
-     ],
-     [
-      "2026-11-21 14:35",
-      "JM Madeira",
-      "Hugo Nunes acusa PSD de ter “sequestrado” a Autonomia",
-      "https://www.jm-madeira.pt/not%C3%ADcias/in-cio/30009822/hugo-nunes-acusa-psd-de-ter-sequestrado-a-autonomia.html"
-     ],
-     [
-      "2026-11-21 14:23",
-      "Jornal de Notícias",
-      "PSD acusa PS e Chega de fomentarem ambiente de crise e defende estabilidade",
-      "https://www.jn.pt/nacional/artigo/psd-acusa-ps-e-chega-de-fomentarem-ambiente-de-crise-e-defende-estabilidade/18150697"
-     ],
-     [
-      "2026-11-21 13:55",
-      "Público",
-      "OE2027: Sebastião Bugalho acusa PS e Chega de fomentarem ambiente de crise e defende estabilidade",
-      "https://www.publico.pt/2026/11/21/politica/noticia/oe2027-sebastiao-bugalho-acusa-ps-chega-fomentarem-ambiente-crise-defende-estabilidade-2195828"
      ]
     ]
    },
@@ -8308,34 +8350,70 @@
    ],
    "novo": "2026-12-12",
    "cobertura": {
-    "n": 14,
-    "n7": 10,
+    "n": 20,
+    "n7": 16,
     "n7ant": 2,
     "dias": 60,
     "ref": "2026-12-13",
     "metodo": "palavras",
-    "ultima": "2026-12-12 20:16",
+    "ultima": "2026-12-13 19:55",
     "ultimas": [
      {
-      "data": "2026-12-12",
-      "fonte": "Observador",
-      "titulo": "20h. PR defende confiança dos portugueses no poder local",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2106/"
+      "data": "2026-12-13",
+      "fonte": "Visão",
+      "titulo": "Por mais 50 anos de poder local democrático: A missão intergeracional",
+      "url": "https://visao.pt/opiniao/ponto-de-vista/2026-12-13-por-mais-50-anos-de-poder-local-democratico-a-missao-intergeracional/?utm_source=rss&utm_medium=rss&utm_campaign=por-mais-50-anos-de-poder-local-democratico-a-missao-intergeracional"
      },
      {
-      "data": "2026-12-12",
+      "data": "2026-12-13",
       "fonte": "Observador",
-      "titulo": "Seguro: \"Democracia tem muito a fazer pelas terras do país\"",
-      "url": "https://observador.pt/2026/12/12/presidente-da-republica-alerta-que-a-democracia-tem-ainda-muito-a-fazer-por-todas-as-terras-do-pais/"
+      "titulo": "PR enaltece autarquias: \"Resolvem e são resilientes\"",
+      "url": "https://observador.pt/2026/12/13/seguro-enaltece-autarquias-resolvem-estao-proximas-e-sao-resistentes/"
      },
      {
-      "data": "2026-12-12",
-      "fonte": "JM Madeira",
-      "titulo": "Madeira representada nas comemorações dos 50 anos do Poder Local Democrático",
-      "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30011244/madeira-representada-nas-comemoracoes-dos-50-anos-do-poder-local-democratico.html"
+      "data": "2026-12-13",
+      "fonte": "Jornal Económico",
+      "titulo": "Montenegro: estrangeiros que não cumpram regras serão expulsos",
+      "url": "https://jornaleconomico.sapo.pt/noticias/montenegro-estrangeiros-que-nao-cumpram-regras-serao-expulsos/"
      }
     ],
     "todas": [
+     [
+      "2026-12-13 19:55",
+      "Visão",
+      "Por mais 50 anos de poder local democrático: A missão intergeracional",
+      "https://visao.pt/opiniao/ponto-de-vista/2026-12-13-por-mais-50-anos-de-poder-local-democratico-a-missao-intergeracional/?utm_source=rss&utm_medium=rss&utm_campaign=por-mais-50-anos-de-poder-local-democratico-a-missao-intergeracional"
+     ],
+     [
+      "2026-12-13 15:39",
+      "Observador",
+      "PR enaltece autarquias: \"Resolvem e são resilientes\"",
+      "https://observador.pt/2026/12/13/seguro-enaltece-autarquias-resolvem-estao-proximas-e-sao-resistentes/"
+     ],
+     [
+      "2026-12-13 14:51",
+      "Jornal Económico",
+      "Montenegro: estrangeiros que não cumpram regras serão expulsos",
+      "https://jornaleconomico.sapo.pt/noticias/montenegro-estrangeiros-que-nao-cumpram-regras-serao-expulsos/"
+     ],
+     [
+      "2026-12-13 12:29",
+      "Diário de Notícias da Madeira",
+      "Imaculado celebra 50 anos do Poder Local Democrático com 12 iniciativas",
+      "https://freguesias.dnoticias.pt/imaculado-celebra-50-anos-do-poder-local-democratico-com-12-iniciativas/"
+     ],
+     [
+      "2026-12-13 10:25",
+      "JM Madeira",
+      "Santa Cruz reúne todos os antigos presidentes da Câmara nos 50 anos do Poder Local Democrático",
+      "https://www.jm-madeira.pt/galeria/regi-o/30011275/santa-cruz-reune-todos-os-antigos-presidentes-da-camara-nos-50-anos-do-poder-local-democratico.html"
+     ],
+     [
+      "2026-12-13 09:42",
+      "Diário de Notícias da Madeira",
+      "Santa Cruz reúne antigos presidentes da Câmara pelos 50 anos do Poder Local Democrático",
+      "https://www.dnoticias.pt/2026/12/13/516160-santa-cruz-reune-antigos-presidentes-da-camara-pelos-50-anos-do-poder-local-democratico/"
+     ],
      [
       "2026-12-12 20:16",
       "Observador",
@@ -8480,6 +8558,41 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "novo": "2026-12-12",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-13",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Audiências do Grupo Parlamentar da IL",
+   "data": "2026-12-14",
+   "hora": "15h30",
+   "interveniente": "",
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "15h30 - Europe Startup Nations Alliance (ESNA)\n16h30 - FTI Consulting",
+   "ordemTrabalhos": "15h30 - Europe Startup Nations Alliance (ESNA)\n16h30 - FTI Consulting",
+   "orgao": "Audiências do Grupo Parlamentar da IL",
+   "id_ar": 49005,
+   "chave": "ar-49005",
+   "dataLabel": "segunda, 14 dez",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "novo": "2026-12-13",
    "cobertura": {
     "n": 0,
     "n7": 0,
@@ -12277,6 +12390,41 @@
    }
   },
   {
+   "tema": "Audiências do Grupo Parlamentar da IL",
+   "data": "2026-12-16",
+   "hora": "15h30",
+   "interveniente": "",
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "15h30 – Gartner",
+   "ordemTrabalhos": "15h30 – Gartner",
+   "orgao": "Audiências do Grupo Parlamentar da IL",
+   "id_ar": 49006,
+   "chave": "ar-49006",
+   "dataLabel": "quarta, 16 dez",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "novo": "2026-12-13",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-13",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
    "tema": "Audiências do Grupo Parlamentar do PCP",
    "data": "2026-12-16",
    "hora": "16h00",
@@ -12363,14 +12511,20 @@
     "Incêndios Rurais"
    ],
    "cobertura": {
-    "n": 52,
-    "n7": 6,
+    "n": 53,
+    "n7": 7,
     "n7ant": 1,
     "dias": 60,
     "ref": "2026-12-13",
     "metodo": "expressoes",
-    "ultima": "2026-12-12 14:09",
+    "ultima": "2026-12-13 12:11",
     "ultimas": [
+     {
+      "data": "2026-12-13",
+      "fonte": "Diário de Notícias da Madeira",
+      "titulo": "Câmara de Lobos foi o concelho com mais incêndios rurais em 2026",
+      "url": "https://www.dnoticias.pt/2026/12/13/516176-camara-de-lobos-foi-o-concelho-com-mais-incendios-rurais-em-2026/"
+     },
      {
       "data": "2026-12-12",
       "fonte": "Diário de Notícias da Madeira",
@@ -12382,15 +12536,15 @@
       "fonte": "Agroportal",
       "titulo": "Manual de Prevenção de Incêndios Rurais apresentado em Pampilhosa da Serra com a presença do Secretário de Estado das Florestas",
       "url": "https://www.agroportal.pt/manual-de-prevencao-de-incendios-rurais-apresentado-em-pampilhosa-da-serra-com-a-presenca-do-secretario-de-estado-das-florestas/"
-     },
-     {
-      "data": "2026-12-11",
-      "fonte": "Observador",
-      "titulo": "Governo autoriza contratação de três helicópteros até 2031",
-      "url": "https://observador.pt/2026/12/11/governo-autoriza-contrato-de-14-milhoes-para-helicopteros-do-combate-a-incendios-rurais-entre-2027-e-2031/"
      }
     ],
     "todas": [
+     [
+      "2026-12-13 12:11",
+      "Diário de Notícias da Madeira",
+      "Câmara de Lobos foi o concelho com mais incêndios rurais em 2026",
+      "https://www.dnoticias.pt/2026/12/13/516176-camara-de-lobos-foi-o-concelho-com-mais-incendios-rurais-em-2026/"
+     ],
      [
       "2026-12-12 14:09",
       "Diário de Notícias da Madeira",

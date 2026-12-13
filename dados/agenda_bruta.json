@@ -1,9 +1,24 @@
 {
  "inicio": "2026-12-14",
  "fim": "2026-12-20",
- "recolha": "2026-12-13T07:26",
+ "recolha": "2026-12-13T22:45",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [
+  {
+   "id_ar": 49005,
+   "data": "2026-12-14",
+   "hora": "15h30",
+   "tema": "Audiências do Grupo Parlamentar da IL",
+   "orgao": "Audiências do Grupo Parlamentar da IL",
+   "interveniente": "",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "15h30 - Europe Startup Nations Alliance (ESNA)\n16h30 - FTI Consulting",
+   "ordemTrabalhos": "15h30 - Europe Startup Nations Alliance (ESNA)\n16h30 - FTI Consulting",
+   "ligacao": ""
+  },
   {
    "id_ar": 48994,
    "data": "2026-12-14",
@@ -572,6 +587,21 @@
    "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
    "resumo": "14h00 - Associação Phelan - McDermid Portugal\n14h30 - Sindicato Unificado de Segurança Privada",
    "ordemTrabalhos": "14h00 - Associação Phelan - McDermid Portugal\n14h30 - Sindicato Unificado de Segurança Privada",
+   "ligacao": ""
+  },
+  {
+   "id_ar": 49006,
+   "data": "2026-12-16",
+   "hora": "15h30",
+   "tema": "Audiências do Grupo Parlamentar da IL",
+   "orgao": "Audiências do Grupo Parlamentar da IL",
+   "interveniente": "",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "15h30 – Gartner",
+   "ordemTrabalhos": "15h30 – Gartner",
    "ligacao": ""
   },
   {
