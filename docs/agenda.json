@@ -106,8 +106,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-12-13T22:45+00:00",
-  "atualizadoLabel": "13 de dezembro, 22h45",
+  "atualizado": "2026-12-13T23:04+00:00",
+  "atualizadoLabel": "13 de dezembro, 23h04",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "11 de dezembro"
@@ -524,26 +524,18 @@
    "tabelas": [],
    "fundo": [
     {
-     "data": "2026-10-13",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/nacional/artigo/os-pequenos-paises-vao-sair-a-perder-com-o-orcamento-europeu-avisa-comite-das-regioes/18136567",
-     "sintese": "O Comité das Regiões alerta que os pequenos países poderão sair a perder com o orçamento europeu proposto, evidenciando preocupações sobre a distribuição de fundos.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-10-14",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/10/14/moedas-pede-uniao-de-todos-os-partidos-contra-cortes-no-orcamento-da-ue-o-montante-nao-pode-descer/",
-     "sintese": "O presidente da Câmara de Lisboa alerta para o mau precedente de cortes no orçamento da UE, reforçando a crítica a potenciais reduções.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
      "data": "2026-10-15",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/internacional/seguro-considera-imprescindvel-aprovao-de-oramento-da-ue-at-final-do-ano?utm_source=website&utm_medium=related-stories",
-     "sintese": "O líder do PS considera essencial aprovar o orçamento da UE até ao final do ano, sublinhando a urgência da situação.",
+     "fonte": "Renascença",
+     "url": "https://rr.pt/noticia/amp/mundo/2026/10/15/conselho-europeu-ja-comecou-energia-e-quadro-financeiro-plurianual-sao-as-prioridades/489281/",
+     "sintese": "O Conselho Europeu iniciou discussões sobre o orçamento plurianual da UE, com foco na energia e no quadro financeiro, estabelecendo as bases para negociações futuras.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-10-16",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/pais/3068253/montenegro-relata-avancos-que-abrem-aproximacao-no-orcamento-da-ue#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "Montenegro relatou progressos nas negociações orçamentais, sinalizando uma aproximação entre as partes, embora ainda não tenha sido alcançado um acordo formal.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -551,31 +543,39 @@
      "data": "2026-10-17",
      "fonte": "ECO",
      "url": "https://eco.sapo.pt/opiniao/o-quadro-financeiro-plurianual-esta-aie-nos-estamos-preparados/",
-     "sintese": "A União Europeia discute o orçamento plurianual para 2028-2034, com um valor proposto de €2000 mil milhões, destacando a singularidade do QFP.",
+     "sintese": "O Quadro Financeiro Plurianual da UE para 2028–2034 foi proposto, com um orçamento de €2000 mil milhões, delineando as prioridades e os compromissos financeiros da UE.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
     {
-     "data": "2026-10-19",
+     "data": "2026-10-21",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/economia/orcamento-da-ue-antonio-costa-pede-acordo-ate-ao-final-do-ano_v1773244",
+     "sintese": "António Costa apelou a um acordo sobre o orçamento da UE até ao final do ano, enfatizando a urgência devido aos calendários eleitorais.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-03",
      "fonte": "Agroportal",
-     "url": "https://www.agroportal.pt/qfp-2028-2034-conselho-concorda-com-posicao-sobre-a-organizacao-comum-dos-mercados-dos-produtos-agricolas/",
-     "sintese": "O Conselho concorda com uma posição sobre a organização comum dos mercados agrícolas no âmbito do QFP, demonstrando progressos em áreas específicas.",
+     "url": "https://www.agroportal.pt/grupos-de-acao-local-exigem-que-desenvolvimento-rural-seja-prioridade-no-orcamento-europeu-pos-2027/",
+     "sintese": "Grupos de Ação Local exigiram que o desenvolvimento rural fosse priorizado no orçamento europeu pós-2027, destacando a importância de políticas regionais.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-11-11",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/antonio-costa-deve-fazer-nova-proposta-de-orcamento-da-ue-em-21-de-novembro",
-     "sintese": "O Presidente do Conselho Europeu tenta conciliar posições divergentes sobre o orçamento da UE, visando evitar que as negociações passem para 2027.",
+     "fonte": "Açoriano Oriental",
+     "url": "https://www.acorianooriental.pt/noticia/costa-preve-apresentar-nova-proposta-de-orcamento-da-ue-em-21-de-novembro-381952",
+     "sintese": "Costa anunciou a apresentação de uma nova proposta de orçamento da UE para 21 de novembro, visando aproximar as posições dos Estados-membros.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-11-21",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/portugal-com-corte-de-400-milhoes-em-proposta-de-costa-para-orcamento-da-ue-ate-2034/",
-     "sintese": "Portugal propõe um corte de 400 milhões de euros no orçamento da UE até 2034, refletindo a pressão para reduzir despesas.",
+     "fonte": "Diário de Notícias",
+     "url": "https://www.dn.pt/economia/portugal-com-corte-de-400-milhes-em-proposta-de-costa-para-oramento-da-ue-at-2034",
+     "sintese": "Portugal enfrenta um corte de €400 milhões na proposta orçamental de António Costa para 2028–2034, refletindo negociações difíceis com outros Estados-membros.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -583,7 +583,7 @@
      "data": "2026-11-21",
      "fonte": "RTP Notícias",
      "url": "https://madeira.rtp.pt/politica/costa-tenta-desbloquear-orcamento-europeu-video/",
-     "sintese": "O Primeiro-Ministro tenta desbloquear as negociações do orçamento europeu, mas os frugais exigem mais cortes.",
+     "sintese": "Costa tentou desbloquear as negociações orçamentais, com um vídeo a mostrar os seus esforços para alcançar um acordo.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -591,15 +591,15 @@
      "data": "2026-11-25",
      "fonte": "Expresso",
      "url": "https://expresso.pt/europa/2026-11-25-lideres-europeus-comecam-a-partir-pedra-sobre-o-orcamento-comunitario--e-o-proximo-emprestimo-a-ucrania--6871a2fa",
-     "sintese": "Portugal rejeita a proposta de orçamento da UE, considerando-a insuficiente para as necessidades do país.",
-     "natureza": "positivo",
-     "naturezaLabel": "Positiva"
+     "sintese": "Costa tentou travar novos cortes no orçamento europeu, mas os frugais exigiram mais, evidenciando a complexidade das negociações.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-11-26",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/mundo/2026/11/26/nao-e-suficiente-portugal-rejeita-proposta-de-orcamento-da-ue/495299/",
-     "sintese": "O debate sobre o próximo orçamento da UE é adiado para janeiro, a pedido do Primeiro-Ministro espanhol.",
+     "fonte": "CNN Portugal",
+     "url": "https://cnnportugal.iol.pt/luis-montenegro/antonio-costa/montenegro-proposta-de-costa-para-orcamento-comunitario-ainda-nao-e-suficiente/20261126/6b08c0180cf294b9345ebe6f",
+     "sintese": "Montenegro criticou a proposta de Costa para o orçamento da UE, afirmando que ainda não era suficiente para satisfazer as necessidades da UE.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -607,15 +607,15 @@
      "data": "2026-11-27",
      "fonte": "TSF",
      "url": "https://www.tsf.pt/programa/termometro-tsf?ep=18153144",
-     "sintese": "Portugal apresenta uma proposta revista para o orçamento da UE, na tentativa de aproximar posições divergentes.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Montenegro criticou a proposta de Costa para o orçamento da UE, enfatizando a necessidade de uma abordagem mais ambiciosa.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-12-03",
      "fonte": "Açoriano Oriental",
      "url": "https://www.acorianooriental.pt/noticia/costa-apresenta-na-proxima-semana-proposta-revista-para-orcamento-da-ue-ate-2034-382619",
-     "sintese": "O Presidente do Conselho Europeu apresenta uma proposta revista para o orçamento da UE, visando facilitar as negociações.",
+     "sintese": "Costa prevê apresentar uma proposta revista para o orçamento da UE até 11 de dezembro, numa nova tentativa de aproximar as posições dos Estados-membros.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -623,55 +623,23 @@
      "data": "2026-12-08",
      "fonte": "ECO",
      "url": "https://eco.sapo.pt/2026/12/08/reeleicao-de-costa-depende-de-acordo-sobre-orcamento-da-ue/",
-     "sintese": "A reeleição de António Costa depende da capacidade de alcançar um acordo sobre o orçamento da UE, de acordo com o Politico.",
+     "sintese": "A reeleição de António Costa depende da sua capacidade de alcançar um acordo sobre o orçamento da UE, de acordo com o Politico em Bruxelas.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-12-10",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/mundo/detalhe/antonio-costa-adia-para-janeiro-debate-sobre-proximo-orcamento-da-ue-apos-pedido-de-sanchez",
-     "sintese": "O debate sobre o próximo orçamento da UE é adiado para janeiro, após um pedido do Primeiro-Ministro espanhol.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-10",
-     "fonte": "Sábado",
-     "url": "https://www.sabado.pt/mundo/detalhe/antonio-costa-adia-para-janeiro-debate-sobre-proximo-orcamento-da-ue-apos-pedido-de-sanchez",
-     "sintese": "O Primeiro-Ministro adia o debate sobre o próximo orçamento da UE para janeiro, atendendo a um pedido do Primeiro-Ministro espanhol.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-10",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/antonio-costa/pedro-sanchez/costa-adia-para-janeiro-debate-sobre-proximo-orcamento-da-ue-apos-pedido-de-sanchez/20261210/6b1aaadd0cf22114c912aa7f",
-     "sintese": "O debate sobre o próximo orçamento da UE é adiado para janeiro, após um pedido do Primeiro-Ministro espanhol.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-10",
      "fonte": "Executive Digest",
      "url": "https://executivedigest.sapo.pt/primeiro-ministro-admite-negociacao-muito-complexa-sobre-proximo-orcamento-da-ue/",
-     "sintese": "O Primeiro-Ministro admite que as negociações sobre o orçamento da UE são muito complexas, reconhecendo os desafios envolvidos.",
+     "sintese": "O Primeiro-Ministro admitiu que as negociações sobre o próximo orçamento da UE são muito complexas, reconhecendo os desafios envolvidos.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-12-10",
      "fonte": "Público",
-     "url": "https://www.publico.pt/2026/12/10/mundo/noticia/antonio-costa-obrigado-adiar-negociacao-orcamento-ue-proximo-ano-2197881?ref=hp&cx=ultimas_1",
-     "sintese": "Portugal é obrigado a adiar as negociações sobre o orçamento da UE para o próximo ano, devido à complexidade das discussões.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-10",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/pais/3097538/montenegro-admite-negociacao-muito-complexa-do-proximo-orcamento-da-ue#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "O Primeiro-Ministro reconhece o cenário complexo nas negociações sobre o orçamento da UE, indicando a dificuldade de alcançar um acordo.",
+     "url": "https://www.publico.pt/2026/12/10/mundo/noticia/antonio-costa-obrigado-adiar-negociacao-orcamento-ue-proximo-ano-2197881",
+     "sintese": "Costa foi obrigado a adiar as negociações do orçamento da UE para o próximo ano, devido a dificuldades em alcançar um acordo.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -679,7 +647,39 @@
      "data": "2026-12-10",
      "fonte": "Notícias ao Minuto",
      "url": "https://www.noticiasaominuto.com/mundo/3097575/meloni-defende-veto-ao-orcamento-da-ue-para-proteger-interesses-da-italia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "A Primeira-Ministra italiana defende o veto ao orçamento da UE para proteger os interesses da Itália.",
+     "sintese": "Meloni defende um veto ao orçamento da UE para proteger os interesses da Itália, refletindo preocupações nacionais sobre a distribuição de fundos.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-10",
+     "fonte": "Jornal de Negócios",
+     "url": "https://www.jornaldenegocios.pt/economia/amp/parlamento-europeu-vai-continuar-a-trabalhar-em-acordo-sobre-proximo-orcamento-da-ue",
+     "sintese": "Carla Tavares, eurodeputada socialista, garantiu que o Parlamento Europeu continuará a trabalhar num acordo sobre o próximo orçamento da UE.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-13",
+     "fonte": "Correio da Manhã",
+     "url": "https://www.cmjornal.pt/mundo/detalhe/le-pen-considera-que-macron-nao-tem-legitimidade-para-assinar-acordo-sobre-orcamento-da-ue",
+     "sintese": "Le Pen considera que Macron não tem legitimidade para assinar um acordo sobre o orçamento da UE, expressando preocupações sobre a legitimidade política.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-13",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/12/13/le-pen-defende-que-presidente-frances-esta-sem-legitimidade-para-assinar-acordo-sobre-orcamento-plurianual-europeu/",
+     "sintese": "Le Pen: PR francês sem legitimidade para o orçamento europeu, exigindo que a responsabilidade seja transferida para um futuro líder.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-13",
+     "fonte": "Jornal Económico",
+     "url": "https://jornaleconomico.sapo.pt/noticias/seguro-critica-lideres-europeus-por-falta-de-coesao-no-orcamento-europeu/",
+     "sintese": "Seguro critica os líderes europeus pela falta de coesão no orçamento da UE, enfatizando a necessidade de uma abordagem mais unificada.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     }
@@ -689,11 +689,11 @@
     "encontradas": 158
    },
    "base": {
-    "ultima": "2026-12-10 18:54",
-    "em": "2026-12-11"
+    "ultima": "2026-12-13 18:39",
+    "em": "2026-12-13"
    },
-   "novas": 7,
-   "enquadramento": "Nos últimos meses, a cobertura mediática tem-se focado intensamente nas negociações do Quadro Financeiro Plurianual (QFP) 2028-2034 da União Europeia, com Portugal a desempenhar um papel central. Inicialmente, as notícias destacaram divergências entre os Estados-membros, particularmente com os países frugais, e a necessidade de um acordo para evitar atrasos nas negociações. O Primeiro-Ministro António Costa tem sido o principal interveniente, apresentando propostas revistas e tentando conciliar posições divergentes. A cobertura evoluiu de críticas e avisos sobre potenciais cortes no orçamento para anúncios de novas tentativas de negociação e a dependência da reeleição de Costa em relação a um acordo sobre o orçamento. Apesar de alguns avanços, a situação permanece complexa, com notícias recentes a indicarem que as negociações serão adiadas para o próximo ano."
+   "novas": 0,
+   "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado intensamente nas negociações do orçamento plurianual da UE para o período de 2028–2034, com Portugal a desempenhar um papel central. As notícias destacam a pressão para alcançar um acordo até ao final do ano, devido a calendários eleitorais em países como França, Itália e Grécia, e revelam as posições divergentes entre os Estados-membros, particularmente entre os frugais e o governo português. O Primeiro-Ministro António Costa tem sido apresentado a tentar desbloquear as negociações, com propostas revistas apresentadas em dezembro, enquanto outros líderes, como Giorgia Meloni, expressam reservas sobre a legitimidade de certos acordos. Apesar dos desafios, o processo continua em curso, com o Parlamento Europeu a manter-se ativo na discussão e a procurar um consenso."
   },
   "2026-12-16-48968-regulamenta-o-do-jogo-online-e-combate-ao-j": {
    "titulo": "Regulamentação do jogo online e combate ao jogo ilegal",
@@ -966,26 +966,18 @@
    "tabelas": [],
    "fundo": [
     {
-     "data": "2026-10-13",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/politica/3066284/ps-de-guimaraes-acusa-camara-de-nomear-psd-para-cargos-tecnicos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "O PS de Guimarães acusa a Câmara de nomear PSD para cargos técnicos, indicando uma tensão política entre partidos.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-18",
-     "fonte": "Healthnews",
-     "url": "https://healthnews.pt/2026/10/18/jpp-critica-espera-superior-a-cinco-anos-por-cuidados-de-saude-na-madeira/#utm_source=rss&utm_medium=rss&utm_campaign=jpp-critica-espera-superior-a-cinco-anos-por-cuidados-de-saude-na-madeira",
-     "sintese": "O JPP critica a espera superior a cinco anos por cuidados de saúde na Madeira, evidenciando problemas no sistema de saúde.",
+     "data": "2026-10-14",
+     "fonte": "Açoriano Oriental",
+     "url": "https://www.acorianooriental.pt/noticia/psd-fala-em-fim-da-confusao-e-cds-diz-que-decisao-prova-que-governo-faz-reformas-estruturais-381112",
+     "sintese": "O PSD considerou que os avanços na privatização parcial da TAP traduzem o fim da 'confusão' na companhia aérea, enquanto o CDS-PP defendeu que decisão prova aos críticos do Governo que o executivo faz reformas estruturais.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-10-20",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/10/20/sociedade/noticia/juiza-tutti-frutti-medina-cometeu-ilicitos-apesar-ilibado-crime-2192053",
-     "sintese": "Juíza do Tutti Frutti descreve pressões para contratação de um polícia, revelando potenciais ilícitos.",
+     "fonte": "TSF",
+     "url": "https://www.tsf.pt/amp/18139209/habitacao-ps-acusa-psd-de-desculpas-de-mau-pagador-e-chega-de-ziguezagues-constantes",
+     "sintese": "PS acusa PSD de 'desculpas de mau pagador' e Chega de 'ziguezagues constantes' numa discussão sobre habitação.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     },
@@ -993,7 +985,7 @@
      "data": "2026-10-29",
      "fonte": "Renascença",
      "url": "https://rr.pt/especial/hora-da-verdade/2026/10/29/vice-do-psd-recusa-mexer-no-direito-a-manifestacao-esta-perfeitamente-atual/491297/",
-     "sintese": "O vice do PSD recusa mexer no direito à manifestação, demonstrando uma posição firme sobre direitos civis.",
+     "sintese": "O vice do PSD recusa mexer no direito à manifestação, afirmando que está 'perfeitamente atual'.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -1001,23 +993,31 @@
      "data": "2026-11-01",
      "fonte": "Diário de Notícias",
      "url": "https://www.dn.pt/pol%C3%ADtica/andr-ventura-acusa-ps-e-psd-de-quererem-formar-geringona-central-para-travar-o-chega",
-     "sintese": "André Ventura acusa PS e PSD de formar uma 'geringonça central' para travar o Chega, indicando uma disputa política.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "André Ventura acusa PS e PSD de quererem formar 'geringonça central' para travar o Chega.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-11-06",
      "fonte": "Jornal de Notícias",
      "url": "https://www.jn.pt/pais/artigo/psd-quer-que-se-apurem-responsabilidades-sobre-predio-em-risco-de-ruir/18145565",
-     "sintese": "O PSD quer apurar responsabilidades sobre um prédio em risco de ruir, demonstrando preocupação com a segurança pública.",
+     "sintese": "PSD quer que se apurem responsabilidades sobre prédio em risco de ruir.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
     {
-     "data": "2026-11-12",
+     "data": "2026-11-08",
      "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/politica/detalhe/lider-parlamentar-do-psd-contraria-decisao-do-governo",
-     "sintese": "O líder parlamentar do PSD contraria uma decisão do Governo, revelando divergências políticas.",
+     "url": "https://www.cmjornal.pt/politica/detalhe/ventura-exclui-psd-das-legislativas-e-aponta-dois-modelos-de-civilizacao-entre-chega-e-ps",
+     "sintese": "Ventura 'exclui' PSD das legislativas e aponta dois modelos de civilização entre Chega e PS.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-13",
+     "fonte": "Executive Digest",
+     "url": "https://executivedigest.sapo.pt/psd-questiona-camara-de-matosinhos-sobre-despejo-de-antigo-combatente/",
+     "sintese": "PSD questiona Câmara de Matosinhos sobre despejo de antigo combatente.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -1025,7 +1025,7 @@
      "data": "2026-11-18",
      "fonte": "Diário de Notícias da Madeira",
      "url": "https://www.dnoticias.pt/2026/11/18/513463-propostas-de-pensoes-e-habitacao-a-revelia-do-psd-e-cds-marcam-1o-dia-de-votacoes/",
-     "sintese": "Propostas de pensões e habitação à revelia do PSD e CDS marcam votações, indicando uma oposição a políticas governamentais.",
+     "sintese": "Propostas de pensões e habitação à revelia do PSD e CDS marcam 1.º dia de votações.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -1033,47 +1033,39 @@
      "data": "2026-11-22",
      "fonte": "ECO",
      "url": "https://eco.sapo.pt/2026/11/22/carneiro-recusa-jogos-politicos-e-tenta-segurar-senhorios/",
-     "sintese": "O PSD recusa alterar o direito à manifestação, reforçando a sua posição sobre direitos civis.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "O investimento mínimo em investigação científica para 'vistos gold' baixa para 250 mil euros, segundo proposta do PSD e CDS-PP.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-11-23",
      "fonte": "RTP Notícias",
      "url": "https://www.rtp.pt/noticias/economia/investimento-minimo-em-investigacao-cientifica-para-vistos-gold-baixa-para-250-mil-euros_n1781182",
-     "sintese": "O PSD propõe baixar o investimento mínimo para 'vistos gold' para 250 mil euros, demonstrando uma iniciativa económica.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Chega faz aditamento ao seu projeto de revisão constitucional sobre acesso à reforma.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-29",
      "fonte": "Jornal Económico",
      "url": "https://jornaleconomico.sapo.pt/noticias/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/",
-     "sintese": "O Chega propõe aditar o projeto de revisão constitucional sobre reforma, indicando uma mudança constitucional.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "PSD congratula reforço do investimento em política ambiental.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
     },
     {
      "data": "2026-12-04",
      "fonte": "JM Madeira",
      "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010735/psd-congratula-reforco-do-investimento-em-politica-ambiental.html",
-     "sintese": "O PSD felicita o reforço do investimento em política ambiental, demonstrando apoio a iniciativas ecológicas.",
+     "sintese": "PSD celebra reforço do investimento em política ambiental.",
      "natureza": "positivo",
      "naturezaLabel": "Positiva"
-    },
-    {
-     "data": "2026-12-06",
-     "fonte": "Açoriano Oriental",
-     "url": "https://www.acorianooriental.pt/noticia/be-acores-quer-esclarecimentos-do-ipma-protecao-civil-e-governo-regional-382696",
-     "sintese": "O BE/Açores pede esclarecimentos sobre o mau tempo, evidenciando preocupações com desastres naturais.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-12-07",
      "fonte": "CNN Portugal",
      "url": "https://cnnportugal.iol.pt/videos/se-o-governo-for-pro-ativo-e-tiver-iniciativa-politica-nao-temos-tres-polos-temos-dois-o-psd-e-o-ps-e-um-satelite-com-alguma-dimensao/6b1707680cf29f111c0f61db",
-     "sintese": "O PSD recusa pressão sobre o jogo online, demonstrando uma posição firme sobre a regulação.",
+     "sintese": "'Se o Governo for pró-ativo e tiver iniciativa política, não temos três polos, temos dois: o PSD e o PS e um satélite com alguma dimensão'.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -1081,15 +1073,15 @@
      "data": "2026-12-08",
      "fonte": "Sábado",
      "url": "https://www.sabado.pt/portugal/detalhe/vice-do-psd-investigada-pelo-mp-tera-simulado-mudanca-de-morada-para-votar-no-marido",
-     "sintese": "O PSD acusa o PS de ignorância e má-fé sobre o jogo online, indicando uma disputa política.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "MP acusa deputada do PSD de simular mudança de morada para votar no marido.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-12-09",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/detalhe/psd-rejeita-qualquer-pressao-no-jogo-online-e-acusa-ps-e-chega-de-ignorancia-e-ma-fe",
-     "sintese": "O MP acusa uma deputada do PSD de simular mudança de morada para votar, revelando um problema ético.",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/politica/3096848/chega-questiona-psd-porque-quis-sabotar-a-votacao-sobre-jogo-online#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "Chega questiona PSD porque quis 'sabotar a votação' sobre jogo online.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     },
@@ -1097,7 +1089,7 @@
      "data": "2026-12-09",
      "fonte": "Observador",
      "url": "https://observador.pt/2026/12/09/ventura-desafia-montenegro-a-explicar-mudanca-no-jogo-online-e-questiona-se-ha-conflito-de-interesses/",
-     "sintese": "O PSD acusa o Chega de sabotar a votação sobre o jogo online, indicando uma acusação política.",
+     "sintese": "Chega questiona 'conflito de interesses' no jogo online.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     },
@@ -1105,15 +1097,15 @@
      "data": "2026-12-10",
      "fonte": "Expresso",
      "url": "https://expresso.pt/parlamento/2026-12-10-recuo-do-psd-deixa-casinos-e-jogo-nas-maos-do-governo-edcdbdbc",
-     "sintese": "O recuo do PSD deixa o jogo e casinos nas mãos do Governo, demonstrando uma mudança de posição política.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Recuo do PSD deixa casinos e jogo nas mãos do Governo.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-12-11",
-     "fonte": "Nascer do SOL",
-     "url": "https://sol.iol.pt/politica/noticias/hospital-de-ponta-delgada-garante-que-contratacao-de-advogado-ligado-ao-psd-foi-decidida-sem-intervencao-do-governo/20261211/6b1c35390cf294b9345ed972",
-     "sintese": "O Hospital de Ponta Delgada garante que a contratação de um advogado ligado ao PSD foi decidida sem intervenção do Governo, indicando uma situação administrativa.",
+     "fonte": "Jornal de Negócios",
+     "url": "https://www.jornaldenegocios.pt/empresas/detalhe/marques-mendes-vai-presidir-ao-conselho-superior-da-federacao-portuguesa-de-futebol",
+     "sintese": "PSD sofreu 'pressão externa' para mudar voto sobre jogo online?",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -1121,7 +1113,15 @@
      "data": "2026-12-12",
      "fonte": "SIC Notícias",
      "url": "https://sicnoticias.pt/programas/as-avessas/2026-12-12-video-psd-sofreu-pressao-externa-para-mudar-voto-sobre-jogo-online--6756b2e1",
-     "sintese": "O PSD sofreu pressão externa para mudar o voto sobre o jogo online?",
+     "sintese": "Chega questiona PSD porque quis 'sabotar a votação' sobre jogo online.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-12-13",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/12/13/politica/noticia/ventura-mandatos-sao-partido-nunes-lembra-cristinas-tachos-2198165",
+     "sintese": "Ventura diz que mandatos 'são do partido', Nunes lembra 'Cristinas' e seus 'tachos'.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     }
@@ -1131,11 +1131,11 @@
     "encontradas": 1088
    },
    "base": {
-    "ultima": "2026-12-12 21:25",
-    "em": "2026-12-12"
+    "ultima": "2026-12-13 16:56",
+    "em": "2026-12-13"
    },
-   "novas": 7,
-   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em questões políticas e partidárias, com o PSD frequentemente no centro de discussões sobre decisões governamentais e políticas ambientais. Embora a matéria da Assembleia da República sobre a Petição n.º 214/XVI/1 não tenha sido diretamente abordada, algumas notícias mencionaram indiretamente temas relacionados, como a sustentabilidade ambiental e a gestão de recursos. A maioria das notícias apresentadas enquadram-se como contexto político, com críticas e acusações direcionadas ao PSD, embora nenhuma delas trate diretamente da extinção do sistema 'Volta' ou de um modelo de gestão mais equitativo."
+   "novas": 0,
+   "enquadramento": "A cobertura mediática das últimas semanas reflete um debate político em torno de reformas governamentais, com críticas e posições de diferentes partidos. O PSD tem sido alvo de acusações sobre decisões em privatizações e investimentos, enquanto o Chega questiona ações do partido. Algumas notícias destacam iniciativas ambientais e de habitação, mas a maioria não aborda diretamente a questão da extinção do sistema 'Volta'. A cobertura evolui com declarações sobre jogos online e conflitos de interesses, mas não apresenta posições favoráveis sobre a matéria em questão."
   },
   "2026-12-15-48965-reforma-das-pens-es-em-portugal": {
    "titulo": "Reforma das Pensões em Portugal",
@@ -2092,18 +2092,10 @@
    "tabelas": [],
    "fundo": [
     {
-     "data": "2026-10-13",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/topic/comisso-parlamentar-de-inqurito-aos-negcios-dos-incndios-rurais",
-     "sintese": "A Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais iniciou a sua investigação sobre as causas e falhas no sistema de prevenção e combate a incêndios rurais.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
      "data": "2026-10-17",
      "fonte": "RTP Notícias",
      "url": "https://www.rtp.pt/noticias/noticiario-antena1/10h-tempo-seco-e-perigo-de-incendios-rurais_a1_1772285",
-     "sintese": "Tempo seco e perigo de incêndios rurais foram noticiados, alertando para o risco de incêndios devido às condições meteorológicas.",
+     "sintese": "Tempo seco e perigo de incêndios rurais. A notícia alerta para o risco de incêndios, mas não aborda medidas ou operações de helicópteros.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -2111,31 +2103,39 @@
      "data": "2026-10-19",
      "fonte": "Renascença",
      "url": "https://rr.pt/noticia/mundo/2026/10/19/confinamento-em-valencia-por-chuvas-e-inundacoes-mobilizados-helicopteros-para-resgates/489750/",
-     "sintese": "Helicópteros foram mobilizados para resgates durante chuvas e inundações em Valência, demonstrando a sua utilidade em operações de emergência.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Confinamento em Valência por chuvas e inundações, mobilizados helicópteros para resgates. A notícia menciona a mobilização de helicópteros, mas não está relacionada com a matéria da Assembleia da República sobre incêndios rurais.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-10-19",
      "fonte": "TSF",
      "url": "https://www.tsf.pt/mundo/artigo/temporal-faz-dois-mortos-em-espanha-valencia-decreta-confinamento-helicopteros-mobilizados-para-resgates/18138641",
-     "sintese": "Um temporal causou dois mortos em Espanha, levando ao confinamento e à mobilização de helicópteros para resgates.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Temporal faz dois mortos em Espanha: Valência decreta confinamento, helicópteros mobilizados para resgates. A notícia menciona a mobilização de helicópteros, mas não está relacionada com a matéria da Assembleia da República sobre incêndios rurais.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-10-23",
      "fonte": "SIC Notícias",
      "url": "https://sicnoticias.pt/mundo/europa/2026-10-23-video-tolerancia-zero-governo-frances-mobiliza-70.000-agentes-helicopteros-drones-e-veiculos-blindados-f15a1466",
-     "sintese": "O governo francês mobilizou 70.000 agentes, helicópteros, drones e veículos blindados para combater incêndios florestais, demonstrando uma resposta coordenada.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Tolerância zero: governo francês mobiliza 70.000 agentes, helicópteros, drones e veículos blindados. A notícia não está relacionada com a matéria da Assembleia da República sobre incêndios rurais.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-10-24",
+     "fonte": "Sábado",
+     "url": "https://www.sabado.pt/mundo/detalhe/franca-mobiliza-70-mil-policias-unidades-de-elite-drones-e-helicopteros-para-as-manifestacoes-deste-sabado",
+     "sintese": "França mobiliza 70 mil polícias, unidades de elite, drones e helicópteros para as manifestações deste sábado. A notícia não está relacionada com a matéria da Assembleia da República sobre incêndios rurais.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-10-26",
      "fonte": "ECO",
      "url": "https://eco.sapo.pt/2026/10/26/exercito-portugues-recebe-primeiro-black-hawk-de-uma-frota-de-quatro-helicopteros/",
-     "sintese": "O Exército português recebeu o primeiro de quatro helicópteros UH-60 Black Hawk para aumentar a capacidade de aviação militar.",
+     "sintese": "Exército português recebe primeiro Black Hawk de uma frota de quatro helicópteros. A notícia é relevante para a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2143,15 +2143,15 @@
      "data": "2026-11-03",
      "fonte": "SIC Notícias",
      "url": "https://sicnoticias.pt/mundo/2026-11-03-colisao-de-helicopteros-no-evereste-faz-um-morto-e-dois-feridos-1d012634",
-     "sintese": "Uma colisão de helicópteros no Evereste causou um morto e dois feridos, levantando preocupações sobre a segurança de voos turísticos.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "Colisão de helicópteros no Evereste faz um morto e dois feridos. A notícia é relevante para a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-11-03",
      "fonte": "CNN Portugal",
      "url": "https://cnnportugal.iol.pt/albergaria-dos-doze/pombal/explosao-numa-oficina-em-pombal-faz-quatro-feridos-graves-dois-helicopteros-acionados/20261103/6aea14ead34e9ce6f1b42de4",
-     "sintese": "Dois helicópteros foram acionados durante uma explosão numa oficina de pintura em Pombal, demonstrando a sua utilização em resposta a emergências.",
+     "sintese": "Explosão numa oficina de pintura em Pombal faz quatro feridos graves. Dois helicópteros acionados. A notícia é relevante para a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2159,15 +2159,15 @@
      "data": "2026-11-05",
      "fonte": "Nascer do SOL",
      "url": "https://sol.iol.pt/geral/noticias/colisao-entre-dois-helicopteros-junto-ao-evereste-faz-um-morto-e-tres-feridos-acidente-volta-a-levantar-alertas-sobre-voos-turisticos/20261105/6aec62ab0cf2aafa0453d58c",
-     "sintese": "Uma colisão entre dois helicópteros junto ao Evereste causou um morto e três feridos, levantando alertas sobre a segurança de voos turísticos.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "Colisão entre dois helicópteros junto ao Evereste faz um morto e três feridos. Acidente volta a levantar alertas sobre voos turísticos. A notícia é relevante para a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-11-09",
      "fonte": "El País",
      "url": "https://elpais.com/espana/2026-11-09/los-helicopteros-pioneros-que-salvaron-vidas-en-el-accidente-de-urda-perdimos-la-cuenta-de-la-gente-a-la-que-llegamos-a-atender.html",
-     "sintese": "Helicópteros foram utilizados para fazer transfusões de sangue em serviços de emergência em Castela-La Mancha, evitando um maior número de mortes.",
+     "sintese": "Los Mossos se quedan sin helicópteros al quebrar la empresa concesionaria. Los drones están supliendo el servicio de las dos aeronaves desde el 3 de diciembre. A notícia é relevante para a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2175,7 +2175,7 @@
      "data": "2026-11-19",
      "fonte": "Executive Digest",
      "url": "https://executivedigest.sapo.pt/defesa-governo-autoriza-13-me-para-manutencao-de-helicopteros-e-aquisicao-de-14-viaturas-taticas/",
-     "sintese": "O governo autorizou 13 milhões de euros para a manutenção de helicópteros e aquisição de 14 viaturas táticas.",
+     "sintese": "Defesa: Governo autoriza 13 ME para manutenção de helicópteros e aquisição de 14 viaturas táticas. A notícia é relevante para a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2183,7 +2183,7 @@
      "data": "2026-11-19",
      "fonte": "RTP Notícias",
      "url": "https://www.rtp.pt/noticias/pais/governo-autoriza-13-milhoes-de-euros-para-manutencao-de-helicopteros-e-aquisicao-de-14-viaturas-taticas_n1780337",
-     "sintese": "O governo aprovou uma despesa de 13,4 milhões de euros para assegurar a sustentação logística dos helicópteros Black Hawk.",
+     "sintese": "Governo autoriza 13 milhões de euros para manutenção de helicópteros e aquisição de 14 viaturas táticas. A notícia é relevante para a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2191,7 +2191,7 @@
      "data": "2026-12-11",
      "fonte": "La Vanguardia",
      "url": "https://www.lavanguardia.com/local/barcelona/20261211/11705300/mossos-quedan-helicopteros-quebrar-empresa-concesionaria.html",
-     "sintese": "O governo autorizou quase 14 milhões para a operação de helicópteros do Estado, incluindo a contratação de serviços de combate a incêndios rurais.",
+     "sintese": "Los Mossos se quedan sin helicópteros al quebrar la empresa concesionaria. Los drones están supliendo el servicio de las dos aeronaves desde el 3 de diciembre. A notícia é relevante para a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2199,7 +2199,7 @@
      "data": "2026-12-11",
      "fonte": "Notícias ao Minuto",
      "url": "https://www.noticiasaominuto.com/pais/3098348/governo-autoriza-forca-aerea-a-contratar-gestao-dos-tres-helicopteros-afetos-aos-incendios-ate-2031#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "O governo autorizou um contrato de 14 milhões para a operação de helicópteros do combate a incêndios rurais entre 2027 e 2031.",
+     "sintese": "Gobierno autoriza casi 14 millones para operación de helicópteros del Estado. A notícia é relevante para a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2207,7 +2207,7 @@
      "data": "2026-12-11",
      "fonte": "Observador",
      "url": "https://observador.pt/2026/12/11/governo-autoriza-contrato-de-14-milhoes-para-helicopteros-do-combate-a-incendios-rurais-entre-2027-e-2031/",
-     "sintese": "O governo autorizou a contratação de três helicópteros até 2031 para operações de combate a incêndios rurais.",
+     "sintese": "Gobierno autoriza contrato de 14 millones para helicópteros del combate a incendios rurales entre 2027 y 2031. A notícia é relevante para a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2215,7 +2215,7 @@
      "data": "2026-12-11",
      "fonte": "Observador",
      "url": "https://observador.pt/2026/12/11/governo-autoriza-contrato-de-14-milhoes-para-helicopteros-do-combate-a-incendios-rurais-entre-2027-e-2031/",
-     "sintese": "Foi apresentado um manual de prevenção de incêndios rurais na Pampilhosa da Serra, com a presença do Secretário de Estado das Florestas.",
+     "sintese": "Gobierno autoriza contratación de tres helicopteros hasta 2031. A notícia é relevante para a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -2223,29 +2223,37 @@
      "data": "2026-12-12",
      "fonte": "Agroportal",
      "url": "https://www.agroportal.pt/manual-de-prevencao-de-incendios-rurais-apresentado-em-pampilhosa-da-serra-com-a-presenca-do-secretario-de-estado-das-florestas/",
-     "sintese": "Incêndios rurais aumentaram 30% na Madeira, destacando a necessidade de medidas de prevenção e combate.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Manual de Prevención de Incendios Rurales presentado en Pampilhosa da Serra con la presencia del Secretario de Estado de las Flores. A notícia é de contexto e não está relacionada com a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-12-12",
      "fonte": "Diário de Notícias da Madeira",
      "url": "https://www.dnoticias.pt/2026/12/12/516110-incendios-rurais-aumentaram-30-na-madeira/",
-     "sintese": "A cobertura mediática sobre incêndios rurais e operações de helicópteros tem sido extensa, com 19 notícias a abordar o tema nos últimos seis meses.",
+     "sintese": "Incendios rurales aumentaron 30% en Madeira. A notícia é de contexto e não está relacionada com a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-13",
+     "fonte": "Diário de Notícias da Madeira",
+     "url": "https://www.dnoticias.pt/2026/12/13/516176-camara-de-lobos-foi-o-concelho-com-mais-incendios-rurais-em-2026/",
+     "sintese": "Camara de Lobos fue el concelho con más incendios rurales en 2026. A notícia é de contexto e não está relacionada com a matéria da Assembleia da República sobre helicópteros no combate a incêndios.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     }
    ],
    "amostra": {
-    "analisadas": 18,
+    "analisadas": 19,
     "encontradas": 53
    },
    "base": {
-    "ultima": "2026-12-12 14:09",
-    "em": "2026-12-12"
+    "ultima": "2026-12-13 12:11",
+    "em": "2026-12-13"
    },
-   "novas": 1,
-   "enquadramento": "Nos últimos seis meses, a cobertura mediática sobre incêndios rurais e operações de helicópteros tem sido extensa, com 19 notícias a abordar o tema. Inicialmente, a cobertura focou-se em condições meteorológicas e riscos de incêndio (ex: notícias 3, 13, 17). Posteriormente, a cobertura expandiu-se para incluir a aquisição e manutenção de helicópteros para combate a incêndios (notícias 6, 8, 10, 14, 18), com anúncios de contratos e autorizações governamentais. A cobertura também incluiu discussões sobre falhas e operações de helicópteros em outros contextos, como acidentes e colisões (notícias 9, 11). A cobertura evoluiu de foco em riscos e medidas preventivas para incluir detalhes operacionais e logísticos relacionados com a utilização de helicópteros no combate a incêndios."
+   "novas": 0,
+   "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado principalmente em incidentes relacionados com helicópteros, incluindo acidentes e problemas operacionais, como a colisão de dois helicópteros perto do Evereste (notícias 8 e 9) e a falha de uma empresa concessionária que deixou os Mossos sem helicópteros (notícia 14). Apesar destes problemas, foram também anunciadas medidas positivas, como a aquisição de quatro helicópteros Black Hawk para o Exército português (notícia 7) e a autorização de quase 14 milhões de euros para a operação de helicópteros do Estado (notícias 15 e 16). O Governo aprovou também a contratação da operação e manutenção de três helicópteros para o combate a incêndios rurais entre 2027 e 2031 (notícia 17). A cobertura também inclui notícias de contexto sobre a prevenção de incêndios rurais e o aumento de incêndios em regiões como a Madeira (notícias 18, 19 e 20)."
   },
   "2026-12-17-48998-interven-o-de-lu-s-neves-na-pol-cia-judici": {
    "titulo": "Intervenção de Luís Neves na Polícia Judiciária",
