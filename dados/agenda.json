@@ -41,7 +41,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -75,7 +75,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -100,8 +100,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-12-12T23:20+00:00",
-  "atualizadoLabel": "12 de dezembro, 23h20",
+  "atualizado": "2026-12-13T07:26+00:00",
+  "atualizadoLabel": "13 de dezembro, 07h26",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "11 de dezembro"
@@ -382,7 +382,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 73
+    "encontradas": 65
    },
    "base": {
     "ultima": "2026-12-09 14:33",
@@ -680,7 +680,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 158
+    "encontradas": 152
    },
    "base": {
     "ultima": "2026-12-10 18:54",
@@ -940,7 +940,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 46
+    "encontradas": 45
    },
    "base": {
     "ultima": "2026-12-11 22:03",
@@ -1122,7 +1122,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 1121
+    "encontradas": 1080
    },
    "base": {
     "ultima": "2026-12-12 21:25",
@@ -1704,7 +1704,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 126
+    "encontradas": 125
    },
    "base": {
     "ultima": "2026-12-11 21:39",
@@ -1832,7 +1832,7 @@
    ],
    "amostra": {
     "analisadas": 8,
-    "encontradas": 116
+    "encontradas": 105
    },
    "base": {
     "ultima": "2026-12-11 06:47",
@@ -2066,7 +2066,7 @@
    ],
    "amostra": {
     "analisadas": 8,
-    "encontradas": 83
+    "encontradas": 82
    },
    "base": {
     "ultima": "2026-12-09 17:18",
@@ -2232,7 +2232,7 @@
    ],
    "amostra": {
     "analisadas": 18,
-    "encontradas": 54
+    "encontradas": 52
    },
    "base": {
     "ultima": "2026-12-12 14:09",
@@ -2414,7 +2414,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 150
+    "encontradas": 145
    },
    "base": {
     "ultima": "2026-12-12 10:50",
@@ -2458,7 +2458,7 @@
     "n7": 0,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "expressoes",
     "ultima": "2026-12-02 23:28",
     "ultimas": [
@@ -2609,7 +2609,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-11-21 12:00",
     "ultimas": [
@@ -2711,7 +2711,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-11-23 16:10",
     "ultimas": [
@@ -2779,11 +2779,11 @@
    ],
    "expressoesFixas": true,
    "cobertura": {
-    "n": 158,
+    "n": 152,
     "n7": 16,
-    "n7ant": 11,
+    "n7ant": 10,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "expressoes",
     "ultima": "2026-12-10 23:54",
     "ultimas": [
@@ -3718,42 +3718,6 @@
       "Público",
       "Comissão não está “nada satisfeita” com proposta de compromisso para o orçamento da UE",
       "https://www.publico.pt/2026/10/14/economia/noticia/comissao-nao-nada-satisfeita-proposta-compromisso-orcamento-ue-2191261"
-     ],
-     [
-      "2026-10-13 22:52",
-      "Observador",
-      "João Leão alerta para queda dos fundos europeus em Portugal",
-      "https://observador.pt/2026/10/13/joao-leao-alerta-para-reducao-mais-acentuada-dos-fundos-europeus-a-partir-de-2030/"
-     ],
-     [
-      "2026-10-13 19:06",
-      "ECO",
-      "Orçamento da UE sem fumo branco para Açores e Madeira. “Não podemos aceitar”, diz Carla Tavares",
-      "https://eco.sapo.pt/2026/10/13/orcamento-da-ue-sem-fumo-branco-para-acores-e-madeira-nao-podemos-aceitar-diz-carla-tavares/"
-     ],
-     [
-      "2026-10-13 17:37",
-      "CNN Portugal",
-      "Sul e leste da Europa recusam cortes no orçamento da UE e voltam a chocar com os \"países frugais\"",
-      "https://cnnportugal.iol.pt/orcamento-comunitario/coesao/sul-e-leste-da-europa-recusam-cortes-no-orcamento-da-ue-e-voltam-a-chocar-com-os-paises-frugais/20261013/6ace5c51d34e9a786e75c051"
-     ],
-     [
-      "2026-10-13 17:10",
-      "Jornal de Notícias",
-      "\"Os pequenos países vão sair a perder\" com o orçamento europeu, avisa Comité das Regiões",
-      "https://www.jn.pt/nacional/artigo/os-pequenos-paises-vao-sair-a-perder-com-o-orcamento-europeu-avisa-comite-das-regioes/18136567"
-     ],
-     [
-      "2026-10-13 11:07",
-      "Agroportal",
-      "Orçamento da UE: parem de fingir que \"a PAC está assegurada\"!",
-      "https://www.agroportal.pt/orcamento-da-ue-parem-de-fingir-que-a-pac-esta-assegurada/"
-     ],
-     [
-      "2026-10-13 00:05",
-      "Público",
-      "Novo orçamento europeu deixa Montenegro a ver navios",
-      "https://www.publico.pt/2026/10/13/opiniao/opiniao/novo-orcamento-europeu-deixa-montenegro-navios-2191167"
      ]
     ]
    },
@@ -3814,11 +3778,11 @@
     "Resolução"
    ],
    "cobertura": {
-    "n": 126,
+    "n": 125,
     "n7": 12,
     "n7ant": 10,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "expressoes",
     "ultima": "2026-12-11 23:15",
     "ultimas": [
@@ -4591,12 +4555,6 @@
       "ECO",
       "Fundo de Resolução vai ter de pagar 170 milhões a credores do BES associados ao Goldman Sachs",
       "https://eco.sapo.pt/2026/10/14/fundo-de-resolucao-vai-ter-de-pagar-170-milhoes-a-credores-do-bes-associados-ao-goldman-sachs/"
-     ],
-     [
-      "2026-10-13 17:39",
-      "Público",
-      "Tribunal autoriza reinício das obras do mercado de Viana do Castelo",
-      "https://www.publico.pt/2026/10/13/local/noticia/tribunal-autoriza-reinicio-obras-mercado-viana-castelo-2191258"
      ]
     ]
    },
@@ -4635,11 +4593,11 @@
    ],
    "varrimento": "2026-12-16-48947-comiss-o-de-assuntos-constitucionais-direit",
    "cobertura": {
-    "n": 73,
+    "n": 65,
     "n7": 1,
     "n7ant": 10,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-12-09 14:33",
     "ultimas": [
@@ -5052,54 +5010,6 @@
       "Notícias ao Minuto",
       "Professores queixam-se à Provedora de Justiça sobre cortes nas pensões",
       "https://www.noticiasaominuto.com/pais/3067553/professores-queixam-se-a-provedora-de-justica-sobre-cortes-nas-pensoes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-13 14:47",
-      "RTP Notícias",
-      "Queixas de pensionistas chegam à Provedora de Justiça",
-      "https://www.rtp.pt/noticias/politica/queixas-de-pensionistas-chegam-a-provedora-de-justica_v1771403"
-     ],
-     [
-      "2026-10-13 14:34",
-      "Observador",
-      "BE entrega queixa sobre o erro no pagamento de pensões",
-      "https://observador.pt/2026/10/13/be-recusa-que-pensionistas-paguem-suposto-erro-da-cga-e-entregou-queixa-a-provedora-de-justica/"
-     ],
-     [
-      "2026-10-13 14:09",
-      "Público",
-      "BE entregou queixa à provedora de Justiça sobre corte em três mil pensões da CGA",
-      "https://www.publico.pt/2026/10/13/politica/noticia/be-entregou-queixa-provedora-justica-corte-tres-mil-pensoes-cga-2191226"
-     ],
-     [
-      "2026-10-13 13:32",
-      "ECO",
-      "BE entrega queixa à Provedora de Justiça sobre devoluções em pensões da CGA",
-      "https://eco.sapo.pt/2026/10/13/be-entrega-queixa-a-provedora-de-justica-sobre-devolucoes-em-pensoes-da-cga/"
-     ],
-     [
-      "2026-10-13 12:50",
-      "RTP Notícias",
-      "BE recusa que pensionistas paguem \"suposto erro\" da CGA e entregou queixa à Provedora de Justiça",
-      "https://www.rtp.pt/noticias/politica/be-recusa-que-pensionistas-paguem-suposto-erro-da-cga-e-entregou-queixa-a-provedora-de-justica_n1771388"
-     ],
-     [
-      "2026-10-13 12:48",
-      "Jornal de Negócios",
-      "BE recusa que pensionistas paguem \"suposto erro\" da CGA e entregou queixa à Provedora de Justiça",
-      "https://www.jornaldenegocios.pt/economia/funcao-publica/detalhe/be-recusa-que-pensionistas-paguem-suposto-erro-da-cga-e-entregou-queixa-a-provedora-de-justica"
-     ],
-     [
-      "2026-10-13 12:30",
-      "Notícias ao Minuto",
-      "BE entrega queixa à Provedora de Justiça por erro da CGA em pagamentos",
-      "https://www.noticiasaominuto.com/pais/3066036/be-entrega-queixa-a-provedora-de-justica-por-erro-da-cga-em-pagamentos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-13 12:28",
-      "CNN Portugal",
-      "BE apresenta queixa à Provedora de Justiça e exige que pensionistas não devolvam valores pagos a mais pela CGA",
-      "https://cnnportugal.iol.pt/bloco-de-esquerda/pensionistas/be-apresenta-queixa-a-provedora-de-justica-e-exige-que-pensionistas-nao-devolvam-valores-pagos-a-mais-pela-cga/20261013/6ace15fdd34e53c759c7624e"
      ]
     ]
    },
@@ -5164,7 +5074,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5230,7 +5140,7 @@
     "n7": 0,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "expressoes",
     "ultima": "2026-12-03 20:50",
     "ultimas": [
@@ -5348,11 +5258,11 @@
     "Câmara Municipal de Lisboa"
    ],
    "cobertura": {
-    "n": 46,
+    "n": 45,
     "n7": 6,
-    "n7ant": 7,
+    "n7ant": 6,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "expressoes",
     "ultima": "2026-12-12 02:14",
     "ultimas": [
@@ -5645,12 +5555,6 @@
       "ECO",
       "Lisboa reabilitou metade das casas municipais previstas e deixa 3.500 candidaturas por fazer",
       "https://eco.sapo.pt/2026/10/15/lisboa-reabilitou-metade-das-casas-municipais-previstas-e-deixa-3-500-candidaturas-por-fazer/"
-     ],
-     [
-      "2026-10-13 08:03",
-      "RTP Notícias",
-      "Alexandra Leitão: Passos Coelho divide mas clarifica",
-      "https://www.rtp.pt/noticias/politica/alexandra-leitao-passos-coelho-divide-mas-clarifica_v1771246"
      ]
     ]
    },
@@ -5705,11 +5609,11 @@
     ]
    },
    "cobertura": {
-    "n": 1121,
-    "n7": 141,
-    "n7ant": 89,
+    "n": 1080,
+    "n7": 125,
+    "n7ant": 99,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-12-12 21:25",
     "ultimas": [
@@ -8204,7 +8108,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8243,7 +8147,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "expressoes",
     "ultima": "2026-12-08 06:06",
     "ultimas": [
@@ -8368,7 +8272,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8408,7 +8312,7 @@
     "n7": 10,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-12-12 20:16",
     "ultimas": [
@@ -8546,7 +8450,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8581,7 +8485,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8616,7 +8520,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8668,11 +8572,11 @@
     "Regime Jurídico dos Inquéritos Parlamentares"
    ],
    "cobertura": {
-    "n": 116,
+    "n": 105,
     "n7": 10,
     "n7ant": 13,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "expressoes",
     "ultima": "2026-12-12 15:16",
     "ultimas": [
@@ -9325,72 +9229,6 @@
       "Observador",
       "3h. Ventura troca perguntas diretas pela presidência da CPI a Luís Neves",
       "https://observador.pt/programas/noticiario/as-noticias-das-3h-2466/"
-     ],
-     [
-      "2026-10-13 23:07",
-      "Observador",
-      "Os poderes de Ventura como presidente na CPI a Luís Neves",
-      "https://observador.pt/especiais/nao-faz-perguntas-mas-pode-ser-mais-interventivo-o-papel-que-ventura-escolheu-na-cpi-a-luis-neves/"
-     ],
-     [
-      "2026-10-13 23:07",
-      "Observador",
-      "Não faz perguntas, mas pode ser mais interventivo: o papel que Ventura escolheu na CPI a Luís Neves",
-      "https://observador.pt/especiais/nao-faz-perguntas-mas-pode-ser-mais-interventivo-o-papel-que-ventura-escolheu-na-cpi-a-luis-neves/"
-     ],
-     [
-      "2026-10-13 22:33",
-      "Diário de Notícias",
-      "CPI a Luís Neves arranca com atraso e polémica",
-      "https://www.dn.pt/pol%C3%ADtica/cpi-a-lus-neves-arranca-com-atraso-e-polmica"
-     ],
-     [
-      "2026-10-13 22:30",
-      "Notícias ao Minuto",
-      "PAR diz que Livre pode recorrer à Comissão da Transparência sobre CPI",
-      "https://www.noticiasaominuto.com/pais/3066245/livre-pode-recorrer-diretamente-a-comissao-da-transparencia-sobre-ventura-aguiar-branco#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-13 18:49",
-      "RTP Notícias",
-      "17h CPI Luís Neves: Ventura acusa Livre de tentativa de bloqueio",
-      "https://www.rtp.pt/noticias/noticiario-antena1/17h-cpi-luis-neves-ventura-acusa-livre-de-tentativa-de-bloqueio_a1_1771449"
-     ],
-     [
-      "2026-10-13 18:30",
-      "Notícias ao Minuto",
-      "Ventura quer polémica com SIRESP na CPI a Neves e admite \"investigação\"",
-      "https://www.noticiasaominuto.com/pais/3066281/ventura-quer-incluir-polemica-com-siresp-no-inquerito-a-neves-e-admite-investigacao-autonoma#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-13 17:19",
-      "Observador",
-      "17h. PAR rejeita conflitos de interesse na CPI a MAI",
-      "https://observador.pt/programas/noticiario/as-noticias-das-17h-2306/"
-     ],
-     [
-      "2026-10-13 14:09",
-      "Público",
-      "Livre contesta Aguiar-Branco e quer que Transparência avalie caso de Ventura na CPI | Parlamento",
-      "https://www.publico.pt/2026/10/13/politica/noticia/aguiarbranco-rejeita-conflito-interesses-ventura-comissao-inquerito-luis-neves-2191196"
-     ],
-     [
-      "2026-10-13 13:37",
-      "Expresso",
-      "CPI a Luís Neves: Livre quer que Comissão de Transparência avalie eventual conflito de interesses de Ventura",
-      "https://expresso.pt/parlamento/2026-10-13-cpi-a-luis-neves-livre-quer-que-comissao-de-transparencia-avalie-eventual-conflito-de-interesses-de-ventura-d7db2bd3"
-     ],
-     [
-      "2026-10-13 12:17",
-      "Observador",
-      "12h. Reis de Espanha em Ceuta pela primeira vez em 20 anos",
-      "https://observador.pt/programas/noticiario/as-noticias-das-12h-2469/"
-     ],
-     [
-      "2026-10-13 10:09",
-      "Notícias ao Minuto",
-      "Ventura presidir CPI a MAI? Aguiar-Branco rejeita conflito de interesses",
-      "https://www.noticiasaominuto.com/pais/3065944/aguiar-branco-rejeita-conflito-de-interesses-de-ventura-no-inquerito-a-luis-neves#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ]
     ]
    },
@@ -9427,11 +9265,11 @@
     }
    ],
    "cobertura": {
-    "n": 13,
+    "n": 12,
     "n7": 2,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-12-11 17:22",
     "ultimas": [
@@ -9526,12 +9364,6 @@
       "RTP Notícias",
       "Cimeira UE. Líderes exigem mais medidas para enfrentar escalada de preços da energia",
       "https://www.rtp.pt/noticias/economia/cimeira-ue-lideres-exigem-mais-medidas-para-enfrentar-escalada-de-precos-da-energia_n1771693"
-     ],
-     [
-      "2026-10-13 17:20",
-      "RTP Notícias",
-      "Portugal promete a Bruxelas cumprir tetos de despesa",
-      "https://www.rtp.pt/noticias/economia/portugal-promete-a-bruxelas-cumprir-tetos-de-despesa_n1771435"
      ]
     ]
    }
@@ -9564,7 +9396,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9598,7 +9430,7 @@
     "n7": 0,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-12-03 14:52",
     "ultimas": [
@@ -9689,7 +9521,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9728,7 +9560,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9787,7 +9619,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9852,7 +9684,7 @@
     "n7": 1,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "expressoes",
     "ultima": "2026-12-09 19:08",
     "ultimas": [
@@ -9997,7 +9829,7 @@
     "n7": 13,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-12-09 19:32",
     "ultimas": [
@@ -10200,11 +10032,11 @@
    ],
    "novo": "2026-12-12",
    "cobertura": {
-    "n": 16,
+    "n": 13,
     "n7": 1,
     "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-12-12 09:34",
     "ultimas": [
@@ -10305,24 +10137,6 @@
       "JM Madeira",
       "Região assinala Dia Internacional do Património Cultural Imaterial",
       "https://www.jm-madeira.pt/not%C3%ADcias/cultura/30007205/regiao-assinala-dia-internacional-do-patrimonio-cultural-imaterial.html"
-     ],
-     [
-      "2026-10-13 16:17",
-      "Observador",
-      "Pedra Seca do Caramulo é patrimônio imaterial",
-      "https://observador.pt/2026/10/13/arte-de-construcoes-de-pedra-seca-da-serra-do-caramulo-inscrita-no-inventario-nacional-do-patrimonio-cultural-imaterial/"
-     ],
-     [
-      "2026-10-13 15:00",
-      "Notícias ao Minuto",
-      "Construções de Pedra Seca do Caramulo são Património Cultural Imaterial",
-      "https://www.noticiasaominuto.com/pais/3066132/construcoes-de-pedra-seca-do-caramulo-sao-patrimonio-cultural-imaterial#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-13 00:11",
-      "Observador",
-      "Feira da Golegã é Património Cultural Imaterial",
-      "https://observador.pt/2026/10/13/feira-da-golega-inscrita-no-patrimonio-cultural-imaterial-e-de-olho-na-unesco/"
      ]
     ]
    }
@@ -10355,7 +10169,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10395,7 +10209,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10429,7 +10243,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-10-16 15:39",
     "ultimas": [
@@ -10586,7 +10400,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "expressoes",
     "ultima": "2026-12-08 06:06",
     "ultimas": [
@@ -10781,7 +10595,7 @@
     "n7": 3,
     "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-12-08 23:30",
     "ultimas": [
@@ -10958,11 +10772,11 @@
     "Estatuto da Ordem dos Nutricionistas"
    ],
    "cobertura": {
-    "n": 83,
+    "n": 82,
     "n7": 2,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "expressoes",
     "ultima": "2026-12-12 17:59",
     "ultimas": [
@@ -11477,12 +11291,6 @@
       "Notícias ao Minuto",
       "Ordem dos Médicos propõe estudo para acompanhar jovens em mudança de sexo",
       "https://www.noticiasaominuto.com/pais/3066745/ordem-dos-medicos-propoe-estudo-a-dgs-para-avaliar-acompanhamento-de-jovens-em-mudanca-de-sexo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-13 10:49",
-      "Açoriano Oriental",
-      "OMV discorda da dispensa de uso de coleira em animais de companhia",
-      "https://www.acorianooriental.pt/noticia/omv-discorda-da-dispensa-de-uso-de-coleira-em-animais-de-companhia-381061"
      ]
     ]
    },
@@ -11515,7 +11323,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-12-03 14:39",
     "ultimas": [
@@ -11702,7 +11510,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11744,7 +11552,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11784,7 +11592,7 @@
     "n7": 0,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-12-03 13:41",
     "ultimas": [
@@ -11892,7 +11700,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11933,7 +11741,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11973,7 +11781,7 @@
     "n7": 0,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-12-03 13:41",
     "ultimas": [
@@ -12075,7 +11883,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12108,10 +11916,10 @@
    "ligacoes": [],
    "cobertura": {
     "n": 47,
-    "n7": 12,
-    "n7ant": 1,
+    "n7": 5,
+    "n7ant": 8,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-12-10 10:26",
     "ultimas": [
@@ -12461,7 +12269,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12499,7 +12307,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12555,11 +12363,11 @@
     "Incêndios Rurais"
    ],
    "cobertura": {
-    "n": 54,
+    "n": 52,
     "n7": 6,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "expressoes",
     "ultima": "2026-12-12 14:09",
     "ultimas": [
@@ -12894,18 +12702,6 @@
       "ECO",
       "Marinha Portuguesa lidera Força Marítima Europeia para segurança no Mediterrâneo",
       "https://eco.sapo.pt/2026/10/14/marinha-portuguesa-lidera-forca-maritima-europeia-para-seguranca-no-mediterraneo/"
-     ],
-     [
-      "2026-10-13 15:04",
-      "RTP Notícias",
-      "Presidente da empresa que gere SIRESP garante \"escrutínio permanente\"",
-      "https://www.rtp.pt/noticias/politica/presidente-da-empresa-que-gere-siresp-garante-escrutinio-permanente_n1771398"
-     ],
-     [
-      "2026-10-13 13:47",
-      "Diário de Notícias",
-      "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
-      "https://www.dn.pt/topic/comisso-parlamentar-de-inqurito-aos-negcios-dos-incndios-rurais"
      ]
     ]
    },
@@ -12939,7 +12735,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12973,7 +12769,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -13008,7 +12804,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -13063,11 +12859,11 @@
     "Direção Nacional de Investigação Criminal"
    ],
    "cobertura": {
-    "n": 150,
-    "n7": 24,
-    "n7ant": 6,
+    "n": 145,
+    "n7": 22,
+    "n7ant": 8,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "expressoes",
     "ultima": "2026-12-12 10:50",
     "ultimas": [
@@ -13960,36 +13756,6 @@
       "Observador",
       "Os poderes de Ventura e o Irão em modo guerra total",
       "https://observador.pt/newsletters/360/os-poderes-de-ventura-na-cpi-a-luis-neves-o-irao-em-modo-guerra-total-e-um-presidente-pouco-seguro-aos-olhos-da-esquerda/"
-     ],
-     [
-      "2026-10-13 18:23",
-      "RTP Notícias",
-      "Ventura denuncia \"mais uma tentativa de bloquear\" comissão de inquérito a Luís Neves",
-      "https://www.rtp.pt/noticias/politica/ventura-denuncia-mais-uma-tentativa-de-bloquear-comissao-de-inquerito-a-luis-neves_n1771448"
-     ],
-     [
-      "2026-10-13 17:08",
-      "RTP Notícias",
-      "Comissão parlamentar. Livre insiste que Aguiar-Branco não tem \"competência\" para decidir sobre conflito de interesses de Ventura",
-      "https://www.rtp.pt/noticias/politica/comissao-parlamentar-livre-insiste-que-aguiar-branco-nao-tem-competencia-para-decidir-sobre-conflito-de-interesses-de-ventura_n1771439"
-     ],
-     [
-      "2026-10-13 15:04",
-      "RTP Notícias",
-      "Presidente da empresa que gere SIRESP garante \"escrutínio permanente\"",
-      "https://www.rtp.pt/noticias/politica/presidente-da-empresa-que-gere-siresp-garante-escrutinio-permanente_n1771398"
-     ],
-     [
-      "2026-10-13 13:48",
-      "Público",
-      "Presidente da SIRESP lamenta “ambiente de telenovela” e garante que há “escrutínio” da rede",
-      "https://www.publico.pt/2026/10/13/sociedade/noticia/presidente-siresp-lamenta-ambiente-telenovela-garante-ha-escrutinio-rede-2191222"
-     ],
-     [
-      "2026-10-13 13:47",
-      "Diário de Notícias",
-      "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
-      "https://www.dn.pt/topic/comisso-parlamentar-de-inqurito-aos-negcios-dos-incndios-rurais"
      ]
     ]
    },
@@ -14028,7 +13794,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14068,7 +13834,7 @@
     "n7": 3,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "2026-12-09 16:45",
     "ultimas": [
@@ -14267,7 +14033,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14302,7 +14068,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14340,7 +14106,7 @@
     "n7": 2,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "expressoes",
     "ultima": "2026-12-10 18:00",
     "ultimas": [
@@ -14464,7 +14230,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14499,7 +14265,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-12",
+    "ref": "2026-12-13",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
