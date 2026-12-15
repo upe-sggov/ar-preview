@@ -116,10 +116,16 @@
     "novos": 5,
     "alterados": 7,
     "retirados": 0
+   },
+   {
+    "data": "2026-12-15",
+    "novos": 4,
+    "alterados": 3,
+    "retirados": 0
    }
   ],
-  "atualizado": "2026-12-15T04:00+00:00",
-  "atualizadoLabel": "15 de dezembro, 04h00",
+  "atualizado": "2026-12-15T13:47+00:00",
+  "atualizadoLabel": "15 de dezembro, 13h47",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "11 de dezembro"
@@ -400,13 +406,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 63
+    "encontradas": 66
    },
    "base": {
     "ultima": "2026-12-09 14:33",
     "em": "2026-12-11"
    },
-   "novas": 1,
+   "novas": 4,
    "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado principalmente em questões relacionadas com a atuação policial e a proteção de direitos fundamentais, com a Provedora de Justiça a solicitar informações urgentes à PSP sobre cargas policiais em Lisboa e no Porto. Embora nenhuma das notícias aborde diretamente a segurança informática ou a cibersegurança, algumas delas mencionam a necessidade de transparência e de proteção de direitos digitais, como a proteção de dados e a privacidade digital. A cobertura evoluiu de incidentes específicos de força excessiva para uma análise mais ampla da atuação das forças de segurança e do seu impacto nos direitos dos cidadãos. No entanto, não existe nenhuma notícia que trate explicitamente de ataques informáticos a plataformas digitais ou de medidas de cibersegurança. A maioria das notícias são críticas ou de contexto, refletindo preocupações com a proteção de direitos e a atuação governamental, mas não abordando diretamente a matéria em discussão na Assembleia da República."
   },
   "2026-12-17-48910-plen-rio-15-00": {
@@ -1148,13 +1154,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 1045
+    "encontradas": 1049
    },
    "base": {
     "ultima": "2026-12-13 16:56",
     "em": "2026-12-13"
    },
-   "novas": 9,
+   "novas": 13,
    "enquadramento": "A cobertura mediática das últimas semanas reflete um debate político em torno de reformas governamentais, com críticas e posições de diferentes partidos. O PSD tem sido alvo de acusações sobre decisões em privatizações e investimentos, enquanto o Chega questiona ações do partido. Algumas notícias destacam iniciativas ambientais e de habitação, mas a maioria não aborda diretamente a questão da extinção do sistema 'Volta'. A cobertura evolui com declarações sobre jogos online e conflitos de interesses, mas não apresenta posições favoráveis sobre a matéria em questão."
   },
   "2026-12-15-48965-reforma-das-pens-es-em-portugal": {
@@ -1548,13 +1554,13 @@
    ],
    "amostra": {
     "analisadas": 4,
-    "encontradas": 4
+    "encontradas": 5
    },
    "base": {
     "ultima": "2026-11-21 12:00",
     "em": "2026-12-12"
    },
-   "novas": 0,
+   "novas": 1,
    "enquadramento": "Nos últimos seis meses, a cobertura mediática sobre a sinistralidade rodoviária tem-se focado em iniciativas regionais e nacionais para combater os acidentes nas estradas. A Madeira, por exemplo, passou a integrar os relatórios nacionais de sinistralidade rodoviária e reforçou a cooperação para reduzir os acidentes, demonstrando um esforço conjunto para melhorar a segurança rodoviária. Embora não haja anúncios de resultados positivos específicos, a cobertura sugere um interesse contínuo no tema, com discussões sobre formação de condutores, condições de circulação e riscos para motociclistas. As notícias refletem um enquadramento geral de preocupação com a sinistralidade, sem críticas diretas ao Governo ou à reunião da Assembleia da República."
   },
   "2026-12-16-48976-seguran-a-ferrovi-ria-e-transportes": {
@@ -1676,18 +1682,18 @@
    ],
    "amostra": {
     "analisadas": 8,
-    "encontradas": 83
+    "encontradas": 84
    },
    "base": {
     "ultima": "2026-12-11 06:47",
     "em": "2026-12-12"
    },
-   "novas": 2,
+   "novas": 3,
    "enquadramento": "A Comissão de Inquérito aos Negócios dos Incêndios Rurais discute a suspensão dos trabalhos e ouve um representante da Avincis Aviation Portugal sobre questões técnicas relacionadas com a prevenção e combate aos incêndios. A comissão parlamentar de inquérito aos mandatos de Luís Neves à frente da Polícia Judiciária (PJ) foi constituída e tem estado a realizar audições de figuras políticas e governamentais."
   },
   "2026-12-15-48979-audi-o-do-secret-rio-de-estado-do-tesouro-e": {
    "titulo": "Audição do Secretário de Estado do Tesouro e das Finanças e Secretário de Estado do Orçamento",
-   "meta": "Comissão de Orçamento, Finanças e Administração Pública · Reunião n.º 152 · Sala 1 · terça, 15 dez, 18h30",
+   "meta": "Comissão de Orçamento, Finanças e Administração Pública · Reunião n.º 152 · Sala 1 · terça, 15 dez, 18h15",
    "nivel": "curta",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -1910,13 +1916,13 @@
    ],
    "amostra": {
     "analisadas": 8,
-    "encontradas": 75
+    "encontradas": 76
    },
    "base": {
     "ultima": "2026-12-09 17:18",
     "em": "2026-12-12"
    },
-   "novas": 1,
+   "novas": 2,
    "enquadramento": "A Ordem dos Médicos expressou preocupações sobre a resposta a emergências e a sustentabilidade do SNS, criticando a falta de recursos e a organização de serviços de saúde. O debate sobre a lei da identidade de género e a organização de eventos relacionados com a saúde pública também são temas de discussão."
   },
   "2026-12-16-49002-inc-ndios-rurais": {
@@ -2266,13 +2272,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 123
+    "encontradas": 124
    },
    "base": {
     "ultima": "2026-12-12 10:50",
     "em": "2026-12-12"
    },
-   "novas": 2,
+   "novas": 3,
    "enquadramento": "A cobertura mediática sobre a investigação parlamentar à atuação de Luís Neves na Polícia Judiciária, iniciada em outubro de 2026, tem sido marcada por críticas e controvérsias, como a acusação de bloqueios ao inquérito por parte do líder do Chega, André Ventura, que propôs a criação de uma CPI. A investigação, que aborda a suspensão dos trabalhos e pedidos de documentação, tem sido acompanhada por notícias sobre a Polícia Judiciária em diversas operações, desde a prevenção de burlas informáticas até a detenções por crimes graves, sem abordar diretamente a comissão parlamentar. A cobertura evoluiu com declarações do Governo contestando reformas judiciais e do procurador-geral assegurando que as investigações não limitam os trabalhos do parlamento, mantendo um tom crítico e de debate político."
   },
   "2026-12-14-49010-reforma-do-poder-local": {
@@ -2796,13 +2802,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 69
+    "encontradas": 71
    },
    "base": {
     "ultima": "2026-12-14 19:24",
     "em": "2026-12-15"
    },
-   "novas": 0,
+   "novas": 2,
    "enquadramento": "Ao longo de 60 dias, a cobertura mediática consistiu principalmente em notícias de contexto e eventos gerais, como resultados desportivos, políticas governamentais e desenvolvimentos económicos. Não houve nenhuma notícia diretamente relacionada com a matéria de escrutínio de Iniciativas Europeias, que inclui o fim da comercialização de produtos de colonatos israelitas e os Israel Bonds. As notícias 1, 2, 5, 10, 12, 13, 14, 16, 17 e 19 abordam temas como política, economia, segurança e eventos desportivos, mas não estão diretamente relacionadas com as iniciativas europeias em discussão. As notícias 3, 4, 6, 7, 8, 9, 11 e 15 focam-se em eventos específicos, como falhas tecnológicas, resultados desportivos e desenvolvimentos económicos, mas não abordam a matéria em questão."
   }
  },
@@ -4531,14 +4537,20 @@
    },
    "expressoes": [],
    "cobertura": {
-    "n": 4,
-    "n7": 0,
+    "n": 5,
+    "n7": 1,
     "n7ant": 0,
     "dias": 60,
     "ref": "2026-12-15",
     "metodo": "palavras",
-    "ultima": "2026-11-21 12:00",
+    "ultima": "2026-12-15 10:39",
     "ultimas": [
+     {
+      "data": "2026-12-15",
+      "fonte": "Diário de Notícias da Madeira",
+      "titulo": "PS lamenta vítimas da sinistralidade rodoviária e pede reforço da prevenção",
+      "url": "https://www.dnoticias.pt/2026/12/15/516366-ps-lamenta-vitimas-da-sinistralidade-rodoviaria-e-pede-reforco-da-prevencao/"
+     },
      {
       "data": "2026-11-21",
       "fonte": "Notícias ao Minuto",
@@ -4550,15 +4562,15 @@
       "fonte": "Diário de Notícias da Madeira",
       "titulo": "Madeira reforça cooperação para reduzir sinistralidade rodoviária",
       "url": "https://www.dnoticias.pt/2026/11/12/512677-madeira-reforca-cooperacao-para-reduzir-sinistralidade-rodoviaria/"
-     },
-     {
-      "data": "2026-11-12",
-      "fonte": "Diário de Notícias da Madeira",
-      "titulo": "Madeira passa a integrar relatórios nacionais de sinistralidade rodoviária",
-      "url": "https://www.dnoticias.pt/2026/11/12/512665-madeira-passa-a-integrar-relatorios-nacionais-de-sinistralidade-rodoviaria/"
      }
     ],
     "todas": [
+     [
+      "2026-12-15 10:39",
+      "Diário de Notícias da Madeira",
+      "PS lamenta vítimas da sinistralidade rodoviária e pede reforço da prevenção",
+      "https://www.dnoticias.pt/2026/12/15/516366-ps-lamenta-vitimas-da-sinistralidade-rodoviaria-e-pede-reforco-da-prevencao/"
+     ],
      [
       "2026-11-21 12:00",
       "Notícias ao Minuto",
@@ -4594,7 +4606,7 @@
    "interveniente": "",
    "tipoLabel": "Comissão de Agricultura e Pescas · Reunião n.º 76 · Sala Senado",
    "resumo": "Audições urgentes sobre a Denominação de Origem Protegida do Azeite de Murça e a sua criação. Discussão de projetos de lei relacionados com a agricultura e a pesca.",
-   "ordemTrabalhos": "Informações.\n Parte I \n Audição conjunta com carácter de urgência à AOTAD – Associação dos Olivicultores de Trás-os-Montes e Alto Douro, APPITAD – Associação de Agricultores de Portugal, Cooperativa de Olivicultores de Valpaços e a Cooperativa Agrícola dos Olivicultores de Murça, a requerimento apresentado pelo GP do PSD «no âmbito do processo da DOP \"Azeite de Murça\"». \n – Associação de Olivicultores de Trás-os-Montes e Alto Douro (AOTAD), representada pelo secretário técnico, Eng. Emanuel Batista (Apresentação PPT)\n – Cooperativa Agrícola dos Olivicultores de Murça, representada pelo Presidente do Conselho de Administração, Dr. Francisco António Vilela Ribeiro.\n – Associação de Agricultores de Portugal (APPITAD), representada pelo Eng. Francisco Ataíde Pavão.\n Audição urgente do Diretor-Geral da Direção-Geral de Agricultura e Desenvolvimento Rural (DGADR), a requerimento do GP do CH , «sobre o processo de criação da Denominação de Origem Protegida (DOP) “Azeite de Murça”», a requerimento do GP do PSD «no âmbito do processo da DOP \"Azeite de Murça\"» e a requerimento do GP do PS «sobre o processo de criação da DOP “Azeite de Murça”». \n Parte II \n Aprovação das Atas n. os 69 e 70, de 29 e 30 de outubro.\n Discussão e votação na especialidade do Projeto de Lei n.º 236/XVII/1.ª (JPP) – Uso exclusivo de aguardente vínica com origem e produção na RDD na beneficiação do Vinho do Porto e do Moscatel do Douro, alterando o Decreto-Lei n.º 106/2025, de 15 de setembro (e propostas de alteração apresentadas pelo GP do PSD).\n Relatório da visita da Comissão de Agricultura e Pescas ao Instituto dos Vinhos do Douro e do Porto, I.P.(IVDP) – Delegação do Porto.\n Discussão e votação do requerimento apresentado pelo GP do CH para «Audição da Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM), da Cooperativa dos Armadores de Pesca do Barlavento, C.R.L. (Barlapescas) e da Associação de Armadores de Pesca de Sagres (AAPS), sobre a problemática da atividade aquícola no Algarve».\n Deliberação de escrutínio da COM(2026)0710 – COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Programa de trabalho da Comissão para 2027 União Europeia — pela defesa mútua; Parecer sectorial a ser enviado à CAE até 22/01/2027; Cabe ao GP do CH;\n Baixa à comissão na especialidade (definição de metodologia):\n– Proposta de Lei n.º 80/XVII/1.ª (GOV) – Proposta de lei que autoriza o Governo a estabelecer um regime de regularização das explorações pecuárias e atividades autónomas ou complementares de gestão de efluentes pecuários, ao abrigo do Novo Regime do Exercício da Atividade Pecuária.\n– Projeto de Resolução n.º 1349/XVII/2.ª (JPP) – Recomenda ao Governo a criação de um programa de apoio à regularização e à adequação ambiental das pequenas e médias explorações pecuárias.\n– Projeto de Resolução n.º 1356/XVII/2.ª (L) – Recomenda a valorização dos efluentes agropecuários para apoiar a transição energética.\n– Proposta de Lei n.º 73/XVII/1.ª (GOV) – Autoriza o Governo a alterar o Decreto-Lei n.º 35/2019, de 11 de março, que estabelece o regime sancionatório aplicável ao exercício da atividade da pesca comercial marítima.\n– Projeto de Resolução n.º 1357/XVII/2.ª (L) – Recomenda o apoio à modernização e digitalização do sistema nacional de controlo e vigilância das pescas.\n– Projeto de Resolução n.º 1358/XVII/2.ª (CH) – Pelo reforço dos meios humanos, materiais e operacionais da inspeção das pescas.\n Informação de baixa à comissão do Projeto de Resolução n.º 1396/XII/2.ª (L) – Recomenda a adoção de medidas de proteção e de controlo de população de animais errantes e de companhia. O GP do L indicou que pretende a sua discussão em Plenário\n Discussão e votação do Projeto de Voto n.º 862/XVII/2.ª (PAN) – De congratulação pelo 75.º aniversário da União Zoófila.\n Informação sobre iniciativas europeias:\n– COM/2026/0603 – Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO que estabelece medidas de gestão, de conservação e de controlo aplicáveis na área da Convenção da Organização das Pescarias do Atlântico Sudeste (SEAFO);\n– COM/2026/0608 – Proposta de REGULAMENTO DO CONSELHO que fixa, para 2027, e em alguns casos também para 2028 e 2029, em relação a determinadas unidades populacionais de peixe, as possibilidades de pesca aplicáveis nas águas da União e as aplicáveis, para os navios de pesca da União, em certas águas não União;\n– COM/2026/0701 – COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Visão 2040 para as Pescas e a Aquicultura;\n– JOIN/2026/0026 – Relatório conjunto sobre a execução da Estratégia de Segurança Marítima da União Europeia (ESM-UE).\n Outros assuntos.",
+   "ordemTrabalhos": "Informações.\n Parte I \n Audição conjunta com carácter de urgência à AOTAD – Associação dos Olivicultores de Trás-os-Montes e Alto Douro, APPITAD – Associação de Agricultores de Portugal, Cooperativa de Olivicultores de Valpaços e a Cooperativa Agrícola dos Olivicultores de Murça, a requerimento apresentado pelo GP do PSD «no âmbito do processo da DOP \"Azeite de Murça\"».\n – Associação de Olivicultores de Trás-os-Montes e Alto Douro (AOTAD), representada pelo secretário técnico, Eng. Emanuel Batista (Apresentação PPT).\n– Associação de Agricultores de Portugal (APPITAD), representada pelo Eng. Francisco Ataíde Pavão.\n- Cooperativa de Olivicultores de Valpaços, representada pelo Diretor Geral Dr. Nuno Henrique Veigas Carvalho.\n– Cooperativa Agrícola dos Olivicultores de Murça, representada pelo Presidente do Conselho de Administração, Dr. Francisco António Vilela Ribeiro.\n Audição urgente do Diretor-Geral da Direção-Geral de Agricultura e Desenvolvimento Rural (DGADR), Dr. José Eduardo Mendes Reis, a requerimento do GP do CH , «sobre o processo de criação da Denominação de Origem Protegida (DOP) “Azeite de Murça”», a requerimento do GP do PSD «no âmbito do processo da DOP \"Azeite de Murça\"» e a requerimento do GP do PS «sobre o processo de criação da DOP “Azeite de Murça”».\n Parte II \n Aprovação das Atas n. os 69 e 70, de 29 e 30 de outubro.\n Discussão e votação na especialidade do Projeto de Lei n.º 236/XVII/1.ª (JPP) – Uso exclusivo de aguardente vínica com origem e produção na RDD na beneficiação do Vinho do Porto e do Moscatel do Douro, alterando o Decreto-Lei n.º 106/2025, de 15 de setembro (e propostas de alteração apresentadas pelo GP do PSD).\n Relatório da visita da Comissão de Agricultura e Pescas ao Instituto dos Vinhos do Douro e do Porto, I.P.(IVDP) – Delegação do Porto.\n Discussão e votação do requerimento apresentado pelo GP do CH para «Audição da Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM), da Cooperativa dos Armadores de Pesca do Barlavento, C.R.L. (Barlapescas) e da Associação de Armadores de Pesca de Sagres (AAPS), sobre a problemática da atividade aquícola no Algarve».\n Deliberação de escrutínio da COM(2026)0710 – COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Programa de trabalho da Comissão para 2027 União Europeia — pela defesa mútua; Parecer sectorial a ser enviado à CAE até 22/01/2027; Cabe ao GP do CH;\n Baixa à comissão na especialidade (definição de metodologia):\n– Proposta de Lei n.º 80/XVII/1.ª (GOV) – Proposta de lei que autoriza o Governo a estabelecer um regime de regularização das explorações pecuárias e atividades autónomas ou complementares de gestão de efluentes pecuários, ao abrigo do Novo Regime do Exercício da Atividade Pecuária.\n– Projeto de Resolução n.º 1349/XVII/2.ª (JPP) – Recomenda ao Governo a criação de um programa de apoio à regularização e à adequação ambiental das pequenas e médias explorações pecuárias.\n– Projeto de Resolução n.º 1356/XVII/2.ª (L) – Recomenda a valorização dos efluentes agropecuários para apoiar a transição energética.\n– Proposta de Lei n.º 73/XVII/1.ª (GOV) – Autoriza o Governo a alterar o Decreto-Lei n.º 35/2019, de 11 de março, que estabelece o regime sancionatório aplicável ao exercício da atividade da pesca comercial marítima.\n– Projeto de Resolução n.º 1357/XVII/2.ª (L) – Recomenda o apoio à modernização e digitalização do sistema nacional de controlo e vigilância das pescas.\n– Projeto de Resolução n.º 1358/XVII/2.ª (CH) – Pelo reforço dos meios humanos, materiais e operacionais da inspeção das pescas.\n Informação de baixa à comissão do Projeto de Resolução n.º 1396/XII/2.ª (L) – Recomenda a adoção de medidas de proteção e de controlo de população de animais errantes e de companhia. O GP do L indicou que pretende a sua discussão em Plenário.\n Discussão e votação do Projeto de Voto n.º 862/XVII/2.ª (PAN) – De congratulação pelo 75.º aniversário da União Zoófila.\n Informação sobre iniciativas europeias:\n– COM/2026/0603 – Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO que estabelece medidas de gestão, de conservação e de controlo aplicáveis na área da Convenção da Organização das Pescarias do Atlântico Sudeste (SEAFO);\n– COM/2026/0608 – Proposta de REGULAMENTO DO CONSELHO que fixa, para 2027, e em alguns casos também para 2028 e 2029, em relação a determinadas unidades populacionais de peixe, as possibilidades de pesca aplicáveis nas águas da União e as aplicáveis, para os navios de pesca da União, em certas águas não União;\n– COM/2026/0701 – COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Visão 2040 para as Pescas e a Aquicultura;\n– JOIN/2026/0026 – Relatório conjunto sobre a execução da Estratégia de Segurança Marítima da União Europeia (ESM-UE).\n Outros assuntos.",
    "orgao": "Comissão de Agricultura e Pescas",
    "id_ar": 48964,
    "chave": "ar-48964",
@@ -5609,34 +5621,46 @@
     "Regulamento Resiliência Climática Europeia"
    ],
    "cobertura": {
-    "n": 69,
-    "n7": 7,
+    "n": 71,
+    "n7": 9,
     "n7ant": 10,
     "dias": 60,
     "ref": "2026-12-15",
     "metodo": "expressoes",
-    "ultima": "2026-12-14 19:24",
+    "ultima": "2026-12-15 11:52",
     "ultimas": [
+     {
+      "data": "2026-12-15",
+      "fonte": "El País",
+      "titulo": "El porcentaje de españoles que solo marca la casilla de la Iglesia en la declaración de la renta cae 11 puntos en 15 años",
+      "url": "https://elpais.com/sociedad/2026-12-15/el-porcentaje-de-espanoles-que-solo-marca-la-casilla-de-la-iglesia-en-la-declaracion-de-la-renta-cae-11-puntos-en-15-anos.html"
+     },
+     {
+      "data": "2026-12-15",
+      "fonte": "El País",
+      "titulo": "La nieve se retira a las cumbres en España: cada vez cae a cotas más altas y durante menos días",
+      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-15/la-nieve-se-retira-a-las-cumbres-en-espana-cada-vez-cae-a-cotas-mas-altas-y-durante-menos-dias.html"
+     },
      {
       "data": "2026-12-14",
       "fonte": "El País",
       "titulo": "España cae con honor ante la poderosa Noruega",
       "url": "https://elpais.com/deportes/2026-12-14/espana-cae-con-honor-ante-la-poderosa-noruega.html"
-     },
-     {
-      "data": "2026-12-14",
-      "fonte": "El País",
-      "titulo": "Rusia promete extender la tregua navideña al 24 y 25 de diciembre",
-      "url": "https://elpais.com/internacional/2026-12-14/rusia-promete-extender-la-tregua-navidena-al-24-y-25-de-diciembre.html"
-     },
-     {
-      "data": "2026-12-13",
-      "fonte": "La Vanguardia",
-      "titulo": "Italia vuelve a dejar a España sin el Mundial sub-17, el título prohibido",
-      "url": "https://www.lavanguardia.com/deportes/20261213/11707462/italia-vuelve-dejar-espana-mundial-sub-17-titulo-prohibido.html"
      }
     ],
     "todas": [
+     [
+      "2026-12-15 11:52",
+      "El País",
+      "El porcentaje de españoles que solo marca la casilla de la Iglesia en la declaración de la renta cae 11 puntos en 15 años",
+      "https://elpais.com/sociedad/2026-12-15/el-porcentaje-de-espanoles-que-solo-marca-la-casilla-de-la-iglesia-en-la-declaracion-de-la-renta-cae-11-puntos-en-15-anos.html"
+     ],
+     [
+      "2026-12-15 04:30",
+      "El País",
+      "La nieve se retira a las cumbres en España: cada vez cae a cotas más altas y durante menos días",
+      "https://elpais.com/clima-y-medio-ambiente/2026-12-15/la-nieve-se-retira-a-las-cumbres-en-espana-cada-vez-cae-a-cotas-mas-altas-y-durante-menos-dias.html"
+     ],
      [
       "2026-12-14 19:24",
       "El País",
@@ -5645,7 +5669,7 @@
      ],
      [
       "2026-12-14 19:10",
-      "El País",
+      "El País · Internacional",
       "Rusia promete extender la tregua navideña al 24 y 25 de diciembre",
       "https://elpais.com/internacional/2026-12-14/rusia-promete-extender-la-tregua-navidena-al-24-y-25-de-diciembre.html"
      ],
@@ -6088,34 +6112,52 @@
    ],
    "varrimento": "2026-12-16-48947-comiss-o-de-assuntos-constitucionais-direit",
    "cobertura": {
-    "n": 63,
-    "n7": 2,
+    "n": 66,
+    "n7": 5,
     "n7ant": 2,
     "dias": 60,
     "ref": "2026-12-15",
     "metodo": "palavras",
-    "ultima": "2026-12-14 19:15",
+    "ultima": "2026-12-15 12:42",
     "ultimas": [
      {
-      "data": "2026-12-14",
-      "fonte": "Lusa",
-      "titulo": "Habitação: Eurodeputada do BE queixa-se à Provedora de Justiça contra “ordens ilegais” de Moedas",
-      "url": "https://www.lusa.pt/article/48295784/habita%C3%A7%C3%A3o-eurodeputada-do-be-queixa-se-%C3%A0-provedora-de-justi%C3%A7a-contra-ordens-ilegais-de-moedas"
+      "data": "2026-12-15",
+      "fonte": "Jornal de Notícias",
+      "titulo": "Renata Cambra enviou queixa à provedora de Justiça sobre restrições ao direito de reunião em Lisboa",
+      "url": "https://www.jn.pt/nacional/artigo/renata-cambra-enviou-queixa-a-provedora-de-justica-sobre-restricoes-ao-direito-de-reuniao-em-lisboa/18159114"
      },
      {
-      "data": "2026-12-09",
-      "fonte": "Açoriano Oriental",
-      "titulo": "Sem-abrigo e administração pública são prioridades de plano da Provedora para 2027-2028",
-      "url": "https://www.acorianooriental.pt/noticia/sem-abrigo-e-administracao-publica-sao-prioridades-de-plano-da-provedora-para-2027-2028-382770"
+      "data": "2026-12-15",
+      "fonte": "RTP Notícias",
+      "titulo": "Ativista enviou queixa à provedora de Justiça sobre restrições ao direito de reunião em Lisboa",
+      "url": "https://www.rtp.pt/noticias/pais/ativista-enviou-queixa-a-provedora-de-justica-sobre-restricoes-ao-direito-de-reuniao-em-lisboa_n1785600"
      },
      {
-      "data": "2026-12-05",
-      "fonte": "Público",
-      "titulo": "Habitação: Provedoria pede ao Governo concretização de Fundo de Emergência e bolsa de alojamento temporário",
-      "url": "https://www.publico.pt/2026/12/05/sociedade/noticia/habitacao-provedoria-pede-governo-concretizacao-fundo-emergencia-bolsa-alojamento-temporario-2197338"
+      "data": "2026-12-15",
+      "fonte": "Executive Digest",
+      "titulo": "Habitação: Ativista enviou queixa à provedora de Justiça sobre restrições ao direito de reunião em Lisboa",
+      "url": "https://executivedigest.sapo.pt/habitacao-ativista-enviou-queixa-a-provedora-de-justica-sobre-restricoes-ao-direito-de-reuniao-em-lisboa/"
      }
     ],
     "todas": [
+     [
+      "2026-12-15 12:42",
+      "Jornal de Notícias",
+      "Renata Cambra enviou queixa à provedora de Justiça sobre restrições ao direito de reunião em Lisboa",
+      "https://www.jn.pt/nacional/artigo/renata-cambra-enviou-queixa-a-provedora-de-justica-sobre-restricoes-ao-direito-de-reuniao-em-lisboa/18159114"
+     ],
+     [
+      "2026-12-15 12:41",
+      "RTP Notícias",
+      "Ativista enviou queixa à provedora de Justiça sobre restrições ao direito de reunião em Lisboa",
+      "https://www.rtp.pt/noticias/pais/ativista-enviou-queixa-a-provedora-de-justica-sobre-restricoes-ao-direito-de-reuniao-em-lisboa_n1785600"
+     ],
+     [
+      "2026-12-15 11:10",
+      "Executive Digest",
+      "Habitação: Ativista enviou queixa à provedora de Justiça sobre restrições ao direito de reunião em Lisboa",
+      "https://executivedigest.sapo.pt/habitacao-ativista-enviou-queixa-a-provedora-de-justica-sobre-restricoes-ao-direito-de-reuniao-em-lisboa/"
+     ],
      [
       "2026-12-14 19:15",
       "Lusa",
@@ -6572,7 +6614,7 @@
    "interveniente": "",
    "tipoLabel": "Comissão de Economia e Coesão Territorial · Reunião n.º 58 · Sala 10",
    "resumo": "A Comissão debate a revisão do regime jurídico dos jogos e apostas online, com foco no reforço do combate ao jogo ilegal e na proteção dos jogadores. É solicitada uma audição conjunta sobre a regulação do jogo e a prevenção de comportamentos aditivos.",
-   "ordemTrabalhos": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 73, de 9 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover:\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores:\n - COM(2026)710 - COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Programa de trabalho da Comissão para 2027 União Europeia — pela defesa mútua;\nRelator – GP PS\n - COM(2026)1100 - Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à promoção de práticas comerciais leais das empresas face aos consumidores no mercado único fora de linha e digital, e que revoga a Diretiva 2005/29/CE (Regulamento Equidade Digital);\nRelator – GP PSD\n - COM(2026)1120 - Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à cooperação entre as autoridades nacionais e a Comissão na aplicação da legislação de proteção dos consumidores na União, que altera a Diretiva (UE) 2019/1937 e os Regulamentos (CE) n.º 261/2004, (CE) n.º 1107/2006, (CE) n.º 1008/2008, (UE) n.º 1177/2010, (UE) n.º 181/2011, (UE) n.º 1024/2012, (UE) 2018/302 e (UE) 2021/782 e que revoga o Regulamento (UE) 2017/2394;\nRelator – GP CH\n Apreciação e votação das notas de admissibilidade das seguintes petições:\n - Petição nº 284/XVII/2.ª - Fiscalização da instalação de equipamentos de climatização — certificação dos técnicos e registos das intervenções (1 assinatura);\n - Petição nº 280/XVII/2.ª - Fim ao financiamento do jogo pelo Contribuinte (72 assinaturas);\n Apreciação e votação na especialidade do Projeto de Resolução n.º 1080/XVII/1.ª(PSD) - Recomenda ao Governo que promova a revisão do Regime Jurídico dos Jogos e Apostas Online, reforçando os instrumentos de combate ao jogo ilegal, a proteção dos jogadores e a identificação da oferta legalmente autorizada ;\n Apreciação e votação do requerimento apresentado pelo Grupo Parlamentar do PS, para audição conjunta do Ministro da Economia e da Coesão Territorial e da Ministra da Saúde “sobre a regulação do jogo online, o combate ao jogo ilegal e a prevenção dos comportamentos aditivos”, em conjunto com a Comissão de Saúde;\n Outros assuntos.",
+   "ordemTrabalhos": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 73, de 9 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover:\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores:\n - COM(2026)710 - COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Programa de trabalho da Comissão para 2027 União Europeia — pela defesa mútua;\nRelator – GP PS\n - COM(2026)1100 - Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à promoção de práticas comerciais leais das empresas face aos consumidores no mercado único fora de linha e digital, e que revoga a Diretiva 2005/29/CE (Regulamento Equidade Digital);\nRelator – GP PSD\n - COM(2026)1120 - Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à cooperação entre as autoridades nacionais e a Comissão na aplicação da legislação de proteção dos consumidores na União, que altera a Diretiva (UE) 2019/1937 e os Regulamentos (CE) n.º 261/2004, (CE) n.º 1107/2006, (CE) n.º 1008/2008, (UE) n.º 1177/2010, (UE) n.º 181/2011, (UE) n.º 1024/2012, (UE) 2018/302 e (UE) 2021/782 e que revoga o Regulamento (UE) 2017/2394;\nRelator – GP CH\n Apreciação e votação das notas de admissibilidade das seguintes petições:\n - Petição n.º 284/XVII/2.ª - Fiscalização da instalação de equipamentos de climatização — certificação dos técnicos e registos das intervenções (1 assinatura);\n - Petição n.º 280/XVII/2.ª - Fim ao financiamento do jogo pelo Contribuinte (72 assinaturas);\n Apreciação e votação na especialidade do Projeto de Resolução n.º 1080/XVII/1.ª(PSD) - Recomenda ao Governo que promova a revisão do Regime Jurídico dos Jogos e Apostas Online, reforçando os instrumentos de combate ao jogo ilegal, a proteção dos jogadores e a identificação da oferta legalmente autorizada ;\n Apreciação e votação do requerimento apresentado pelo Grupo Parlamentar do PS, para audição conjunta do Ministro da Economia e da Coesão Territorial e da Ministra da Saúde “sobre a regulação do jogo online, o combate ao jogo ilegal e a prevenção dos comportamentos aditivos”, em conjunto com a Comissão de Saúde;\n Outros assuntos.",
    "orgao": "Comissão de Economia e Coesão Territorial",
    "id_ar": 48968,
    "chave": "ar-48968",
@@ -6685,7 +6727,8 @@
      ]
     ]
    },
-   "varrimento": "2026-12-16-48968-regulamenta-o-do-jogo-online-e-combate-ao-j"
+   "varrimento": "2026-12-16-48968-regulamenta-o-do-jogo-online-e-combate-ao-j",
+   "alterado": "2026-12-15"
   },
   {
    "tema": "Ação Climática e Arborização Urbana",
@@ -7074,34 +7117,64 @@
     ]
    },
    "cobertura": {
-    "n": 1045,
-    "n7": 121,
+    "n": 1049,
+    "n7": 125,
     "n7ant": 104,
     "dias": 60,
     "ref": "2026-12-15",
     "metodo": "palavras",
-    "ultima": "2026-12-14 18:42",
+    "ultima": "2026-12-15 11:04",
     "ultimas": [
      {
-      "data": "2026-12-14",
-      "fonte": "Executive Digest",
-      "titulo": "Orçamento e Plano de Investimentos da Madeira para 2027 aprovados pela maioria PSD/CDS-PP",
-      "url": "https://executivedigest.sapo.pt/orcamento-e-plano-de-investimentos-da-madeira-para-2027-aprovados-pela-maioria-psd-cds-pp/"
+      "data": "2026-12-15",
+      "fonte": "Açoriano Oriental",
+      "titulo": "Paulo Moniz quer informações sobre Mecanismo de Continuidade Territorial",
+      "url": "https://www.acorianooriental.pt/noticia/paulo-moniz-quer-informacoes-sobre-mecanismo-de-continuidade-territorial-382929"
      },
      {
-      "data": "2026-12-14",
-      "fonte": "Diário de Notícias da Madeira",
-      "titulo": "Porto Santo separa JPP do PSD e do Governo",
-      "url": "https://www.dnoticias.pt/2026/12/14/516296-porto-santo-separa-jpp-do-psd-e-do-governo/"
+      "data": "2026-12-15",
+      "fonte": "RTP Notícias",
+      "titulo": "Governo tem de cumprir OE e cabe ao PR decidir sobre apreciação, alerta Jorge Miranda",
+      "url": "https://www.rtp.pt/noticias/economia/governo-tem-de-cumprir-oe-e-cabe-ao-pr-decidir-sobre-apreciacao-alerta-jorge-miranda_n1785544"
      },
      {
-      "data": "2026-12-14",
-      "fonte": "Notícias ao Minuto",
-      "titulo": "PSD de Salvaterra alerta para impacto visual de contentores junto ao Tejo",
-      "url": "https://www.noticiasaominuto.com/pais/3099384/psd-de-salvaterra-alerta-para-impacto-visual-de-contentores-junto-ao-tejo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+      "data": "2026-12-15",
+      "fonte": "ECO",
+      "titulo": "Marques Mendes na FPF? “Pode sempre acrescentar algo”, responde ministra do Desporto",
+      "url": "https://eco.sapo.pt/2026/12/15/marques-mendes-na-fpf-pode-sempre-acrescentar-algo-responde-ministra-do-desporto/"
      }
     ],
     "todas": [
+     [
+      "2026-12-15 11:04",
+      "Açoriano Oriental",
+      "Paulo Moniz quer informações sobre Mecanismo de Continuidade Territorial",
+      "https://www.acorianooriental.pt/noticia/paulo-moniz-quer-informacoes-sobre-mecanismo-de-continuidade-territorial-382929"
+     ],
+     [
+      "2026-12-15 08:06",
+      "RTP Notícias",
+      "Governo tem de cumprir OE e cabe ao PR decidir sobre apreciação, alerta Jorge Miranda",
+      "https://www.rtp.pt/noticias/economia/governo-tem-de-cumprir-oe-e-cabe-ao-pr-decidir-sobre-apreciacao-alerta-jorge-miranda_n1785544"
+     ],
+     [
+      "2026-12-15 07:04",
+      "ECO",
+      "Marques Mendes na FPF? “Pode sempre acrescentar algo”, responde ministra do Desporto",
+      "https://eco.sapo.pt/2026/12/15/marques-mendes-na-fpf-pode-sempre-acrescentar-algo-responde-ministra-do-desporto/"
+     ],
+     [
+      "2026-12-15 06:06",
+      "Público",
+      "Com 2026 a terminar, PS lidera sondagens com Chega e PSD a disputarem segundo lugar",
+      "https://www.publico.pt/primeira-hora/noticia/2198179"
+     ],
+     [
+      "2026-12-14 19:10",
+      "Observador",
+      "Orçamento UE. Eurodeputados de PS e PSD ameaçam voto contra",
+      "https://observador.pt/2026/12/14/eurodeputados-do-ps-e-do-psd-nao-dao-voto-garantido-ao-orcamento-da-ue-se-regioes-ultraperifericas-nao-forem-protegidas/"
+     ],
      [
       "2026-12-14 18:42",
       "Executive Digest",
@@ -7137,12 +7210,6 @@
       "Público",
       "Até os serviços da AR tiveram dúvidas sobre fim do IRS de 10% nas rendas, mas PSD rejeitou clarificação",
       "https://www.publico.pt/2026/12/14/politica/noticia/ate-servicos-ar-duvidas-fim-irs-10-rendas-psd-rejeitou-clarificacao-2198181"
-     ],
-     [
-      "2026-12-14 06:37",
-      "Público",
-      "Com 2026 a terminar, PS lidera sondagens com Chega e PSD a disputarem segundo lugar",
-      "https://www.publico.pt/2026/12/14/politica/noticia/2026-terminar-ps-lidera-sondagens-chega-psd-disputarem-segundo-lugar-2198179"
      ],
      [
       "2026-12-14 04:31",
@@ -9477,30 +9544,6 @@
       "RTP Notícias",
       "OE2027. PSD acusa oposição de \"ingerência no poder executivo\" e rejeita postura de vitimização",
       "https://www.rtp.pt/noticias/politica/oe2027-psd-acusa-oposicao-de-ingerencia-no-poder-executivo-e-rejeita-postura-de-vitimizacao_n1780893"
-     ],
-     [
-      "2026-11-22 12:01",
-      "Observador",
-      "12h. Rendas. PSD acusa PS e Chega de aumentar impostos",
-      "https://observador.pt/programas/noticiario/as-noticias-das-12h-2504/"
-     ],
-     [
-      "2026-11-22 11:22",
-      "Observador",
-      "Ventura atira o PSD para a bancada e quer duelo só com o PS",
-      "https://observador.pt/programas/e-o-vencedor-e/ventura-atira-o-psd-para-a-bancada-e-quer-duelo-so-com-o-ps/"
-     ],
-     [
-      "2026-11-22 09:00",
-      "Renascença",
-      "Chega em busca do eleitorado que \"ainda falha\". Bruno Nunes aponta à \"parte mais à direita do PSD\"",
-      "https://rr.pt/noticia/politica/2026/11/22/chega-em-busca-do-eleitorado-que-ainda-falha-bruno-nunes-aponta-a-parte-mais-a-direita-do-psd/494596/"
-     ],
-     [
-      "2026-11-22 03:16",
-      "Observador",
-      "4h. Congresso do Chega. Partido de André Ventura atira ao PSD com vista a liderar a direita",
-      "https://observador.pt/programas/noticiario/as-noticias-das-4h-2466/"
      ]
     ]
    },
@@ -10104,6 +10147,46 @@
    }
   },
   {
+   "tema": "Comissão de Orçamento, Finanças e Administração Pública",
+   "data": "2026-12-15",
+   "hora": "10h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Orçamento, Finanças e Administração Pública · Reunião n.º 4 · Auditório António de Almeida Santos",
+   "resumo": "Workshop sobre Benefícios Fiscais 2.º dia",
+   "ordemTrabalhos": "Workshop sobre Benefícios Fiscais 2.º dia",
+   "orgao": "Comissão de Orçamento, Finanças e Administração Pública",
+   "id_ar": 49012,
+   "chave": "ar-49012",
+   "dataLabel": "terça, 15 dez",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/5COFAP/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-15",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-15",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
    "tema": "Visitas guiadas ao Palácio de São Bento",
    "data": "2026-12-15",
    "hora": "10h00",
@@ -10187,14 +10270,20 @@
     "Regime Jurídico dos Inquéritos Parlamentares"
    ],
    "cobertura": {
-    "n": 83,
-    "n7": 7,
+    "n": 84,
+    "n7": 8,
     "n7ant": 12,
     "dias": 60,
     "ref": "2026-12-15",
     "metodo": "expressoes",
-    "ultima": "2026-12-12 15:16",
+    "ultima": "2026-12-15 11:47",
     "ultimas": [
+     {
+      "data": "2026-12-15",
+      "fonte": "La Vanguardia",
+      "titulo": "Los jueces de la CPI piden a Europa “una solución bancaria” ante las sanciones de Trump",
+      "url": "https://www.lavanguardia.com/internacional/20261215/11708957/jueces-cpi-piden-europa-solucion-bancaria-sanciones-trump-smr.html"
+     },
      {
       "data": "2026-12-12",
       "fonte": "Observador",
@@ -10206,15 +10295,15 @@
       "fonte": "Observador",
       "titulo": "\"Todos foram avisados mas ninguém sabia.\" Trabalhadores do INEM deixam críticas ao poder político na reta final da CPI",
       "url": "https://observador.pt/2026/12/12/todos-foram-avisados-mas-ninguem-sabia-trabalhadores-do-inem-fazem-duras-criticas-ao-poder-politico-na-reta-final-da-cpi/"
-     },
-     {
-      "data": "2026-12-11",
-      "fonte": "ECO",
-      "titulo": "“Demitir-me? Isso não vai acontecer”, responde ministra da Saúde",
-      "url": "https://eco.sapo.pt/2026/12/11/demitir-me-isso-nao-vai-acontecer-responde-ministra-da-saude/"
      }
     ],
     "todas": [
+     [
+      "2026-12-15 11:47",
+      "La Vanguardia",
+      "Los jueces de la CPI piden a Europa “una solución bancaria” ante las sanciones de Trump",
+      "https://www.lavanguardia.com/internacional/20261215/11708957/jueces-cpi-piden-europa-solucion-bancaria-sanciones-trump-smr.html"
+     ],
      [
       "2026-12-12 15:16",
       "Observador",
@@ -10748,34 +10837,46 @@
     }
    ],
    "cobertura": {
-    "n": 11,
-    "n7": 2,
+    "n": 13,
+    "n7": 4,
     "n7ant": 1,
     "dias": 60,
     "ref": "2026-12-15",
     "metodo": "palavras",
-    "ultima": "2026-12-11 17:22",
+    "ultima": "2026-12-15 07:02",
     "ultimas": [
+     {
+      "data": "2026-12-15",
+      "fonte": "RTP Notícias",
+      "titulo": "UE cria programa para alargar participação do Canadá no programa Erasmus+",
+      "url": "https://www.rtp.pt/noticias/mundo/ue-cria-programa-para-alargar-participacao-do-canada-no-programa-erasmus_n1785527"
+     },
+     {
+      "data": "2026-12-15",
+      "fonte": "Notícias ao Minuto",
+      "titulo": "UE cria programa para alargar participação do Canadá no programa Erasmus+",
+      "url": "https://www.noticiasaominuto.com/mundo/3099668/ue-cria-programa-para-alargar-participacao-do-canada-no-programa-erasmus-#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     },
      {
       "data": "2026-12-11",
       "fonte": "ECO",
       "titulo": "Bruxelas dá a Portugal margem orçamental para despesa com energia",
       "url": "https://eco.sapo.pt/2026/12/11/bruxelas-da-a-portugal-margem-orcamental-para-despesa-com-energia/"
-     },
-     {
-      "data": "2026-12-09",
-      "fonte": "ECO",
-      "titulo": "Portugueses querem uma UE mais autónoma, mas preferem que sejam os 27 a financiá-la",
-      "url": "https://eco.sapo.pt/2026/12/09/portugueses-querem-uma-ue-mais-autonoma-mas-preferem-que-sejam-os-27-a-financia-la/"
-     },
-     {
-      "data": "2026-12-03",
-      "fonte": "Público",
-      "titulo": "União Europeia terá papel reforçado no novo Conceito Estratégico de Defesa Nacional",
-      "url": "https://www.publico.pt/2026/12/03/politica/noticia/uniao-europeia-tera-papel-reforcado-novo-conceito-estrategico-defesa-nacional-2197161"
      }
     ],
     "todas": [
+     [
+      "2026-12-15 07:02",
+      "RTP Notícias",
+      "UE cria programa para alargar participação do Canadá no programa Erasmus+",
+      "https://www.rtp.pt/noticias/mundo/ue-cria-programa-para-alargar-participacao-do-canada-no-programa-erasmus_n1785527"
+     ],
+     [
+      "2026-12-15 06:21",
+      "Notícias ao Minuto",
+      "UE cria programa para alargar participação do Canadá no programa Erasmus+",
+      "https://www.noticiasaominuto.com/mundo/3099668/ue-cria-programa-para-alargar-participacao-do-canada-no-programa-erasmus-#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
      [
       "2026-12-11 17:22",
       "ECO",
@@ -11250,14 +11351,20 @@
    ],
    "novo": "2026-12-12",
    "cobertura": {
-    "n": 24,
-    "n7": 11,
+    "n": 25,
+    "n7": 12,
     "n7ant": 2,
     "dias": 60,
     "ref": "2026-12-15",
     "metodo": "palavras",
-    "ultima": "2026-12-09 19:32",
+    "ultima": "2026-12-15 07:23",
     "ultimas": [
+     {
+      "data": "2026-12-15",
+      "fonte": "Observador",
+      "titulo": "Mais de 40% dos portugueses veem benefícios e riscos na IA",
+      "url": "https://observador.pt/2026/12/15/mais-de-40-dos-portugueses-reconhecem-beneficios-e-riscos-elevados-da-ia/"
+     },
      {
       "data": "2026-12-09",
       "fonte": "RTP Notícias",
@@ -11269,15 +11376,15 @@
       "fonte": "Expresso",
       "titulo": "Conselho Nacional de Educação sublinha que a qualidade das aprendizagens é o ”grande desafio” da próxima década",
       "url": "https://expresso.pt/educacao/2026-12-09-conselho-nacional-de-educacao-sublinha-que-a-qualidade-das-aprendizagens-e-o-grande-desafio-da-proxima-decada-09f665f0-1"
-     },
-     {
-      "data": "2026-12-09",
-      "fonte": "Observador",
-      "titulo": "8h. Integração de alunos estrangeiros não acompanha evolução",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2602/"
      }
     ],
     "todas": [
+     [
+      "2026-12-15 07:23",
+      "Observador",
+      "Mais de 40% dos portugueses veem benefícios e riscos na IA",
+      "https://observador.pt/2026/12/15/mais-de-40-dos-portugueses-reconhecem-beneficios-e-riscos-elevados-da-ia/"
+     ],
      [
       "2026-12-09 19:32",
       "RTP Notícias",
@@ -11644,7 +11751,7 @@
   {
    "tema": "Grupo de Trabalho – Acesso de estrangeiros não residentes ao SNS",
    "data": "2026-12-15",
-   "hora": "16h00",
+   "hora": "15h30",
    "interveniente": "",
    "tipoLabel": "Grupo de Trabalho · Reunião n.º 1 · Sala 10",
    "resumo": "1. Definição da metodologia dos trabalhos.\n 2. Outros assuntos.",
@@ -11740,7 +11847,7 @@
   {
    "tema": "Audição do Secretário de Estado do Tesouro e das Finanças e Secretário de Estado do Orçamento",
    "data": "2026-12-15",
-   "hora": "18h30",
+   "hora": "18h15",
    "interveniente": "",
    "tipoLabel": "Comissão de Orçamento, Finanças e Administração Pública · Reunião n.º 152 · Sala 1",
    "resumo": "Audição sobre as responsabilidades financeiras do Estado na construção do Novo Hospital Central e Universitário da Madeira. Discussão sobre financiamento, custos e alocação orçamental.",
@@ -12150,14 +12257,20 @@
     "Estatuto da Ordem dos Nutricionistas"
    ],
    "cobertura": {
-    "n": 75,
-    "n7": 2,
+    "n": 76,
+    "n7": 3,
     "n7ant": 2,
     "dias": 60,
     "ref": "2026-12-15",
     "metodo": "expressoes",
-    "ultima": "2026-12-12 17:59",
+    "ultima": "2026-12-15 06:44",
     "ultimas": [
+     {
+      "data": "2026-12-15",
+      "fonte": "Healthnews",
+      "titulo": "Curso de Geriatria da SRCOM é finalista de prémio de envelhecimento saudável",
+      "url": "https://healthnews.pt/2026/12/15/curso-de-geriatria-da-srcom-e-finalista-de-premio-de-envelhecimento-saudavel/#utm_source=rss&utm_medium=rss&utm_campaign=curso-de-geriatria-da-srcom-e-finalista-de-premio-de-envelhecimento-saudavel"
+     },
      {
       "data": "2026-12-12",
       "fonte": "Público",
@@ -12169,15 +12282,15 @@
       "fonte": "Observador",
       "titulo": "17h. Apostas. Hugo Soares assume responsabilidade da mudança",
       "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2357/"
-     },
-     {
-      "data": "2026-12-03",
-      "fonte": "RTP Notícias",
-      "titulo": "14h Ordem dos Médicos mostra-se preocupada com a escassez de radiologistas no SNS",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/14h-ordem-dos-medicos-mostra-se-preocupada-com-a-escassez-de-radiologistas-no-sns_a1_1783170"
      }
     ],
     "todas": [
+     [
+      "2026-12-15 06:44",
+      "Healthnews",
+      "Curso de Geriatria da SRCOM é finalista de prémio de envelhecimento saudável",
+      "https://healthnews.pt/2026/12/15/curso-de-geriatria-da-srcom-e-finalista-de-premio-de-envelhecimento-saudavel/#utm_source=rss&utm_medium=rss&utm_campaign=curso-de-geriatria-da-srcom-e-finalista-de-premio-de-envelhecimento-saudavel"
+     ],
      [
       "2026-12-12 17:59",
       "Público",
@@ -12854,49 +12967,6 @@
    }
   },
   {
-   "tema": "Comissão de Trabalho, Segurança Social e Inclusão",
-   "data": "2026-12-16",
-   "hora": "11h30",
-   "interveniente": "",
-   "tipoLabel": "Comissão de Trabalho, Segurança Social e Inclusão · Reunião n.º 82 · Sala 8",
-   "resumo": "1. Apreciação e votação da ata da reunião n.º 80, de 9 de dezembro de 2026;\n 2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios",
-   "ordemTrabalhos": "1. Apreciação e votação da ata da reunião n.º 80, de 9 de dezembro de 2026;\n 2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n - Projeto de Lei n.º 489/XVII/1.ª (L) - Estabelece o dever de o Governo proceder ao levantamento e divulgação anual e atempada dos dados referentes a creches e a amas do Instituto de Segurança Social ;\n    Relatora : Deputada Mariana Leitão (IL)\n - Projeto de Lei n.º 621/XVII/1.ª (PAN) ­- Aprova o regime de faltas justificadas ao trabalho por motivo de morte ou assistência a animal de companhia ;\n    Relatora: Deputada Catarina Salgueiro (CH)\n - Projeto de Lei n.º 684/XVII/1.ª (JPP) - Estabelece um regime especial de antecipação da idade de acesso à pensão de velhice e de aposentação para residentes nas Regiões Autónomas dos Açores e da Madeira ;\n    Relator: Deputado Francisco José Martins (PSD)\n - Projeto de Lei n.º 819/XVII/2.ª (PCP) — Aprova medidas de valorização e universalidade do abono de família e de valorização do abono pré-natal ;\n    Relatora: Deputada Dália Miranda (PS)\n 4. Discussão e votação na especialidade da Apreciação Parlamentar n.º 18/XVII/1.ª (L, PCP e BE) — Decreto-Lei n.º 166/2026, de 13 de agosto “No uso da autorização legislativa concedida pela Lei n.º 36/2026, de 27 de julho, cria a prestação social única no âmbito do subsistema de solidariedade” e respetivas propostas de alteração;\n 5. Discussão e votação, na especialidade, do Projeto de Resolução n.º 1351/XVII/2.ª (PSD) - Pelo reforço dos rendimentos, com enfoque no salário mínimo e no salário médio ;\n 6. Discussão e votação, nos termos dos n.ºs 8 e 9 do artigo 75.º do RAR, do Projeto de Voto n.º 849/XVII/2.ª (CH) - De saudação pelo Dia Internacional das Pessoas com Deficiência ;\n 7. Discussão e votação da admissibilidade da Petição n.º 272/XVII/2.ª — Pela falta justificada e remunerada para todos os trabalhadores que queiram votar em dia de eleições e/ou referendos , da iniciativa de Daniel Alexandre Lopes Resende, com 285 assinaturas;\n  Relator: Grupo Parlamentar do PSD\n 8. Discussão e votação dos relatórios sobre as seguintes petições:\n - Petição n.º 201/XVII/1.ª — Baixa Médica a 100% para Doentes Oncológicos - Justiça Social , da iniciativa de Cristina José Guedelha Morais e outros (123 assinaturas);\n   Relatora: Deputada Isabel Mendes Lopes (L)\n - Petição n.º 236/XVII/2.ª - Revisão do Artigo 166º-A do Código do Trabalho (Teletrabalho) , da iniciativa de Marisa Sofia Lopes Teixeira e outros (114 assinaturas);\n    Relator: Deputado Fabian Figueiredo (BE)\n 9. Outros assuntos.",
-   "orgao": "Comissão de Trabalho, Segurança Social e Inclusão",
-   "id_ar": 48967,
-   "chave": "ar-48967",
-   "dataLabel": "quarta, 16 dez",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "uo": [
-    "DAPL"
-   ],
-   "pertinencia": "Registo",
-   "criterio": [
-    "«autorização legislativa» (DAPL)",
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "periodo": "Manhã",
-   "ligacoes": [
-    {
-     "titulo": "Agenda parlamentar",
-     "url": "https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx"
-    }
-   ],
-   "cobertura": {
-    "n": 0,
-    "n7": 0,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-12-15",
-    "metodo": "palavras",
-    "ultima": "",
-    "ultimas": [],
-    "todas": []
-   },
-   "alterado": "2026-12-15"
-  },
-  {
    "tema": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
    "data": "2026-12-16",
    "hora": "11h30",
@@ -12925,6 +12995,51 @@
     {
      "titulo": "Agenda parlamentar",
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/2CNECP/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-15",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-15",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Comissão de Trabalho, Segurança Social e Inclusão",
+   "data": "2026-12-16",
+   "hora": "11h30",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Trabalho, Segurança Social e Inclusão · Reunião n.º 82 · Sala 8",
+   "resumo": "1. Apreciação e votação da ata da reunião n.º 80, de 9 de dezembro de 2026;\n2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios ",
+   "ordemTrabalhos": "1. Apreciação e votação da ata da reunião n.º 80, de 9 de dezembro de 2026;\n2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n   Projeto de Lei n.º 367/XVII/1.ª (BE) — Reforça os direitos laborais para o trabalho doméstico remunerado e integra o regime jurídico do trabalho doméstico no Código do Trabalho (24.ª Alteração ao Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de    fevereiro) ;\n  Relator: Deputado Alfredo Maia (PCP)\n Projeto de Lei n.º 489/XVII/1.ª (L) - Estabelece o dever de o Governo proceder ao levantamento e divulgação anual e atempada dos dados referentes a creches e a amas do Instituto de Segurança Social ;\n Relatora : Deputada Mariana Leitão (IL)\n Projeto de Lei n.º 621/XVII/1.ª (PAN) ­- Aprova o regime de faltas justificadas ao trabalho por motivo de morte ou assistência a animal de companhia ;\n Relatora: Deputada Catarina Salgueiro (CH)\n Projeto de Lei n.º 684/XVII/1.ª (JPP) - Estabelece um regime especial de antecipação da idade de acesso à pensão de velhice e de aposentação para residentes nas Regiões Autónomas dos Açores e da Madeira ;\n Relator: Deputado Francisco José Martins (PSD)\n Projeto de Lei n.º 819/XVII/2.ª (PCP) — Aprova medidas de valorização e universalidade do abono de família e de valorização do abono pré-natal ;\n Relatora: Deputada Dália Miranda (PS)\n 4. Discussão e votação na especialidade da Apreciação Parlamentar n.º 18/XVII/1.ª (L, PCP e BE) — Decreto-Lei n.º 166/2026, de 13 de agosto “No uso da autorização legislativa concedida pela Lei n.º 36/2026, de 27 de julho, cria a prestação social única no âmbito do subsistema de solidariedade” e respetivas propostas de alteração;\n 5. Discussão e votação, na especialidade, do Projeto de Resolução n.º 1351/XVII/2.ª (PSD) - Pelo reforço dos rendimentos, com enfoque no salário mínimo e no salário médio ;\n6. Fixação da redação final, nos termos do artigo 156.º do RAR, do texto relativo ao Projeto de Resolução n.º 1300/XVII/2.ª (BE) — Aumento das pensões através da incorporação do suplemento extraordinário ;\n7. Discussão e votação, nos termos dos n.ºs 8 e 9 do artigo 75.º do RAR, do Projeto de Voto n.º 849/XVII/2.ª (CH) - De saudação pelo Dia Internacional das Pessoas com Deficiência ;\n8. Discussão e votação da admissibilidade da Petição n.º 272/XVII/2.ª — Pela falta justificada e remunerada para todos os trabalhadores que queiram votar em dia de eleições e/ou referendos , da iniciativa de Daniel Alexandre Lopes Resende, com 285 assinaturas;\n Relator: Grupo Parlamentar do PSD\n 9. Discussão e votação dos relatórios sobre as seguintes petições:\n Petição n.º 201/XVII/1.ª — Baixa Médica a 100% para Doentes Oncológicos - Justiça Social , da iniciativa de Cristina José Guedelha Morais e outros (123 assinaturas\n Relatora: Deputada Isabel Mendes Lopes (L)\n Petição n.º 236/XVII/2.ª - Revisão do Artigo 166º-A do Código do Trabalho (Teletrabalho) , da iniciativa de Marisa Sofia Lopes Teixeira e outros (114 assinaturas);\n Relator: Deputado Fabian Figueiredo (BE)\n 10. Outros assuntos.",
+   "orgao": "Comissão de Trabalho, Segurança Social e Inclusão",
+   "id_ar": 49015,
+   "chave": "ar-49015",
+   "dataLabel": "quarta, 16 dez",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "DAPL",
+    "UPE"
+   ],
+   "pertinencia": "Registo",
+   "criterio": [
+    "«autorização legislativa» (DAPL)",
+    "«pensões» (UPE)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx"
     }
    ],
    "novo": "2026-12-15",
@@ -13242,7 +13357,7 @@
    "data": "2026-12-16",
    "hora": "14h30",
    "interveniente": "",
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 2",
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 2 · Sala 4",
    "resumo": "1 – Ponto de situação dos trabalhos.\n 2 – Outros assuntos.",
    "ordemTrabalhos": "1 – Ponto de situação dos trabalhos.\n 2 – Outros assuntos.",
    "orgao": "Grupo de Trabalho sobre o Montado Nacional",
@@ -13712,6 +13827,41 @@
    ],
    "periodo": "Tarde",
    "ligacoes": [],
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-15",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Audiências do Grupo Parlamentar do CH",
+   "data": "2026-12-16",
+   "hora": "17h00",
+   "interveniente": "",
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "17h00 – Representantes da Emb. China",
+   "ordemTrabalhos": "17h00 – Representantes da Emb. China",
+   "orgao": "Audiências do Grupo Parlamentar do CH",
+   "id_ar": 49013,
+   "chave": "ar-49013",
+   "dataLabel": "quarta, 16 dez",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "novo": "2026-12-15",
    "cobertura": {
     "n": 0,
     "n7": 0,
@@ -14251,14 +14401,20 @@
     "Direção Nacional de Investigação Criminal"
    ],
    "cobertura": {
-    "n": 123,
-    "n7": 20,
+    "n": 124,
+    "n7": 21,
     "n7ant": 9,
     "dias": 60,
     "ref": "2026-12-15",
     "metodo": "expressoes",
-    "ultima": "2026-12-14 11:46",
+    "ultima": "2026-12-15 09:47",
     "ultimas": [
+     {
+      "data": "2026-12-15",
+      "fonte": "Diário de Notícias da Madeira",
+      "titulo": "Polícia Judiciária chamada a investigar suspeita de violação no Porto da Cruz",
+      "url": "https://www.dnoticias.pt/2026/12/15/516361-policia-judiciaria-chamada-a-investigar-suspeita-de-violacao-no-porto-da-cruz/"
+     },
      {
       "data": "2026-12-14",
       "fonte": "ECO",
@@ -14270,15 +14426,15 @@
       "fonte": "Público",
       "titulo": "PJ deteve 12 pessoas por suspeitas de corrupção em centros de inspecção automóvel | Polícia Judiciária",
       "url": "https://www.publico.pt/2026/12/14/sociedade/noticia/pj-faz-buscas-suspeitas-corrupcao-centros-inspeccao-automovel-2198213"
-     },
-     {
-      "data": "2026-12-12",
-      "fonte": "Expresso",
-      "titulo": "Polícia Judiciária detém seis suspeitos de rapto e crimes violentos em Felgueiras",
-      "url": "https://expresso.pt/sociedade/2026-12-12-policia-judiciaria-detem-seis-suspeitos-de-rapto-e-crimes-violentos-em-felgueiras-5f90c72b"
      }
     ],
     "todas": [
+     [
+      "2026-12-15 09:47",
+      "Diário de Notícias da Madeira",
+      "Polícia Judiciária chamada a investigar suspeita de violação no Porto da Cruz",
+      "https://www.dnoticias.pt/2026/12/15/516361-policia-judiciaria-chamada-a-investigar-suspeita-de-violacao-no-porto-da-cruz/"
+     ],
      [
       "2026-12-14 11:46",
       "ECO",
@@ -15306,8 +15462,8 @@
    "hora": "15h00",
    "interveniente": "",
    "tipoLabel": "Assistências ao Plenário",
-   "resumo": "15h00 - 16h15 - Um grupo de 18 alunos e professores da Escola Básica e Secundária Ruy Luis Gomes - Laranjeiro",
-   "ordemTrabalhos": "15h00 - 16h15 - Um grupo de 18 alunos e professores da Escola Básica e Secundária Ruy Luis Gomes - Laranjeiro",
+   "resumo": "15h00 - 16h15 - Um grupo de 18 alunos e professores da Escola Básica e secundária Ruy Luis Gomes - Laranjeiro\n15h00 - 16h15 - Um grupo de 50 voluntários da Câmara Municipal de Cantanhede",
+   "ordemTrabalhos": "15h00 - 16h15 - Um grupo de 18 alunos e professores da Escola Básica e secundária Ruy Luis Gomes - Laranjeiro\n15h00 - 16h15 - Um grupo de 50 voluntários da Câmara Municipal de Cantanhede",
    "orgao": "Assistências à Sessão Plenária",
    "id_ar": 48993,
    "chave": "ar-48993",
@@ -15333,6 +15489,776 @@
     "ultima": "",
     "ultimas": [],
     "todas": []
+   },
+   "alterado": "2026-12-15"
+  },
+  {
+   "tema": "Conselho de Administração",
+   "data": "2026-12-17",
+   "hora": "18h00",
+   "interveniente": "",
+   "tipoLabel": "Conselho de Administração · Reunião n.º 33 · Sala 7",
+   "resumo": "",
+   "ordemTrabalhos": "",
+   "orgao": "Conselho de Administração",
+   "id_ar": 49014,
+   "chave": "ar-49014",
+   "dataLabel": "quinta, 17 dez",
+   "tipo": [
+    "Conselho de Administração"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "novo": "2026-12-15",
+   "cobertura": {
+    "n": 119,
+    "n7": 10,
+    "n7ant": 6,
+    "dias": 60,
+    "ref": "2026-12-15",
+    "metodo": "palavras",
+    "ultima": "2026-12-14 19:31",
+    "ultimas": [
+     {
+      "data": "2026-12-14",
+      "fonte": "TSF",
+      "titulo": "Nelson Pereira - Presidente do Conselho de Administração da Unidade Local de Saúde de Matosinhos",
+      "url": "https://www.tsf.pt/programa/entrevista-tsf-jn?ep=18157430"
+     },
+     {
+      "data": "2026-12-14",
+      "fonte": "Healthnews",
+      "titulo": "Governo dos Açores vai nomear nova administração para o hospital de Ponta Delgada",
+      "url": "https://healthnews.pt/2026/12/14/424836/#utm_source=rss&utm_medium=rss&utm_campaign=424836"
+     },
+     {
+      "data": "2026-12-14",
+      "fonte": "Correio da Manhã",
+      "titulo": "Conselho de administração do hospital de Ponta Delgada não vai ser reconduzido",
+      "url": "https://www.cmjornal.pt/sociedade/detalhe/conselho-de-administracao-do-hospital-de-ponta-delgada-nao-vai-ser-reconduzido"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-14 19:31",
+      "TSF",
+      "Nelson Pereira - Presidente do Conselho de Administração da Unidade Local de Saúde de Matosinhos",
+      "https://www.tsf.pt/programa/entrevista-tsf-jn?ep=18157430"
+     ],
+     [
+      "2026-12-14 18:59",
+      "Healthnews",
+      "Governo dos Açores vai nomear nova administração para o hospital de Ponta Delgada",
+      "https://healthnews.pt/2026/12/14/424836/#utm_source=rss&utm_medium=rss&utm_campaign=424836"
+     ],
+     [
+      "2026-12-14 17:47",
+      "Correio da Manhã",
+      "Conselho de administração do hospital de Ponta Delgada não vai ser reconduzido",
+      "https://www.cmjornal.pt/sociedade/detalhe/conselho-de-administracao-do-hospital-de-ponta-delgada-nao-vai-ser-reconduzido"
+     ],
+     [
+      "2026-12-13 16:19",
+      "ECO",
+      "Claire-Marie Coste-Lepoutre vai supervisionar negócios da Allianz em Portugal",
+      "https://eco.sapo.pt/2026/12/13/claire-marie-coste-lepoutre-vai-supervisionar-negocios-da-allianz-em-portugal/"
+     ],
+     [
+      "2026-12-12 12:19",
+      "Açoriano Oriental",
+      "HDES esclarece que contratação jurídica não precisava de autorização do Governo",
+      "https://www.acorianooriental.pt/noticia/hdes-esclarece-que-contratacao-juridica-nao-precisava-de-autorizacao-do-governo-382856"
+     ],
+     [
+      "2026-12-12 07:52",
+      "Healthnews",
+      "Sindicatos criticam demora na nomeação de nova administração da ULS do Algarve",
+      "https://healthnews.pt/2026/12/12/sindicatos-criticam-demora-na-nomeacao-de-nova-administracao-da-uls-do-algarve/#utm_source=rss&utm_medium=rss&utm_campaign=sindicatos-criticam-demora-na-nomeacao-de-nova-administracao-da-uls-do-algarve"
+     ],
+     [
+      "2026-12-10 07:06",
+      "Healthnews",
+      "Falta de recursos humanos na ULS Almada-Seixal é “problema grave”, diz presidente da IL",
+      "https://healthnews.pt/2026/12/10/falta-de-recursos-humanos-na-uls-almada-seixal-e-problema-grave-diz-presidente-da-il/#utm_source=rss&utm_medium=rss&utm_campaign=falta-de-recursos-humanos-na-uls-almada-seixal-e-problema-grave-diz-presidente-da-il"
+     ],
+     [
+      "2026-12-10 06:29",
+      "ECO",
+      "Jensen Huang aceita reduzir salário na Nvidia para 1 dólar por ano",
+      "https://eco.sapo.pt/2026/12/10/jensen-huang-aceita-reduzir-o-seu-salario-na-nvidia-para-1-dolar-por-ano/"
+     ],
+     [
+      "2026-12-10 01:04",
+      "RTP Notícias",
+      "Jensen Huang aceitou reduzir salário na Nvidia para um dólar por ano",
+      "https://www.rtp.pt/noticias/economia/jensen-huang-aceitou-reduzir-salario-na-nvidia-para-um-dolar-por-ano_n1784417"
+     ],
+     [
+      "2026-12-09 16:23",
+      "Observador",
+      "IL denuncia crise de recursos humanos no Garcia de Orta",
+      "https://observador.pt/2026/12/09/il-alerta-para-problema-grave-de-falta-de-medicos-e-enfermeiros-no-hospital-garcia-de-orta-e-pede-autonomia-as-uls/"
+     ],
+     [
+      "2026-12-04 19:02",
+      "Observador",
+      "Lagarde escolhida como presidente do Fórum Económico Mundial",
+      "https://observador.pt/2026/12/04/lagarde-escolhida-como-presidente-do-forum-economico-mundial/"
+     ],
+     [
+      "2026-12-04 00:30",
+      "ECO",
+      "Vera Pinto Pereira passa da EDP para a comissão executiva da Brisa",
+      "https://eco.sapo.pt/2026/12/04/vera-pinto-pereira-passa-da-edp-para-a-comissao-executiva-da-brisa/"
+     ],
+     [
+      "2026-12-03 17:22",
+      "Jornal de Negócios",
+      "Negócios distingue Maria Cândida Rocha e Silva com Prémio Carreira",
+      "https://www.jornaldenegocios.pt/empresas/detalhe/negocios-distingue-maria-candida-rocha-e-silva-com-premio-carreira"
+     ],
+     [
+      "2026-12-03 13:22",
+      "RTP Notícias",
+      "Administração do IPO do Porto garante que espera para realizar biópsias mamárias é de 28 dias",
+      "https://www.rtp.pt/noticias/pais/administracao-do-ipo-do-porto-garante-que-espera-para-realizar-biopsias-mamarias-e-de-28-dias_n1783136"
+     ],
+     [
+      "2026-12-03 11:25",
+      "Healthnews",
+      "Parlamento aprova concurso público para escolher administrações das ULS",
+      "https://healthnews.pt/2026/12/03/parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls/#utm_source=rss&utm_medium=rss&utm_campaign=parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls"
+     ],
+     [
+      "2026-12-02 20:58",
+      "RTP Notícias",
+      "Parlamento aprova alterações ao modelo de nomeação de administrações hospitalares",
+      "https://www.rtp.pt/noticias/politica/parlamento-aprova-alteracoes-ao-modelo-de-nomeacao-de-administracoes-hospitalares_v1783003"
+     ],
+     [
+      "2026-11-27 15:26",
+      "Jornal Económico",
+      "DSTgroup inaugura sábado ginásio gratuito de 900 m² em Braga",
+      "https://jornaleconomico.sapo.pt/noticias/dstgroup-inaugura-sabado-ginasio-gratuito-de-900-m%c2%b2-em-braga/"
+     ],
+     [
+      "2026-11-27 08:46",
+      "Healthnews",
+      "Coordenações dos TSDT no Algarve em causa após demissão do conselho de administração",
+      "https://healthnews.pt/2026/11/27/coordenacoes-dos-tsdt-no-algarve-em-causa-apos-demissao-do-conselho-de-administracao/"
+     ],
+     [
+      "2026-11-23 16:41",
+      "ECO",
+      "Trump assume que convenceu Nvidia a readmitir Huang como CEO",
+      "https://eco.sapo.pt/2026/11/23/trump-assume-que-convenceu-nvidia-a-readmitir-huang-como-ceo/"
+     ],
+     [
+      "2026-11-23 15:45",
+      "ECO",
+      "Nvidia dispara 35% após Jensen Huang regressar à liderança",
+      "https://eco.sapo.pt/2026/11/23/nvidia-dispara-35-apos-jensen-huang-regressar-a-lideranca/"
+     ],
+     [
+      "2026-11-23 14:29",
+      "Jornal Económico",
+      "Nvidia dispara mais de 30% com regresso de Jensen Huang como CEO",
+      "https://jornaleconomico.sapo.pt/noticias/nvidia-dispara-mais-de-30-com-regresso-de-jensen-huang-como-ceo/"
+     ],
+     [
+      "2026-11-23 14:13",
+      "Observador",
+      "Jensen Huang regressa à liderança da Nvidia",
+      "https://observador.pt/2026/11/23/conselho-de-administracao-reintegra-jensen-huang-como-ceo-da-nvidia/"
+     ],
+     [
+      "2026-11-23 14:11",
+      "Público",
+      "Nvidia reintegra Jensen Huang como presidente e CEO após votação unânime",
+      "https://www.publico.pt/2026/11/23/enter/noticia/nvidia-reintegra-jensen-huang-presidente-ceo-apos-votacao-unanime-2195964"
+     ],
+     [
+      "2026-11-23 14:05",
+      "Jornal Económico",
+      "Nvidia confirma regresso de Jensen Huang como CEO",
+      "https://jornaleconomico.sapo.pt/noticias/nvidia-confirma-regresso-de-jensen-huang-como-ceo/"
+     ],
+     [
+      "2026-11-23 13:13",
+      "Observador",
+      "Conselho de administração reintegra Jensen Huang como CEO da Nvidia",
+      "https://observador.pt/2026/11/23/conselho-de-administracao-reintegra-jensen-huang-como-ceo-da-nvidia/"
+     ],
+     [
+      "2026-11-23 08:41",
+      "Jornal Económico",
+      "Trump insiste no regresso de Jensen Huang à Nvidia",
+      "https://jornaleconomico.sapo.pt/noticias/trump-insiste-no-regresso-de-jensen-huang-a-nvidia/"
+     ],
+     [
+      "2026-11-22 13:17",
+      "ECO",
+      "Tranquilidade Angola muda liderança e define estratégia até 2029",
+      "https://eco.sapo.pt/2026/11/22/tranquilidade-angola-muda-lideranca-e-define-estrategia-ate-2029/"
+     ],
+     [
+      "2026-11-21 00:23",
+      "RTP Notícias",
+      "Trump exorta Nvidia a dar uma 'segunda oportunidade' a Jensen Huang",
+      "https://www.rtp.pt/noticias/mundo/trump-exorta-nvidia-a-dar-uma-segunda-oportunidade-a-jensen-huang_n1780691"
+     ],
+     [
+      "2026-11-20 08:08",
+      "ECO",
+      "Ministra da Saúde substituiu mais de 200 dirigentes em dois anos",
+      "https://eco.sapo.pt/2026/11/20/ministra-da-saude-substituiu-mais-de-200-dirigentes-em-dois-anos/"
+     ],
+     [
+      "2026-11-19 18:56",
+      "Jornal de Negócios",
+      "CEO interina da Nvidia antecipa aumentos salariais após saída de Huang. \"Vamos seguir em frente\"",
+      "https://www.jornaldenegocios.pt/empresas/detalhe/ceo-interina-da-nvidia-antecipa-aumentos-salariais-apos-saida-de-huang-vamos-seguir-em-frente"
+     ],
+     [
+      "2026-11-19 07:03",
+      "ECO",
+      "Chineses interessados em investir em fábrica de alumínio em Portugal",
+      "https://eco.sapo.pt/2026/11/19/chineses-interessados-em-investir-em-fabrica-de-aluminio-em-portugal/"
+     ],
+     [
+      "2026-11-19 01:01",
+      "Açoriano Oriental",
+      "Presidente da Visit Azores renuncia ao cargo",
+      "https://www.acorianooriental.pt/noticia/presidente-da-visit-azores-renuncia-ao-cargo-382202"
+     ],
+     [
+      "2026-11-18 21:32",
+      "Jornal Económico",
+      "Reforço da participação pública no capital da Galp chumbado",
+      "https://jornaleconomico.sapo.pt/noticias/reforco-da-participacao-publica-no-capital-da-galp-chumbado/"
+     ],
+     [
+      "2026-11-18 19:46",
+      "Observador",
+      "Presidente da Visit Azores demite-se e força eleições",
+      "https://observador.pt/2026/11/18/presidente-da-visit-azores-demite-se-e-forca-eleicoes-antecipadas/"
+     ],
+     [
+      "2026-11-18 19:15",
+      "ECO",
+      "Presidente da Visit Azores demite-se e força eleições antecipadas",
+      "https://eco.sapo.pt/2026/11/18/presidente-da-visit-azores-demite-se-e-forca-eleicoes-antecipadas/"
+     ],
+     [
+      "2026-11-18 17:11",
+      "Açoriano Oriental",
+      "Presidente da Visit Azores apresenta a sua renúncia",
+      "https://www.acorianooriental.pt/noticia/presidente-da-visit-azores-apresenta-a-sua-renuncia-382176"
+     ],
+     [
+      "2026-11-18 10:16",
+      "Açoriano Oriental",
+      "Nuno Leandro de volta à Visit Azores no meio de demissões",
+      "https://www.acorianooriental.pt/noticia/nuno-leandro-de-volta-a-visit-azores-no-meio-de-demissoes-382169"
+     ],
+     [
+      "2026-11-18 07:01",
+      "Healthnews",
+      "Rui Santos Ivo traça o caminho para 2035: “O desafio é converter o volume em complexidade”",
+      "https://healthnews.pt/2026/11/18/rui-santos-ivo-traca-o-caminho-para-2035-o-desafio-e-converter-o-volume-em-complexidade/#utm_source=rss&utm_medium=rss&utm_campaign=rui-santos-ivo-traca-o-caminho-para-2035-o-desafio-e-converter-o-volume-em-complexidade"
+     ],
+     [
+      "2026-11-18 01:01",
+      "SIC Notícias",
+      "Conselho de administração da Nvidia descarta reintegração de Jensen Huang",
+      "https://sicnoticias.pt/mundo/2026-11-18-conselho-de-administracao-da-nvidia-descarta-reintegracao-de-jensen-huang-ec31da97"
+     ],
+     [
+      "2026-11-17 23:51",
+      "Notícias ao Minuto",
+      "Conselho de administração da Nvidia rejeita reintegração de Jensen Huang",
+      "https://www.noticiasaominuto.com/tech/3085834/conselho-de-administracao-da-nvidia-rejeita-reintegracao-de-jensen-huang#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-11-17 22:45",
+      "RTP Notícias",
+      "Administração da Nvidia mantém a porta fechada ao regresso de Jensen Huang",
+      "https://www.rtp.pt/noticias/economia/administracao-da-nvidia-mantem-a-porta-fechada-ao-regresso-de-jensen-huang_n1779872"
+     ],
+     [
+      "2026-11-17 22:32",
+      "CNN Portugal",
+      "Conselho de administração da Nvidia confirma que \"não pretende reconduzir\" Jensen Huang",
+      "https://cnnportugal.iol.pt/nvidia/jensen-huang/conselho-de-administracao-da-nvidia-confirma-que-nao-pretende-reconduzir-jensen-huang/20261117/6afcd5ccd34e5a653d73487d"
+     ],
+     [
+      "2026-11-17 22:26",
+      "ECO",
+      "Administração da Nvidia recusa novamente readmitir Jensen Huang como CEO",
+      "https://eco.sapo.pt/2026/11/17/administracao-da-nvidia-recusa-novamente-readmitir-jensen-huang-como-ceo/"
+     ],
+     [
+      "2026-11-17 20:35",
+      "Público",
+      "IL pede audição do Conselho Geral Independente da RTP sobre escolha da administração",
+      "https://www.publico.pt/2026/11/17/politica/noticia/il-pede-audicao-conselho-geral-independente-rtp-escolha-administracao-2195305"
+     ],
+     [
+      "2026-11-17 17:47",
+      "RTP Notícias",
+      "De volta à casa de partida? Jensen Huang disposto a retomar o leme da Nvidia",
+      "https://www.rtp.pt/noticias/economia/de-volta-a-casa-de-partida-jensen-huang-disposto-a-retomar-o-leme-da-nvidia_n1779819"
+     ],
+     [
+      "2026-11-17 16:52",
+      "Observador",
+      "\"Terei todo o gosto\". Huang abre porta ao regresso à Nvidia",
+      "https://observador.pt/2026/11/17/terei-todo-o-gosto-em-regressar-huang-abre-porta-a-nvidia-apos-demissao-por-por-escandalos-extraconjugais/"
+     ],
+     [
+      "2026-11-17 16:24",
+      "ECO",
+      "Iniciativa Liberal pede audição da presidente do CGI da RTP antes de ouvir administração",
+      "https://eco.sapo.pt/2026/11/17/iniciativa-liberal-pede-audicao-da-presidente-do-cgi-da-rtp-antes-de-ouvir-administracao/"
+     ],
+     [
+      "2026-11-17 05:11",
+      "Healthnews",
+      "Médico legista nomeado para dirigir Hospital Agostinho Neto",
+      "https://healthnews.pt/2026/11/17/medico-legista-nomeado-para-dirigir-hospital-agostinho-neto/#utm_source=rss&utm_medium=rss&utm_campaign=medico-legista-nomeado-para-dirigir-hospital-agostinho-neto"
+     ],
+     [
+      "2026-11-16 17:38",
+      "Açoriano Oriental",
+      "CCIPD diz que demissão de três membros na Visit Azores agrava confiança no turismo",
+      "https://www.acorianooriental.pt/noticia/ccipd-diz-que-demissoes-na-visit-azores-agrava-confianca-no-turismo-382121"
+     ],
+     [
+      "2026-11-16 07:37",
+      "Observador",
+      "EUA questionam se Nvidia sabia do contrabando de chips",
+      "https://observador.pt/2026/11/16/secretario-do-tesouro-dos-eua-questiona-se-nvidia-sabia-do-contrabando-de-chips/"
+     ],
+     [
+      "2026-11-16 00:26",
+      "ECO",
+      "Jensen Huang discute regresso à liderança da Nvidia",
+      "https://eco.sapo.pt/2026/11/16/jensen-huang-discute-regresso-a-lideranca-da-nvidia/"
+     ],
+     [
+      "2026-11-15 12:12",
+      "ECO",
+      "De Jobs a Altman, 11 fundadores que perderam o cargo",
+      "https://eco.sapo.pt/2026/11/15/de-jobs-a-altman-11-fundadores-que-perderam-o-cargo/"
+     ],
+     [
+      "2026-11-13 20:00",
+      "Observador",
+      "Conselho de administração da ULS Aveiro mantém-se em funções",
+      "https://observador.pt/2026/11/13/membros-do-conselho-de-administracao-da-uls-aveiro-mantem-se-em-funcoes/"
+     ],
+     [
+      "2026-11-13 18:56",
+      "Notícias ao Minuto",
+      "Membros do conselho de administração da ULS Aveiro mantêm-se em funções",
+      "https://www.noticiasaominuto.com/pais/3083921/membros-do-conselho-de-administracao-da-uls-aveiro-mantem-se-em-funcoes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-11-13 18:11",
+      "RTP Notícias",
+      "À procura de um novo CEO. Nvidia abordou chefe da Arm, Rene Haas",
+      "https://www.rtp.pt/noticias/mundo/a-procura-de-um-novo-ceo-nvidia-abordou-chefe-da-arm-rene-haas_n1779009"
+     ],
+     [
+      "2026-11-13 16:37",
+      "ECO",
+      "Lusa e sindicatos retomam negociações para revisão do acordo de empresa",
+      "https://eco.sapo.pt/2026/11/13/lusa-e-sindicatos-retomam-negociacoes-para-revisao-do-acordo-de-empresa/"
+     ],
+     [
+      "2026-11-13 00:10",
+      "Público",
+      "Ex-presidente do Conselho de Administração do CTE – Centro de Formação para a Transição Energética",
+      "https://www.publico.pt/autor/arnaldo-frade"
+     ],
+     [
+      "2026-11-12 19:42",
+      "ECO",
+      "Como Jensen Huang perdeu a Nvidia em três anos e 14 dias",
+      "https://eco.sapo.pt/2026/11/12/como-jensen-huang-perdeu-a-nvidia-em-tres-anos-e-14-dias/"
+     ],
+     [
+      "2026-11-12 17:58",
+      "ECO",
+      "Ativo do dia. Ações da Nvidia afundam com saída de Jensen Huang",
+      "https://eco.sapo.pt/2026/11/12/ativo-do-dia-acoes-da-nvidia-afundam-com-saida-de-jensen-huang/"
+     ],
+     [
+      "2026-11-12 13:58",
+      "ECO",
+      "Jensen Huang demite-se da liderança da Nvidia",
+      "https://eco.sapo.pt/2026/11/12/jensen-huang-deixa-lideranca-da-nvidia/"
+     ],
+     [
+      "2026-11-12 12:51",
+      "RTP Notícias",
+      "Fundador da Nvidia pode perder o comando da gigante da IA",
+      "https://www.rtp.pt/noticias/mundo/fundador-da-nvidia-pode-perder-o-comando-da-gigante-da-ia_n1778658"
+     ],
+     [
+      "2026-11-12 10:58",
+      "ECO",
+      "Quem vai suceder a Jensen Huang na liderança da Nvidia?",
+      "https://eco.sapo.pt/2026/11/12/quem-vai-suceder-a-jensen-huang-na-lideranca-da-nvidia/"
+     ],
+     [
+      "2026-11-12 06:46",
+      "CNN Portugal",
+      "De antigos executivos da Pepsi-Cola e da NFL a cientistas: quem faz parte do conselho de administração da Nvidia que vai decidir o futuro de Jensen Huang",
+      "https://cnnportugal.iol.pt/nvidia/jensen-huang/de-antigos-executivos-da-pepsi-cola-e-da-nfl-a-cientistas-quem-faz-parte-do-conselho-de-administracao-da-nvidia-que-vai-decidir-o-futuro-de-jensen-huang/20261112/6af560dbd34e5a653d733eb9"
+     ],
+     [
+      "2026-11-12 05:39",
+      "ECO",
+      "Nvidia prepara saída de Jensen Huang e ações afundam mais de 9%",
+      "https://eco.sapo.pt/2026/11/12/nvidia-prepara-saida-de-jensen-huang-e-acoes-afundam-mais-de-9/"
+     ],
+     [
+      "2026-11-11 08:58",
+      "Observador",
+      "Mau tempo. Transtejo Soflusa \"não prevê alteração da oferta\"",
+      "https://observador.pt/programas/resposta-pronta/mau-tempo-transtejo-soflusa-nao-preve-alteracao-da-oferta/"
+     ],
+     [
+      "2026-11-10 13:18",
+      "Diário de Notícias",
+      "Ministra da Saúde demite presidente do Conselho de Administração da ULS de Aveiro",
+      "https://www.dn.pt/sociedade/ministra-da-sade-demite-presidentedo-conselho-de-administraoda-uls-de-aveiro"
+     ],
+     [
+      "2026-11-10 12:23",
+      "Healthnews",
+      "USF do Arco encerrada por danos do mau tempo enquanto Lisboa se prepara para o pior",
+      "https://healthnews.pt/2026/11/10/usf-do-arco-encerrada-por-danos-do-mau-tempo-enquanto-lisboa-se-prepara-para-o-pior/#utm_source=rss&utm_medium=rss&utm_campaign=usf-do-arco-encerrada-por-danos-do-mau-tempo-enquanto-lisboa-se-prepara-para-o-pior"
+     ],
+     [
+      "2026-11-10 08:13",
+      "Observador",
+      "8h. Mau tempo. Governo aconselha população a não sair casa",
+      "https://observador.pt/programas/noticiario/as-noticias-das-8h-2573/"
+     ],
+     [
+      "2026-11-09 22:13",
+      "Observador",
+      "22h. Acampada Lisboa decide retirar tendas esta noite",
+      "https://observador.pt/programas/noticiario/as-noticias-das-22h-1894/"
+     ],
+     [
+      "2026-11-09 21:16",
+      "ECO",
+      "Ministra da Saúde vai demitir presidente da ULS do Algarve",
+      "https://eco.sapo.pt/2026/11/09/ministra-da-saude-vai-demitir-presidente-da-uls-do-algarve/"
+     ],
+     [
+      "2026-11-09 21:08",
+      "Diário de Notícias",
+      "Ministra anuncia que vai demitir presidente do Conselho de Administração da ULS do Algarve",
+      "https://www.dn.pt/sociedade/ministra-anuncia-que-vai-demitir-presidente-do-conselho-de-administrao-da-uls-do-algarve"
+     ],
+     [
+      "2026-11-09 21:02",
+      "Sábado",
+      "Ministra da Saúde vai demitir presidente do Conselho da Administração da ULS do Algarve após mortes em Portimão",
+      "https://www.sabado.pt/portugal/detalhe/ministra-da-saude-vai-demitir-presidente-do-conselho-da-administracao-da-uls-do-algarve-apos-mortes-em-portimao"
+     ],
+     [
+      "2026-11-09 20:57",
+      "CNN Portugal",
+      "Ministra da Saúde vai demitir o presidente do Conselho de Administração da ULS do Algarve",
+      "https://cnnportugal.iol.pt/ana-paula-martins/tiago-martins-da-silva/ministra-da-saude-vai-demitir-presidente-do-conselho-de-administracao-da-uls-do-algarve/20261109/6af2340ad34e9ce6f1b43c04"
+     ],
+     [
+      "2026-11-09 20:57",
+      "TSF",
+      "Ministra da Saúde vai demitir presidente do conselho de administração da ULS do Algarve após mortes",
+      "https://www.tsf.pt/amp/18146474/ministra-da-saude-vai-demitir-presidente-do-conselho-de-administracao-da-uls-do-algarve"
+     ],
+     [
+      "2026-11-09 20:53",
+      "Jornal de Notícias",
+      "Ministra da Saúde demite Conselho de Administração da ULS do Algarve",
+      "https://www.jn.pt/nacional/artigo/ministra-da-saude-demite-conselho-de-administracao-da-uls-do-algarve/18146470"
+     ],
+     [
+      "2026-11-09 20:47",
+      "RTP Notícias",
+      "Ministra da Saúde vai demitir presidente do Conselho da Administração da ULS Algarve",
+      "https://www.rtp.pt/noticias/pais/ministra-da-saude-vai-demitir-presidente-do-conselho-da-administracao-da-uls-algarve_n1777956"
+     ],
+     [
+      "2026-11-09 20:45",
+      "SIC Notícias",
+      "Ministra da Saúde vai demitir presidente do conselho de administração da ULS do Algarve",
+      "https://sicnoticias.pt/pais/2026-11-09-ministra-da-saude-vai-demitir-do-presidente-do-conselho-de-administracao-da-uls-do-algarve-a835899c"
+     ],
+     [
+      "2026-11-09 20:14",
+      "Observador",
+      "21h. Ministra da Saúde vai demitir presidente do Conselho de Administração da Unidade Local de Saúde do Algarve",
+      "https://observador.pt/programas/noticiario/as-noticias-das-21h-1812/"
+     ],
+     [
+      "2026-11-09 19:45",
+      "Renascença",
+      "Ministra demite presidente do conselho de administração da ULS do Algarve após mortes no Hospital de Portimão",
+      "https://rr.pt/noticia/pais/2026/11/09/ministra-demite-presidente-do-conselho-de-administracao-da-uls-do-algarve-apos-mortes-no-hospital-de-portimao/492861/"
+     ],
+     [
+      "2026-11-09 19:33",
+      "Correio da Manhã",
+      "Ministra da Saúde vai demitir o presidente do Conselho da Administração da ULS do Algarve após mortes em Portimão",
+      "https://www.cmjornal.pt/sociedade/detalhe/ministra-da-saude-em-entrevista-no-grande-jornal"
+     ],
+     [
+      "2026-11-09 11:16",
+      "CNN Portugal",
+      "Ex-diretor da urgência de Portimão \"enviou dezenas de e-mails ao Conselho de Administração a alertar para a rutura do serviço\"",
+      "https://cnnportugal.iol.pt/videos/ex-diretor-da-urgencia-de-portimao-enviou-dezenas-de-e-mails-ao-conselho-de-administracao-a-alertar-para-a-rutura-do-servico/6af193a80cf2cb2507aa7e27"
+     ],
+     [
+      "2026-11-09 09:45",
+      "SAPO Tek",
+      "Nvidia abre investigação para saber se Jensen Huang foi alvo de espionagem, depois de o CEO admitir infidelidade",
+      "https://tek.sapo.pt/noticias/negocios/artigos/nvidia-abre-investigacao-para-saber-se-jensen-huang-foi-alvo-de-espionagem-depois-de-o-ceo-admitir-infidelidade/"
+     ],
+     [
+      "2026-11-09 09:39",
+      "Jornal de Negócios",
+      "China rejeita acusações de ter feito espionagem ao CEO da Nvidia",
+      "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/china-rejeita-acusacoes-de-espionagem-que-envolvem-o-ceo-da-nvidia"
+     ],
+     [
+      "2026-11-08 23:18",
+      "Observador",
+      "Nvidia investiga CEO por relação com suspeita de espionagem",
+      "https://observador.pt/2026/11/08/nvidia-abre-investigacao-ao-ceo-jensen-huang-por-relacao-com-executiva-suspeita-de-passar-dados-a-china/"
+     ],
+     [
+      "2026-11-08 21:18",
+      "Jornal de Negócios",
+      "Jensen Huang foi mesmo alvo de espionagem? “Board” da Nvidia investiga",
+      "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/jensen-huang-foi-mesmo-alvo-de-espionagem-board-da-nvidia-investiga"
+     ],
+     [
+      "2026-11-08 13:29",
+      "Açoriano Oriental",
+      "Play Racing quer renovar o título de Pedro Câmara em 2027",
+      "https://www.acorianooriental.pt/noticia/play-racing-quer-renovar-o-titulo-de-pedro-camara-em-2027-381872"
+     ],
+     [
+      "2026-11-07 03:17",
+      "Observador",
+      "3h. Agência Lusa está sem diretor de informação",
+      "https://observador.pt/programas/noticiario/as-noticias-das-3h-2489/"
+     ],
+     [
+      "2026-11-06 20:54",
+      "Jornal de Negócios",
+      "Nicolau Santos e Hugo Figueiredo reconduzidos para novo mandato na administração da RTP",
+      "https://www.jornaldenegocios.pt/empresas/detalhe/nicolau-santos-e-hugo-figueiredo-reconduzidos-para-novo-mandato-na-administracao-da-rtp"
+     ],
+     [
+      "2026-11-06 19:14",
+      "RTP Notícias",
+      "CGI reconduz Nicolau Santos como presidente do Conselho de Administração da RTP",
+      "https://www.rtp.pt/noticias/pais/cgi-reconduz-nicolau-santos-como-presidente-do-conselho-de-administracao-da-rtp_n1777496"
+     ],
+     [
+      "2026-11-06 18:24",
+      "ECO",
+      "Armindo Escalda vai ser o novo CEO das seguradoras Aegon Santander",
+      "https://eco.sapo.pt/2026/11/06/armindo-escalda-vai-ser-o-novo-ceo-das-seguradoras-aegon-santander/"
+     ],
+     [
+      "2026-11-06 10:01",
+      "Ambiente Magazine",
+      "Opinião: “Reciclagem: entre os resultados atuais e as metas de 2030, o que falta percorrer?”",
+      "https://www.ambientemagazine.com/opiniao-reciclagem-entre-os-resultados-atuais-e-as-metas-de-2030-o-que-falta-percorrer/"
+     ],
+     [
+      "2026-11-06 09:10",
+      "Jornal Económico",
+      "BPCE muda governo do Novobanco e compra GamaLife por 400 milhões",
+      "https://jornaleconomico.sapo.pt/noticias/bpce-muda-governo-do-novobanco-e-compra-gamalife-por-400-milhoes/"
+     ],
+     [
+      "2026-11-04 18:30",
+      "ECO",
+      "Acordo na Lusa para aumento salarial de 87,50 euros",
+      "https://eco.sapo.pt/2026/11/04/acordo-na-lusa-para-aumento-salarial-de-8750-euros/"
+     ],
+     [
+      "2026-11-04 18:01",
+      "RTP Notícias",
+      "Miguel Stilwell de Andrade vai deixar a liderança da EDP",
+      "https://www.rtp.pt/noticias/economia/miguel-stilwell-de-andrade-vai-deixar-a-lideranca-da-edp_n1776912"
+     ],
+     [
+      "2026-11-04 17:57",
+      "ECO",
+      "Conselho de Redação da Lusa dá parecer negativo a Diana Ramos, a nova diretora",
+      "https://eco.sapo.pt/2026/11/04/conselho-de-redacao-da-lusa-da-parecer-negativo-a-diana-ramos-a-nova-diretora/"
+     ],
+     [
+      "2026-11-04 17:45",
+      "Jornal de Negócios",
+      "Reforço na REN dá dois a três administradores ao Governo",
+      "https://www.jornaldenegocios.pt/empresas/energia/detalhe/reforco-na-ren-da-dois-a-tres-administradores-ao-governo"
+     ],
+     [
+      "2026-11-04 17:09",
+      "ECO",
+      "Aumento da longevidade obriga seguradoras a repensar poupança para a reforma e seguros de vida",
+      "https://eco.sapo.pt/2026/11/04/aumento-da-longevidade-obriga-seguradoras-a-repensar-poupanca-para-a-reforma-e-seguros-de-vida/"
+     ],
+     [
+      "2026-11-04 10:40",
+      "ECO",
+      "Próximo Conselho de Administração deve fazer “reestruturação profunda” da RTP",
+      "https://eco.sapo.pt/2026/11/04/proximo-conselho-de-administracao-deve-fazer-reestruturacao-profunda-da-rtp/"
+     ],
+     [
+      "2026-11-04 01:00",
+      "Diário de Notícias da Madeira",
+      "Próximo Conselho de Administração deve fazer \"reestruturação profunda\" da RTP",
+      "https://www.dnoticias.pt/2026/11/3/511520-proximo-conselho-de-administracao-deve-fazer-reestruturacao-profunda-da-rtp/"
+     ],
+     [
+      "2026-11-03 23:14",
+      "Observador",
+      "CTT vão vender posição de controlo do Banco CTT",
+      "https://observador.pt/2026/11/03/ctt-avancam-com-venda-de-posicao-de-controlo-do-banco-ctt-apos-manifestacao-de-interesse-nao-solicitada/"
+     ],
+     [
+      "2026-11-03 22:51",
+      "RTP Notícias",
+      "CTT iniciam processo de venda de posição de controlo no Banco CTT",
+      "https://www.rtp.pt/noticias/economia/ctt-iniciam-processo-de-venda-de-posicao-de-controlo-no-banco-ctt_n1776675"
+     ],
+     [
+      "2026-11-03 10:28",
+      "Jornal de Negócios",
+      "Afinal, Portugal Gaspar não vai para a Concorrência. Vai presidir ao Instituto Português da Qualidade",
+      "https://www.jornaldenegocios.pt/economia/detalhe/afinal-portugal-gaspar-nao-vai-para-a-concorrencia-vai-presidir-ao-instituto-portugues-da-qualidade"
+     ],
+     [
+      "2026-10-31 13:20",
+      "Healthnews",
+      "Gestão hospitalar: Brasil destaca modelo colegial português, Portugal questiona nomeação dos gestores",
+      "https://healthnews.pt/2026/10/31/gestao-hospitalar-brasil-destaca-modelo-colegial-portugues-portugal-questiona-nomeacao-dos-gestores/#utm_source=rss&utm_medium=rss&utm_campaign=gestao-hospitalar-brasil-destaca-modelo-colegial-portugues-portugal-questiona-nomeacao-dos-gestores"
+     ],
+     [
+      "2026-10-31 00:12",
+      "RTP Notícias",
+      "Conselho de Redação da Lusa pede a regulador parecer urgente sobre nomeação de nova diretora",
+      "https://www.rtp.pt/noticias/economia/conselho-de-redacao-da-lusa-pede-a-regulador-parecer-urgente-sobre-nomeacao-de-nova-diretora_n1775782"
+     ],
+     [
+      "2026-10-30 19:37",
+      "Jornal de Negócios",
+      "Conselho de Administração da Lusa convida Diana Ramos para diretora de informação",
+      "https://www.jornaldenegocios.pt/empresas/detalhe/conselho-de-administracao-da-lusa-convida-diana-ramos-para-diretora-de-informacao"
+     ],
+     [
+      "2026-10-30 19:09",
+      "RTP Notícias",
+      "Conselho de Administração da Lusa convida Diana Ramos para diretora de informação",
+      "https://www.rtp.pt/noticias/economia/conselho-de-administracao-da-lusa-convida-diana-ramos-para-diretora-de-informacao_n1775729"
+     ],
+     [
+      "2026-10-30 06:41",
+      "Healthnews",
+      "5. Previsibilidade, financiamento e pessoas: o que deve estar no Pacto para a Saúde",
+      "https://healthnews.pt/2026/10/30/5-previsibilidade-financiamento-e-pessoas-o-que-deve-estar-no-pacto-para-a-saude/#utm_source=rss&utm_medium=rss&utm_campaign=5-previsibilidade-financiamento-e-pessoas-o-que-deve-estar-no-pacto-para-a-saude"
+     ],
+     [
+      "2026-10-27 18:33",
+      "Público",
+      "Governo quer ter influência na Galp, mas só 200 milhões de euros asseguram um administrador",
+      "https://www.publico.pt/2026/10/27/economia/noticia/governo-quer-influencia-galp-so-200-milhoes-euros-asseguram-administrador-2192825"
+     ],
+     [
+      "2026-10-27 11:11",
+      "Jornal Económico",
+      "Inteligência artificial está a obrigar a Critical Software a refundar-se",
+      "https://jornaleconomico.sapo.pt/noticias/inteligencia-artificial-esta-a-obrigar-a-critical-software-a-refundar-se/"
+     ],
+     [
+      "2026-10-26 14:47",
+      "Healthnews",
+      "Técnicos de diagnóstico e terapêutica da ULS Amadora/Sintra voltam à greve e concentram-se no Ministério da Saúde",
+      "https://healthnews.pt/2026/10/26/tecnicos-de-diagnostico-e-terapeutica-da-uls-amadora-sintra-voltam-a-greve-e-concentram-se-no-ministerio-da-saude/#utm_source=rss&utm_medium=rss&utm_campaign=tecnicos-de-diagnostico-e-terapeutica-da-uls-amadora-sintra-voltam-a-greve-e-concentram-se-no-ministerio-da-saude"
+     ],
+     [
+      "2026-10-25 16:00",
+      "Jornal de Negócios",
+      "Zuckerberg ameaçou sair da Califórnia por causa de um imposto, mas a Meta compensou-o com ações",
+      "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/zuckerberg-ameacou-sair-da-california-por-causa-de-um-imposto-mas-a-meta-compensou-o-com-acoes"
+     ],
+     [
+      "2026-10-23 12:00",
+      "Jornal Económico",
+      "João de Mello reeleito para conselho de administração do Cefic",
+      "https://jornaleconomico.sapo.pt/noticias/joao-de-mello-reeleito-para-conselho-de-administracao-do-cefic/"
+     ],
+     [
+      "2026-10-23 10:26",
+      "ECO",
+      "Conselho de Redação da Lusa critica “falta de frontalidade” da administração",
+      "https://eco.sapo.pt/2026/10/23/conselho-de-redacao-da-lusa-critica-falta-de-frontalidade-da-administracao/"
+     ],
+     [
+      "2026-10-23 10:20",
+      "Executive Digest",
+      "João de Mello reeleito para o conselho de administração da principal associação química europeia",
+      "https://executivedigest.sapo.pt/joao-de-mello-reeleito-para-o-conselho-de-administracao-da-principal-associacao-quimica-europeia/"
+     ],
+     [
+      "2026-10-22 19:22",
+      "ECO",
+      "Proposta “para já” ou pedido da própria? As duas versões da saída da diretora de informação da Lusa",
+      "https://eco.sapo.pt/2026/10/22/proposta-para-ja-ou-pedido-da-propria-as-duas-versoes-da-saida-da-diretora-de-informacao-da-lusa/"
+     ],
+     [
+      "2026-10-21 17:35",
+      "Jornal Económico",
+      "Tribunal de Contas nega estar há dois anos a travar expansão da Linha Vermelha do Metro de Lisboa",
+      "https://jornaleconomico.sapo.pt/noticias/tribunal-de-contas-nega-estar-ha-dois-anos-a-travar-expansao-da-linha-vermelha-do-metro-de-lisboa/"
+     ],
+     [
+      "2026-10-21 17:03",
+      "Observador",
+      "RTP \"precisa de se transformar, não é para desaparecer\"",
+      "https://observador.pt/2026/10/21/rtp-precisa-de-se-transformar-nao-e-para-desaparecer-leitao-amaro-defende-reestrutracao-da-estacao-televisiva/"
+     ],
+     [
+      "2026-10-20 18:40",
+      "Açoriano Oriental",
+      "Direito de Resposta",
+      "https://www.acorianooriental.pt/noticia/direitos-de-resposta-381306"
+     ],
+     [
+      "2026-10-19 17:31",
+      "RTP Notícias",
+      "Mandato do Conselho de Administração do HDES termina a 31 de outubro",
+      "https://acores.rtp.pt/radio/mandato-do-conselho-de-administracao-do-hdes-termina-a-31-de-outubro/"
+     ]
+    ]
    }
   },
   {

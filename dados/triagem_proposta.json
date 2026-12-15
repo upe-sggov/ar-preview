@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-14",
  "fim": "2026-12-20",
- "recolha": "2026-12-15T04:00",
+ "recolha": "2026-12-15T13:47",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [
   {
@@ -25,6 +25,27 @@
    "criterio": [
     "«reforma do estado» (transversal)",
     "comissão da área de cliente com pedidos à UPE (Ministro Adjunto e da Reforma do Estado; Secretário de Estado para a Digitalização) → Imediato"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49012,
+   "data": "2026-12-15",
+   "hora": "10h00",
+   "tema": "Comissão de Orçamento, Finanças e Administração Pública",
+   "orgao": "Comissão de Orçamento, Finanças e Administração Pública",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 4 · Auditório António de Almeida Santos",
+   "resumo": "Workshop sobre Benefícios Fiscais 2.º dia",
+   "ordemTrabalhos": "Workshop sobre Benefícios Fiscais 2.º dia",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/5COFAP/Paginas/default.aspx",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
   },
@@ -72,27 +93,6 @@
    "pertinencia": "Registo",
    "criterio": [
     "«união europeia» (DCIRI)",
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "validado": false
-  },
-  {
-   "id_ar": 48214,
-   "data": "2026-12-15",
-   "hora": "14h00",
-   "tema": "Grupo de Trabalho – Audiências e Audição de Peticionários",
-   "orgao": "Grupo de Trabalho – Audiências e Audição de Peticionários",
-   "interveniente": "",
-   "tipo": [
-    "Grupo de Trabalho"
-   ],
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 34 · Sala 2",
-   "resumo": "Audiência com o Sindicato dos Trabalhadores da Indústria Vidreira , sobre o reconhecimento da profissão de vidreiro como profissão de desgaste rápido.\n Gil Ferreira – Representante Sindical",
-   "ordemTrabalhos": "Audiência com o Sindicato dos Trabalhadores da Indústria Vidreira , sobre o reconhecimento da profissão de vidreiro como profissão de desgaste rápido.\n Gil Ferreira – Representante Sindical",
-   "ligacao": "",
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
     "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
@@ -239,7 +239,7 @@
    ],
    "tipoLabel": "Comissões Parlamentares · Reunião n.º 76 · Sala Senado",
    "resumo": "Informações.\n Parte I \n Audição conjunta com carácter de urgência à AOTAD – Associação dos Olivicultores de Trás-os-Montes e Alto Douro, APPITAD – Associação de Agricultores de Portugal, Cooperativa de Olivicultores de Valpaços e a Cooperativa Agrícola dos Olivicultores de Murça, a requerimento apre",
-   "ordemTrabalhos": "Informações.\n Parte I \n Audição conjunta com carácter de urgência à AOTAD – Associação dos Olivicultores de Trás-os-Montes e Alto Douro, APPITAD – Associação de Agricultores de Portugal, Cooperativa de Olivicultores de Valpaços e a Cooperativa Agrícola dos Olivicultores de Murça, a requerimento apresentado pelo GP do PSD «no âmbito do processo da DOP \"Azeite de Murça\"». \n – Associação de Olivicultores de Trás-os-Montes e Alto Douro (AOTAD), representada pelo secretário técnico, Eng. Emanuel Batista (Apresentação PPT)\n – Cooperativa Agrícola dos Olivicultores de Murça, representada pelo Presidente do Conselho de Administração, Dr. Francisco António Vilela Ribeiro.\n – Associação de Agricultores de Portugal (APPITAD), representada pelo Eng. Francisco Ataíde Pavão.\n Audição urgente do Diretor-Geral da Direção-Geral de Agricultura e Desenvolvimento Rural (DGADR), a requerimento do GP do CH , «sobre o processo de criação da Denominação de Origem Protegida (DOP) “Azeite de Murça”», a requerimento do GP do PSD «no âmbito do processo da DOP \"Azeite de Murça\"» e a requerimento do GP do PS «sobre o processo de criação da DOP “Azeite de Murça”». \n Parte II \n Aprovação das Atas n. os 69 e 70, de 29 e 30 de outubro.\n Discussão e votação na especialidade do Projeto de Lei n.º 236/XVII/1.ª (JPP) – Uso exclusivo de aguardente vínica com origem e produção na RDD na beneficiação do Vinho do Porto e do Moscatel do Douro, alterando o Decreto-Lei n.º 106/2025, de 15 de setembro (e propostas de alteração apresentadas pelo GP do PSD).\n Relatório da visita da Comissão de Agricultura e Pescas ao Instituto dos Vinhos do Douro e do Porto, I.P.(IVDP) – Delegação do Porto.\n Discussão e votação do requerimento apresentado pelo GP do CH para «Audição da Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM), da Cooperativa dos Armadores de Pesca do Barlavento, C.R.L. (Barlapescas) e da Associação de Armadores de Pesca de Sagres (AAPS), sobre a problemática da atividade aquícola no Algarve».\n Deliberação de escrutínio da COM(2026)0710 – COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Programa de trabalho da Comissão para 2027 União Europeia — pela defesa mútua; Parecer sectorial a ser enviado à CAE até 22/01/2027; Cabe ao GP do CH;\n Baixa à comissão na especialidade (definição de metodologia):\n– Proposta de Lei n.º 80/XVII/1.ª (GOV) – Proposta de lei que autoriza o Governo a estabelecer um regime de regularização das explorações pecuárias e atividades autónomas ou complementares de gestão de efluentes pecuários, ao abrigo do Novo Regime do Exercício da Atividade Pecuária.\n– Projeto de Resolução n.º 1349/XVII/2.ª (JPP) – Recomenda ao Governo a criação de um programa de apoio à regularização e à adequação ambiental das pequenas e médias explorações pecuárias.\n– Projeto de Resolução n.º 1356/XVII/2.ª (L) – Recomenda a valorização dos efluentes agropecuários para apoiar a transição energética.\n– Proposta de Lei n.º 73/XVII/1.ª (GOV) – Autoriza o Governo a alterar o Decreto-Lei n.º 35/2019, de 11 de março, que estabelece o regime sancionatório aplicável ao exercício da atividade da pesca comercial marítima.\n– Projeto de Resolução n.º 1357/XVII/2.ª (L) – Recomenda o apoio à modernização e digitalização do sistema nacional de controlo e vigilância das pescas.\n– Projeto de Resolução n.º 1358/XVII/2.ª (CH) – Pelo reforço dos meios humanos, materiais e operacionais da inspeção das pescas.\n Informação de baixa à comissão do Projeto de Resolução n.º 1396/XII/2.ª (L) – Recomenda a adoção de medidas de proteção e de controlo de população de animais errantes e de companhia. O GP do L indicou que pretende a sua discussão em Plenário\n Discussão e votação do Projeto de Voto n.º 862/XVII/2.ª (PAN) – De congratulação pelo 75.º aniversário da União Zoófila.\n Informação sobre iniciativas europeias:\n– COM/2026/0603 – Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO que estabelece medidas de gestão, de conservação e de controlo aplicáveis na área da Convenção da Organização das Pescarias do Atlântico Sudeste (SEAFO);\n– COM/2026/0608 – Proposta de REGULAMENTO DO CONSELHO que fixa, para 2027, e em alguns casos também para 2028 e 2029, em relação a determinadas unidades populacionais de peixe, as possibilidades de pesca aplicáveis nas águas da União e as aplicáveis, para os navios de pesca da União, em certas águas não União;\n– COM/2026/0701 – COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Visão 2040 para as Pescas e a Aquicultura;\n– JOIN/2026/0026 – Relatório conjunto sobre a execução da Estratégia de Segurança Marítima da União Europeia (ESM-UE).\n Outros assuntos.",
+   "ordemTrabalhos": "Informações.\n Parte I \n Audição conjunta com carácter de urgência à AOTAD – Associação dos Olivicultores de Trás-os-Montes e Alto Douro, APPITAD – Associação de Agricultores de Portugal, Cooperativa de Olivicultores de Valpaços e a Cooperativa Agrícola dos Olivicultores de Murça, a requerimento apresentado pelo GP do PSD «no âmbito do processo da DOP \"Azeite de Murça\"».\n – Associação de Olivicultores de Trás-os-Montes e Alto Douro (AOTAD), representada pelo secretário técnico, Eng. Emanuel Batista (Apresentação PPT).\n– Associação de Agricultores de Portugal (APPITAD), representada pelo Eng. Francisco Ataíde Pavão.\n- Cooperativa de Olivicultores de Valpaços, representada pelo Diretor Geral Dr. Nuno Henrique Veigas Carvalho.\n– Cooperativa Agrícola dos Olivicultores de Murça, representada pelo Presidente do Conselho de Administração, Dr. Francisco António Vilela Ribeiro.\n Audição urgente do Diretor-Geral da Direção-Geral de Agricultura e Desenvolvimento Rural (DGADR), Dr. José Eduardo Mendes Reis, a requerimento do GP do CH , «sobre o processo de criação da Denominação de Origem Protegida (DOP) “Azeite de Murça”», a requerimento do GP do PSD «no âmbito do processo da DOP \"Azeite de Murça\"» e a requerimento do GP do PS «sobre o processo de criação da DOP “Azeite de Murça”».\n Parte II \n Aprovação das Atas n. os 69 e 70, de 29 e 30 de outubro.\n Discussão e votação na especialidade do Projeto de Lei n.º 236/XVII/1.ª (JPP) – Uso exclusivo de aguardente vínica com origem e produção na RDD na beneficiação do Vinho do Porto e do Moscatel do Douro, alterando o Decreto-Lei n.º 106/2025, de 15 de setembro (e propostas de alteração apresentadas pelo GP do PSD).\n Relatório da visita da Comissão de Agricultura e Pescas ao Instituto dos Vinhos do Douro e do Porto, I.P.(IVDP) – Delegação do Porto.\n Discussão e votação do requerimento apresentado pelo GP do CH para «Audição da Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM), da Cooperativa dos Armadores de Pesca do Barlavento, C.R.L. (Barlapescas) e da Associação de Armadores de Pesca de Sagres (AAPS), sobre a problemática da atividade aquícola no Algarve».\n Deliberação de escrutínio da COM(2026)0710 – COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Programa de trabalho da Comissão para 2027 União Europeia — pela defesa mútua; Parecer sectorial a ser enviado à CAE até 22/01/2027; Cabe ao GP do CH;\n Baixa à comissão na especialidade (definição de metodologia):\n– Proposta de Lei n.º 80/XVII/1.ª (GOV) – Proposta de lei que autoriza o Governo a estabelecer um regime de regularização das explorações pecuárias e atividades autónomas ou complementares de gestão de efluentes pecuários, ao abrigo do Novo Regime do Exercício da Atividade Pecuária.\n– Projeto de Resolução n.º 1349/XVII/2.ª (JPP) – Recomenda ao Governo a criação de um programa de apoio à regularização e à adequação ambiental das pequenas e médias explorações pecuárias.\n– Projeto de Resolução n.º 1356/XVII/2.ª (L) – Recomenda a valorização dos efluentes agropecuários para apoiar a transição energética.\n– Proposta de Lei n.º 73/XVII/1.ª (GOV) – Autoriza o Governo a alterar o Decreto-Lei n.º 35/2019, de 11 de março, que estabelece o regime sancionatório aplicável ao exercício da atividade da pesca comercial marítima.\n– Projeto de Resolução n.º 1357/XVII/2.ª (L) – Recomenda o apoio à modernização e digitalização do sistema nacional de controlo e vigilância das pescas.\n– Projeto de Resolução n.º 1358/XVII/2.ª (CH) – Pelo reforço dos meios humanos, materiais e operacionais da inspeção das pescas.\n Informação de baixa à comissão do Projeto de Resolução n.º 1396/XII/2.ª (L) – Recomenda a adoção de medidas de proteção e de controlo de população de animais errantes e de companhia. O GP do L indicou que pretende a sua discussão em Plenário.\n Discussão e votação do Projeto de Voto n.º 862/XVII/2.ª (PAN) – De congratulação pelo 75.º aniversário da União Zoófila.\n Informação sobre iniciativas europeias:\n– COM/2026/0603 – Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO que estabelece medidas de gestão, de conservação e de controlo aplicáveis na área da Convenção da Organização das Pescarias do Atlântico Sudeste (SEAFO);\n– COM/2026/0608 – Proposta de REGULAMENTO DO CONSELHO que fixa, para 2027, e em alguns casos também para 2028 e 2029, em relação a determinadas unidades populacionais de peixe, as possibilidades de pesca aplicáveis nas águas da União e as aplicáveis, para os navios de pesca da União, em certas águas não União;\n– COM/2026/0701 – COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Visão 2040 para as Pescas e a Aquicultura;\n– JOIN/2026/0026 – Relatório conjunto sobre a execução da Estratégia de Segurança Marítima da União Europeia (ESM-UE).\n Outros assuntos.",
    "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.aspx",
    "uo": [
     "DAPL",
@@ -323,23 +323,23 @@
    "validado": false
   },
   {
-   "id_ar": 48973,
+   "id_ar": 48955,
    "data": "2026-12-15",
    "hora": "15h30",
-   "tema": "Grupo de Trabalho de Escrutínio de Iniciativas Europeias",
-   "orgao": "Grupo de Trabalho de Escrutínio de Iniciativas Europeias",
+   "tema": "Grupo de Trabalho – Acesso de estrangeiros não residentes ao SNS",
+   "orgao": "Grupo de Trabalho – Acesso de estrangeiros não residentes ao SNS",
    "interveniente": "",
    "tipo": [
     "Grupo de Trabalho"
    ],
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 29 · Sala 3",
-   "resumo": "Informações;\n Propostas de deliberação;\n Outros assuntos.",
-   "ordemTrabalhos": "Informações;\n Propostas de deliberação;\n Outros assuntos.",
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 1 · Sala 10",
+   "resumo": "1. Definição da metodologia dos trabalhos.\n 2. Outros assuntos.",
+   "ordemTrabalhos": "1. Definição da metodologia dos trabalhos.\n 2. Outros assuntos.",
    "ligacao": "",
    "uo": [],
-   "pertinencia": "Imediato",
+   "pertinencia": "Registo",
    "criterio": [
-    "comissão acompanhada pela área (apoio da UPE à DCIRI em assuntos europeus) → Imediato"
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
   },
@@ -373,30 +373,9 @@
    "validado": false
   },
   {
-   "id_ar": 48955,
-   "data": "2026-12-15",
-   "hora": "16h00",
-   "tema": "Grupo de Trabalho – Acesso de estrangeiros não residentes ao SNS",
-   "orgao": "Grupo de Trabalho – Acesso de estrangeiros não residentes ao SNS",
-   "interveniente": "",
-   "tipo": [
-    "Grupo de Trabalho"
-   ],
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 1 · Sala 10",
-   "resumo": "1. Definição da metodologia dos trabalhos.\n 2. Outros assuntos.",
-   "ordemTrabalhos": "1. Definição da metodologia dos trabalhos.\n 2. Outros assuntos.",
-   "ligacao": "",
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "validado": false
-  },
-  {
    "id_ar": 48979,
    "data": "2026-12-15",
-   "hora": "18h30",
+   "hora": "18h15",
    "tema": "Comissão de Orçamento, Finanças e Administração Pública",
    "orgao": "Comissão de Orçamento, Finanças e Administração Pública",
    "interveniente": "",
@@ -592,7 +571,7 @@
    ],
    "tipoLabel": "Comissões Parlamentares · Reunião n.º 58 · Sala 10",
    "resumo": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 73, de 9 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover:\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores:\n - COM(2026)710 - COMUNICAÇÃO DA CO",
-   "ordemTrabalhos": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 73, de 9 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover:\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores:\n - COM(2026)710 - COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Programa de trabalho da Comissão para 2027 União Europeia — pela defesa mútua;\nRelator – GP PS\n - COM(2026)1100 - Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à promoção de práticas comerciais leais das empresas face aos consumidores no mercado único fora de linha e digital, e que revoga a Diretiva 2005/29/CE (Regulamento Equidade Digital);\nRelator – GP PSD\n - COM(2026)1120 - Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à cooperação entre as autoridades nacionais e a Comissão na aplicação da legislação de proteção dos consumidores na União, que altera a Diretiva (UE) 2019/1937 e os Regulamentos (CE) n.º 261/2004, (CE) n.º 1107/2006, (CE) n.º 1008/2008, (UE) n.º 1177/2010, (UE) n.º 181/2011, (UE) n.º 1024/2012, (UE) 2018/302 e (UE) 2021/782 e que revoga o Regulamento (UE) 2017/2394;\nRelator – GP CH\n Apreciação e votação das notas de admissibilidade das seguintes petições:\n - Petição nº 284/XVII/2.ª - Fiscalização da instalação de equipamentos de climatização — certificação dos técnicos e registos das intervenções (1 assinatura);\n - Petição nº 280/XVII/2.ª - Fim ao financiamento do jogo pelo Contribuinte (72 assinaturas);\n Apreciação e votação na especialidade do Projeto de Resolução n.º 1080/XVII/1.ª(PSD) - Recomenda ao Governo que promova a revisão do Regime Jurídico dos Jogos e Apostas Online, reforçando os instrumentos de combate ao jogo ilegal, a proteção dos jogadores e a identificação da oferta legalmente autorizada ;\n Apreciação e votação do requerimento apresentado pelo Grupo Parlamentar do PS, para audição conjunta do Ministro da Economia e da Coesão Territorial e da Ministra da Saúde “sobre a regulação do jogo online, o combate ao jogo ilegal e a prevenção dos comportamentos aditivos”, em conjunto com a Comissão de Saúde;\n Outros assuntos.",
+   "ordemTrabalhos": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 73, de 9 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover:\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores:\n - COM(2026)710 - COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Programa de trabalho da Comissão para 2027 União Europeia — pela defesa mútua;\nRelator – GP PS\n - COM(2026)1100 - Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à promoção de práticas comerciais leais das empresas face aos consumidores no mercado único fora de linha e digital, e que revoga a Diretiva 2005/29/CE (Regulamento Equidade Digital);\nRelator – GP PSD\n - COM(2026)1120 - Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à cooperação entre as autoridades nacionais e a Comissão na aplicação da legislação de proteção dos consumidores na União, que altera a Diretiva (UE) 2019/1937 e os Regulamentos (CE) n.º 261/2004, (CE) n.º 1107/2006, (CE) n.º 1008/2008, (UE) n.º 1177/2010, (UE) n.º 181/2011, (UE) n.º 1024/2012, (UE) 2018/302 e (UE) 2021/782 e que revoga o Regulamento (UE) 2017/2394;\nRelator – GP CH\n Apreciação e votação das notas de admissibilidade das seguintes petições:\n - Petição n.º 284/XVII/2.ª - Fiscalização da instalação de equipamentos de climatização — certificação dos técnicos e registos das intervenções (1 assinatura);\n - Petição n.º 280/XVII/2.ª - Fim ao financiamento do jogo pelo Contribuinte (72 assinaturas);\n Apreciação e votação na especialidade do Projeto de Resolução n.º 1080/XVII/1.ª(PSD) - Recomenda ao Governo que promova a revisão do Regime Jurídico dos Jogos e Apostas Online, reforçando os instrumentos de combate ao jogo ilegal, a proteção dos jogadores e a identificação da oferta legalmente autorizada ;\n Apreciação e votação do requerimento apresentado pelo Grupo Parlamentar do PS, para audição conjunta do Ministro da Economia e da Coesão Territorial e da Ministra da Saúde “sobre a regulação do jogo online, o combate ao jogo ilegal e a prevenção dos comportamentos aditivos”, em conjunto com a Comissão de Saúde;\n Outros assuntos.",
    "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx",
    "uo": [
     "DAPL",
@@ -605,30 +584,6 @@
     "«cooperação» (DCIRI)",
     "comissão da área de cliente com pedidos à UPE (Secretário de Estado da Economia; Secretário de Estado do Turismo, Comércio e Serviços) → Imediato",
     "dossier acompanhado: Jogo e apostas online (UPE-2026-026) → Vigilância"
-   ],
-   "validado": false
-  },
-  {
-   "id_ar": 48967,
-   "data": "2026-12-16",
-   "hora": "11h30",
-   "tema": "Comissão de Trabalho, Segurança Social e Inclusão",
-   "orgao": "Comissão de Trabalho, Segurança Social e Inclusão",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 82 · Sala 8",
-   "resumo": "1. Apreciação e votação da ata da reunião n.º 80, de 9 de dezembro de 2026;\n 2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios",
-   "ordemTrabalhos": "1. Apreciação e votação da ata da reunião n.º 80, de 9 de dezembro de 2026;\n 2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n - Projeto de Lei n.º 489/XVII/1.ª (L) - Estabelece o dever de o Governo proceder ao levantamento e divulgação anual e atempada dos dados referentes a creches e a amas do Instituto de Segurança Social ;\n    Relatora : Deputada Mariana Leitão (IL)\n - Projeto de Lei n.º 621/XVII/1.ª (PAN) ­- Aprova o regime de faltas justificadas ao trabalho por motivo de morte ou assistência a animal de companhia ;\n    Relatora: Deputada Catarina Salgueiro (CH)\n - Projeto de Lei n.º 684/XVII/1.ª (JPP) - Estabelece um regime especial de antecipação da idade de acesso à pensão de velhice e de aposentação para residentes nas Regiões Autónomas dos Açores e da Madeira ;\n    Relator: Deputado Francisco José Martins (PSD)\n - Projeto de Lei n.º 819/XVII/2.ª (PCP) — Aprova medidas de valorização e universalidade do abono de família e de valorização do abono pré-natal ;\n    Relatora: Deputada Dália Miranda (PS)\n 4. Discussão e votação na especialidade da Apreciação Parlamentar n.º 18/XVII/1.ª (L, PCP e BE) — Decreto-Lei n.º 166/2026, de 13 de agosto “No uso da autorização legislativa concedida pela Lei n.º 36/2026, de 27 de julho, cria a prestação social única no âmbito do subsistema de solidariedade” e respetivas propostas de alteração;\n 5. Discussão e votação, na especialidade, do Projeto de Resolução n.º 1351/XVII/2.ª (PSD) - Pelo reforço dos rendimentos, com enfoque no salário mínimo e no salário médio ;\n 6. Discussão e votação, nos termos dos n.ºs 8 e 9 do artigo 75.º do RAR, do Projeto de Voto n.º 849/XVII/2.ª (CH) - De saudação pelo Dia Internacional das Pessoas com Deficiência ;\n 7. Discussão e votação da admissibilidade da Petição n.º 272/XVII/2.ª — Pela falta justificada e remunerada para todos os trabalhadores que queiram votar em dia de eleições e/ou referendos , da iniciativa de Daniel Alexandre Lopes Resende, com 285 assinaturas;\n  Relator: Grupo Parlamentar do PSD\n 8. Discussão e votação dos relatórios sobre as seguintes petições:\n - Petição n.º 201/XVII/1.ª — Baixa Médica a 100% para Doentes Oncológicos - Justiça Social , da iniciativa de Cristina José Guedelha Morais e outros (123 assinaturas);\n   Relatora: Deputada Isabel Mendes Lopes (L)\n - Petição n.º 236/XVII/2.ª - Revisão do Artigo 166º-A do Código do Trabalho (Teletrabalho) , da iniciativa de Marisa Sofia Lopes Teixeira e outros (114 assinaturas);\n    Relator: Deputado Fabian Figueiredo (BE)\n 9. Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx",
-   "uo": [
-    "DAPL"
-   ],
-   "pertinencia": "Registo",
-   "criterio": [
-    "«autorização legislativa» (DAPL)",
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
   },
@@ -653,6 +608,32 @@
    "criterio": [
     "«negócios estrangeiros» (DCIRI)",
     "«comunidades portuguesas» (DCIRI)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49015,
+   "data": "2026-12-16",
+   "hora": "11h30",
+   "tema": "Comissão de Trabalho, Segurança Social e Inclusão",
+   "orgao": "Comissão de Trabalho, Segurança Social e Inclusão",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 82 · Sala 8",
+   "resumo": "1. Apreciação e votação da ata da reunião n.º 80, de 9 de dezembro de 2026;\n2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios ",
+   "ordemTrabalhos": "1. Apreciação e votação da ata da reunião n.º 80, de 9 de dezembro de 2026;\n2. Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n 3. Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\n   Projeto de Lei n.º 367/XVII/1.ª (BE) — Reforça os direitos laborais para o trabalho doméstico remunerado e integra o regime jurídico do trabalho doméstico no Código do Trabalho (24.ª Alteração ao Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de    fevereiro) ;\n  Relator: Deputado Alfredo Maia (PCP)\n Projeto de Lei n.º 489/XVII/1.ª (L) - Estabelece o dever de o Governo proceder ao levantamento e divulgação anual e atempada dos dados referentes a creches e a amas do Instituto de Segurança Social ;\n Relatora : Deputada Mariana Leitão (IL)\n Projeto de Lei n.º 621/XVII/1.ª (PAN) ­- Aprova o regime de faltas justificadas ao trabalho por motivo de morte ou assistência a animal de companhia ;\n Relatora: Deputada Catarina Salgueiro (CH)\n Projeto de Lei n.º 684/XVII/1.ª (JPP) - Estabelece um regime especial de antecipação da idade de acesso à pensão de velhice e de aposentação para residentes nas Regiões Autónomas dos Açores e da Madeira ;\n Relator: Deputado Francisco José Martins (PSD)\n Projeto de Lei n.º 819/XVII/2.ª (PCP) — Aprova medidas de valorização e universalidade do abono de família e de valorização do abono pré-natal ;\n Relatora: Deputada Dália Miranda (PS)\n 4. Discussão e votação na especialidade da Apreciação Parlamentar n.º 18/XVII/1.ª (L, PCP e BE) — Decreto-Lei n.º 166/2026, de 13 de agosto “No uso da autorização legislativa concedida pela Lei n.º 36/2026, de 27 de julho, cria a prestação social única no âmbito do subsistema de solidariedade” e respetivas propostas de alteração;\n 5. Discussão e votação, na especialidade, do Projeto de Resolução n.º 1351/XVII/2.ª (PSD) - Pelo reforço dos rendimentos, com enfoque no salário mínimo e no salário médio ;\n6. Fixação da redação final, nos termos do artigo 156.º do RAR, do texto relativo ao Projeto de Resolução n.º 1300/XVII/2.ª (BE) — Aumento das pensões através da incorporação do suplemento extraordinário ;\n7. Discussão e votação, nos termos dos n.ºs 8 e 9 do artigo 75.º do RAR, do Projeto de Voto n.º 849/XVII/2.ª (CH) - De saudação pelo Dia Internacional das Pessoas com Deficiência ;\n8. Discussão e votação da admissibilidade da Petição n.º 272/XVII/2.ª — Pela falta justificada e remunerada para todos os trabalhadores que queiram votar em dia de eleições e/ou referendos , da iniciativa de Daniel Alexandre Lopes Resende, com 285 assinaturas;\n Relator: Grupo Parlamentar do PSD\n 9. Discussão e votação dos relatórios sobre as seguintes petições:\n Petição n.º 201/XVII/1.ª — Baixa Médica a 100% para Doentes Oncológicos - Justiça Social , da iniciativa de Cristina José Guedelha Morais e outros (123 assinaturas\n Relatora: Deputada Isabel Mendes Lopes (L)\n Petição n.º 236/XVII/2.ª - Revisão do Artigo 166º-A do Código do Trabalho (Teletrabalho) , da iniciativa de Marisa Sofia Lopes Teixeira e outros (114 assinaturas);\n Relator: Deputado Fabian Figueiredo (BE)\n 10. Outros assuntos.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx",
+   "uo": [
+    "DAPL",
+    "UPE"
+   ],
+   "pertinencia": "Registo",
+   "criterio": [
+    "«autorização legislativa» (DAPL)",
+    "«pensões» (UPE)",
     "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
@@ -752,7 +733,7 @@
    "tipo": [
     "Grupo de Trabalho"
    ],
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 2",
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 2 · Sala 4",
    "resumo": "1 – Ponto de situação dos trabalhos.\n 2 – Outros assuntos.",
    "ordemTrabalhos": "1 – Ponto de situação dos trabalhos.\n 2 – Outros assuntos.",
    "ligacao": "",
@@ -807,6 +788,27 @@
    "criterio": [
     "«comissão parlamentar de inquérito» → Vigilância",
     "dossier acompanhado: Incêndios (UPE-2026-014) → Vigilância"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49013,
+   "data": "2026-12-16",
+   "hora": "17h00",
+   "tema": "Audiências do Grupo Parlamentar do CH",
+   "orgao": "Audiências do Grupo Parlamentar do CH",
+   "interveniente": "",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "17h00 – Representantes da Emb. China",
+   "ordemTrabalhos": "17h00 – Representantes da Emb. China",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
   },
@@ -1072,6 +1074,27 @@
    "validado": false
   },
   {
+   "id_ar": 49014,
+   "data": "2026-12-17",
+   "hora": "18h00",
+   "tema": "Conselho de Administração",
+   "orgao": "Conselho de Administração",
+   "interveniente": "",
+   "tipo": [
+    "Conselho de Administração"
+   ],
+   "tipoLabel": "Conselho de Administração · Reunião n.º 33 · Sala 7",
+   "resumo": "",
+   "ordemTrabalhos": "",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
    "id_ar": 49004,
    "data": "2026-12-17",
    "hora": "10h00",
@@ -1166,8 +1189,8 @@
     "Assistências ao Plenário"
    ],
    "tipoLabel": "Assistências ao Plenário",
-   "resumo": "15h00 - 16h15 - Um grupo de 18 alunos e professores da Escola Básica e Secundária Ruy Luis Gomes - Laranjeiro",
-   "ordemTrabalhos": "15h00 - 16h15 - Um grupo de 18 alunos e professores da Escola Básica e Secundária Ruy Luis Gomes - Laranjeiro",
+   "resumo": "15h00 - 16h15 - Um grupo de 18 alunos e professores da Escola Básica e secundária Ruy Luis Gomes - Laranjeiro\n15h00 - 16h15 - Um grupo de 50 voluntários da Câmara Municipal de Cantanhede",
+   "ordemTrabalhos": "15h00 - 16h15 - Um grupo de 18 alunos e professores da Escola Básica e secundária Ruy Luis Gomes - Laranjeiro\n15h00 - 16h15 - Um grupo de 50 voluntários da Câmara Municipal de Cantanhede",
    "ligacao": "",
    "uo": [],
    "pertinencia": "Registo",
@@ -1411,6 +1434,48 @@
    "pertinencia": "Registo",
    "criterio": [
     "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 48214,
+   "data": "2026-12-15",
+   "hora": "14h00",
+   "tema": "Grupo de Trabalho – Audiências e Audição de Peticionários",
+   "orgao": "Grupo de Trabalho – Audiências e Audição de Peticionários",
+   "interveniente": "",
+   "tipo": [
+    "Grupo de Trabalho"
+   ],
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 34 · Sala 2",
+   "resumo": "Audiência com o Sindicato dos Trabalhadores da Indústria Vidreira , sobre o reconhecimento da profissão de vidreiro como profissão de desgaste rápido.\n Gil Ferreira – Representante Sindical",
+   "ordemTrabalhos": "Audiência com o Sindicato dos Trabalhadores da Indústria Vidreira , sobre o reconhecimento da profissão de vidreiro como profissão de desgaste rápido.\n Gil Ferreira – Representante Sindical",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 48973,
+   "data": "2026-12-15",
+   "hora": "15h30",
+   "tema": "Grupo de Trabalho de Escrutínio de Iniciativas Europeias",
+   "orgao": "Grupo de Trabalho de Escrutínio de Iniciativas Europeias",
+   "interveniente": "",
+   "tipo": [
+    "Grupo de Trabalho"
+   ],
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 29 · Sala 3",
+   "resumo": "Informações;\n Propostas de deliberação;\n Outros assuntos.",
+   "ordemTrabalhos": "Informações;\n Propostas de deliberação;\n Outros assuntos.",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "comissão acompanhada pela área (apoio da UPE à DCIRI em assuntos europeus) → Imediato"
    ],
    "validado": false
   }
