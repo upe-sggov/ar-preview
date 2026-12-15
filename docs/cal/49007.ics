@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49007@ar-preview
+DTSTAMP:20261215T035234Z
+DTSTART:20261215T160000Z
+DTEND:20261215T180000Z
+SUMMARY:AR · Escrutínio de Iniciativas Europeias
+LOCATION:Assembleia da República · Sala 3
+DESCRIPTION:Comissão de Assuntos Europeus · Reunião n.º 68 · Sala 3\n
+ Síntese: Grupo de Trabalho – Escrutínio de Iniciativas Europeias\; Di
+ scussão\, nos termos do n.º 1 e 2 do artigo 128.º do RAR\, dos seguint
+ es Projetos…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILe
+ g/4CAE/Paginas/default.aspx\nEmissões em direto (quando houver): https:/
+ /canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview
+ /\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/4CAE/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

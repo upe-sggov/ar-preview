@@ -6,18 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48986@ar-preview
-DTSTAMP:20261214T073650Z
+DTSTAMP:20261215T035234Z
 DTSTART:20261216T133000Z
 DTEND:20261216T153000Z
 SUMMARY:AR · Comissão de Educação e Ciência
-LOCATION:Assembleia da República
-DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 31\nSínte
- se: Audiência a Jorge António Silva Mendes\, em representação de grup
- o de Docentes da Universidade Técnica do Porto relacionada a reapreciaç
- ão…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/8CEC/P
- aginas/default.aspx\nEmissões em direto (quando houver): https://canal.p
- arlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora 
- de fim indicativa\; a agenda da AR pode mudar.
+LOCATION:Assembleia da República · Sala 2
+DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 31 · Sala
+  2\nSíntese: Audiência a Jorge António Silva Mendes\, em representaç
+ ão de grupo de Docentes da Universidade Técnica do Porto relacionada a 
+ reapreciação…\nPágina na AR: https://www.parlamento.pt/sites/com/XVI
+ ILeg/8CEC/Paginas/default.aspx\nEmissões em direto (quando houver): http
+ s://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-prev
+ iew/\nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Paginas/default.aspx
 TRANSP:TRANSPARENT
 END:VEVENT

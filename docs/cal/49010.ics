@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49010@ar-preview
+DTSTAMP:20261215T035234Z
+DTSTART:20261214T083000Z
+DTEND:20261214T103000Z
+SUMMARY:AR · Reforma do Poder Local
+LOCATION:Assembleia da República · Exterior
+DESCRIPTION:Comissão da Reforma do Estado e Poder Local · Reunião n.º 
+ 4 · Exterior\nSíntese: Visita de trabalho da Comissão a Tallinn\, Est
+ ónia\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/13CREPL
+ /Paginas/default.aspx\nEmissões em direto (quando houver): https://canal
+ .parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHor
+ a de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/13CREPL/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

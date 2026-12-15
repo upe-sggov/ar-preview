@@ -6,18 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48981@ar-preview
-DTSTAMP:20261214T073650Z
+DTSTAMP:20261215T035234Z
 DTSTART:20261215T150000Z
 DTEND:20261215T170000Z
 SUMMARY:AR · Comissão de Educação e Ciência
-LOCATION:Assembleia da República
-DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 62\nSínte
- se: Audiência ao Conselho Nacional de Associações de Profissionais de 
- Educação Física e Desporto (CNAPEF) e à Sociedade Portuguesa de Educa
- ção…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/8CEC
- /Paginas/default.aspx\nEmissões em direto (quando houver): https://canal
- .parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHor
- a de fim indicativa\; a agenda da AR pode mudar.
+LOCATION:Assembleia da República · Sala 1
+DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 62 · Sala
+  1\nSíntese: Audiência ao Conselho Nacional de Associações de Profiss
+ ionais de Educação Física e Desporto (CNAPEF) e à Sociedade Portugues
+ a de Educação…\nPágina na AR: https://www.parlamento.pt/sites/com/XV
+ IILeg/8CEC/Paginas/default.aspx\nEmissões em direto (quando houver): htt
+ ps://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-pre
+ view/\nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Paginas/default.aspx
 TRANSP:TRANSPARENT
 END:VEVENT

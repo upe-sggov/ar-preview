@@ -6,18 +6,19 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48214@ar-preview
-DTSTAMP:20261214T073650Z
+DTSTAMP:20261215T035234Z
 DTSTART:20261215T140000Z
 DTEND:20261215T160000Z
 SUMMARY:AR · Grupo de Trabalho – Audiências e Audição de Peticionár
  ios
-LOCATION:Assembleia da República
-DESCRIPTION:Grupo de Trabalho · Reunião n.º 34\nSíntese: Audiência co
- m o Sindicato dos Trabalhadores da Indústria Vidreira  sobre o reconheci
- mento da profissão de vidreiro como profissão de…\nPágina na AR: htt
- ps://agenda.parlamento.pt/?contentAnchor=48214\nEmissões em direto (quan
- do houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.g
- ithub.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+LOCATION:Assembleia da República · Sala 2
+DESCRIPTION:Grupo de Trabalho · Reunião n.º 34 · Sala 2\nSíntese: Aud
+ iência com o Sindicato dos Trabalhadores da Indústria Vidreira  sobre o
+  reconhecimento da profissão de vidreiro como profissão de…\nPágina 
+ na AR: https://agenda.parlamento.pt/?contentAnchor=48214\nEmissões em di
+ reto (quando houver): https://canal.parlamento.pt/\nAR Preview: https://u
+ pe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR p
+ ode mudar.
 URL:https://agenda.parlamento.pt/?contentAnchor=48214
 TRANSP:TRANSPARENT
 END:VEVENT

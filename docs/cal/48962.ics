@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48962@ar-preview
-DTSTAMP:20261214T073650Z
+DTSTAMP:20261215T035234Z
 DTSTART:20261217T140000Z
 DTEND:20261217T160000Z
 SUMMARY:AR · Audição dos peticionários da Petição n.º 239/XVII/2.ª
   - «Pelo acesso universal e gratuito a terapias…
-LOCATION:Assembleia da República
-DESCRIPTION:Comissão de Saúde · Reunião n.º 26\nPágina na AR: https:
- //www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx\nEmissões
-  em direto (quando houver): https://canal.parlamento.pt/\nAR Preview: htt
- ps://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda d
- a AR pode mudar.
+LOCATION:Assembleia da República · Sala 1
+DESCRIPTION:Comissão de Saúde · Reunião n.º 25 · Sala 1\nPágina na 
+ AR: https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx\
+ nEmissões em direto (quando houver): https://canal.parlamento.pt/\nAR Pr
+ eview: https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; 
+ a agenda da AR pode mudar.
 URL:https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx
 TRANSP:TRANSPARENT
 END:VEVENT

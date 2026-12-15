@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:AR Preview
 BEGIN:VEVENT
 UID:ar-48955@ar-preview
-DTSTAMP:20261214T073650Z
+DTSTAMP:20261215T035234Z
 DTSTART:20261215T160000Z
 DTEND:20261215T180000Z
 SUMMARY:AR · Grupo de Trabalho – Acesso de estrangeiros não residentes
   ao SNS
-LOCATION:Assembleia da República
-DESCRIPTION:Grupo de Trabalho · Reunião n.º 1\nSíntese: Definição da
-  metodologia dos trabalhos\nPágina na AR: https://agenda.parlamento.pt/?
- contentAnchor=48955\nEmissões em direto (quando houver): https://canal.p
- arlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora 
- de fim indicativa\; a agenda da AR pode mudar.
+LOCATION:Assembleia da República · Sala 10
+DESCRIPTION:Grupo de Trabalho · Reunião n.º 1 · Sala 10\nSíntese: Def
+ inição da metodologia dos trabalhos\nPágina na AR: https://agenda.parl
+ amento.pt/?contentAnchor=48955\nEmissões em direto (quando houver): http
+ s://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-prev
+ iew/\nHora de fim indicativa\; a agenda da AR pode mudar.
 URL:https://agenda.parlamento.pt/?contentAnchor=48955
 TRANSP:TRANSPARENT
 END:VEVENT
