@@ -15,6 +15,90 @@
  "pedidos": "O fundo mediático das matérias sem ficha faz-se a pedido, por email para upe@sggoverno.gov.pt (botão «Pedir fundo mediático» em cada cartão).",
  "futuro": [
   {
+   "tema": "Grupo de Trabalho - Registo de Interesses",
+   "data": "2026-12-22",
+   "hora": "14h00",
+   "interveniente": "",
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 16",
+   "resumo": "1 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado Pedro Delgado Alves (PS);\n 2 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado José ",
+   "ordemTrabalhos": "1 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado Pedro Delgado Alves (PS);\n 2 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado José Barreira Soares (CH);\n 3 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado Hugo Carneiro (PSD);\n 4 – Avaliação inicial dos elementos do registo de interesses das Declarações Únicas de Rendimento, Património e Interesses;\n 5 – Outros assuntos.",
+   "orgao": "Grupo de Trabalho - Registo de Interesses",
+   "id_ar": 49023,
+   "chave": "ar-49023",
+   "dataLabel": "terça, 22 dez",
+   "tipo": [
+    "Grupo de Trabalho"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 1,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-16",
+    "metodo": "palavras",
+    "ultima": "2026-11-05 17:10",
+    "ultimas": [
+     {
+      "data": "2026-11-05",
+      "fonte": "TSF",
+      "titulo": "Lei do lóbi: como vai ser feito o registo de interesses?",
+      "url": "https://www.tsf.pt/politica/artigo/lei-do-lobi-como-vai-ser-feito-o-registo-de-interesses/18144973"
+     }
+    ],
+    "todas": [
+     [
+      "2026-11-05 17:10",
+      "TSF",
+      "Lei do lóbi: como vai ser feito o registo de interesses?",
+      "https://www.tsf.pt/politica/artigo/lei-do-lobi-como-vai-ser-feito-o-registo-de-interesses/18144973"
+     ]
+    ]
+   }
+  },
+  {
+   "tema": "Plenário — 15:00 Fixação da Ordem do dia requerida pelo DURP do BE, incidindo sobre tema a indicar oportunamente",
+   "data": "2027-01-06",
+   "hora": "15h00",
+   "interveniente": "",
+   "tipoLabel": "Plenário · Reunião n.º 32 · Plenário",
+   "resumo": "ORDEM DO DIA \n 15:00 \n Fixação da Ordem do dia requerida pelo DURP do BE, incidindo sobre tema a indicar oportunamente\n Tempos \n GOV \n 26 m \n PSD \n 26 m \n CH \n 22 m \n PS \n 21 m \n IL \n 10 m \n L \n 8 m \n PCP \n 6 m \n CDS-PP \n 5 m \n BE* ** \n 2 m \n PAN \n 2 m \n JPP \n 2 m \n Total \n 130 m \n Notas: \n * Os aut",
+   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n Fixação da Ordem do dia requerida pelo DURP do BE, incidindo sobre tema a indicar oportunamente\n Tempos \n GOV \n 26 m \n PSD \n 26 m \n CH \n 22 m \n PS \n 21 m \n IL \n 10 m \n L \n 8 m \n PCP \n 6 m \n CDS-PP \n 5 m \n BE* ** \n 2 m \n PAN \n 2 m \n JPP \n 2 m \n Total \n 130 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e) ]. \n *** No caso de agendamento potestativo, o proponente dispõe do mesmo tempo do maior GP [artigo 145.º, n.º 2, alínea f ) ]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.",
+   "orgao": "Plenário",
+   "id_ar": 49025,
+   "chave": "ar-49025",
+   "dataLabel": "quarta, 6 jan",
+   "tipo": [
+    "Plenário"
+   ],
+   "uo": [
+    "DACDP"
+   ],
+   "pertinencia": "Vigilância",
+   "criterio": [
+    "presença de membro do Governo → Vigilância"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-16",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
    "tema": "Audiências do Grupo Parlamentar do PS",
    "data": "2027-01-07",
    "hora": "10h30",
@@ -81,6 +165,140 @@
     "ultimas": [],
     "todas": []
    }
+  },
+  {
+   "tema": "Plenário — 15:00 Declarações Políticas",
+   "data": "2027-01-07",
+   "hora": "15h00",
+   "interveniente": "",
+   "tipoLabel": "Plenário · Reunião n.º 33 · Plenário",
+   "resumo": "ORDEM DO DIA \n 15:00 \n Declarações Políticas",
+   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n Declarações Políticas",
+   "orgao": "Plenário",
+   "id_ar": 49024,
+   "chave": "ar-49024",
+   "dataLabel": "quinta, 7 jan",
+   "tipo": [
+    "Plenário"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 2,
+    "n7": 2,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-16",
+    "metodo": "palavras",
+    "ultima": "2026-12-15 22:56",
+    "ultimas": [
+     {
+      "data": "2026-12-15",
+      "fonte": "Observador",
+      "titulo": "\"Devemos deixar que sejam os políticos a fazer as declarações políticas\". Witkoff e Kushner recusam dizer se a Ucrânia foi invadida",
+      "url": "https://observador.pt/2026/12/15/devemos-deixar-que-sejam-os-politicos-a-fazer-as-declaracoes-politicas-witkoff-e-kushner-recusam-dizer-se-a-ucrania-foi-invadida/"
+     },
+     {
+      "data": "2026-12-14",
+      "fonte": "Açoriano Oriental",
+      "titulo": "Deputados não inscritos continuam no Parlamento mas perdem palco e “voz”",
+      "url": "https://www.acorianooriental.pt/noticia/deputados-nao-inscritos-continuam-no-parlamento-mas-perdem-palco-e-voz-382919"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-15 22:56",
+      "Observador",
+      "\"Devemos deixar que sejam os políticos a fazer as declarações políticas\". Witkoff e Kushner recusam dizer se a Ucrânia foi invadida",
+      "https://observador.pt/2026/12/15/devemos-deixar-que-sejam-os-politicos-a-fazer-as-declaracoes-politicas-witkoff-e-kushner-recusam-dizer-se-a-ucrania-foi-invadida/"
+     ],
+     [
+      "2026-12-14 18:13",
+      "Açoriano Oriental",
+      "Deputados não inscritos continuam no Parlamento mas perdem palco e “voz”",
+      "https://www.acorianooriental.pt/noticia/deputados-nao-inscritos-continuam-no-parlamento-mas-perdem-palco-e-voz-382919"
+     ]
+    ]
+   }
+  },
+  {
+   "tema": "Plenário — 10:00",
+   "data": "2027-01-08",
+   "hora": "10h00",
+   "interveniente": "",
+   "tipoLabel": "Plenário · Reunião n.º 34 · Plenário",
+   "resumo": "ORDEM DO DIA  \n 10:00 \n 1 - Proposta de Lei n.º 113/XVII/2.ª (Governo) \n Aprova o regime aplicável às entidades licenciadas na Zona Franca da Madeira a partir de 1 de janeiro de 2027, procedendo à alteração do Estatuto dos Benefícios Fiscais\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m ",
+   "ordemTrabalhos": "ORDEM DO DIA  \n 10:00 \n 1 - Proposta de Lei n.º 113/XVII/2.ª (Governo) \n Aprova o regime aplicável às entidades licenciadas na Zona Franca da Madeira a partir de 1 de janeiro de 2027, procedendo à alteração do Estatuto dos Benefícios Fiscais\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 2 -  Proposta de Lei n.º 107/XVII/2.ª (Governo) \n Autoriza o Governo a aprovar o regime jurídico da interoperabilidade de dados e documentos para a administração pública\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 3 -  Proposta de Lei n.º 88/XVII/1.ª (Governo) \n Autoriza o Governo a alterar a Lei das Comunicações Eletrónicas\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 4 -  Proposta de Resolução n.º 22/XVII/2.ª (Governo) \n Aprova as Grandes Opções do Conceito Estratégico de Defesa Nacional\n Tempos \n GOV* ** \n 10 m \n PSD \n 10 m \n CH \n 8 m 30 \n PS \n 8 m 30 \n IL \n 6 m \n L \n 5 m \n PCP \n 3 m 30 \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 57 m 30 \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n *** No caso de agendamento potestativo, o proponente dispõe do mesmo tempo do maior GP [artigo 145.º, n.º 2, alínea f)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 5- Votações regimentais",
+   "orgao": "Plenário",
+   "id_ar": 49026,
+   "chave": "ar-49026",
+   "dataLabel": "sexta, 8 jan",
+   "tipo": [
+    "Plenário"
+   ],
+   "uo": [
+    "DAPL"
+   ],
+   "pertinencia": "Registo",
+   "criterio": [
+    "«proposta de lei» (DAPL)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-16",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Plenário — 15:00 Debate com o Primeiro-Ministro , ao abrigo da alínea b) do n.º 2 do artigo 224.º-A do Regimento",
+   "data": "2027-01-13",
+   "hora": "15h00",
+   "interveniente": "",
+   "tipoLabel": "Plenário · Reunião n.º 35 · Plenário",
+   "resumo": "ORDEM DO DIA \n 15:00 \n Debate com o Primeiro-Ministro , ao abrigo da alínea b) do n.º 2 do artigo 224.º-A do Regimento\n Tempos: Grelha Própria.",
+   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n Debate com o Primeiro-Ministro , ao abrigo da alínea b) do n.º 2 do artigo 224.º-A do Regimento\n Tempos: Grelha Própria.",
+   "orgao": "Plenário",
+   "id_ar": 49028,
+   "chave": "ar-49028",
+   "dataLabel": "quarta, 13 jan",
+   "tipo": [
+    "Plenário"
+   ],
+   "uo": [
+    "DACDP"
+   ],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "Plenário: «debate com o primeiro-ministro» → Imediato"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-16",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   },
+   "varrimento": "2027-01-13-49028-plen-rio-15-00-debate-com-o-primeiro-minist"
   }
  ],
  "calendarizacao": [],
@@ -128,10 +346,16 @@
     "novos": 1,
     "alterados": 5,
     "retirados": 0
+   },
+   {
+    "data": "2026-12-16",
+    "novos": 2,
+    "alterados": 3,
+    "retirados": 1
    }
   ],
-  "atualizado": "2026-12-16T08:28+00:00",
-  "atualizadoLabel": "16 de dezembro, 08h28",
+  "atualizado": "2026-12-16T17:54+00:00",
+  "atualizadoLabel": "16 de dezembro, 17h54",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "11 de dezembro"
@@ -412,18 +636,18 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 71
+    "encontradas": 75
    },
    "base": {
     "ultima": "2026-12-09 14:33",
     "em": "2026-12-11"
    },
-   "novas": 9,
+   "novas": 13,
    "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado principalmente em questões relacionadas com a atuação policial e a proteção de direitos fundamentais, com a Provedora de Justiça a solicitar informações urgentes à PSP sobre cargas policiais em Lisboa e no Porto. Embora nenhuma das notícias aborde diretamente a segurança informática ou a cibersegurança, algumas delas mencionam a necessidade de transparência e de proteção de direitos digitais, como a proteção de dados e a privacidade digital. A cobertura evoluiu de incidentes específicos de força excessiva para uma análise mais ampla da atuação das forças de segurança e do seu impacto nos direitos dos cidadãos. No entanto, não existe nenhuma notícia que trate explicitamente de ataques informáticos a plataformas digitais ou de medidas de cibersegurança. A maioria das notícias são críticas ou de contexto, refletindo preocupações com a proteção de direitos e a atuação governamental, mas não abordando diretamente a matéria em discussão na Assembleia da República."
   },
   "2026-12-17-48910-plen-rio-15-00": {
    "titulo": "Influência dos casinos e do jogo online em Portugal",
-   "meta": "Plenário · Reunião n.º 30 · Plenário · quinta, 17 dez, 15h00",
+   "meta": "Plenário · Reunião n.º 30 · Plenário · quinta, 17 dez, 15h30",
    "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -718,13 +942,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 125
+    "encontradas": 130
    },
    "base": {
     "ultima": "2026-12-13 18:39",
     "em": "2026-12-13"
    },
-   "novas": 2,
+   "novas": 7,
    "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado intensamente nas negociações do orçamento plurianual da UE para o período de 2028–2034, com Portugal a desempenhar um papel central. As notícias destacam a pressão para alcançar um acordo até ao final do ano, devido a calendários eleitorais em países como França, Itália e Grécia, e revelam as posições divergentes entre os Estados-membros, particularmente entre os frugais e o governo português. O Primeiro-Ministro António Costa tem sido apresentado a tentar desbloquear as negociações, com propostas revistas apresentadas em dezembro, enquanto outros líderes, como Giorgia Meloni, expressam reservas sobre a legitimidade de certos acordos. Apesar dos desafios, o processo continua em curso, com o Parlamento Europeu a manter-se ativo na discussão e a procurar um consenso."
   },
   "2026-12-16-48968-regulamenta-o-do-jogo-online-e-combate-ao-j": {
@@ -1160,13 +1384,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 1035
+    "encontradas": 1057
    },
    "base": {
     "ultima": "2026-12-13 16:56",
     "em": "2026-12-13"
    },
-   "novas": 30,
+   "novas": 52,
    "enquadramento": "A cobertura mediática das últimas semanas reflete um debate político em torno de reformas governamentais, com críticas e posições de diferentes partidos. O PSD tem sido alvo de acusações sobre decisões em privatizações e investimentos, enquanto o Chega questiona ações do partido. Algumas notícias destacam iniciativas ambientais e de habitação, mas a maioria não aborda diretamente a questão da extinção do sistema 'Volta'. A cobertura evolui com declarações sobre jogos online e conflitos de interesses, mas não apresenta posições favoráveis sobre a matéria em questão."
   },
   "2026-12-15-48965-reforma-das-pens-es-em-portugal": {
@@ -1428,13 +1652,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 46
+    "encontradas": 47
    },
    "base": {
     "ultima": "2026-12-10 10:26",
     "em": "2026-12-11"
    },
-   "novas": 0,
+   "novas": 1,
    "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em políticas de infraestruturas e habitação, com declarações do Ministro das Infraestruturas e Habitação, Miguel Pinto Luz, sobre reformas, investimento e privatização da TAP. Houve também discussões sobre a reabilitação urbana, o choque fiscal e as rendas, com algumas críticas e acusações de conflito de interesses. O Governo anunciou investimentos em infraestruturas, como a Circular Externa de Braga, e registou crescimento no uso do Passe Ferroviário. A cobertura evoluiu de discussões políticas para anúncios de resultados e posições oficiais sobre a privatização da TAP."
   },
   "2026-12-18-48912-academia-de-amadores-de-m-sica": {
@@ -1592,7 +1816,7 @@
   },
   "2026-12-17-48996-audi-o-da-personalidade-indigitada-para-o-c": {
    "titulo": "Audição da personalidade indigitada para o cargo de Diretor do Serviço de Informações de Segurança , Gil…",
-   "meta": "Comissões de Assuntos Constitucionais, Direitos, Liberdades e Garantias e de Defesa Nacional (audição conjunta) · quinta, 17 dez, 14h00",
+   "meta": "Comissões de Assuntos Constitucionais, Direitos, Liberdades e Garantias e de Defesa Nacional (audição conjunta) · Sala 6 · quinta, 17 dez, 14h00",
    "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -1768,13 +1992,13 @@
    ],
    "amostra": {
     "analisadas": 18,
-    "encontradas": 85
+    "encontradas": 86
    },
    "base": {
     "ultima": "2026-12-15 11:47",
     "em": "2026-12-16"
    },
-   "novas": 0,
+   "novas": 1,
    "enquadramento": "Nos últimos seis dias, a cobertura noticiosa tem-se focado na Comissão de Inquérito aos Negócios dos Incêndios Rurais, com destaque para a discussão sobre a suspensão dos trabalhos e a audição de um representante da Avincis Aviation Portugal. Inicialmente, a atenção concentrou-se em potenciais depoimentos de figuras políticas, como António Costa e Vítor Escária, e pedidos de audição de outros intervenientes, como Luís Neves. Posteriormente, a cobertura evoluiu para a discussão de medidas relacionadas com a prevenção e combate aos incêndios, incluindo a audição de especialistas técnicos. A natureza das notícias tem sido predominantemente 'relevante', com foco em questões técnicas e medidas relacionadas com a investigação. Não foram reportadas notícias com natureza 'critica' ou 'positiva' diretamente relacionadas com a matéria em questão."
   },
   "2026-12-15-48979-audi-o-do-secret-rio-de-estado-do-tesouro-e": {
@@ -1916,19 +2140,19 @@
    ],
    "amostra": {
     "analisadas": 7,
-    "encontradas": 13
+    "encontradas": 15
    },
    "base": {
     "ultima": "2026-12-08 23:30",
     "em": "2026-12-12"
    },
-   "novas": 0,
+   "novas": 2,
    "enquadramento": "A Autoridade Tributária e Aduaneira (AT) realizou buscas por suspeita de fraude fiscal no IMT, e a AT esclarece que os beneficiários do IMT Jovem podem perder a isenção se mudarem de emprego e se deslocarem para mais de 100 quilómetros. A AT procura um chefe para a Divisão de Justiça Tributária e a AT admite que ganhos com apostas online sem licença não pagam IRS."
   },
   "2026-12-16-48999-sa-de-parlamentar": {
    "titulo": "Saúde Parlamentar",
-   "meta": "Comissão de Saúde · Reunião n.º 71 · Sala 5 · quarta, 16 dez, 10h00",
-   "nivel": "curta",
+   "meta": "Comissão de Saúde · Reunião n.º 70 · Sala 5 · quarta, 16 dez, 10h00",
+   "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
    "atencao": [],
@@ -1936,10 +2160,18 @@
    "tabelas": [],
    "fundo": [
     {
-     "data": "2026-10-14",
+     "data": "2026-10-18",
+     "fonte": "Diário de Notícias",
+     "url": "https://www.dn.pt/sociedade/desinformao-sobre-sade-ordem-dos-mdicos-recebe-230-queixas-num-ano-e-pede-mais-fiscalizao",
+     "sintese": "A Ordem dos Médicos recebeu 230 queixas num ano devido à desinformação sobre saúde, levando a pedidos de mais fiscalização e esclarecimentos sobre a escolha de especialidade.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-10-22",
      "fonte": "Público",
-     "url": "https://www.publico.pt/2026/10/14/politica/noticia/ordem-medicos-alerta-vidas-jogo-revisao-lei-identidade-genero-2191377",
-     "sintese": "A Ordem dos Médicos alerta para a falta de recursos e a organização de serviços de saúde, criticando a situação atual.",
+     "url": "https://www.publico.pt/2026/10/22/sociedade/noticia/ordem-medicos-quer-esclarecimentos-urgentes-erros-escolha-especialidade-2192321",
+     "sintese": "A Ordem dos Médicos solicitou esclarecimentos urgentes sobre erros na escolha de especialidade, evidenciando preocupações com a informação disponibilizada aos médicos.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     },
@@ -1947,31 +2179,79 @@
      "data": "2026-10-23",
      "fonte": "TSF",
      "url": "https://www.tsf.pt/sociedade/artigo/ordem-dos-medicos-avisa-que-resposta-para-urgencias-nao-pode-comprometer-assistencia-a-internados/18140473",
-     "sintese": "A Ordem dos Médicos alerta para a falta de resposta a emergências, comprometendo a assistência a internados.",
+     "sintese": "A Ordem dos Médicos alertou que a resposta para urgências não pode comprometer a assistência a doentes internados, expressando preocupação com a organização das equipas de saúde.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     },
     {
+     "data": "2026-10-23",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/pais/ordem-dos-medicos-alerta-para-eventual-corte-na-assistencia-a-doentes-internados_n1773891",
+     "sintese": "A Ordem dos Médicos manifestou preocupação com um eventual corte na assistência a doentes internados, após a implementação de novas regras de desvio de médicos nas urgências.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-10-29",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/pais/3075337/ordem-dos-medicos-preocupada-com-listas-da-espera-nos-acores#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "A Ordem dos Médicos expressou preocupação com listas de espera nos Açores, destacando a necessidade de melhorar o acesso a cuidados de saúde.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
      "data": "2026-10-30",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/sociedade/aborto-para-ordem-dos-mdicos-lei-de-passos-revogada-em-2016-est-em-vigor",
-     "sintese": "A Ordem dos Médicos considera que a lei de aborto de Passos está em vigor, referindo-se a um tema relacionado com a saúde pública.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/10/30/novo-sistema-de-acesso-a-consultas-e-cirurgias-arranca-em-janeiro/",
+     "sintese": "O novo sistema de acesso a consultas e cirurgias do SNS (SINACC) arranca em janeiro, após adiamento devido a críticas da Ordem dos Médicos.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-02",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/pais/3077049/ordem-e-medicos-de-familia-exigem-revisao-modelo-vigilancia-gravidez#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "A Ordem dos Médicos exige a revisão do novo modelo de vigilância da gravidez, demonstrando preocupação com a segurança e qualidade dos cuidados pré-natais.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-05",
+     "fonte": "Sábado",
+     "url": "https://www.sabado.pt/portugal/detalhe/ordem-dos-medicos-considera-inadmissivel-morte-de-idoso-apos-espera-nas-urgencias",
+     "sintese": "A Ordem dos Médicos considerou inadmissível a morte de um idoso após espera nas urgências, evidenciando a gravidade de situações de falta de assistência.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-11-05",
+     "fonte": "TSF",
+     "url": "https://www.tsf.pt/sociedade/artigo/ordem-dos-medicos-considera-lamentavel-e-inadmissivel-morte-de-idoso-apos-espera-nas-urgencias/18144912",
+     "sintese": "A Ordem dos Médicos considerou lamentável e inadmissível a morte de um idoso após espera nas urgências, reforçando a crítica à gestão de urgências.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-11-05",
      "fonte": "Expresso",
      "url": "https://expresso.pt/sociedade/saude/2026-11-05-ordem-dos-medicos-considera-inadmissivel-morte-idoso-que-esperou-mais-de-10-horas-nas-urgencias-de-portimao-a2289d25",
-     "sintese": "A Ordem dos Médicos critica a espera de um idoso nas urgências de Portimão, levantando preocupações sobre a qualidade do serviço.",
+     "sintese": "A Ordem dos Médicos considerou inadmissível a morte de um idoso que esperou mais de 10 horas nas urgências de Portimão, demonstrando a urgência de melhorar a organização dos serviços de saúde.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     },
     {
-     "data": "2026-11-08",
-     "fonte": "Healthnews",
-     "url": "https://healthnews.pt/2026/11/08/congresso-dos-medicos-debate-sustentabilidade-do-sns-e-reforma-das-uls/#utm_source=rss&utm_medium=rss&utm_campaign=congresso-dos-medicos-debate-sustentabilidade-do-sns-e-reforma-das-uls",
-     "sintese": "O Congresso da Ordem dos Médicos debate a sustentabilidade do SNS e a reforma das ULS, abordando temas relacionados com a organização e gestão de serviços de saúde.",
+     "data": "2026-11-06",
+     "fonte": "Observador",
+     "url": "https://observador.pt/programas/explicador/ordem-dos-medicos-quer-novo-sns-e-sem-pensos-rapidos/",
+     "sintese": "Carlos Cortes, Bastonário da Ordem dos Médicos, defendeu uma reforma profunda no SNS e apelou à coragem política para implementar mudanças.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-09",
+     "fonte": "Diário de Notícias",
+     "url": "http://dinheirovivo.dn.pt/economia/oe2027-ordem-dos-mdicos-dentistas-prope-financiamento-de-72-milhes-de-euros-para-reforar-sade-oral",
+     "sintese": "A Ordem dos Médicos Dentistas propôs financiamento de 7,2 milhões de euros para reforçar a saúde oral, demonstrando preocupação com a qualidade dos cuidados dentários.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -1979,37 +2259,77 @@
      "data": "2026-11-09",
      "fonte": "CNN Portugal",
      "url": "https://cnnportugal.iol.pt/ordem-dos-medicos/hospital-de-portimao/administracao-do-hospital-de-portimao-ignora-pedidos-da-ordem-dos-medicos/20261109/6af21cc7d34e5a653d733871",
-     "sintese": "A Administração do Hospital de Portimão ignora pedidos da Ordem dos Médicos, levantando questões sobre a gestão de recursos e a organização de serviços.",
+     "sintese": "A Administração do Hospital de Portimão ignorou pedidos da Ordem dos Médicos, evidenciando a falta de comunicação e coordenação entre instituições.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     },
     {
-     "data": "2026-11-20",
+     "data": "2026-11-12",
+     "fonte": "Jornal de Notícias",
+     "url": "https://www.jn.pt/nacional/artigo/bastonario-da-ordem-dos-medicos-pede-maior-responsabilidade-a-dirigentes-no-sns/18147498",
+     "sintese": "O Bastonário da Ordem dos Médicos pediu maior responsabilidade aos dirigentes no SNS, reforçando a necessidade de uma gestão mais eficaz.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-18",
+     "fonte": "Açoriano Oriental",
+     "url": "https://www.acorianooriental.pt/noticia/medico-rui-san-bento-distinguido-pela-ordem-dos-medicos-382174",
+     "sintese": "O médico Rui San-Bento foi distinguido pela Ordem dos Médicos com a Medalha de Mérito, reconhecendo o seu trabalho na implementação da Unidade de Oncologia Médica.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
+    },
+    {
+     "data": "2026-12-03",
      "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/noticiario-antena1/20h-ordem-dos-medicos-alerta-para-falta-de-anestesistas-na-pediatria-da-dona-estefania_a1_1780636",
-     "sintese": "A Ordem dos Médicos alerta para a falta de anestesistas na Pediatria da Dona Estefânia, criticando a falta de recursos em serviços de saúde.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
+     "url": "https://www.rtp.pt/noticias/noticiario-antena1/14h-ordem-dos-medicos-mostra-se-preocupada-com-a-escassez-de-radiologistas-no-sns_a1_1783170",
+     "sintese": "A Ordem dos Médicos manifestou preocupação com a escassez de radiologistas no SNS, evidenciando a falta de profissionais especializados.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
-     "data": "2026-12-09",
-     "fonte": "Observador",
-     "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2357/",
-     "sintese": "O líder parlamentar social-democrata assume a responsabilidade de uma mudança, evitando uma 'alhada jurídica', mas a Ordem dos Médicos não tem conhecimento de casos de médicos a trabalhar 24 horas por dia.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "data": "2026-12-12",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/12/12/sociedade/noticia/pacto-saude-ordem-medicos-apela-consenso-politico-propostas-avancem-terreno-2198065?ref=saude&cx=page__content",
+     "sintese": "A Ordem dos Médicos apelou a um consenso político para avançar com propostas de melhoria no SNS, demonstrando a necessidade de diálogo e colaboração.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-15",
+     "fonte": "Healthnews",
+     "url": "https://healthnews.pt/2026/12/15/curso-de-geriatria-da-srcom-e-finalista-de-premio-de-envelhecimento-saudavel/#utm_source=rss&utm_medium=rss&utm_campaign=curso-de-geriatria-da-srcom-e-finalista-de-premio-de-envelhecimento-saudavel",
+     "sintese": "O curso de Geriatria da SRCOM é finalista de prémio de envelhecimento saudável, evidenciando o interesse em promover cuidados específicos para a população idosa.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
+    },
+    {
+     "data": "2026-12-15",
+     "fonte": "Diário de Notícias da Madeira",
+     "url": "https://www.dnoticias.pt/2026/12/15/516426-ordem-dos-medicos-distingue-34-profissionais-por-25-e-50-anos-de-inscricao/",
+     "sintese": "A Ordem dos Médicos distinguiu 34 profissionais por 25 e 50 anos de inscrição, reconhecendo a sua dedicação e experiência.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
+    },
+    {
+     "data": "2026-12-16",
+     "fonte": "Healthnews",
+     "url": "https://healthnews.pt/2026/12/16/carlos-cortes-assume-presidencia-do-cnop-com-foco-na-intervencao-das-ordens/#utm_source=rss&utm_medium=rss&utm_campaign=carlos-cortes-assume-presidencia-do-cnop-com-foco-na-intervencao-das-ordens",
+     "sintese": "Carlos Cortes assumiu a presidência do CNOP com foco na intervenção das ordens, reforçando o papel das ordens profissionais na saúde pública.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     }
    ],
    "amostra": {
-    "analisadas": 8,
-    "encontradas": 77
+    "analisadas": 20,
+    "encontradas": 78
    },
    "base": {
-    "ultima": "2026-12-09 17:18",
-    "em": "2026-12-12"
+    "ultima": "2026-12-16 07:09",
+    "em": "2026-12-16"
    },
-   "novas": 3,
-   "enquadramento": "A Ordem dos Médicos expressou preocupações sobre a resposta a emergências e a sustentabilidade do SNS, criticando a falta de recursos e a organização de serviços de saúde. O debate sobre a lei da identidade de género e a organização de eventos relacionados com a saúde pública também são temas de discussão."
+   "novas": 0,
+   "enquadramento": "A cobertura noticiosa de 60 dias revela uma preocupação crescente com a qualidade e organização do Serviço Nacional de Saúde (SNS), com foco em questões como listas de espera, assistência urgente, escassez de profissionais e a implementação de novos sistemas de acesso a consultas e cirurgias. A Ordem dos Médicos tem criticado a gestão do SNS, levantando questões sobre a resposta a emergências, a assistência a doentes internados e a falta de profissionais especializados, como radiologistas. Apesar das críticas, foram anunciados avanços como o arranque do SINACC em janeiro, após adiamento devido a críticas da Ordem. A cobertura também inclui elogios a profissionais de saúde e a distinções concedidas pela Ordem, demonstrando um reconhecimento do trabalho no terreno. A discussão sobre a organização do SNS e a prevenção de comportamentos aditivos, conforme a agenda da Assembleia da República, reflete a necessidade de abordar desafios complexos e melhorar a saúde pública."
   },
   "2026-12-16-49002-inc-ndios-rurais": {
    "titulo": "Incêndios Rurais",
@@ -2888,14 +3208,169 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 69
+    "encontradas": 71
    },
    "base": {
     "ultima": "2026-12-14 19:24",
     "em": "2026-12-15"
    },
-   "novas": 2,
+   "novas": 4,
    "enquadramento": "Ao longo de 60 dias, a cobertura mediática consistiu principalmente em notícias de contexto e eventos gerais, como resultados desportivos, políticas governamentais e desenvolvimentos económicos. Não houve nenhuma notícia diretamente relacionada com a matéria de escrutínio de Iniciativas Europeias, que inclui o fim da comercialização de produtos de colonatos israelitas e os Israel Bonds. As notícias 1, 2, 5, 10, 12, 13, 14, 16, 17 e 19 abordam temas como política, economia, segurança e eventos desportivos, mas não estão diretamente relacionadas com as iniciativas europeias em discussão. As notícias 3, 4, 6, 7, 8, 9, 11 e 15 focam-se em eventos específicos, como falhas tecnológicas, resultados desportivos e desenvolvimentos económicos, mas não abordam a matéria em questão."
+  },
+  "2026-12-17-49022-centen-rio-do-distrito-de-set-bal": {
+   "titulo": "Centenário do Distrito de Setúbal",
+   "meta": "Comissão da Reforma do Estado e Poder Local · Reunião n.º 66 · Sala 4 · quinta, 17 dez, 14h45",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [
+    {
+     "data": "2026-10-25",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/10/25/lesados-de-burla-imobiliaria-querem-seguros-caucao-para-proteger-compradores/",
+     "sintese": "Lesados de burla imobiliária em Palmela, distrito de Setúbal, reclamam medidas legislativas para proteger adiantamentos pagos na compra de habitação.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-10-30",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/cultura/museu-da-chapelaria-conquista-premio-de-museu-portugues-do-ano_n1775712",
+     "sintese": "O Museu da Chapelaria, em São João da Madeira, distrito de Setúbal, foi distinguido com o Prémio Museu do Ano 2026.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
+    },
+    {
+     "data": "2026-10-31",
+     "fonte": "Correio da Manhã",
+     "url": "https://www.cmjornal.pt/portugal/amp/nove-detidos-no-distrito-de-setubal-em-operacao-especial-da-gnr",
+     "sintese": "Nove pessoas foram detidas no distrito de Setúbal numa operação especial da GNR.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-10-31",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/pais/3076236/gnr-deteve-nove-pessoas-em-operacao-especial-no-distrito-de-setubal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "A GNR deteve nove pessoas no distrito de Setúbal numa operação especial.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-10-31",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/10/31/nove-detidos-no-distrito-de-setubal-em-operacao-especial-da-gnr/",
+     "sintese": "A GNR registou 39 autos de contraordenação durante uma operação especial no distrito de Setúbal.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-11-11",
+     "fonte": "Jornal Económico",
+     "url": "https://jornaleconomico.sapo.pt/noticias/mau-tempo-velocidade-limitada-a-60-km-h-na-ponte-25-de-abril-e-80-km-h-na-vasco-da-gama/",
+     "sintese": "Velocidade limitada a 60 km/h na Ponte 25 de Abril e 80 km/h na Vasco da Gama devido ao mau tempo.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-11",
+     "fonte": "Observador",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2185/",
+     "sintese": "Depressão Charles causou realojamento de 12 pessoas e evacuações preventivas no concelho de Palmela, distrito de Setúbal.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-11",
+     "fonte": "Observador",
+     "url": "https://observador.pt/especiais/evacuacoes-preventivas-estradas-cortadas-e-o-alivio-final-depressao-charles-chegou-calma-ao-distrito-de-setubal/",
+     "sintese": "Evacuações preventivas, estradas cortadas e alívio final devido à chegada calma da depressão Charles ao distrito de Setúbal.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-14",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/11/14/alcacer-do-sal-investe-19-milhoes-para-estabilizar-encosta-do-castelo-apos-deslizamentos-causados-pela-tempestade-kristin/",
+     "sintese": "1,9 milhões de euros investidos para estabilizar a encosta sul do castelo de Alcácer do Sal, distrito de Setúbal.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "Jornal de Negócios",
+     "url": "https://www.jornaldenegocios.pt/economia/detalhe/seguro-reune-se-com-primeiro-ministro-no-montijo-durante-presidencia-aberta",
+     "sintese": "Reunião entre o primeiro-ministro e um seguro na Câmara Municipal do Montijo, distrito de Setúbal, durante a Presidência Aberta.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-06",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/pais/adolescente-de-15-anos-morto-a-tiro-no-concelho-do-seixal_n1783704",
+     "sintese": "Adolescente de 15 anos morto a tiro em Corroios, concelho do Seixal, distrito de Setúbal.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-12-10",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/pais/atropelamento-ferroviario-na-moita-causou-duas-vitimas-mortais_n1784512",
+     "sintese": "Atropelamento ferroviário na Moita causou duas vítimas mortais.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-12-10",
+     "fonte": "Executive Digest",
+     "url": "https://executivedigest.sapo.pt/pais-e-dois-filhos-encontrados-mortos-em-casa-na-baixa-da-banheira/",
+     "sintese": "Quatro pessoas, incluindo duas crianças, encontradas mortas em casa na Baixa da Banheira, concelho da Moita, distrito de Setúbal.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-12-10",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/pais/pais-e-dois-filhos-encontrados-mortos-em-casa-na-baixa-da-banheira_n1784544",
+     "sintese": "Quatro pessoas, incluindo duas crianças, encontradas mortas em casa na Baixa da Banheira, concelho da Moita, distrito de Setúbal.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    }
+   ],
+   "amostra": {
+    "analisadas": 14,
+    "encontradas": 14
+   },
+   "base": {
+    "ultima": "2026-12-10 13:29",
+    "em": "2026-12-16"
+   },
+   "novas": 0,
+   "enquadramento": "Nos últimos 60 dias, a cobertura mediática no distrito de Setúbal focou-se em vários eventos, incluindo questões de segurança, meteorologia e infraestruturas. Houve notícias sobre detenções, operações policiais, condições meteorológicas adversas e obras de manutenção. Também foram noticiados eventos políticos e económicos, como reuniões governamentais e anúncios de investimentos. A cobertura evoluiu de incidentes de segurança e emergência para iniciativas de desenvolvimento e cooperação regional. Nenhuma das notícias apresentadas está diretamente relacionada com a matéria da Assembleia da República sobre o centenário do distrito."
+  },
+  "2027-01-13-49028-plen-rio-15-00-debate-com-o-primeiro-minist": {
+   "titulo": "Plenário — 15:00 Debate com o Primeiro-Ministro , ao abrigo da alínea b) do n.º 2 do artigo 224.º-A do Regimento",
+   "meta": "Plenário · Reunião n.º 35 · Plenário · quarta, 13 jan, 15h00",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [],
+   "amostra": {
+    "analisadas": 0,
+    "encontradas": 0
+   },
+   "base": {
+    "ultima": "",
+    "em": "2026-12-16"
+   },
+   "novas": 0,
+   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
   }
  },
  "destaques": [
@@ -4815,34 +5290,64 @@
    ],
    "expressoesFixas": true,
    "cobertura": {
-    "n": 125,
-    "n7": 23,
+    "n": 130,
+    "n7": 28,
     "n7ant": 6,
     "dias": 60,
     "ref": "2026-12-16",
     "metodo": "expressoes",
-    "ultima": "2026-12-14 08:00",
+    "ultima": "2026-12-16 11:44",
     "ultimas": [
      {
-      "data": "2026-12-14",
-      "fonte": "Visão",
-      "titulo": "O poder de fogo financeiro da UE",
-      "url": "https://visao.pt/atualidade/mundo/2026-12-14-o-poder-de-fogo-financeiro-da-ue/?utm_source=rss&utm_medium=rss&utm_campaign=o-poder-de-fogo-financeiro-da-ue"
+      "data": "2026-12-16",
+      "fonte": "Diário de Notícias",
+      "titulo": "Bruxelas avisa que janeiro é a \"última oportunidade\" para acordo sobre orçamento da UE",
+      "url": "http://dinheirovivo.dn.pt/economia/bruxelas-avisa-que-janeiro-a-ltima-oportunidade-para-acordo-sobre-oramento-da-ue"
      },
      {
-      "data": "2026-12-14",
-      "fonte": "Diário de Notícias da Madeira",
-      "titulo": "PR francês \"sem legitimidade\" para assinar acordo sobre orçamento da UE",
-      "url": "https://www.dnoticias.pt/2026/12/14/516203-pr-frances-sem-legitimidade-para-assinar-acordo-sobre-orcamento-da-ue/"
+      "data": "2026-12-16",
+      "fonte": "CNN Portugal",
+      "titulo": "António Costa debaixo de fogo: janeiro é a última oportunidade para fechar orçamento da UE até 2034",
+      "url": "https://cnnportugal.iol.pt/orcamento-ue-2028-2034/antonio-costa/antonio-costa-debaixo-de-fogo-janeiro-e-a-ultima-oportunidade-para-fechar-orcamento-da-ue-ate-2034/20261216/6b2272c00cf29f111c0f70ba"
      },
      {
-      "data": "2026-12-13",
-      "fonte": "Jornal Económico",
-      "titulo": "Seguro critica líderes europeus por falta de coesão no orçamento europeu",
-      "url": "https://jornaleconomico.sapo.pt/noticias/seguro-critica-lideres-europeus-por-falta-de-coesao-no-orcamento-europeu/"
+      "data": "2026-12-16",
+      "fonte": "ECO",
+      "titulo": "Comissão avisa que janeiro é última oportunidade para acordo sobre orçamento da UE",
+      "url": "https://eco.sapo.pt/2026/12/16/comissao-avisa-que-janeiro-e-ultima-oportunidade-para-acordo-sobre-orcamento-da-ue/"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 11:44",
+      "Diário de Notícias",
+      "Bruxelas avisa que janeiro é a \"última oportunidade\" para acordo sobre orçamento da UE",
+      "http://dinheirovivo.dn.pt/economia/bruxelas-avisa-que-janeiro-a-ltima-oportunidade-para-acordo-sobre-oramento-da-ue"
+     ],
+     [
+      "2026-12-16 11:15",
+      "CNN Portugal",
+      "António Costa debaixo de fogo: janeiro é a última oportunidade para fechar orçamento da UE até 2034",
+      "https://cnnportugal.iol.pt/orcamento-ue-2028-2034/antonio-costa/antonio-costa-debaixo-de-fogo-janeiro-e-a-ultima-oportunidade-para-fechar-orcamento-da-ue-ate-2034/20261216/6b2272c00cf29f111c0f70ba"
+     ],
+     [
+      "2026-12-16 09:42",
+      "ECO",
+      "Comissão avisa que janeiro é última oportunidade para acordo sobre orçamento da UE",
+      "https://eco.sapo.pt/2026/12/16/comissao-avisa-que-janeiro-e-ultima-oportunidade-para-acordo-sobre-orcamento-da-ue/"
+     ],
+     [
+      "2026-12-16 09:36",
+      "SAPO Tek",
+      "Indústria portuguesa de videojogos fatura 76,7 milhões de euros e emprega 1.526 pessoas",
+      "https://tek.sapo.pt/noticias/computadores/artigos/industria-portuguesa-de-videojogos-fatura-767-milhoes-de-euros-e-emprega-1-526-pessoas/"
+     ],
+     [
+      "2026-12-16 09:12",
+      "ECO",
+      "IA com recursos próprios: a disciplina que torna a inovação sustentável",
+      "https://eco.sapo.pt/2026/12/16/ia-com-recursos-proprios-a-disciplina-que-torna-a-inovacao-sustentavel/"
+     ],
      [
       "2026-12-14 08:00",
       "Visão",
@@ -5653,34 +6158,46 @@
     "Regulamento Resiliência Climática Europeia"
    ],
    "cobertura": {
-    "n": 69,
-    "n7": 8,
+    "n": 71,
+    "n7": 10,
     "n7ant": 8,
     "dias": 60,
     "ref": "2026-12-16",
     "metodo": "expressoes",
-    "ultima": "2026-12-15 11:52",
+    "ultima": "2026-12-16 12:39",
     "ultimas": [
+     {
+      "data": "2026-12-16",
+      "fonte": "La Vanguardia",
+      "titulo": "La producción de coches electrificados se triplica en noviembre en España",
+      "url": "https://www.lavanguardia.com/economia/20261216/11710098/produccion-coches-electrificados-triplica-noviembre-espana.html"
+     },
+     {
+      "data": "2026-12-16",
+      "fonte": "El País · Internacional",
+      "titulo": "La izquierda italiana cae de nuevo en la tentación del haraquiri a pocos meses de las elecciones",
+      "url": "https://elpais.com/internacional/2026-12-16/la-izquierda-italiana-cae-de-nuevo-en-la-tentacion-del-haraquiri-a-pocos-meses-de-las-elecciones.html"
+     },
      {
       "data": "2026-12-15",
       "fonte": "El País",
       "titulo": "El porcentaje de españoles que solo marca la casilla de la Iglesia en la declaración de la renta cae 11 puntos en 15 años",
       "url": "https://elpais.com/sociedad/2026-12-15/el-porcentaje-de-espanoles-que-solo-marca-la-casilla-de-la-iglesia-en-la-declaracion-de-la-renta-cae-11-puntos-en-15-anos.html"
-     },
-     {
-      "data": "2026-12-15",
-      "fonte": "El País",
-      "titulo": "La nieve se retira a las cumbres en España: cada vez cae a cotas más altas y durante menos días",
-      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-15/la-nieve-se-retira-a-las-cumbres-en-espana-cada-vez-cae-a-cotas-mas-altas-y-durante-menos-dias.html"
-     },
-     {
-      "data": "2026-12-14",
-      "fonte": "El País",
-      "titulo": "España cae con honor ante la poderosa Noruega",
-      "url": "https://elpais.com/deportes/2026-12-14/espana-cae-con-honor-ante-la-poderosa-noruega.html"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 12:39",
+      "La Vanguardia",
+      "La producción de coches electrificados se triplica en noviembre en España",
+      "https://www.lavanguardia.com/economia/20261216/11710098/produccion-coches-electrificados-triplica-noviembre-espana.html"
+     ],
+     [
+      "2026-12-16 04:40",
+      "El País · Internacional",
+      "La izquierda italiana cae de nuevo en la tentación del haraquiri a pocos meses de las elecciones",
+      "https://elpais.com/internacional/2026-12-16/la-izquierda-italiana-cae-de-nuevo-en-la-tentacion-del-haraquiri-a-pocos-meses-de-las-elecciones.html"
+     ],
      [
       "2026-12-15 11:52",
       "El País",
@@ -6132,34 +6649,58 @@
    ],
    "varrimento": "2026-12-16-48947-comiss-o-de-assuntos-constitucionais-direit",
    "cobertura": {
-    "n": 71,
-    "n7": 9,
+    "n": 75,
+    "n7": 13,
     "n7ant": 2,
     "dias": 60,
     "ref": "2026-12-16",
     "metodo": "palavras",
-    "ultima": "2026-12-15 14:30",
+    "ultima": "2026-12-16 16:18",
     "ultimas": [
      {
-      "data": "2026-12-15",
-      "fonte": "Observador",
-      "titulo": "Queixa na Provedoria contra restrições na Praça do Município",
-      "url": "https://observador.pt/2026/12/15/habitacao-ativista-enviou-queixa-a-provedora-de-justica-sobre-restricoes-ao-direito-de-reuniao-em-lisboa-atualizada/"
+      "data": "2026-12-16",
+      "fonte": "Notícias ao Minuto",
+      "titulo": "Provedora de Justiça vai enviar ao Parlamento observações sobre protestos",
+      "url": "https://www.noticiasaominuto.com/pais/3100635/provedora-de-justica-envia-ao-parlamento-observacoes-sobre-manifestacoes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      },
      {
-      "data": "2026-12-15",
-      "fonte": "Sábado",
-      "titulo": "Habitação: Ativista enviou queixa à provedora de Justiça sobre restrições ao direito de reunião em Lisboa",
-      "url": "https://www.sabado.pt/portugal/detalhe/habitacao-ativista-enviou-queixa-a-provedora-de-justica-sobre-restricoes-ao-direito-de-reuniao-em-lisboa"
+      "data": "2026-12-16",
+      "fonte": "Público",
+      "titulo": "Provedora de Justiça vai enviar para o Parlamento observações sobre direito de manifestação",
+      "url": "https://www.publico.pt/2026/12/16/sociedade/noticia/provedora-justica-vai-enviar-parlamento-observacoes-direito-manifestacao-2198525"
      },
      {
-      "data": "2026-12-15",
-      "fonte": "Diário de Notícias",
-      "titulo": "Ativista enviou queixa à provedora de Justiça sobre restrições ao direito de reunião na Praça do Município",
-      "url": "https://www.dn.pt/sociedade/ativista-enviou-queixa-provedora-de-justia-sobre-restries-ao-direito-de-reunio-na-praa-do-municpio"
+      "data": "2026-12-16",
+      "fonte": "CNN Portugal",
+      "titulo": "Provedora de Justiça envia ao parlamento observações sobre direito de manifestação",
+      "url": "https://cnnportugal.iol.pt/provedora-de-justica/direito-de-manifestacao/provedora-de-justica-envia-ao-parlamento-observacoes-sobre-direito-de-manifestacao/20261216/6b22a0940cf294b9345ee1ff"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 16:18",
+      "Notícias ao Minuto",
+      "Provedora de Justiça vai enviar ao Parlamento observações sobre protestos",
+      "https://www.noticiasaominuto.com/pais/3100635/provedora-de-justica-envia-ao-parlamento-observacoes-sobre-manifestacoes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-12-16 15:21",
+      "Público",
+      "Provedora de Justiça vai enviar para o Parlamento observações sobre direito de manifestação",
+      "https://www.publico.pt/2026/12/16/sociedade/noticia/provedora-justica-vai-enviar-parlamento-observacoes-direito-manifestacao-2198525"
+     ],
+     [
+      "2026-12-16 14:49",
+      "CNN Portugal",
+      "Provedora de Justiça envia ao parlamento observações sobre direito de manifestação",
+      "https://cnnportugal.iol.pt/provedora-de-justica/direito-de-manifestacao/provedora-de-justica-envia-ao-parlamento-observacoes-sobre-direito-de-manifestacao/20261216/6b22a0940cf294b9345ee1ff"
+     ],
+     [
+      "2026-12-16 14:33",
+      "RTP Notícias",
+      "Provedora de Justiça recebeu resposta da PSP sobre intervenção policial nas manifestações pela habitação",
+      "https://www.rtp.pt/noticias/pais/provedora-de-justica-recebeu-resposta-da-psp-sobre-intervencao-policial-nas-manifestacoes-pela-habitacao_v1785895"
+     ],
      [
       "2026-12-15 14:30",
       "Observador",
@@ -7167,34 +7708,166 @@
     ]
    },
    "cobertura": {
-    "n": 1035,
-    "n7": 92,
+    "n": 1057,
+    "n7": 114,
     "n7ant": 138,
     "dias": 60,
     "ref": "2026-12-16",
     "metodo": "palavras",
-    "ultima": "2026-12-15 23:03",
+    "ultima": "2026-12-16 16:42",
     "ultimas": [
      {
-      "data": "2026-12-15",
+      "data": "2026-12-16",
+      "fonte": "Observador",
+      "titulo": "Parlamento ouve INE sobre revisão de dados migratórios",
+      "url": "https://observador.pt/2026/12/16/parlamento-chama-ine-a-explicar-impacto-das-estatisticas-da-imigracao-e-emigracao-na-economia/"
+     },
+     {
+      "data": "2026-12-16",
       "fonte": "Notícias ao Minuto",
-      "titulo": "Montenegro recebe taco de golfe e oferece Constituição. As prendas no PSD",
-      "url": "https://www.noticiasaominuto.com/politica/3100273/montenegro-recebe-taco-de-golfe-e-oferece-constituicao-as-prendas-no-psd#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+      "titulo": "PSD defende suplemento de 100% do abono de família e critica oposição",
+      "url": "https://www.noticiasaominuto.com/politica/3100742/psd-defende-suplemento-de-100-do-abono-de-familia-e-critica-oposicao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      },
      {
-      "data": "2026-12-15",
-      "fonte": "Expresso",
-      "titulo": "\"Não há órgãos de soberania que tutelam outros\": Montenegro oferece Constituição ao PSD e recebe taco de golfe para \"golear previsões\"",
-      "url": "https://expresso.pt/partidos-politicos/2026-12-15-nao-ha-orgaos-de-soberania-que-tutelam-outros-montenegro-oferece-constituicao-ao-psd-e-recebe-taco-de-golfe-para-golear-previsoes-3f84ad92?utm_source=expresso&utm_medium=content&utm_campaign=WEB&utm_content=/partidos-politicos/2026-12-15-nao-ha-orgaos-de-soberania-que-tutelam-outros-montenegro-oferece-constituicao-ao-psd-e-recebe-taco-de-golfe-para-golear-previsoes-3f84ad92"
-     },
-     {
-      "data": "2026-12-15",
-      "fonte": "CNN Portugal",
-      "titulo": "Montenegro oferece Constituição ao PSD para frisar \"princípio da separação de poderes\"",
-      "url": "https://cnnportugal.iol.pt/luis-montenegro/psd/montenegro-oferece-constituicao-ao-psd-para-frisar-principio-da-separacao-de-poderes/20261215/6b21c0e90cf22114c912b3bc"
+      "data": "2026-12-16",
+      "fonte": "Diário de Notícias da Madeira",
+      "titulo": "PSD aponta “GPS avariado” ao PS e “gatos com rabo de fora” ao JPP",
+      "url": "https://www.dnoticias.pt/2026/12/16/516559-psd-aponta-gps-avariado-ao-ps-e-gatos-com-rabo-de-fora-ao-jpp/"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 16:42",
+      "Observador",
+      "Parlamento ouve INE sobre revisão de dados migratórios",
+      "https://observador.pt/2026/12/16/parlamento-chama-ine-a-explicar-impacto-das-estatisticas-da-imigracao-e-emigracao-na-economia/"
+     ],
+     [
+      "2026-12-16 16:22",
+      "Notícias ao Minuto",
+      "PSD defende suplemento de 100% do abono de família e critica oposição",
+      "https://www.noticiasaominuto.com/politica/3100742/psd-defende-suplemento-de-100-do-abono-de-familia-e-critica-oposicao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-12-16 16:20",
+      "Diário de Notícias da Madeira",
+      "PSD aponta “GPS avariado” ao PS e “gatos com rabo de fora” ao JPP",
+      "https://www.dnoticias.pt/2026/12/16/516559-psd-aponta-gps-avariado-ao-ps-e-gatos-com-rabo-de-fora-ao-jpp/"
+     ],
+     [
+      "2026-12-16 16:14",
+      "Diário de Notícias da Madeira",
+      "Machico aquece debate entre PS e PSD",
+      "https://www.dnoticias.pt/2026/12/16/516558-machico-aquece-debate-entre-ps-e-psd/"
+     ],
+     [
+      "2026-12-16 15:51",
+      "Correio da Manhã",
+      "PSD destaca \"sensibilidade social\" do Governo perante \"oposições perdidas\"",
+      "https://www.cmjornal.pt/politica/detalhe/psd-destaca-sensibilidade-social-do-governo-perante-oposicoes-perdidas"
+     ],
+     [
+      "2026-12-16 15:46",
+      "Jornal Económico",
+      "OE2027: CNA apela ao Presidente da República para que não promulgue alteração à lei dos baldios",
+      "https://jornaleconomico.sapo.pt/noticias/oe2027-cna-apela-ao-presidente-da-republica-para-que-nao-promulgue-alteracao-a-lei-dos-baldios/"
+     ],
+     [
+      "2026-12-16 15:40",
+      "Diário de Notícias da Madeira",
+      "PSD destaca reforço de dois milhões de euros para a energia",
+      "https://www.dnoticias.pt/2026/12/16/516551-psd-destaca-reforco-de-dois-milhoes-de-euros-para-a-energia/"
+     ],
+     [
+      "2026-12-16 14:43",
+      "RTP Notícias",
+      "Parlamento aprova redução da lista de paraísos fiscais que passa a ser igual à da UE",
+      "https://www.rtp.pt/noticias/politica/parlamento-aprova-reducao-da-lista-de-paraisos-fiscais-que-passa-a-ser-igual-a-da-ue_n1785901"
+     ],
+     [
+      "2026-12-16 14:24",
+      "TSF",
+      "Chega queria Bruno Nunes sentado entre PS e PSD, mas Conferência de Líderes não deixou",
+      "https://www.tsf.pt/politica/artigo/chega-queria-bruno-nunes-sentado-entre-ps-e-psd-mas-conferenca-de-lideres-nao-deixou/18159518"
+     ],
+     [
+      "2026-12-16 13:08",
+      "ECO",
+      "Santos Pereira e Centeno chamados de novo à AR sobre nova sede do Banco de Portugal",
+      "https://eco.sapo.pt/2026/12/16/santos-pereira-e-centeno-chamados-de-novo-a-ar-sobre-nova-sede-do-banco-de-portugal/"
+     ],
+     [
+      "2026-12-16 12:47",
+      "Renascença",
+      "Bruno Nunes vai sentar-se na última fila do plenário entre as bancadas do PSD e Chega",
+      "https://rr.pt/noticia/politica/2026/12/16/bruno-nunes-vai-sentar-se-na-ultima-fila-do-plenario-entre-as-bancadas-do-psd-e-chega/497759/"
+     ],
+     [
+      "2026-12-16 12:35",
+      "JM Madeira",
+      "PSD aponta conciliação entre desenvolvimento económico e igualdade de oportunidades",
+      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30011506/psd-aponta-conciliacao-entre-desenvolvimento-economico-e-igualdade-de-oportunidades.html"
+     ],
+     [
+      "2026-12-16 12:20",
+      "Observador",
+      "Carneiro acusa Montenegro de \"brincar com vida das pessoas\"",
+      "https://observador.pt/2026/12/16/carneiro-critica-tom-de-montenegro-e-acusa-o-de-brincar-com-a-vida-das-pessoas/"
+     ],
+     [
+      "2026-12-16 12:10",
+      "Executive Digest",
+      "Deputado expulso do Chega vai sentar-se entre PSD e partido de Ventura. Fica no lugar que já foi de Miguel Arruda",
+      "https://executivedigest.sapo.pt/deputado-expulso-do-chega-vai-sentar-se-entre-psd-e-partido-de-ventura-fica-no-lugar-que-ja-foi-de-miguel-arruda/"
+     ],
+     [
+      "2026-12-16 11:37",
+      "Correio da Manhã",
+      "Bruno Nunes vai sentar-se entre o PSD e Chega. O mesmo lugar do antigo deputado Miguel Arruda",
+      "https://www.cmjornal.pt/politica/detalhe/bruno-nunes-vai-sentar-se-entre-psd-e-chega"
+     ],
+     [
+      "2026-12-16 11:26",
+      "Nascer do SOL",
+      "Carneiro acusa Montenegro de \"brincar com a vida das pessoas\" e critica discurso do PSD",
+      "https://sol.iol.pt/politica/noticias/carneiro-acusa-montenegro-de-brincar-com-a-vida-das-pessoas-e-critica-discurso-do-psd/20261216/6b2275650cf29f111c0f70ca"
+     ],
+     [
+      "2026-12-16 11:20",
+      "RTP Notícias",
+      "\"São palavras que brincam com coisas sérias\". Carneiro critica discurso de Montenegro em jantar de Natal",
+      "https://www.rtp.pt/noticias/politica/sao-palavras-que-brincam-com-coisas-serias-carneiro-critica-discurso-de-montenegro-em-jantar-de-natal_n1785834"
+     ],
+     [
+      "2026-12-16 10:31",
+      "JM Madeira",
+      "PSD-Madeira destaca papel da família na luta pela libertação do coronel Juan Rodríguez Dos Ramos",
+      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30011489/psd-madeira-destaca-papel-da-familia-na-luta-pela-libertacao-do-coronel-juan-rodriguez-dos-ramos.html"
+     ],
+     [
+      "2026-12-16 10:13",
+      "Observador",
+      "10h. Comboio que leva PR a Beja com atraso de quase uma hora",
+      "https://observador.pt/programas/noticiario/as-noticias-das-10h-2557/"
+     ],
+     [
+      "2026-12-16 09:12",
+      "Observador",
+      "Reforma da Justiça do Governo vai no sentido certo?",
+      "https://observador.pt/programas/explicador/reforma-da-justica-do-governo-vai-no-sentido-certo/"
+     ],
+     [
+      "2026-12-16 07:31",
+      "SIC Notícias",
+      "Do taco de golfe à Constituição: jantar de Natal do PSD fica marcado por troca de presentes com recados políticos",
+      "https://sicnoticias.pt/pais/politica/2026-12-16-do-taco-de-golfe-a-constituicao-jantar-de-natal-do-psd-fica-marcado-por-troca-de-presentes-com-recados-politicos-170e911e"
+     ],
+     [
+      "2026-12-16 05:36",
+      "RTP Notícias",
+      "5h Jantar Natal PSD. Montenegro oferece Constituição e põe a tónica na separação de poderes",
+      "https://www.rtp.pt/noticias/noticiario-antena1/5h-jantar-natal-psd-montenegro-oferece-constituicao-e-poe-a-tonica-na-separacao-de-poderes_a1_1785769"
+     ],
      [
       "2026-12-15 23:03",
       "Notícias ao Minuto",
@@ -7205,7 +7878,7 @@
       "2026-12-15 22:46",
       "Expresso",
       "\"Não há órgãos de soberania que tutelam outros\": Montenegro oferece Constituição ao PSD e recebe taco de golfe para \"golear previsões\"",
-      "https://expresso.pt/partidos-politicos/2026-12-15-nao-ha-orgaos-de-soberania-que-tutelam-outros-montenegro-oferece-constituicao-ao-psd-e-recebe-taco-de-golfe-para-golear-previsoes-3f84ad92?utm_source=expresso&utm_medium=content&utm_campaign=WEB&utm_content=/partidos-politicos/2026-12-15-nao-ha-orgaos-de-soberania-que-tutelam-outros-montenegro-oferece-constituicao-ao-psd-e-recebe-taco-de-golfe-para-golear-previsoes-3f84ad92"
+      "https://expresso.pt/partidos-politicos/2026-12-15-nao-ha-orgaos-de-soberania-que-tutelam-outros-montenegro-oferece-constituicao-ao-psd-e-recebe-taco-de-golfe-para-golear-previsoes-3f84ad92"
      ],
      [
       "2026-12-15 22:37",
@@ -7220,6 +7893,12 @@
       "https://www.publico.pt/2026/12/15/politica/noticia/montenegro-extremismo-populismo-demagogia-barata-sao-inconstitucionais-2198455"
      ],
      [
+      "2026-12-15 22:22",
+      "RTP Notícias",
+      "Luís Montenegro confiante em \"goleada\" económica no final de 2026",
+      "https://www.rtp.pt/noticias/economia/luis-montenegro-confiante-em-goleada-economica-no-final-de-2026_n1785731"
+     ],
+     [
       "2026-12-15 22:18",
       "TSF",
       "Polémica orçamental: Montenegro oferece Constituição ao PSD para destacar \"princípio da separação de poderes\"",
@@ -7230,12 +7909,6 @@
       "Observador",
       "22h. Montenegro acusa oposição de viver \"noutro mundo\"",
       "https://observador.pt/programas/noticiario/as-noticias-das-22h-1915/"
-     ],
-     [
-      "2026-12-15 22:16",
-      "RTP Notícias",
-      "Luís Montenegro confiante em \"goleada\" económica no final de 2026",
-      "https://www.rtp.pt/noticias/economia/luis-montenegro-confiante-em-goleada-economica-no-final-de-2026_n1785731"
      ],
      [
       "2026-12-15 22:07",
@@ -9462,138 +10135,6 @@
       "Açoriano Oriental",
       "PSD/Açores rejeita que Orçamento para 2027 seja de “retração” e defende “rigor orçamental”",
       "https://www.acorianooriental.pt/noticia/psd-acores-rejeita-que-orcamento-para-2027-seja-de-retracao-e-defende-rigor-orcamental-382335"
-     ],
-     [
-      "2026-11-23 12:53",
-      "Açoriano Oriental",
-      "Chega/Açores diz que Orçamento Regional para 2027 é de austeridade e “corta no essencial”",
-      "https://www.acorianooriental.pt/noticia/chega-acores-diz-que-orcamento-regional-para-2027-e-de-austeridade-e-corta-no-essencial-382334"
-     ],
-     [
-      "2026-11-23 12:51",
-      "Correio da Manhã",
-      "PSD acusa PS e Chega de desvirtuarem proposta e de quererem \"Governo em gestão\"",
-      "https://www.cmjornal.pt/politica/detalhe/psd-acusa-ps-e-chega-de-desvirtuarem-proposta-e-de-quererem-governo-em-gestao"
-     ],
-     [
-      "2026-11-23 12:43",
-      "Jornal de Notícias",
-      "PSD acusa PS de ter reciprocidade com Chega e mentir sobre neutralidade orçamental",
-      "https://www.jn.pt/nacional/artigo/psd-acusa-ps-de-ter-reciprocidade-com-chega-e-mentir-sobre-neutralidade-orcamental/18151286"
-     ],
-     [
-      "2026-11-23 12:40",
-      "RTP Notícias",
-      "12h PSD critica alegada aliança entre PS e Chega no tema das propinas",
-      "https://www.rtp.pt/noticias/noticiario-antena1/12h-psd-critica-alegada-alianca-entre-ps-e-chega-no-tema-das-propinas_a1_1781074"
-     ],
-     [
-      "2026-11-23 11:56",
-      "Notícias ao Minuto",
-      "Metro? PSD/Matosinhos acusa autarca socialista de \"hipocrisia política\"",
-      "https://www.noticiasaominuto.com/politica/3088636/psdmatosinhos-acusa-autarca-socialista-de-hipocrisia-sobre-expansao-da-rede-de-metro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-23 11:54",
-      "Executive Digest",
-      "OE2027: PSD acusa PS e Chega de desvirtuarem proposta e de quererem \"Governo em gestão\"",
-      "https://executivedigest.sapo.pt/oe2027-psd-acusa-ps-e-chega-de-desvirtuarem-proposta-e-de-quererem-governo-em-gestao/"
-     ],
-     [
-      "2026-11-23 11:25",
-      "Notícias ao Minuto",
-      "PSD acusa PS de mentir sobre Orçamento e \"reciprocidade\" com Chega",
-      "https://www.noticiasaominuto.com/politica/3088612/psd-acusa-ps-de-mentir-sobre-orcamento-e-reciprocidade-com-chega#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-23 11:22",
-      "TSF",
-      "PSD acusa PS de ter \"reciprocidade\" com Chega e \"mentir\" sobre neutralidade orçamental",
-      "https://www.tsf.pt/politica/artigo/psd-acusa-ps-de-ter-reciprocidade-com-chega-e-mentir-sobre-neutralidade-orcamental/18151263"
-     ],
-     [
-      "2026-11-23 10:43",
-      "Açoriano Oriental",
-      "Aprovadas auditorias à gestão do património imobiliário propostas pelo Chega",
-      "https://www.acorianooriental.pt/noticia/aprovadas-auditorias-a-gestao-do-patrimonio-imobiliario-propostas-pelo-chega-382321"
-     ],
-     [
-      "2026-11-23 10:17",
-      "Executive Digest",
-      "OE2027: PSD acusa PS de ter reciprocidade com Chega e mentir sobre neutralidade orçamental",
-      "https://executivedigest.sapo.pt/oe2027-psd-acusa-ps-de-ter-reciprocidade-com-chega-e-mentir-sobre-neutralidade-orcamental/"
-     ],
-     [
-      "2026-11-23 09:00",
-      "Renascença",
-      "Coligação entre PSD e Chega seria tão impossível como uma aliança entre Soares e Cunhal",
-      "https://rr.pt/noticia/amp/henrique-raposo-nas-tres-da-manha/2026/11/23/coligacao-entre-psd-e-chega-seria-tao-impossivel-como-uma-alianca-entre-soares-e-cunhal/494718/"
-     ],
-     [
-      "2026-11-23 07:18",
-      "Observador",
-      "7h. Porta-voz do PSD rejeita cenário de crise política",
-      "https://observador.pt/programas/noticiario/as-noticias-das-7h-2572/"
-     ],
-     [
-      "2026-11-23 06:18",
-      "Observador",
-      "7h. Porta-voz do PSD acusa Chega e PS de irresponsabilidade, mas rejeita cenário de crise política",
-      "https://observador.pt/programas/noticiario/as-noticias-das-7h-2572/"
-     ],
-     [
-      "2026-11-23 05:30",
-      "Renascença",
-      "Pacheco de Amorim: \"Se o Chega vencer eleições, o parceiro natural será o PSD\"",
-      "https://rr.pt/extralarge/politica/2026/11/23/pacheco-de-amorim-se-o-chega-vencer-eleicoes-o-parceiro-natural-sera-o-psd/494669/"
-     ],
-     [
-      "2026-11-23 05:14",
-      "Observador",
-      "5h. Sebastião Bugalho acusa PS de não ser sério",
-      "https://observador.pt/programas/noticiario/as-noticias-das-5h-1585/"
-     ],
-     [
-      "2026-11-23 04:14",
-      "Observador",
-      "5h. OE. Porta voz do PSD, Sebastião Bugalho, acusa PS de não ser sério",
-      "https://observador.pt/programas/noticiario/as-noticias-das-5h-1585/"
-     ],
-     [
-      "2026-11-23 03:16",
-      "Observador",
-      "3h. OE. Porta-voz do PSD critica posições do PS e do Chega",
-      "https://observador.pt/programas/noticiario/as-noticias-das-3h-2504/"
-     ],
-     [
-      "2026-11-22 23:31",
-      "CNN Portugal",
-      "\"O Governo e o PSD estão a cometer erros gigantescos. O Chega é o pior dos parceiros na Assembleia\"",
-      "https://cnnportugal.iol.pt/videos/o-governo-e-o-psd-estao-a-cometer-erros-gigantescos-o-chega-e-o-pior-dos-parceiros-na-assembleia/6b0378c20cf2c0fc744b72c6"
-     ],
-     [
-      "2026-11-22 23:30",
-      "SIC Notícias",
-      "“O estudo que Passos fez foi saber o melhor momento para substituir Ferreira Leite como líder do PSD. Agora está a tentar fazer o mesmo”",
-      "https://sicnoticias.pt/podcasts/isto-e-gozar-com-quem-trabalha/2026-11-22-o-estudo-que-passos-fez-foi-saber-o-melhor-momento-para-substituir-ferreira-leite-como-lider-do-psd.-agora-esta-a-tentar-fazer-o-mesmo-682c672a"
-     ],
-     [
-      "2026-11-22 20:21",
-      "ECO",
-      "Carneiro recusa “jogos políticos” e tenta segurar senhorios",
-      "https://eco.sapo.pt/2026/11/22/carneiro-recusa-jogos-politicos-e-tenta-segurar-senhorios/"
-     ],
-     [
-      "2026-11-22 18:14",
-      "Observador",
-      "19h. Líder parlamentar do PSD acusa PS e Chega de aumento brutal de impostos sobre as rendas",
-      "https://observador.pt/programas/noticiario/as-noticias-das-19h-2228/"
-     ],
-     [
-      "2026-11-22 15:33",
-      "RTP Notícias",
-      "Convenção Nacional do Chega termina este domingo",
-      "https://www.rtp.pt/noticias/politica/convencao-nacional-do-chega-termina-este-domingo_v1780924"
      ]
     ]
    },
@@ -9604,7 +10145,7 @@
    "data": "2026-12-17",
    "hora": "14h00",
    "interveniente": "",
-   "tipoLabel": "Comissões de Assuntos Constitucionais, Direitos, Liberdades e Garantias e de Defesa Nacional (audição conjunta)",
+   "tipoLabel": "Comissões de Assuntos Constitucionais, Direitos, Liberdades e Garantias e de Defesa Nacional (audição conjunta) · Sala 6",
    "resumo": "Audição da personalidade indigitada para o cargo de Diretor do Serviço de Informações de Segurança, Gil Vicente Basílio Ginja, no âmbito da Lei Quadro do Sistema de Informações da República Portuguesa.",
    "ordemTrabalhos": "Audição da personalidade indigitada para o cargo de Diretor do Serviço de Informações de Segurança , Gil Vicente Basílio Ginja , nos termos do disposto no n.º 5 do artigo 15.º da Lei-Quadro do Sistema de Informações da República Portuguesa (na redação introduzida pela Lei Orgânica n.º 4/2014, de 13 de agosto) ( conjunta com a Comissão de Defesa Nacional ).\n [conjunta com a Comissão de Assuntos Constitucionais, Direitos Liberdades e Garantias]",
    "orgao": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
@@ -9676,13 +10217,182 @@
    "alterado": "2026-12-16"
   },
   {
+   "tema": "Centenário do Distrito de Setúbal",
+   "data": "2026-12-17",
+   "hora": "14h45",
+   "interveniente": "",
+   "tipoLabel": "Comissão da Reforma do Estado e Poder Local · Reunião n.º 66 · Sala 4",
+   "resumo": "A Comissão da Reforma do Estado e Poder Local discute votos de saudação pelo centenário da criação do distrito. A votação de três projetos de voto sobre o tema ocupa a agenda.",
+   "ordemTrabalhos": "1. Votação do Projeto de Voto n.º 836/XVII/2.ª (PS) - «De Saudação pelo centenário da criação do Distrito de Setúbal»;\n 2. Votação do Projeto de Voto n.º 870/XVII/2.ª (PSD) - «De saudação pelo centenário da criação do Distrito de Setúbal»;\n 3. Votação do Projeto de Voto n.º 871/XVII/2.ª (CH) - «De Saudação pelo centenário do distrito de Setúbal»;\n 4. Outros assuntos.",
+   "orgao": "Comissão da Reforma do Estado e Poder Local",
+   "id_ar": 49022,
+   "chave": "ar-49022",
+   "dataLabel": "quinta, 17 dez",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "Transversal"
+   ],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "«reforma do estado» (transversal)",
+    "comissão da área de cliente com pedidos à UPE (Ministro Adjunto e da Reforma do Estado; Secretário de Estado para a Digitalização) → Imediato"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/13CREPL/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-16",
+   "amalia": {
+    "assunto": "Centenário do Distrito de Setúbal",
+    "resumo": "A Comissão da Reforma do Estado e Poder Local discute votos de saudação pelo centenário da criação do distrito. A votação de três projetos de voto sobre o tema ocupa a agenda.",
+    "uo": [
+     "DACDP",
+     "DAPL"
+    ],
+    "justificacao": "A DACDP coordena iniciativas legislativas multi-áreas e o DAPL apoia o processo legislativo.",
+    "expressoes": [
+     "PS",
+     "PSD",
+     "CH",
+     "Distrito de Setúbal",
+     "Projeto de Voto"
+    ]
+   },
+   "expressoes": [
+    "PSD",
+    "Distrito de Setúbal",
+    "Projeto de Voto"
+   ],
+   "cobertura": {
+    "n": 14,
+    "n7": 3,
+    "n7ant": 1,
+    "dias": 60,
+    "ref": "2026-12-16",
+    "metodo": "expressoes",
+    "ultima": "2026-12-10 13:29",
+    "ultimas": [
+     {
+      "data": "2026-12-10",
+      "fonte": "RTP Notícias",
+      "titulo": "Pais e dois filhos encontrados mortos em casa na Baixa da Banheira",
+      "url": "https://www.rtp.pt/noticias/pais/pais-e-dois-filhos-encontrados-mortos-em-casa-na-baixa-da-banheira_n1784544"
+     },
+     {
+      "data": "2026-12-10",
+      "fonte": "Executive Digest",
+      "titulo": "Pais e dois filhos encontrados mortos em casa na Baixa da Banheira",
+      "url": "https://executivedigest.sapo.pt/pais-e-dois-filhos-encontrados-mortos-em-casa-na-baixa-da-banheira/"
+     },
+     {
+      "data": "2026-12-10",
+      "fonte": "RTP Notícias",
+      "titulo": "Atropelamento ferroviário na Moita causou duas vítimas mortais",
+      "url": "https://www.rtp.pt/noticias/pais/atropelamento-ferroviario-na-moita-causou-duas-vitimas-mortais_n1784512"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-10 13:29",
+      "RTP Notícias",
+      "Pais e dois filhos encontrados mortos em casa na Baixa da Banheira",
+      "https://www.rtp.pt/noticias/pais/pais-e-dois-filhos-encontrados-mortos-em-casa-na-baixa-da-banheira_n1784544"
+     ],
+     [
+      "2026-12-10 12:18",
+      "Executive Digest",
+      "Pais e dois filhos encontrados mortos em casa na Baixa da Banheira",
+      "https://executivedigest.sapo.pt/pais-e-dois-filhos-encontrados-mortos-em-casa-na-baixa-da-banheira/"
+     ],
+     [
+      "2026-12-10 11:55",
+      "RTP Notícias",
+      "Atropelamento ferroviário na Moita causou duas vítimas mortais",
+      "https://www.rtp.pt/noticias/pais/atropelamento-ferroviario-na-moita-causou-duas-vitimas-mortais_n1784512"
+     ],
+     [
+      "2026-12-06 10:16",
+      "RTP Notícias",
+      "Adolescente de 15 anos morto a tiro no concelho do Seixal",
+      "https://www.rtp.pt/noticias/pais/adolescente-de-15-anos-morto-a-tiro-no-concelho-do-seixal_n1783704"
+     ],
+     [
+      "2026-11-30 17:27",
+      "Jornal de Negócios",
+      "Seguro reúne-se com primeiro-ministro no Montijo durante Presidência Aberta",
+      "https://www.jornaldenegocios.pt/economia/detalhe/seguro-reune-se-com-primeiro-ministro-no-montijo-durante-presidencia-aberta"
+     ],
+     [
+      "2026-11-14 00:35",
+      "Observador",
+      "1,9 milhões para salvar encosta do castelo de Alcácer",
+      "https://observador.pt/2026/11/14/alcacer-do-sal-investe-19-milhoes-para-estabilizar-encosta-do-castelo-apos-deslizamentos-causados-pela-tempestade-kristin/"
+     ],
+     [
+      "2026-11-11 20:45",
+      "Observador",
+      "Evacuações preventivas, estradas cortadas e o alívio final. Depressão Charles chegou “calma” ao distrito de Setúbal",
+      "https://observador.pt/especiais/evacuacoes-preventivas-estradas-cortadas-e-o-alivio-final-depressao-charles-chegou-calma-ao-distrito-de-setubal/"
+     ],
+     [
+      "2026-11-11 17:18",
+      "Observador",
+      "18h. Depressão Charles. Doze pessoas tiveram de ser realojadas no concelho de Palmela, distrito de Setúbal",
+      "https://observador.pt/programas/noticiario/as-noticias-das-18h-2185/"
+     ],
+     [
+      "2026-11-11 13:55",
+      "Jornal Económico",
+      "Mau tempo: Velocidade limitada a 60 km/h na Ponte 25 de Abril e 80 km/h na Vasco da Gama",
+      "https://jornaleconomico.sapo.pt/noticias/mau-tempo-velocidade-limitada-a-60-km-h-na-ponte-25-de-abril-e-80-km-h-na-vasco-da-gama/"
+     ],
+     [
+      "2026-10-31 14:16",
+      "Observador",
+      "9 detidos no distrito de Setúbal em operação especial da GNR",
+      "https://observador.pt/2026/10/31/nove-detidos-no-distrito-de-setubal-em-operacao-especial-da-gnr/"
+     ],
+     [
+      "2026-10-31 10:28",
+      "Notícias ao Minuto",
+      "GNR deteve nove pessoas em operação especial no distrito de Setúbal",
+      "https://www.noticiasaominuto.com/pais/3076236/gnr-deteve-nove-pessoas-em-operacao-especial-no-distrito-de-setubal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-10-31 09:28",
+      "Correio da Manhã",
+      "Nove detidos no distrito de Setúbal em operação especial da GNR",
+      "https://www.cmjornal.pt/portugal/amp/nove-detidos-no-distrito-de-setubal-em-operacao-especial-da-gnr"
+     ],
+     [
+      "2026-10-30 18:48",
+      "RTP Notícias",
+      "Museu da Chapelaria conquista prémio de museu português do ano",
+      "https://www.rtp.pt/noticias/cultura/museu-da-chapelaria-conquista-premio-de-museu-portugues-do-ano_n1775712"
+     ],
+     [
+      "2026-10-25 17:14",
+      "ECO",
+      "Lesados de burla imobiliária querem seguros-caução para proteger compradores",
+      "https://eco.sapo.pt/2026/10/25/lesados-de-burla-imobiliaria-querem-seguros-caucao-para-proteger-compradores/"
+     ]
+    ]
+   },
+   "varrimento": "2026-12-17-49022-centen-rio-do-distrito-de-set-bal"
+  },
+  {
    "tema": "Influência dos casinos e do jogo online em Portugal",
    "data": "2026-12-17",
-   "hora": "15h00",
+   "hora": "15h30",
    "interveniente": "",
    "tipoLabel": "Plenário · Reunião n.º 30 · Plenário",
    "resumo": "Debate sobre o impacto social e económico dos casinos e do jogo online em Portugal, com pedidos de esclarecimento e intervenções partidárias.",
-   "ordemTrabalhos": "ORDEM DO DIA  \n 15:00 \n Interpelação ao Governo n.º 7/XVII/2.ª (L) \n A influência dos casinos e do jogo online em Portugal\n Interpelação ao Governo \n (ao abrigo do art.º 227.º do Regimento) \n ABERTURA \n L \n 10 m \n GOV \n 10 m \n Subtotal \n 20 m \n DEBATE \n GOV \n 17 m 30 \n PSD \n 17 m 30 \n CH \n 14 m 30 \n PS \n 14 m \n IL \n 9 m 30 \n L \n 7 m 30 \n PCP \n 6 m \n CDS-PP \n 6 m \n BE \n 3 m \n PAN \n 3 m \n JPP \n 3 m \n Subtotal \n 101 m 30 \n ENCERRAMENTO \n L \n 6 m \n GOV \n 6 m \n Subtotal \n 12 m \n Total \n 133 m 30 \n Nota: \n * Durante o período do debate o partido interpelante tem direito ao tempo máximo. \n Debate: Os pedidos de esclarecimento e as intervenções são feitos por ordem de inscrição, na fase de debate.",
+   "ordemTrabalhos": "ORDEM DO DIA  \n 15:30 \n Interpelação ao Governo n.º 7/XVII/2.ª (L) \n A influência dos casinos e do jogo online em Portugal\n Interpelação ao Governo \n (ao abrigo do art.º 227.º do Regimento) \n ABERTURA \n L \n 10 m \n GOV \n 10 m \n Subtotal \n 20 m \n DEBATE \n GOV \n 17 m 30 \n PSD \n 17 m 30 \n CH \n 14 m 30 \n PS \n 14 m \n IL \n 9 m 30 \n L \n 7 m 30 \n PCP \n 6 m \n CDS-PP \n 6 m \n BE \n 3 m \n PAN \n 3 m \n JPP \n 3 m \n Subtotal \n 101 m 30 \n ENCERRAMENTO \n L \n 6 m \n GOV \n 6 m \n Subtotal \n 12 m \n Total \n 133 m 30 \n Nota: \n * Durante o período do debate o partido interpelante tem direito ao tempo máximo. \n Debate: Os pedidos de esclarecimento e as intervenções são feitos por ordem de inscrição, na fase de debate.",
    "orgao": "Plenário",
    "id_ar": 48910,
    "chave": "ar-48910",
@@ -9799,7 +10509,8 @@
    "expressoes": [
     "Programa do Governo",
     "Registo da Pegada Legislativa"
-   ]
+   ],
+   "alterado": "2026-12-16"
   }
  ],
  "agenda": [
@@ -10163,41 +10874,6 @@
    }
   },
   {
-   "tema": "Grupo de Trabalho - Parlamento dos Jovens",
-   "data": "2026-12-15",
-   "hora": "09h15",
-   "interveniente": "",
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 9 · Sala 1",
-   "resumo": "Definição da metodologia a adotar na distribuição das Sessões Distritais e Regionais pelos grupos parlamentares\n Distribuição das Sessões Distritais e Regionais do Programa «Parlamento dos Jovens» - Edição 2026-2027.\n Outros assuntos",
-   "ordemTrabalhos": "Definição da metodologia a adotar na distribuição das Sessões Distritais e Regionais pelos grupos parlamentares\n Distribuição das Sessões Distritais e Regionais do Programa «Parlamento dos Jovens» - Edição 2026-2027.\n Outros assuntos",
-   "orgao": "Grupo de Trabalho - Parlamento dos Jovens",
-   "id_ar": 48980,
-   "chave": "ar-48980",
-   "dataLabel": "terça, 15 dez",
-   "tipo": [
-    "Grupo de Trabalho"
-   ],
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "periodo": "Tarde",
-   "ligacoes": [],
-   "novo": "2026-12-12",
-   "cobertura": {
-    "n": 0,
-    "n7": 0,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-12-16",
-    "metodo": "palavras",
-    "ultima": "",
-    "ultimas": [],
-    "todas": []
-   }
-  },
-  {
    "tema": "Comissão de Orçamento, Finanças e Administração Pública",
    "data": "2026-12-15",
    "hora": "10h00",
@@ -10321,14 +10997,20 @@
     "Regime Jurídico dos Inquéritos Parlamentares"
    ],
    "cobertura": {
-    "n": 85,
-    "n7": 9,
+    "n": 86,
+    "n7": 10,
     "n7ant": 8,
     "dias": 60,
     "ref": "2026-12-16",
     "metodo": "expressoes",
-    "ultima": "2026-12-15 11:47",
+    "ultima": "2026-12-16 08:27",
     "ultimas": [
+     {
+      "data": "2026-12-16",
+      "fonte": "The Guardian · Mundo",
+      "titulo": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+      "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates"
+     },
      {
       "data": "2026-12-15",
       "fonte": "La Vanguardia",
@@ -10340,15 +11022,15 @@
       "fonte": "TSF",
       "titulo": "Atriz pornográfica disposta a ajudar na CPI da Covid",
       "url": "https://www.tsf.pt/programa/acontece-no-brasil?ep=13963078&page=2"
-     },
-     {
-      "data": "2026-12-12",
-      "fonte": "Observador",
-      "titulo": "Trabalhadores do INEM deixam críticas no final da CPI",
-      "url": "https://observador.pt/2026/12/12/todos-foram-avisados-mas-ninguem-sabia-trabalhadores-do-inem-fazem-duras-criticas-ao-poder-politico-na-reta-final-da-cpi/"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 08:27",
+      "The Guardian · Mundo",
+      "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+      "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates"
+     ],
      [
       "2026-12-15 11:47",
       "La Vanguardia",
@@ -11396,14 +12078,20 @@
    ],
    "novo": "2026-12-12",
    "cobertura": {
-    "n": 26,
-    "n7": 2,
+    "n": 27,
+    "n7": 3,
     "n7ant": 13,
     "dias": 60,
     "ref": "2026-12-16",
     "metodo": "palavras",
-    "ultima": "2026-12-15 15:03",
+    "ultima": "2026-12-16 07:09",
     "ultimas": [
+     {
+      "data": "2026-12-16",
+      "fonte": "Healthnews",
+      "titulo": "Carlos Cortes assume presidência do CNOP com foco na intervenção das ordens",
+      "url": "https://healthnews.pt/2026/12/16/carlos-cortes-assume-presidencia-do-cnop-com-foco-na-intervencao-das-ordens/#utm_source=rss&utm_medium=rss&utm_campaign=carlos-cortes-assume-presidencia-do-cnop-com-foco-na-intervencao-das-ordens"
+     },
      {
       "data": "2026-12-15",
       "fonte": "Diário de Notícias da Madeira",
@@ -11415,15 +12103,15 @@
       "fonte": "Observador",
       "titulo": "Mais de 40% dos portugueses veem benefícios e riscos na IA",
       "url": "https://observador.pt/2026/12/15/mais-de-40-dos-portugueses-reconhecem-beneficios-e-riscos-elevados-da-ia/"
-     },
-     {
-      "data": "2026-12-09",
-      "fonte": "RTP Notícias",
-      "titulo": "Fundir 1.º e 2.º ciclos é essencial para melhorar qualidade das aprendizagens, defende CNE",
-      "url": "https://www.rtp.pt/noticias/pais/fundir-1o-e-2o-ciclos-e-essencial-para-melhorar-qualidade-das-aprendizagens-defende-cne_n1784344"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 07:09",
+      "Healthnews",
+      "Carlos Cortes assume presidência do CNOP com foco na intervenção das ordens",
+      "https://healthnews.pt/2026/12/16/carlos-cortes-assume-presidencia-do-cnop-com-foco-na-intervencao-das-ordens/#utm_source=rss&utm_medium=rss&utm_campaign=carlos-cortes-assume-presidencia-do-cnop-com-foco-na-intervencao-das-ordens"
+     ],
      [
       "2026-12-15 15:03",
       "Diário de Notícias da Madeira",
@@ -11828,6 +12516,41 @@
    }
   },
   {
+   "tema": "Grupo de Trabalho - Parlamento dos Jovens",
+   "data": "2026-12-15",
+   "hora": "17h30",
+   "interveniente": "",
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 9 · Sala 1",
+   "resumo": "Definição da metodologia a adotar na distribuição das Sessões Distritais e Regionais pelos grupos parlamentares\n Distribuição das Sessões Distritais e Regionais do Programa «Parlamento dos Jovens» - Edição 2026-2027.\n Outros assuntos",
+   "ordemTrabalhos": "Definição da metodologia a adotar na distribuição das Sessões Distritais e Regionais pelos grupos parlamentares\n Distribuição das Sessões Distritais e Regionais do Programa «Parlamento dos Jovens» - Edição 2026-2027.\n Outros assuntos",
+   "orgao": "Grupo de Trabalho - Parlamento dos Jovens",
+   "id_ar": 48980,
+   "chave": "ar-48980",
+   "dataLabel": "terça, 15 dez",
+   "tipo": [
+    "Grupo de Trabalho"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "novo": "2026-12-12",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-16",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
    "tema": "Audição do Secretário de Estado do Tesouro e das Finanças e Secretário de Estado do Orçamento",
    "data": "2026-12-15",
    "hora": "18h15",
@@ -12078,34 +12801,46 @@
     ]
    },
    "cobertura": {
-    "n": 13,
-    "n7": 0,
+    "n": 15,
+    "n7": 2,
     "n7ant": 3,
     "dias": 60,
     "ref": "2026-12-16",
     "metodo": "palavras",
-    "ultima": "2026-12-08 23:30",
+    "ultima": "2026-12-16 10:24",
     "ultimas": [
+     {
+      "data": "2026-12-16",
+      "fonte": "ECO",
+      "titulo": "Fisco alerta que isenção de mais-valias para quem trabalha em casa pode beneficiar alojamento local",
+      "url": "https://eco.sapo.pt/2026/12/16/fisco-alerta-que-isencao-de-mais-valias-para-quem-trabalha-em-casa-pode-beneficiar-alojamento-local/"
+     },
+     {
+      "data": "2026-12-16",
+      "fonte": "ECO",
+      "titulo": "Fisco volta atrás e já admite isenção de mais-valias em IRS para quem reinveste na compra de casa em ruínas",
+      "url": "https://eco.sapo.pt/2026/12/16/fisco-volta-atras-e-ja-admite-isencao-de-mais-valias-em-irs-para-quem-reinveste-na-compra-de-casa-em-ruinas/"
+     },
      {
       "data": "2026-12-08",
       "fonte": "Jornal de Negócios",
       "titulo": "Ganhos com apostas online em plataformas sem licença não pagam IRS",
       "url": "https://www.jornaldenegocios.pt/economia/impostos/irs/detalhe/ganhos-com-apostas-online-em-plataformas-sem-licenca-nao-pagam-irs"
-     },
-     {
-      "data": "2026-12-07",
-      "fonte": "Jornal Económico",
-      "titulo": "Habitação: Jovens mantêm isenção de IMT se mudarem de emprego para mais de 100 km",
-      "url": "https://jornaleconomico.sapo.pt/noticias/habitacao-jovens-mantem-isencao-de-imt-se-mudarem-de-emprego-para-mais-de-100-km/"
-     },
-     {
-      "data": "2026-12-04",
-      "fonte": "ECO",
-      "titulo": "Relação com a Autoridade Tributária “é quase uma perseguição às empresas”",
-      "url": "https://eco.sapo.pt/2026/12/04/relacao-com-a-autoridade-tributaria-e-quase-uma-perseguicao-as-empresas/"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 10:24",
+      "ECO",
+      "Fisco alerta que isenção de mais-valias para quem trabalha em casa pode beneficiar alojamento local",
+      "https://eco.sapo.pt/2026/12/16/fisco-alerta-que-isencao-de-mais-valias-para-quem-trabalha-em-casa-pode-beneficiar-alojamento-local/"
+     ],
+     [
+      "2026-12-16 09:17",
+      "ECO",
+      "Fisco volta atrás e já admite isenção de mais-valias em IRS para quem reinveste na compra de casa em ruínas",
+      "https://eco.sapo.pt/2026/12/16/fisco-volta-atras-e-ja-admite-isencao-de-mais-valias-em-irs-para-quem-reinveste-na-compra-de-casa-em-ruinas/"
+     ],
      [
       "2026-12-08 23:30",
       "Jornal de Negócios",
@@ -12194,7 +12929,7 @@
    "data": "2026-12-16",
    "hora": "10h00",
    "interveniente": "",
-   "tipoLabel": "Comissão de Saúde · Reunião n.º 71 · Sala 5",
+   "tipoLabel": "Comissão de Saúde · Reunião n.º 70 · Sala 5",
    "resumo": "A Comissão de Saúde discute e vota documentos legislativos e de escrutínio relacionados com o SNS, ordens profissionais e saúde pública. Debate-se também a organização de eventos e a prevenção de comportamentos aditivos.",
    "ordemTrabalhos": "1. Discussão e votação da ata n.º 68, relativa à reunião de 9 de dezembro.\n 2. Discussão e votação do plano de atividades da Comissão para a 2.ª sessão legislativa.\n 3. Distribuição e nomeação de relator para o escrutínio da iniciativa europeia COM(2026)710 - COMUNICAÇÃO DA COMISSÃO AO PARLAMENTO EUROPEU, AO CONSELHO, AO COMITÉ ECONÓMICO E SOCIAL EUROPEU E AO COMITÉ DAS REGIÕES Programa de trabalho da Comissão para 2027 União Europeia – pela defesa mútua;\n (a remeter à CAE até 22 de janeiro de 2027)\n Indicação de autor do relatório cabe ao GP PSD.\n 4. Definição da metodologia de apreciação na especialidade do Projeto de Lei n.º 823/XVII/2.ª (IL) - «Novas regras de designação dos membros dos órgãos de administração dos estabelecimentos de saúde do SNS (6.ª alteração ao Decreto-Lei n.º 52/2022, de 4 de agosto, e 8.ª alteração ao Decreto-Lei n.º 71/2007, de 27 de março)».\n 5. Discussão e votação, na especialidade, do Projeto de Lei n.º 709/XVII/1.ª (PSD/CDS-PP) - «Alteração ao Estatuto da Ordem dos Médicos - Regime jurídico dos estágios de formação profissional em medicina para nacionais dos países da CPLP».\n 6. Discussão e votação, na especialidade, das seguintes iniciativas:\n a) Projeto de Lei n.º 623/XVII/1.ª (PSD) - «Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho»;\n b) Texto comum relativo ao Projeto de Lei n.º 150/XVII/1.ª (L) - «Altera o Estatuto da Ordem dos Nutricionistas, alterando a obrigatoriedade de realização de estágio profissional para o acesso a membro efetivo da Ordem»; ao Projeto de Lei n.º 400/XVII/1.ª (IL) - «Alteração ao Estatuto da Ordem dos Nutricionistas» e ao Projeto de Lei n.º 595/XVII/1.ª (PSD/CDS-PP) - «Terceira alteração ao Estatuto da Ordem dos Nutricionistas»;\n c) Projeto de Lei n.º 647/XVII/1.ª (CH) - «Altera o Estatuto da Ordem dos Nutricionistas, estabelecendo a conclusão da licenciatura habilitante com estágio curricular integrado como requisito suficiente para a inscrição na Ordem».\n 7. Discussão e votação na especialidade das Apreciações Parlamentares º 15/XVII/1.ª (L, PCP, BE) e n.º 19/XVII/2.ª (PS) – Decreto-Lei n.º 143/2026, de 16 de julho - Aprova a orgânica do INEM - Instituto Nacional de Emergência Médica, IP.\n 8. Discussão e votação do requerimento do PS , para audição conjunta do Ministro da Economia e da Coesão Territorial e da Ministra da Saúde sobre a regulação do jogo online, o combate ao jogo ilegal e a prevenção dos comportamentos aditivos.\n 9. Deliberação sobre o pedido de parecer à Comissão, ao abrigo do n.º 5 do artigo 2.º do Regulamento das Regras e Procedimentos para Cedência de Espaços da Assembleia da República na Organização de Eventos Promovidos por Entidades Externas, relativo à realização, pelo NOVA Center for Global Health, da NOVA IMS – Universidade NOVA de Lisboa, de uma sessão pública de apresentação e debate dos resultados do estudo PEDIVAC.PT, sobre a vacinação sazonal pediátrica em Portugal, com particular incidência na vacinação contra a gripe, na Assembleia da República, em data a definir, preferencialmente num dos dias 23, 24 ou 25 de fevereiro, 2, 3, 4, 9, 10 ou 11 de março de 2027.\n 10. Outros assuntos.",
    "orgao": "Comissão de Saúde",
@@ -12242,14 +12977,20 @@
     "Estatuto da Ordem dos Nutricionistas"
    ],
    "cobertura": {
-    "n": 77,
-    "n7": 3,
+    "n": 78,
+    "n7": 4,
     "n7ant": 3,
     "dias": 60,
     "ref": "2026-12-16",
     "metodo": "expressoes",
-    "ultima": "2026-12-15 19:25",
+    "ultima": "2026-12-16 07:09",
     "ultimas": [
+     {
+      "data": "2026-12-16",
+      "fonte": "Healthnews",
+      "titulo": "Carlos Cortes assume presidência do CNOP com foco na intervenção das ordens",
+      "url": "https://healthnews.pt/2026/12/16/carlos-cortes-assume-presidencia-do-cnop-com-foco-na-intervencao-das-ordens/#utm_source=rss&utm_medium=rss&utm_campaign=carlos-cortes-assume-presidencia-do-cnop-com-foco-na-intervencao-das-ordens"
+     },
      {
       "data": "2026-12-15",
       "fonte": "Diário de Notícias da Madeira",
@@ -12261,15 +13002,15 @@
       "fonte": "Healthnews",
       "titulo": "Curso de Geriatria da SRCOM é finalista de prémio de envelhecimento saudável",
       "url": "https://healthnews.pt/2026/12/15/curso-de-geriatria-da-srcom-e-finalista-de-premio-de-envelhecimento-saudavel/#utm_source=rss&utm_medium=rss&utm_campaign=curso-de-geriatria-da-srcom-e-finalista-de-premio-de-envelhecimento-saudavel"
-     },
-     {
-      "data": "2026-12-12",
-      "fonte": "Público",
-      "titulo": "Pacto para a Saúde: Ordem dos Médicos apela a consenso político para que propostas avancem no terreno",
-      "url": "https://www.publico.pt/2026/12/12/sociedade/noticia/pacto-saude-ordem-medicos-apela-consenso-politico-propostas-avancem-terreno-2198065?ref=saude&cx=page__content"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 07:09",
+      "Healthnews",
+      "Carlos Cortes assume presidência do CNOP com foco na intervenção das ordens",
+      "https://healthnews.pt/2026/12/16/carlos-cortes-assume-presidencia-do-cnop-com-foco-na-intervencao-das-ordens/#utm_source=rss&utm_medium=rss&utm_campaign=carlos-cortes-assume-presidencia-do-cnop-com-foco-na-intervencao-das-ordens"
+     ],
      [
       "2026-12-15 19:25",
       "Diário de Notícias da Madeira",
@@ -12759,34 +13500,46 @@
    "periodo": "Manhã",
    "ligacoes": [],
    "cobertura": {
-    "n": 22,
-    "n7": 0,
+    "n": 24,
+    "n7": 2,
     "n7ant": 1,
     "dias": 60,
     "ref": "2026-12-16",
     "metodo": "palavras",
-    "ultima": "2026-12-03 14:39",
+    "ultima": "2026-12-16 16:15",
     "ultimas": [
+     {
+      "data": "2026-12-16",
+      "fonte": "Observador",
+      "titulo": "16h. Bruno Nunes na primeira sessão plenária desde renúncia",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-16h-2446/"
+     },
+     {
+      "data": "2026-12-16",
+      "fonte": "TSF",
+      "titulo": "Chega queria Bruno Nunes sentado entre PS e PSD, mas Conferência de Líderes não deixou",
+      "url": "https://www.tsf.pt/politica/artigo/chega-queria-bruno-nunes-sentado-entre-ps-e-psd-mas-conferenca-de-lideres-nao-deixou/18159518"
+     },
      {
       "data": "2026-12-03",
       "fonte": "ECO",
       "titulo": "Governo fala em “trapalhada incompetente contra Constituição”. Medidas “saem da função parlamentar”",
       "url": "https://eco.sapo.pt/2026/12/03/parlamento-debate-recusa-do-governo-em-aplicar-medidas-aprovadas-no-oe2027-siga-aqui/"
-     },
-     {
-      "data": "2026-11-26",
-      "fonte": "Jornal Económico",
-      "titulo": "OE2027: Debate de urgência do Chega sobre posição de Montenegro marcado para a próxima quinta-feira",
-      "url": "https://jornaleconomico.sapo.pt/noticias/oe2027-debate-de-urgencia-do-chega-sobre-posicao-de-montenegro-marcado-para-a-proxima-quinta-feira/"
-     },
-     {
-      "data": "2026-11-26",
-      "fonte": "RTP Notícias",
-      "titulo": "Medidas da oposição. Recusa de Montenegro leva oposição a reacender discussão do Orçamento",
-      "url": "https://www.rtp.pt/noticias/politica/medidas-da-oposicao-recusa-de-montenegro-leva-oposicao-a-reacender-discussao-do-orcamento_e1781811"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 16:15",
+      "Observador",
+      "16h. Bruno Nunes na primeira sessão plenária desde renúncia",
+      "https://observador.pt/programas/noticiario/as-noticias-das-16h-2446/"
+     ],
+     [
+      "2026-12-16 14:24",
+      "TSF",
+      "Chega queria Bruno Nunes sentado entre PS e PSD, mas Conferência de Líderes não deixou",
+      "https://www.tsf.pt/politica/artigo/chega-queria-bruno-nunes-sentado-entre-ps-e-psd-mas-conferenca-de-lideres-nao-deixou/18159518"
+     ],
      [
       "2026-12-03 14:39",
       "ECO",
@@ -13437,14 +14190,20 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 46,
-    "n7": 1,
+    "n": 47,
+    "n7": 2,
     "n7ant": 12,
     "dias": 60,
     "ref": "2026-12-16",
     "metodo": "palavras",
-    "ultima": "2026-12-10 10:26",
+    "ultima": "2026-12-16 15:35",
     "ultimas": [
+     {
+      "data": "2026-12-16",
+      "fonte": "ECO",
+      "titulo": "Pinto Luz pede aos partidos que clarifiquem posição sobre venda de 100% da TAP. “Há um caminho que tem de ser decidido”",
+      "url": "https://eco.sapo.pt/2026/12/16/pinto-luz-pede-que-partidos-clarifiquem-posicao-sobre-venda-de-100-da-tap-ha-um-caminho-que-tem-de-ser-decidido/"
+     },
      {
       "data": "2026-12-10",
       "fonte": "Açoriano Oriental",
@@ -13456,15 +14215,15 @@
       "fonte": "Jornal de Negócios",
       "titulo": "Inventário dos imóveis de empresas e institutos públicos será concluído antes de 2030, diz Pinto Luz",
       "url": "https://www.jornaldenegocios.pt/economia/detalhe/inventario-dos-imoveis-de-empresas-e-institutos-publicos-sera-concluido-antes-de-2030-diz-pinto-luz"
-     },
-     {
-      "data": "2026-12-09",
-      "fonte": "RTP Notícias",
-      "titulo": "Pinto Luz no Parlamento. Há \"urgência\" em decidir a privatização total da TAP",
-      "url": "https://www.rtp.pt/noticias/economia/pinto-luz-no-parlamento-ha-urgencia-em-decidir-a-privatizacao-total-da-tap_n1784234"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 15:35",
+      "ECO",
+      "Pinto Luz pede aos partidos que clarifiquem posição sobre venda de 100% da TAP. “Há um caminho que tem de ser decidido”",
+      "https://eco.sapo.pt/2026/12/16/pinto-luz-pede-que-partidos-clarifiquem-posicao-sobre-venda-de-100-da-tap-ha-um-caminho-que-tem-de-ser-decidido/"
+     ],
      [
       "2026-12-10 10:26",
       "Açoriano Oriental",
@@ -14267,7 +15026,8 @@
      ]
     ]
    },
-   "varrimento": "2026-12-16-49002-inc-ndios-rurais"
+   "varrimento": "2026-12-16-49002-inc-ndios-rurais",
+   "retirado": "2026-12-16"
   },
   {
    "tema": "Audiências do Grupo Parlamentar do CH",
@@ -15180,11 +15940,46 @@
    "varrimento": "2026-12-17-48998-interven-o-de-lu-s-neves-na-pol-cia-judici"
   },
   {
+   "tema": "Audiências do Grupo Parlamentar do PSD",
+   "data": "2026-12-17",
+   "hora": "14h00",
+   "interveniente": "",
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "14h00 – Sobi Portugal\n15h30 – Sindicato Nacional do Pessoal de Voo da Aviação Civil (SNPVAC)\n16h30 – FlixBus Portugal",
+   "ordemTrabalhos": "14h00 – Sobi Portugal\n15h30 – Sindicato Nacional do Pessoal de Voo da Aviação Civil (SNPVAC)\n16h30 – FlixBus Portugal",
+   "orgao": "Audiências do Grupo Parlamentar do PSD",
+   "id_ar": 49029,
+   "chave": "ar-49029",
+   "dataLabel": "quinta, 17 dez",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "novo": "2026-12-16",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-16",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
    "tema": "Audição dos peticionários da Petição n.º 239/XVII/2.ª - «Petição pela concretização e abertura da Clínica de…",
    "data": "2026-12-17",
    "hora": "14h00",
    "interveniente": "",
-   "tipoLabel": "Comissão de Saúde · Reunião n.º 25 · Sala 1",
+   "tipoLabel": "Comissão de Saúde · Reunião n.º 24 · Sala 1",
    "resumo": "Audição dos peticionários da Petição n.º 239/XVII/2.ª - «Petição pela concretização e abertura da Clínica de Esclerose Múltipla na ULS de Matosinhos». \n Deputada Relatora: Sofia Machado Fernandes (PSD).",
    "ordemTrabalhos": "Audição dos peticionários da Petição n.º 239/XVII/2.ª - «Petição pela concretização e abertura da Clínica de Esclerose Múltipla na ULS de Matosinhos». \n Deputada Relatora: Sofia Machado Fernandes (PSD).",
    "orgao": "Comissão de Saúde",
@@ -15208,14 +16003,20 @@
    ],
    "tituloRegras": true,
    "cobertura": {
-    "n": 361,
-    "n7": 17,
+    "n": 362,
+    "n7": 18,
     "n7ant": 26,
     "dias": 60,
     "ref": "2026-12-16",
     "metodo": "palavras",
-    "ultima": "2026-12-15 10:52",
+    "ultima": "2026-12-16 12:42",
     "ultimas": [
+     {
+      "data": "2026-12-16",
+      "fonte": "Observador",
+      "titulo": "Unidade de Saúde Familiar de gestão privada ainda sem data",
+      "url": "https://observador.pt/2026/12/16/primeira-unidade-de-saude-familiar-de-gestao-privada-no-algarve-ainda-sem-data-de-abertura/"
+     },
      {
       "data": "2026-12-15",
       "fonte": "Healthnews",
@@ -15227,15 +16028,15 @@
       "fonte": "Healthnews",
       "titulo": "ULS Médio Tejo abre camas para responder à pressão hospitalar",
       "url": "https://healthnews.pt/2026/12/15/uls-medio-tejo-abre-camas-para-responder-a-pressao-hospitalar/#utm_source=rss&utm_medium=rss&utm_campaign=uls-medio-tejo-abre-camas-para-responder-a-pressao-hospitalar"
-     },
-     {
-      "data": "2026-12-14",
-      "fonte": "Notícias ao Minuto",
-      "titulo": "ULS Médio Tejo reforça capacidade de internamento face à pressão hospitalar",
-      "url": "https://www.noticiasaominuto.com/pais/3099427/uls-medio-tejo-reforca-capacidade-de-internamento-face-a-pressao-hospitalar#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 12:42",
+      "Observador",
+      "Unidade de Saúde Familiar de gestão privada ainda sem data",
+      "https://observador.pt/2026/12/16/primeira-unidade-de-saude-familiar-de-gestao-privada-no-algarve-ainda-sem-data-de-abertura/"
+     ],
      [
       "2026-12-15 10:52",
       "Healthnews",
@@ -17699,14 +18500,20 @@
    "ligacoes": [],
    "novo": "2026-12-15",
    "cobertura": {
-    "n": 121,
-    "n7": 11,
+    "n": 122,
+    "n7": 12,
     "n7ant": 6,
     "dias": 60,
     "ref": "2026-12-16",
     "metodo": "palavras",
-    "ultima": "2026-12-16 00:34",
+    "ultima": "2026-12-16 14:35",
     "ultimas": [
+     {
+      "data": "2026-12-16",
+      "fonte": "RTP Notícias",
+      "titulo": "Teatro Nacional São João teve em 2026 melhor receita de bilheteira em duas décadas",
+      "url": "https://www.rtp.pt/noticias/cultura/teatro-nacional-sao-joao-teve-em-2026-melhor-receita-de-bilheteira-em-duas-decadas_n1785897"
+     },
      {
       "data": "2026-12-16",
       "fonte": "Observador",
@@ -17718,15 +18525,15 @@
       "fonte": "Jornal de Negócios",
       "titulo": "Zeinal Bava alega que decisões da PT sobre OPA da Sonae foram do conselho de administração",
       "url": "https://www.jornaldenegocios.pt/economia/justica/detalhe/zeinal-bava-alega-que-decisoes-da-pt-sobre-opa-da-sonae-foram-do-conselho-de-administracao"
-     },
-     {
-      "data": "2026-12-14",
-      "fonte": "TSF",
-      "titulo": "Nelson Pereira - Presidente do Conselho de Administração da Unidade Local de Saúde de Matosinhos",
-      "url": "https://www.tsf.pt/programa/entrevista-tsf-jn?ep=18157430"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 14:35",
+      "RTP Notícias",
+      "Teatro Nacional São João teve em 2026 melhor receita de bilheteira em duas décadas",
+      "https://www.rtp.pt/noticias/cultura/teatro-nacional-sao-joao-teve-em-2026-melhor-receita-de-bilheteira-em-duas-decadas_n1785897"
+     ],
      [
       "2026-12-16 00:34",
       "Observador",
@@ -18463,7 +19270,7 @@
    "interveniente": "",
    "tipoLabel": "Plenário · Reunião n.º 31 · Plenário",
    "resumo": "Projetos de resolução para assegurar instalações definitivas e a continuidade da atividade da Academia de Amadores de Música.",
-   "ordemTrabalhos": "ORDEM DO DIA  \n 10:00 \n 1 - Eleições para entidades externas \n 2 - Petição n.º 129/XVI/1.ª     \n Pela manutenção e salvaguarda da ACADEMIA DE AMADORES DE MÚSICA\n Projeto de Resolução n.º 1361/XVII/2.ª (CH) \n Recomenda ao Governo que garanta, com recurso ao património imobiliário público, instalações definitivas para a Academia de Amadores de Música, em Lisboa\n Projeto de Resolução n.º 1383/XVII/2.ª (PCP) \n Garantia da atividade da Academia Amadores da Música\n Projeto de Resolução n.º 1387/XVII/2.ª (PS) \n Recomenda ao governo que promova as diligências necessárias à continuidade da atividade da Academia de Amadores de Música (AAM)\n Projeto de Resolução n.º 1391/XVII/2.ª (PAN) \n Pela salvaguarda da Academia de Amadores de Música\n Projeto de Resolução n.º 1393/XVII/2.ª (L) \n Pela salvaguarda da Academia de Amadores de Música\n Projeto de Resolução n.º 1404/XVII/2.ª (BE) \n Pela salvaguarda da Academia de Amadores de Música e pelo financiamento atempado do ensino artístico especializado\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH* \n 2 m 30 \n PS* \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 3 - Petição n.º 141/XVI/1.ª   \n 8 de janeiro-Dia Nacional da Comunicação\n Projeto de Resolução n.º 389/XVII/1.ª (CH) \n Consagração do Dia Nacional da Comunicação\n Projeto de Resolução n.º 1382/XVII/2.ª (PS) \n Recomenda ao Governo a valorização da comunicação, a sensibilização para as suas perturbações e o reforço das respostas no âmbito das políticas de saúde\n Projeto de Resolução n.º 1390/XVII/2.ª (PAN) \n Procede à consagração do Dia Nacional da Comunicação\n Projeto de Resolução n.º 1394/XVII/2.ª (L) \n Recomenda ao Governo a Instituição do Dia Nacional da Comunicação\n Projeto de Resolução n.º 1400/XVII/2.ª (PCP) \n Recomenda ao Governo medidas para concretizar o direito ao acesso à informação e à comunicação das pessoas com deficiência\n Projeto de Resolução n.º 1403/XVII/2.ª (BE) \n Consagra o dia 8 de janeiro como Dia Nacional da Comunicação e recomenda o reforço das respostas públicas às perturbações da comunicação\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH* \n 2 m 30 \n PS* \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 4 -   Petição n.º 18/XVII/1.ª \n Reconhecimento do Estado da Palestina\n Projeto de Resolução n.º 1360/XVII/2.ª (CH) \n Recomenda ao Governo que se abstenha de novos compromissos diplomáticos relativos à independência palestiniana até que se verifiquem genuínas condições para uma solução de dois Estados, a coexistência e a paz\n Projeto de Resolução n.º 1380/XVII/2.ª (PCP) \n Medidas políticas necessárias face ao reconhecimento do Estado da Palestina\n Projeto de Resolução n.º 1381/XVII/2.ª (PS) \n Recomenda ao Governo a adoção de medidas de apoio ao povo palestiniano e à garantia do reconhecimento do seu Estado\n Projeto de Resolução n.º 1389/XVII/2.ª (PAN) \n Pelo fim de relações comerciais com territórios ilegalmente ocupados na Palestina e cumprimento dos mandados de captura emitidos pelo Tribunal Penal Internacional contra altos funcionários israelitas\n Projeto de Resolução n.º 1395/XVII/2.ª (L) \n Recomenda a criação de um Fundo Internacional para a Reconstrução da Faixa de Gaza\n Projeto de Resolução n.º 1373/XVII/2.ª (BE) \n Recomenda ao Governo que aplique e defenda sanções a Israel pela violência dos colonos e pela ocupação ilegal do território palestiniano\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH \n 2 m 30 \n PS* \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 5 -  Petição n.º 247/XV/2.ª \n Pela implementação imediata de CED (Captura, Esterilização e Devolução) em matilhas de cães errantes e de uma Estratégia Nacional para os Animais Errantes\n   Petição n.º 24/XVII/1.ª \n Pelo apuramento de responsabilidades políticas e criminais do caso de maus-tratos a 73 animais em Foz Côa\n Projeto de Lei n.º 839/XVII/2.ª (CH) \n Implementa o programa de Captura, Esterilização e Devolução de cães assilvestrados e prevê a realização anual de campanha nacional de esterilização\n Projeto de Lei n.º 853/XVII/2.ª (PAN) \n Pela proteção do animal comunitário\n Projeto de Lei n.º 854/XVII/2.ª (PAN) \n Cria a Rede de Bem-Estar Animal\n Projeto de Lei n.º 855/XVII/2.ª (L) \n Alarga, de forma excecional e temporária, os programas CED (Captura, Esterilização, Devolução) a cães errantes\n Projeto de Resolução n.º 1397/XVII/2.ª (L) \n Recomenda o reforço da fiscalização e da gestão em rede dos Centros de Recolha Oficial de animais de companhia \n Projeto de Resolução n.º 1399/XVII/2.ª (PCP) \n Campanha Nacional de Esterilização e Devolução de Cães Errantes\n Projeto de Resolução n.º 1401/XVII/2.ª (BE) \n Pela prevenção do abandono e apoio a quem cuida dos animais\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH* \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 6 -  Petição n.º 14/XVII/1.ª   \n Estatuto do Cuidador Informal: Direitos para Todos\n Projeto de Lei n.º 856/XVII/2.ª (L) \n Reconhece o direito de todos os cuidadores informais ao subsídio de apoio e ao exercício de atividade profissional\n Projeto de Lei n.º 858/XVII/2.ª (BE) \n Reforça os direitos dos cuidadores informais\n Projeto de Resolução n.º 1013/XVII/1.ª (CH) \n Recomenda ao Governo a adoção de medidas urgentes de dignificação, proteção social e justiça contributiva dos cuidadores informais\n Projeto de Resolução n.º 1343/XVII/2.ª (JPP) \n Recomenda ao Governo que assegure, em 2027, oito horas mensais de descanso aos cuidadores informais principais de pessoas idosas dependentes, com substituição gratuita no domicílio\n Projeto de Resolução n.º 1374/XVII/2.ª (PSD) \n Pelo reforço dos apoios e valorização dos cuidadores informais\n Projeto de Resolução n.º 1384/XVII/2.ª (PS) \n Melhora os critérios de reconhecimento dos cuidadores informais, promovendo uma intervenção integrada ao longo do seu percurso\n Projeto de Resolução n.º 1392/XVII/2.ª (PAN) \n Pela revisão do Estatuto do Cuidador Informal e pelo reforço dos direitos e apoios aos cuidadores e ex-cuidadores informais\n Projeto de Resolução n.º 1398/XVII/2.ª (PCP) \n Pelo reforço do apoio aos Cuidadores Informais\n DEBATE \n Tempos \n GOV \n 3 m \n PSD* \n 3 m \n CH* \n 2 m 30 \n PS* \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP* \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 7 - Petição n.º 106/XVI/1.ª \n Pela valorização dos Bombeiros Sapadores e da sua carreira\n Projeto de Lei n.º 831/XVII/2.ª (CH) \n Define o regime de horário de trabalho dos bombeiros sapadores das autarquias locais e reconhece a profissão como de risco e de desgaste rápido, bem como o regime de aposentação ou reforma\n Projeto de Lei n.º 857/XVII/2.ª (L) \n Reduz a idade de aposentação dos bombeiros sapadores e municipais\n Projeto de Lei n.º 859/XVII/2.ª (BE) \n Reconhece a profissão de bombeiro como de risco e desgaste rápido e valoriza a carreira dos bombeiros profissionais\n Projeto de Resolução n.º 1367/XVII/2.ª (JPP) \n Recomenda ao Governo que apresente um plano de harmonização das carreiras e remunerações dos bombeiros profissionais e assegure o seu financiamento\n Projeto de Resolução n.º 1386/XVII/2.ª (PCP) \n Pela valorização da carreira dos Bombeiros Sapadores e pelo reconhecimento como profissão de risco e desgaste rápido\n Projeto de Resolução n.º 1402/XVII/2.ª (BE) \n Pela revisão da carreira dos bombeiros sapadores\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH* \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP* \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 8 -  Votações Regimentais",
+   "ordemTrabalhos": "ORDEM DO DIA  \n 10:00 \n 1 - Petição n.º 129/XVI/1.ª     \n Pela manutenção e salvaguarda da ACADEMIA DE AMADORES DE MÚSICA\n Projeto de Resolução n.º 1361/XVII/2.ª (CH) \n Recomenda ao Governo que garanta, com recurso ao património imobiliário público, instalações definitivas para a Academia de Amadores de Música, em Lisboa\n Projeto de Resolução n.º 1383/XVII/2.ª (PCP) \n Garantia da atividade da Academia Amadores da Música\n Projeto de Resolução n.º 1387/XVII/2.ª (PS) \n Recomenda ao governo que promova as diligências necessárias à continuidade da atividade da Academia de Amadores de Música (AAM)\n Projeto de Resolução n.º 1391/XVII/2.ª (PAN) \n Pela salvaguarda da Academia de Amadores de Música\n Projeto de Resolução n.º 1393/XVII/2.ª (L) \n Pela salvaguarda da Academia de Amadores de Música\n Projeto de Resolução n.º 1404/XVII/2.ª (BE) \n Pela salvaguarda da Academia de Amadores de Música e pelo financiamento atempado do ensino artístico especializado\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH* \n 2 m 30 \n PS* \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 2 - Petição n.º 141/XVI/1.ª   \n 8 de janeiro-Dia Nacional da Comunicação\n Projeto de Resolução n.º 389/XVII/1.ª (CH) \n Consagração do Dia Nacional da Comunicação\n Projeto de Resolução n.º 1382/XVII/2.ª (PS) \n Recomenda ao Governo a valorização da comunicação, a sensibilização para as suas perturbações e o reforço das respostas no âmbito das políticas de saúde\n Projeto de Resolução n.º 1390/XVII/2.ª (PAN) \n Procede à consagração do Dia Nacional da Comunicação\n Projeto de Resolução n.º 1394/XVII/2.ª (L) \n Recomenda ao Governo a Instituição do Dia Nacional da Comunicação\n Projeto de Resolução n.º 1400/XVII/2.ª (PCP) \n Recomenda ao Governo medidas para concretizar o direito ao acesso à informação e à comunicação das pessoas com deficiência\n Projeto de Resolução n.º 1403/XVII/2.ª (BE) \n Consagra o dia 8 de janeiro como Dia Nacional da Comunicação e recomenda o reforço das respostas públicas às perturbações da comunicação\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH* \n 2 m 30 \n PS* \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 3 -   Petição n.º 18/XVII/1.ª \n Reconhecimento do Estado da Palestina\n Projeto de Resolução n.º 1360/XVII/2.ª (CH) \n Recomenda ao Governo que se abstenha de novos compromissos diplomáticos relativos à independência palestiniana até que se verifiquem genuínas condições para uma solução de dois Estados, a coexistência e a paz\n Projeto de Resolução n.º 1373/XVII/2.ª (BE) \n Recomenda ao Governo que aplique e defenda sanções a Israel pela violência dos colonos e pela ocupação ilegal do território palestiniano\n Projeto de Resolução n.º 1380/XVII/2.ª (PCP) \n Medidas políticas necessárias face ao reconhecimento do Estado da Palestina\n Projeto de Resolução n.º 1381/XVII/2.ª (PS) \n Recomenda ao Governo a adoção de medidas de apoio ao povo palestiniano e à garantia do reconhecimento do seu Estado\n Projeto de Resolução n.º 1389/XVII/2.ª (PAN) \n Pelo fim de relações comerciais com territórios ilegalmente ocupados na Palestina e cumprimento dos mandados de captura emitidos pelo Tribunal Penal Internacional contra altos funcionários israelitas\n Projeto de Resolução n.º 1395/XVII/2.ª (L) \n Recomenda a criação de um Fundo Internacional para a Reconstrução da Faixa de Gaza\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH \n 2 m 30 \n PS* \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 4 -  Petição n.º 247/XV/2.ª \n Pela implementação imediata de CED (Captura, Esterilização e Devolução) em matilhas de cães errantes e de uma Estratégia Nacional para os Animais Errantes\n   Petição n.º 24/XVII/1.ª \n Pelo apuramento de responsabilidades políticas e criminais do caso de maus-tratos a 73 animais em Foz Côa\n Projeto de Lei n.º 839/XVII/2.ª (CH) \n Implementa o programa de Captura, Esterilização e Devolução de cães assilvestrados e prevê a realização anual de campanha nacional de esterilização\n Projeto de Lei n.º 853/XVII/2.ª (PAN) \n Pela proteção do animal comunitário\n Projeto de Lei n.º 854/XVII/2.ª (PAN) \n Cria a Rede de Bem-Estar Animal\n Projeto de Lei n.º 855/XVII/2.ª (L) \n Alarga, de forma excecional e temporária, os programas CED (Captura, Esterilização, Devolução) a cães errantes\n Projeto de Resolução n.º 1397/XVII/2.ª (L) \n Recomenda o reforço da fiscalização e da gestão em rede dos Centros de Recolha Oficial de animais de companhia \n Projeto de Resolução n.º 1399/XVII/2.ª (PCP) \n Campanha Nacional de Esterilização e Devolução de Cães Errantes\n Projeto de Resolução n.º 1401/XVII/2.ª (BE) \n Pela prevenção do abandono e apoio a quem cuida dos animais\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH* \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 5 -  Petição n.º 14/XVII/1.ª   \n Estatuto do Cuidador Informal: Direitos para Todos\n Projeto de Lei n.º 856/XVII/2.ª (L) \n Reconhece o direito de todos os cuidadores informais ao subsídio de apoio e ao exercício de atividade profissional\n Projeto de Lei n.º 858/XVII/2.ª (BE) \n Reforça os direitos dos cuidadores informais\n Projeto de Resolução n.º 1013/XVII/1.ª (CH) \n Recomenda ao Governo a adoção de medidas urgentes de dignificação, proteção social e justiça contributiva dos cuidadores informais\n Projeto de Resolução n.º 1343/XVII/2.ª (JPP) \n Recomenda ao Governo que assegure, em 2027, oito horas mensais de descanso aos cuidadores informais principais de pessoas idosas dependentes, com substituição gratuita no domicílio\n Projeto de Resolução n.º 1374/XVII/2.ª (PSD, CDS-PP) \n Pelo reforço dos apoios e valorização dos cuidadores informais\n Projeto de Resolução n.º 1384/XVII/2.ª (PS) \n Melhora os critérios de reconhecimento dos cuidadores informais, promovendo uma intervenção integrada ao longo do seu percurso\n Projeto de Resolução n.º 1392/XVII/2.ª (PAN) \n Pela revisão do Estatuto do Cuidador Informal e pelo reforço dos direitos e apoios aos cuidadores e ex-cuidadores informais\n Projeto de Resolução n.º 1398/XVII/2.ª (PCP) \n Pelo reforço do apoio aos Cuidadores Informais\n DEBATE \n Tempos \n GOV \n 3 m \n PSD* \n 3 m \n CH* \n 2 m 30 \n PS* \n 2 m 30 \n IL \n 2 m \n L* \n 2 m \n PCP* \n 2 m \n CDS-PP* \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP* \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 6 - Petição n.º 106/XVI/1.ª \n Pela valorização dos Bombeiros Sapadores e da sua carreira\n Projeto de Lei n.º 831/XVII/2.ª (CH) \n Define o regime de horário de trabalho dos bombeiros sapadores das autarquias locais e reconhece a profissão como de risco e de desgaste rápido, bem como o regime de aposentação ou reforma\n Projeto de Lei n.º 857/XVII/2.ª (L) \n Reduz a idade de aposentação dos bombeiros sapadores e municipais\n Projeto de Lei n.º 859/XVII/2.ª (BE) \n Reconhece a profissão de bombeiro como de risco e desgaste rápido e valoriza a carreira dos bombeiros profissionais\n Projeto de Resolução n.º 1367/XVII/2.ª (JPP) \n Recomenda ao Governo a criação de um novo regime excecional e Transitório de integração na carreira de bombeiro sapador de trabalhadores recrutados noutras carreiras da administração local\n Projeto de Resolução n.º 1386/XVII/2.ª (PCP) \n Pela valorização da carreira dos Bombeiros Sapadores e pelo reconhecimento como profissão de risco e desgaste rápido\n Projeto de Resolução n.º 1402/XVII/2.ª (BE) \n Pela revisão da carreira dos bombeiros sapadores\n DEBATE \n Tempos \n GOV \n 3 m \n PSD \n 3 m \n CH* \n 2 m 30 \n PS \n 2 m 30 \n IL \n 2 m \n L \n 2 m \n PCP* \n 2 m \n CDS-PP \n 2 m \n BE* \n 1 m \n PAN* \n 1 m \n JPP* \n 1 m \n Total \n 22 m \n Notas: \n * Os autores das iniciativas que sejam agendadas por arrastamento com a petição dispõem de mais 1 minuto cada.\n O formato é idêntico ao do processo legislativo.\n Intervenção dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.\n 7 -  Votações Regimentais",
    "orgao": "Plenário",
    "id_ar": 48912,
    "chave": "ar-48912",
@@ -18575,7 +19382,8 @@
     "Academia de Amadores de Música",
     "Projeto de Resolução"
    ],
-   "varrimento": "2026-12-18-48912-academia-de-amadores-de-m-sica"
+   "varrimento": "2026-12-18-48912-academia-de-amadores-de-m-sica",
+   "alterado": "2026-12-16"
   },
   {
    "tema": "Audiências do Grupo Parlamentar do PS",
@@ -18583,8 +19391,8 @@
    "hora": "10h00",
    "interveniente": "",
    "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "10h00 - Associação dos Profissionais no Regime de Amas (APRA)",
-   "ordemTrabalhos": "10h00 - Associação dos Profissionais no Regime de Amas (APRA)",
+   "resumo": "10h00 - Associação dos Profissionais no Regime de Amas (APRA)\n10h30 - Conselho Científico do IPMA",
+   "ordemTrabalhos": "10h00 - Associação dos Profissionais no Regime de Amas (APRA)\n10h30 - Conselho Científico do IPMA",
    "orgao": "Audiências do Grupo Parlamentar do PS",
    "id_ar": 48975,
    "chave": "ar-48975",
@@ -18610,7 +19418,8 @@
     "ultima": "",
     "ultimas": [],
     "todas": []
-   }
+   },
+   "alterado": "2026-12-16"
   },
   {
    "tema": "Assistências à Sessão Plenária",

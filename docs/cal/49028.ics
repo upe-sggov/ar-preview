@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49028@ar-preview
+DTSTAMP:20261216T180911Z
+DTSTART:20270113T150000Z
+DTEND:20270113T170000Z
+SUMMARY:AR · Plenário — 15:00 Debate com o Primeiro-Ministro \, ao abr
+ igo da alínea b) do n.º 2 do artigo 224.º-A do Regimento
+LOCATION:Assembleia da República · Sala das Sessões
+DESCRIPTION:Plenário · Reunião n.º 35 · Plenário\nGoverno: Primeiro-
+ Ministro\nPágina na AR: https://agenda.parlamento.pt/?contentAnchor=4902
+ 8\nEmissões em direto (quando houver): https://canal.parlamento.pt/\nAR 
+ Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\
+ ; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49028
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

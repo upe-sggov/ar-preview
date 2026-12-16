@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49025@ar-preview
+DTSTAMP:20261216T180911Z
+DTSTART:20270106T150000Z
+DTEND:20270106T170000Z
+SUMMARY:AR · Plenário — 15:00 Fixação da Ordem do dia requerida pelo
+  DURP do BE\, incidindo sobre tema a indicar oportunamente
+LOCATION:Assembleia da República · Sala das Sessões
+DESCRIPTION:Plenário · Reunião n.º 32 · Plenário\nGoverno: Governo (
+ intervenção prevista)\nSíntese: BE* **\; * Os autores das iniciativas 
+ dispõem de mais 1 minuto cada [artigo 145.º\, n.º 2\, alínea d)]\nPá
+ gina na AR: https://agenda.parlamento.pt/?contentAnchor=49025\nEmissões 
+ em direto (quando houver): https://canal.parlamento.pt/\nAR Preview: http
+ s://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da
+  AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49025
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

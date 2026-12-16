@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49023@ar-preview
+DTSTAMP:20261216T180911Z
+DTSTART:20261222T140000Z
+DTEND:20261222T160000Z
+SUMMARY:AR · Grupo de Trabalho - Registo de Interesses
+LOCATION:Assembleia da República
+DESCRIPTION:Grupo de Trabalho · Reunião n.º 16\nSíntese: Apreciação 
+ de parecer sobre incompatibilidades\, incapacidades\, impedimentos e conf
+ litos de interesse - Autor do parecer: Deputado Pedro…\nPágina na AR: 
+ https://agenda.parlamento.pt/?contentAnchor=49023\nEmissões em direto (q
+ uando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggo
+ v.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mud
+ ar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49023
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

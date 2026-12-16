@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49026@ar-preview
+DTSTAMP:20261216T180911Z
+DTSTART:20270108T100000Z
+DTEND:20270108T120000Z
+SUMMARY:AR · Plenário — 10:00
+LOCATION:Assembleia da República · Sala das Sessões
+DESCRIPTION:Plenário · Reunião n.º 34 · Plenário\nSíntese: Proposta
+  de Lei n.º 113/XVII/2.ª (Governo)\; Aprova o regime aplicável às ent
+ idades licenciadas na Zona Franca da Madeira a partir de 1 de…\nPágina
+  na AR: https://agenda.parlamento.pt/?contentAnchor=49026\nEmissões em d
+ ireto (quando houver): https://canal.parlamento.pt/\nAR Preview: https://
+ upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR 
+ pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49026
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
