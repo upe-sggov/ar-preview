@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49031@ar-preview
+DTSTAMP:20261217T141337Z
+DTSTART:20270106T103000Z
+DTEND:20270106T123000Z
+SUMMARY:AR · Conferência de Líderes
+LOCATION:Assembleia da República · Sala 7
+DESCRIPTION:Conferência de Líderes · Reunião n.º 33 · Sala 7\nPágin
+ a na AR: https://agenda.parlamento.pt/?contentAnchor=49031\nEmissões em 
+ direto (quando houver): https://canal.parlamento.pt/\nAR Preview: https:/
+ /upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR
+  pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49031
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

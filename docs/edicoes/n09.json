@@ -41,7 +41,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "2026-11-05 17:10",
     "ultimas": [
@@ -63,13 +63,223 @@
    }
   },
   {
-   "tema": "Plenário — 15:00 Fixação da Ordem do dia requerida pelo DURP do BE, incidindo sobre tema a indicar oportunamente",
+   "tema": "Conferência de Líderes",
+   "data": "2027-01-06",
+   "hora": "10h30",
+   "interveniente": "",
+   "tipoLabel": "Conferência de Líderes · Reunião n.º 33 · Sala 7",
+   "resumo": "",
+   "ordemTrabalhos": "",
+   "orgao": "Conferência de Líderes",
+   "id_ar": 49031,
+   "chave": "ar-49031",
+   "dataLabel": "quarta, 6 jan",
+   "tipo": [
+    "Conferência de Líderes"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 26,
+    "n7": 4,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-17",
+    "metodo": "palavras",
+    "ultima": "2026-12-16 23:04",
+    "ultimas": [
+     {
+      "data": "2026-12-16",
+      "fonte": "Observador",
+      "titulo": "O primeiro dia de Bruno Nunes como deputado não-inscrito",
+      "url": "https://observador.pt/especiais/o-recurso-ao-tc-o-desejo-de-um-lugar-atras-do-cds-pp-e-o-abraco-do-psd-o-primeiro-dia-de-bruno-nunes-como-deputado-nao-inscrito/"
+     },
+     {
+      "data": "2026-12-16",
+      "fonte": "CNN Portugal",
+      "titulo": "Bruno Nunes recorre de lugar que lhe foi atribuído no plenário e conferência de líderes pode voltar ao tema",
+      "url": "https://cnnportugal.iol.pt/bruno-nunes/lugar-no-plenario/agencia-lusa-bruno-nunes-recorre-de-lugar-que-lhe-foi-atribuido-no-plenario-e-conferencia-de-lideres-pode-voltar-ao-tema/20261216/6b22ba490cf22114c912b543"
+     },
+     {
+      "data": "2026-12-16",
+      "fonte": "Observador",
+      "titulo": "16h. Bruno Nunes na primeira sessão plenária desde renúncia",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-16h-2446/"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-16 23:04",
+      "Observador",
+      "O primeiro dia de Bruno Nunes como deputado não-inscrito",
+      "https://observador.pt/especiais/o-recurso-ao-tc-o-desejo-de-um-lugar-atras-do-cds-pp-e-o-abraco-do-psd-o-primeiro-dia-de-bruno-nunes-como-deputado-nao-inscrito/"
+     ],
+     [
+      "2026-12-16 18:32",
+      "CNN Portugal",
+      "Bruno Nunes recorre de lugar que lhe foi atribuído no plenário e conferência de líderes pode voltar ao tema",
+      "https://cnnportugal.iol.pt/bruno-nunes/lugar-no-plenario/agencia-lusa-bruno-nunes-recorre-de-lugar-que-lhe-foi-atribuido-no-plenario-e-conferencia-de-lideres-pode-voltar-ao-tema/20261216/6b22ba490cf22114c912b543"
+     ],
+     [
+      "2026-12-16 15:15",
+      "Observador",
+      "16h. Bruno Nunes na primeira sessão plenária desde renúncia",
+      "https://observador.pt/programas/noticiario/as-noticias-das-16h-2446/"
+     ],
+     [
+      "2026-12-16 14:24",
+      "TSF",
+      "Chega queria Bruno Nunes sentado entre PS e PSD, mas Conferência de Líderes não deixou",
+      "https://www.tsf.pt/politica/artigo/chega-queria-bruno-nunes-sentado-entre-ps-e-psd-mas-conferenca-de-lideres-nao-deixou/18159518"
+     ],
+     [
+      "2026-12-03 14:39",
+      "ECO",
+      "Governo fala em “trapalhada incompetente contra Constituição”. Medidas “saem da função parlamentar”",
+      "https://eco.sapo.pt/2026/12/03/parlamento-debate-recusa-do-governo-em-aplicar-medidas-aprovadas-no-oe2027-siga-aqui/"
+     ],
+     [
+      "2026-11-26 18:39",
+      "Jornal Económico",
+      "OE2027: Debate de urgência do Chega sobre posição de Montenegro marcado para a próxima quinta-feira",
+      "https://jornaleconomico.sapo.pt/noticias/oe2027-debate-de-urgencia-do-chega-sobre-posicao-de-montenegro-marcado-para-a-proxima-quinta-feira/"
+     ],
+     [
+      "2026-11-26 16:41",
+      "RTP Notícias",
+      "Medidas da oposição. Recusa de Montenegro leva oposição a reacender discussão do Orçamento",
+      "https://www.rtp.pt/noticias/politica/medidas-da-oposicao-recusa-de-montenegro-leva-oposicao-a-reacender-discussao-do-orcamento_e1781811"
+     ],
+     [
+      "2026-11-26 15:26",
+      "Público",
+      "OE2027: Aguiar-Branco convoca conferência de líderes para hoje, Chega pede debate de urgência",
+      "https://www.publico.pt/2026/11/26/politica/noticia/oe2027-aguiarbranco-convoca-conferencia-lideres-hoje-chega-pede-debate-urgencia-2196388"
+     ],
+     [
+      "2026-11-26 14:52",
+      "Observador",
+      "Aguiar-Branco convoca conferência de líderes",
+      "https://observador.pt/2026/11/26/oe2027-aguiar-branco-convoca-conferencia-de-lideres-para-esta-quinta-feira/"
+     ],
+     [
+      "2026-11-26 14:37",
+      "RTP Notícias",
+      "14h Aguiar-Branco convoca conferência de líderes extraordinária",
+      "https://www.rtp.pt/noticias/noticiario-antena1/14h-aguiar-branco-convoca-conferencia-de-lideres-extraordinaria_a1_1781821"
+     ],
+     [
+      "2026-11-26 14:27",
+      "Observador",
+      "Livre pede conferência de líderes \"exclusiva e urgente\"",
+      "https://observador.pt/2026/11/26/livre-pede-conferencia-de-lideres-urgente-e-apela-a-lealdade-institucional-entre-o-executivo-e-a-ar/"
+     ],
+     [
+      "2026-11-26 14:14",
+      "Jornal de Negócios",
+      "OE 2027: Aguiar-Branco convoca conferência de líderes para esta tarde",
+      "https://www.jornaldenegocios.pt/economia/politica/detalhe/oe-2027-aguiar-branco-convoca-conferencia-de-lideres-para-esta-tarde"
+     ],
+     [
+      "2026-11-26 13:55",
+      "CNN Portugal",
+      "Conferência de líderes: Aguiar-Branco convoca reunião extraordinária sobre cumprimento de normas do Orçamento do Estado",
+      "https://cnnportugal.iol.pt/jose-pedro-aguiar-branco/conferencia-de-lideres/aguiar-branco-convoca-reuniao-extraordinaria-sobre-cumprimento-do-orcamento-do-estado/20261126/6b083a440cf2c0fc744b7b2c"
+     ],
+     [
+      "2026-11-26 13:53",
+      "Diário de Notícias",
+      "OE2027: Aguiar-Branco convoca conferência de líderes para esta tarde",
+      "https://www.dn.pt/pol%C3%ADtica/oe2027-aguiar-branco-convoca-conferncia-de-lderes-para-esta-tarde"
+     ],
+     [
+      "2026-11-26 13:52",
+      "RTP Notícias",
+      "Normas orçamentais. Aguiar-Branco convoca conferência de líderes",
+      "https://www.rtp.pt/noticias/politica/normas-orcamentais-aguiar-branco-convoca-conferencia-de-lideres_n1781805"
+     ],
+     [
+      "2026-11-26 13:48",
+      "TSF",
+      "Livre pede conferência de líderes urgente. Aguiar-Branco convoca-a para esta quinta-feira",
+      "https://www.tsf.pt/amp/18152535/livre-pede-conferencia-de-lideres-urgente-aguiar-branco-convoca-a-para-esta-quinta-feira"
+     ],
+     [
+      "2026-11-26 13:17",
+      "Diário de Notícias",
+      "Livre pede conferência de líderes urgente e fala em “quebra do regular funcionamento das instituições”",
+      "https://www.dn.pt/pol%C3%ADtica/livre-pede-conferncia-de-lderes-urgente-e-fala-em-quebra-do-regular-funcionamento-das-instituies"
+     ],
+     [
+      "2026-11-26 13:01",
+      "CNN Portugal",
+      "Livre pede conferência de líderes urgente e fala em \"quebra do regular funcionamento das instituições\"",
+      "https://cnnportugal.iol.pt/livre/conferencia-de-lideres/livre-pede-conferencia-de-lideres-urgente-e-fala-em-quebra-do-regular-funcionamento-das-instituicoes/20261126/6b082dc20cf22114c9129059"
+     ],
+     [
+      "2026-11-26 12:54",
+      "Correio da Manhã",
+      "Aguiar-Branco convoca conferência de líderes para hoje",
+      "https://www.cmjornal.pt/politica/amp/aguiar-branco-convoca-conferencia-de-lideres-para-hoje"
+     ],
+     [
+      "2026-11-26 12:46",
+      "Renascença",
+      "OE2027. Aguiar-Branco convoca conferência de líderes para esta quinta-feira",
+      "https://rr.pt/noticia/politica/2026/11/26/oe2027-aguiar-branco-convoca-conferencia-de-lideres-para-esta-quinta-feira/495221/"
+     ],
+     [
+      "2026-11-26 12:38",
+      "Executive Digest",
+      "OE2027: Aguiar-Branco convoca conferência de líderes para hoje",
+      "https://executivedigest.sapo.pt/oe2027-aguiar-branco-convoca-conferencia-de-lideres-para-hoje/"
+     ],
+     [
+      "2026-11-18 20:07",
+      "Observador",
+      "Eleições para fiscalização das \"secretas\" a 18 de dezembro",
+      "https://observador.pt/2026/11/18/parlamento-marca-para-18-de-dezembro-eleicoes-do-cfsirp-e-da-lusa-apos-dois-adiamentos-na-sessao-legislativa/"
+     ],
+     [
+      "2026-11-18 18:37",
+      "Observador",
+      "Debate quinzenal pós-OE com Montenegro a 10 de dezembro",
+      "https://observador.pt/2026/11/18/montenegro-tem-o-seu-primeiro-debate-quinzenal-pos-orcamento-a-10-de-dezembro/"
+     ],
+     [
+      "2026-11-18 18:04",
+      "Açoriano Oriental",
+      "Montenegro tem o seu primeiro debate quinzenal pós-Orçamento a 10 de dezembro",
+      "https://www.acorianooriental.pt/noticia/montenegro-tem-o-seu-primeiro-debate-quinzenal-pos-orcamento-a-10-de-dezembro-382185"
+     ],
+     [
+      "2026-11-01 15:50",
+      "Observador",
+      "PCP quer debate de urgência no Parlamento sobre cargas",
+      "https://observador.pt/2026/11/01/pcp-aponta-governo-como-o-maior-fator-de-instabilidade-no-pais-e-quer-debate-de-urgencia-no-parlamento/"
+     ],
+     [
+      "2026-10-22 07:54",
+      "Observador",
+      "Rita Matias propõe criação de sala de amamentação na AR",
+      "https://observador.pt/2026/10/22/rita-matias-propoe-criacao-de-sala-de-amamentacao-no-parlamento/"
+     ]
+    ]
+   }
+  },
+  {
+   "tema": "Plenário — 15:00 Fixação da Ordem do Dia, requerida pelo BE, incidindo sobre tema a indicar oportunamente",
    "data": "2027-01-06",
    "hora": "15h00",
    "interveniente": "",
    "tipoLabel": "Plenário · Reunião n.º 32 · Plenário",
-   "resumo": "ORDEM DO DIA \n 15:00 \n Fixação da Ordem do dia requerida pelo DURP do BE, incidindo sobre tema a indicar oportunamente\n Tempos \n GOV \n 26 m \n PSD \n 26 m \n CH \n 22 m \n PS \n 21 m \n IL \n 10 m \n L \n 8 m \n PCP \n 6 m \n CDS-PP \n 5 m \n BE* ** \n 2 m \n PAN \n 2 m \n JPP \n 2 m \n Total \n 130 m \n Notas: \n * Os aut",
-   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n Fixação da Ordem do dia requerida pelo DURP do BE, incidindo sobre tema a indicar oportunamente\n Tempos \n GOV \n 26 m \n PSD \n 26 m \n CH \n 22 m \n PS \n 21 m \n IL \n 10 m \n L \n 8 m \n PCP \n 6 m \n CDS-PP \n 5 m \n BE* ** \n 2 m \n PAN \n 2 m \n JPP \n 2 m \n Total \n 130 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e) ]. \n *** No caso de agendamento potestativo, o proponente dispõe do mesmo tempo do maior GP [artigo 145.º, n.º 2, alínea f ) ]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.",
+   "resumo": "ORDEM DO DIA \n 15:00 \n Fixação da Ordem do Dia, requerida pelo BE, incidindo sobre tema a indicar oportunamente\n Tempos \n GOV \n 26 m \n PSD \n 26 m \n CH \n 22 m \n PS \n 21 m \n IL \n 10 m \n L \n 8 m \n PCP \n 6 m \n CDS-PP \n 5 m \n BE* ** *** \n 26 m \n PAN \n 2 m \n JPP \n 2 m \n Total \n 154 m \n Notas: \n * Os autor",
+   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n Fixação da Ordem do Dia, requerida pelo BE, incidindo sobre tema a indicar oportunamente\n Tempos \n GOV \n 26 m \n PSD \n 26 m \n CH \n 22 m \n PS \n 21 m \n IL \n 10 m \n L \n 8 m \n PCP \n 6 m \n CDS-PP \n 5 m \n BE* ** *** \n 26 m \n PAN \n 2 m \n JPP \n 2 m \n Total \n 154 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e) ]. \n *** No caso de agendamento potestativo, o proponente dispõe do mesmo tempo do maior GP [artigo 145.º, n.º 2, alínea f ) ]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.",
    "orgao": "Plenário",
    "id_ar": 49025,
    "chave": "ar-49025",
@@ -91,7 +301,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -125,7 +335,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -159,7 +369,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -193,7 +403,7 @@
     "n7": 2,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "2026-12-15 22:56",
     "ultimas": [
@@ -256,7 +466,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -264,13 +474,13 @@
    }
   },
   {
-   "tema": "Plenário — 15:00 Debate com o Primeiro-Ministro , ao abrigo da alínea b) do n.º 2 do artigo 224.º-A do Regimento",
+   "tema": "Plenário — 15:00 Debate com o Primeiro-Ministro Debate com o Primeiro-Ministro [alínea b) do n.º 2 do art.º 224.º-A do R",
    "data": "2027-01-13",
    "hora": "15h00",
    "interveniente": "",
    "tipoLabel": "Plenário · Reunião n.º 35 · Plenário",
-   "resumo": "ORDEM DO DIA \n 15:00 \n Debate com o Primeiro-Ministro , ao abrigo da alínea b) do n.º 2 do artigo 224.º-A do Regimento\n Tempos: Grelha Própria.",
-   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n Debate com o Primeiro-Ministro , ao abrigo da alínea b) do n.º 2 do artigo 224.º-A do Regimento\n Tempos: Grelha Própria.",
+   "resumo": "ORDEM DO DIA \n 15:00 \n Debate com o Primeiro-Ministro \n Debate com o Primeiro-Ministro \n [alínea b) do n.º 2 do art.º 224.º-A do Regimento: pergunta inicial de partido]\n Perguntas dos Partidos \n Respostas do PM \n Total Ronda \n PSD \n 12 m 30 \n 12 m 30 \n 25 m \n CH \n 10 m \n 10 m \n 20 m \n PS \n 9 m 30 \n ",
+   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n Debate com o Primeiro-Ministro \n Debate com o Primeiro-Ministro \n [alínea b) do n.º 2 do art.º 224.º-A do Regimento: pergunta inicial de partido]\n Perguntas dos Partidos \n Respostas do PM \n Total Ronda \n PSD \n 12 m 30 \n 12 m 30 \n 25 m \n CH \n 10 m \n 10 m \n 20 m \n PS \n 9 m 30 \n 9 m 30 \n 19 m \n IL \n 6 m \n 6 m \n 12 m \n L \n 5 m \n 5 m \n 10 m \n PCP \n 4 m \n 4 m \n 8 m \n CDS-PP* \n 3 m 30 \n 3 m 30 \n 7 m \n BE \n 2 m \n 2 m \n 4 m \n PAN \n 2 m \n 2 m \n 4 m \n JPP \n 2 m \n 2 m \n 4 m \n     Total \n 113 m \n Notas: \n * Abertura do debate pela pergunta deste partido (alternância prevista no n.º 7 do artigo 224.º-A). Seguem-se os restantes partidos, ordem decrescente de representatividade.\n Cada GP e os DURP dispõem de um tempo global para efetuar as suas perguntas, podendo dividi-lo nos termos do n.º 3 do artigo 224.º-A, através de um ou mais Deputados, numa única ronda. \n Cada pergunta é seguida, de imediato, pela resposta do Governo.\n Não há cedência de tempos ao Governo (Súmula CL 8/XVI), exceto do partido que está a colocar perguntas, nessa ronda.",
    "orgao": "Plenário",
    "id_ar": 49028,
    "chave": "ar-49028",
@@ -293,7 +503,77 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Plenário — 14:30",
+   "data": "2027-01-14",
+   "hora": "14h30",
+   "interveniente": "",
+   "tipoLabel": "Plenário · Reunião n.º 36 · Plenário",
+   "resumo": "ORDEM DO DIA \n 14:30 \n 1 -  Projeto de Lei n.º 532/XVII/1.ª (CH) \n Reforço dos critérios de prioridade na admissão às creches abrangidas por financiamento público\n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH* ** \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n ",
+   "ordemTrabalhos": "ORDEM DO DIA \n 14:30 \n 1 -  Projeto de Lei n.º 532/XVII/1.ª (CH) \n Reforço dos critérios de prioridade na admissão às creches abrangidas por financiamento público\n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH* ** \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 2 -  Apreciação Parlamentar n.º 20/XVII/2.ª (PS) \n Decreto-Lei n.º 210/2026, de 3 de novembro, que estabelece o regime jurídico do Sistema Nacional de Ciência, Tecnologia e Inovação\n DEBATE \n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS* \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n ENCERRAMENTO \n PS \n 2 m \n GOV \n 2 m \n Total \n 41 m \n Notas: \n * Os autores das apreciações parlamentares dispõem de mais 1 minuto cada.\n A primeira intervenção é do autor do agendamento, a que se seguem intervenções ou pedidos de esclarecimento por ordem de inscrição.\n 3 -  Projeto de Lei n.º 714/XVII/1.ª (IL) \n Reforma da Lei de Bases da Proteção Civil\n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL* ** \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 4 -  Projeto de Lei n.º 748/XVII/2.ª (L) \n Determina a obrigatoriedade da inclusão de advertências sobre o potencial de adição em todos os jogos e apostas\n Projeto de Lei n.º 752/XVII/2.ª (L) \n Regula a publicidade e patrocínio a jogos e apostas, alterando o Código da Publicidade\n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L* ** \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 5 -  Projeto de Lei n.º 2/XVII/1.ª (PCP) \n Valorização dos profissionais de Saúde\n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP* ** \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 6 -  Projeto de Resolução n.º 1409/XVII/2.ª (CDS-PP) \n Recomenda ao Governo a avaliação dos impostos, taxas e tarifas pagos pelas famílias e da sua evolução em função da dimensão do agregado familiar, para reforçar a justiça tributária das famílias com mais filhos\n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP* ** \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.",
+   "orgao": "Plenário",
+   "id_ar": 49032,
+   "chave": "ar-49032",
+   "dataLabel": "quinta, 14 jan",
+   "tipo": [
+    "Plenário"
+   ],
+   "uo": [
+    "DACDP"
+   ],
+   "pertinencia": "Vigilância",
+   "criterio": [
+    "presença de membro do Governo → Vigilância"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-17",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Plenário — 10:00",
+   "data": "2027-01-15",
+   "hora": "10h00",
+   "interveniente": "",
+   "tipoLabel": "Plenário · Reunião n.º 37 · Plenário",
+   "resumo": "ORDEM DO DIA  \n 10:00 \n 1 - Eleições para Entidades Externas \n 2 - Debate setorial com a presença da Ministra Justiça \n Debate setorial com os ministros \n (ao abrigo do artigo 224.º-B do Regimento)\n Intervenção inicial do Ministro \n 10 m     \n Perguntas dos Partidos \n Respostas do Ministro \n Total R",
+   "ordemTrabalhos": "ORDEM DO DIA  \n 10:00 \n 1 - Eleições para Entidades Externas \n 2 - Debate setorial com a presença da Ministra Justiça \n Debate setorial com os ministros \n (ao abrigo do artigo 224.º-B do Regimento)\n Intervenção inicial do Ministro \n 10 m     \n Perguntas dos Partidos \n Respostas do Ministro \n Total Ronda \n PSD  \n 12 m 30 \n 12 m 30 \n 25 m \n CH \n 10 m \n 10 m \n 20 m \n PS \n 9 m 30 \n 9 m 30 \n 19 m \n IL \n 6 m \n 6 m \n 12 m \n L \n 5 m \n 5 m \n 10 m \n PCP \n 4 m \n 4 m \n 8 m \n CDS-PP \n 3 m 30 \n 3 m 30 \n 7 m \n BE \n 2 m \n 2 m \n 4 m \n PAN* \n 2 m \n 2 m \n 4 m \n JPP \n 2 m \n 2 m \n 4 m \n    Total \n 123 m \n Notas: \n *Abertura da fase de debate pela pergunta deste partido (alternância prevista no n.º 7 do artigo 224.º-B). Seguem-se os restantes partidos, ordem decrescente de representatividade. \n Cada GP e os DURP dispõem de um tempo global para efetuar as suas perguntas, podendo dividi-lo nos termos do n.º 3 do artigo 224.º-B, através de um ou mais Deputados. \n Cada pergunta é seguida, de imediato, pela resposta do Governo. \n Não há cedência de tempos ao Governo (Súmula CL 8/XVI), exceto do partido que está a colocar perguntas, nessa ronda. \n 3 - Votações Regimentais",
+   "orgao": "Plenário",
+   "id_ar": 49033,
+   "chave": "ar-49033",
+   "dataLabel": "sexta, 15 jan",
+   "tipo": [
+    "Plenário"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -358,10 +638,16 @@
     "novos": 1,
     "alterados": 0,
     "retirados": 0
+   },
+   {
+    "data": "2026-12-17",
+    "novos": 0,
+    "alterados": 3,
+    "retirados": 0
    }
   ],
-  "atualizado": "2026-12-16T23:55+00:00",
-  "atualizadoLabel": "16 de dezembro, 23h55",
+  "atualizado": "2026-12-17T14:12+00:00",
+  "atualizadoLabel": "17 de dezembro, 14h12",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "11 de dezembro"
@@ -642,13 +928,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 75
+    "encontradas": 77
    },
    "base": {
     "ultima": "2026-12-09 14:33",
     "em": "2026-12-11"
    },
-   "novas": 13,
+   "novas": 15,
    "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado principalmente em questões relacionadas com a atuação policial e a proteção de direitos fundamentais, com a Provedora de Justiça a solicitar informações urgentes à PSP sobre cargas policiais em Lisboa e no Porto. Embora nenhuma das notícias aborde diretamente a segurança informática ou a cibersegurança, algumas delas mencionam a necessidade de transparência e de proteção de direitos digitais, como a proteção de dados e a privacidade digital. A cobertura evoluiu de incidentes específicos de força excessiva para uma análise mais ampla da atuação das forças de segurança e do seu impacto nos direitos dos cidadãos. No entanto, não existe nenhuma notícia que trate explicitamente de ataques informáticos a plataformas digitais ou de medidas de cibersegurança. A maioria das notícias são críticas ou de contexto, refletindo preocupações com a proteção de direitos e a atuação governamental, mas não abordando diretamente a matéria em discussão na Assembleia da República."
   },
   "2026-12-17-48910-plen-rio-15-00": {
@@ -948,13 +1234,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 133
+    "encontradas": 135
    },
    "base": {
     "ultima": "2026-12-13 18:39",
     "em": "2026-12-13"
    },
-   "novas": 10,
+   "novas": 13,
    "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado intensamente nas negociações do orçamento plurianual da UE para o período de 2028–2034, com Portugal a desempenhar um papel central. As notícias destacam a pressão para alcançar um acordo até ao final do ano, devido a calendários eleitorais em países como França, Itália e Grécia, e revelam as posições divergentes entre os Estados-membros, particularmente entre os frugais e o governo português. O Primeiro-Ministro António Costa tem sido apresentado a tentar desbloquear as negociações, com propostas revistas apresentadas em dezembro, enquanto outros líderes, como Giorgia Meloni, expressam reservas sobre a legitimidade de certos acordos. Apesar dos desafios, o processo continua em curso, com o Parlamento Europeu a manter-se ativo na discussão e a procurar um consenso."
   },
   "2026-12-16-48968-regulamenta-o-do-jogo-online-e-combate-ao-j": {
@@ -1208,18 +1494,18 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 43
+    "encontradas": 47
    },
    "base": {
     "ultima": "2026-12-11 22:03",
     "em": "2026-12-12"
    },
-   "novas": 2,
+   "novas": 5,
    "enquadramento": "Durante os últimos dias, a Câmara Municipal de Lisboa tem estado envolvida em vários temas, incluindo a discussão sobre a crise da habitação, a limpeza do Rossio e a gestão de protestos. A cobertura mediática tem-se focado em questões políticas e sociais, com críticas e reações a decisões do executivo municipal. A ação climática e a arborização urbana, temas da reunião da Assembleia da República, não foram diretamente abordados nas notícias analisadas."
   },
   "2026-12-17-48959-audi-o-de-peticion-rios-relator-deputada-s": {
    "titulo": "Audição de Peticionários (Relator: Deputada Sónia Margarida Fernandes (GP PSD)): Petição n.º 214/XVI/1 - Pelo…",
-   "meta": "Comissão de Ambiente e Energia · Reunião n.º 6 · Sala 5 · quinta, 17 dez, 14h00",
+   "meta": "Comissão de Ambiente e Energia · Reunião n.º 6 · Sala 5 · quinta, 17 dez, 14h30",
    "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -1390,13 +1676,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 1066
+    "encontradas": 1061
    },
    "base": {
     "ultima": "2026-12-13 16:56",
     "em": "2026-12-13"
    },
-   "novas": 61,
+   "novas": 71,
    "enquadramento": "A cobertura mediática das últimas semanas reflete um debate político em torno de reformas governamentais, com críticas e posições de diferentes partidos. O PSD tem sido alvo de acusações sobre decisões em privatizações e investimentos, enquanto o Chega questiona ações do partido. Algumas notícias destacam iniciativas ambientais e de habitação, mas a maioria não aborda diretamente a questão da extinção do sistema 'Volta'. A cobertura evolui com declarações sobre jogos online e conflitos de interesses, mas não apresenta posições favoráveis sobre a matéria em questão."
   },
   "2026-12-15-48965-reforma-das-pens-es-em-portugal": {
@@ -2328,7 +2614,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 78
+    "encontradas": 77
    },
    "base": {
     "ultima": "2026-12-16 07:09",
@@ -2684,13 +2970,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 122
+    "encontradas": 123
    },
    "base": {
     "ultima": "2026-12-12 10:50",
     "em": "2026-12-12"
    },
-   "novas": 4,
+   "novas": 6,
    "enquadramento": "A cobertura mediática sobre a investigação parlamentar à atuação de Luís Neves na Polícia Judiciária, iniciada em outubro de 2026, tem sido marcada por críticas e controvérsias, como a acusação de bloqueios ao inquérito por parte do líder do Chega, André Ventura, que propôs a criação de uma CPI. A investigação, que aborda a suspensão dos trabalhos e pedidos de documentação, tem sido acompanhada por notícias sobre a Polícia Judiciária em diversas operações, desde a prevenção de burlas informáticas até a detenções por crimes graves, sem abordar diretamente a comissão parlamentar. A cobertura evoluiu com declarações do Governo contestando reformas judiciais e do procurador-geral assegurando que as investigações não limitam os trabalhos do parlamento, mantendo um tom crítico e de debate político."
   },
   "2026-12-14-49010-reforma-do-poder-local": {
@@ -3358,7 +3644,7 @@
    "enquadramento": "Nos últimos 60 dias, a cobertura mediática no distrito de Setúbal focou-se em vários eventos, incluindo questões de segurança, meteorologia e infraestruturas. Houve notícias sobre detenções, operações policiais, condições meteorológicas adversas e obras de manutenção. Também foram noticiados eventos políticos e económicos, como reuniões governamentais e anúncios de investimentos. A cobertura evoluiu de incidentes de segurança e emergência para iniciativas de desenvolvimento e cooperação regional. Nenhuma das notícias apresentadas está diretamente relacionada com a matéria da Assembleia da República sobre o centenário do distrito."
   },
   "2027-01-13-49028-plen-rio-15-00-debate-com-o-primeiro-minist": {
-   "titulo": "Plenário — 15:00 Debate com o Primeiro-Ministro , ao abrigo da alínea b) do n.º 2 do artigo 224.º-A do Regimento",
+   "titulo": "Plenário — 15:00 Debate com o Primeiro-Ministro Debate com o Primeiro-Ministro [alínea b) do n.º 2 do art.º 224.º-A do R",
    "meta": "Plenário · Reunião n.º 35 · Plenário · quarta, 13 jan, 15h00",
    "nivel": "completa",
    "origem": "amalia",
@@ -3434,10 +3720,10 @@
    ],
    "cobertura": {
     "n": 114,
-    "n7": 5,
+    "n7": 3,
     "n7ant": 8,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
     "ultima": "2026-12-12 13:33",
     "ultimas": [
@@ -4203,10 +4489,10 @@
    ],
    "cobertura": {
     "n": 114,
-    "n7": 5,
+    "n7": 3,
     "n7ant": 8,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
     "ultima": "2026-12-12 13:33",
     "ultimas": [
@@ -4951,7 +5237,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
     "ultima": "2026-12-14 16:19",
     "ultimas": [
@@ -5108,7 +5394,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "2026-12-15 10:39",
     "ultimas": [
@@ -5216,7 +5502,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "2026-12-06 19:44",
     "ultimas": [
@@ -5296,34 +5582,46 @@
    ],
    "expressoesFixas": true,
    "cobertura": {
-    "n": 133,
-    "n7": 31,
-    "n7ant": 6,
+    "n": 135,
+    "n7": 19,
+    "n7ant": 18,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
-    "ultima": "2026-12-16 21:06",
+    "ultima": "2026-12-17 10:24",
     "ultimas": [
+     {
+      "data": "2026-12-17",
+      "fonte": "Diário de Notícias",
+      "titulo": "Procuradoria Europeia na sede da Vox por alegada fraude com orçamento da UE",
+      "url": "https://www.dn.pt/internacional/procuradoria-europeia-na-sede-da-vox-por-alegada-fraude-com-oramento-da-ue"
+     },
+     {
+      "data": "2026-12-17",
+      "fonte": "Jornal de Negócios",
+      "titulo": "Costa confiante que líderes europeus chegarão a acordo sobre orçamento da UE em janeiro",
+      "url": "https://www.jornaldenegocios.pt/economia/detalhe/costa-confiante-que-lideres-europeus-chegarao-a-acordo-sobre-orcamento-da-ue-em-janeiro"
+     },
      {
       "data": "2026-12-16",
       "fonte": "Jornal Económico",
       "titulo": "UE/Cimeira: Primeiro-ministro espera acordo orçamental “tão rápido quanto possível",
       "url": "https://jornaleconomico.sapo.pt/noticias/ue-cimeira-primeiro-ministro-espera-acordo-orcamental-tao-rapido-quanto-possivel/"
-     },
-     {
-      "data": "2026-12-16",
-      "fonte": "ECO",
-      "titulo": "Montenegro espera acordo rápido sobre orçamento da UE",
-      "url": "https://eco.sapo.pt/2026/12/16/primeiro-ministro-espera-acordo-orcamental-da-ue-tao-rapido-quanto-possivel/"
-     },
-     {
-      "data": "2026-12-16",
-      "fonte": "Observador",
-      "titulo": "Carla Tavares: \"Corte de fundos europeus? Inevitabilidade\"",
-      "url": "https://observador.pt/especiais/carla-tavares-co-relatora-do-orcamento-comunitario-diminuicao-dos-fundos-europeus-vai-ser-uma-inevitabilidade/"
      }
     ],
     "todas": [
+     [
+      "2026-12-17 10:24",
+      "Diário de Notícias",
+      "Procuradoria Europeia na sede da Vox por alegada fraude com orçamento da UE",
+      "https://www.dn.pt/internacional/procuradoria-europeia-na-sede-da-vox-por-alegada-fraude-com-oramento-da-ue"
+     ],
+     [
+      "2026-12-17 00:19",
+      "Jornal de Negócios",
+      "Costa confiante que líderes europeus chegarão a acordo sobre orçamento da UE em janeiro",
+      "https://www.jornaldenegocios.pt/economia/detalhe/costa-confiante-que-lideres-europeus-chegarao-a-acordo-sobre-orcamento-da-ue-em-janeiro"
+     ],
      [
       "2026-12-16 21:06",
       "Jornal Económico",
@@ -5355,7 +5653,13 @@
       "https://cnnportugal.iol.pt/orcamento-ue-2028-2034/antonio-costa/antonio-costa-debaixo-de-fogo-janeiro-e-a-ultima-oportunidade-para-fechar-orcamento-da-ue-ate-2034/20261216/6b2272c00cf29f111c0f70ba"
      ],
      [
-      "2026-12-16 09:42",
+      "2026-12-16 11:10",
+      "Diário de Notícias da Madeira",
+      "Comissão avisa que Janeiro é última oportunidade para acordo sobre orçamento da UE",
+      "https://www.dnoticias.pt/2026/12/16/516505-comissao-avisa-que-janeiro-e-ultima-oportunidade-para-acordo-sobre-orcamento-da-ue/"
+     ],
+     [
+      "2026-12-16 10:53",
       "ECO",
       "Comissão avisa que janeiro é última oportunidade para acordo sobre orçamento da UE",
       "https://eco.sapo.pt/2026/12/16/comissao-avisa-que-janeiro-e-ultima-oportunidade-para-acordo-sobre-orcamento-da-ue/"
@@ -6115,12 +6419,6 @@
       "Agroportal",
       "QFP 2028-2034: Conselho concorda com posição sobre a organização comum dos mercados dos produtos agrícolas",
       "https://www.agroportal.pt/qfp-2028-2034-conselho-concorda-com-posicao-sobre-a-organizacao-comum-dos-mercados-dos-produtos-agricolas/"
-     ],
-     [
-      "2026-10-17 09:06",
-      "ECO",
-      "O Quadro Financeiro Plurianual está aí…e nós, estamos preparados?",
-      "https://eco.sapo.pt/opiniao/o-quadro-financeiro-plurianual-esta-aie-nos-estamos-preparados/"
      ]
     ]
    },
@@ -6184,9 +6482,9 @@
    "cobertura": {
     "n": 71,
     "n7": 10,
-    "n7ant": 8,
+    "n7ant": 7,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
     "ultima": "2026-12-16 12:39",
     "ultimas": [
@@ -6673,34 +6971,46 @@
    ],
    "varrimento": "2026-12-16-48947-comiss-o-de-assuntos-constitucionais-direit",
    "cobertura": {
-    "n": 75,
-    "n7": 13,
+    "n": 77,
+    "n7": 15,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
-    "ultima": "2026-12-16 16:18",
+    "ultima": "2026-12-17 10:29",
     "ultimas": [
+     {
+      "data": "2026-12-17",
+      "fonte": "Observador",
+      "titulo": "\"Não podemos passar para uma administração automática\"",
+      "url": "https://observador.pt/programas/explicador/servicos-publicos-em-portugal-acesso-esta-a-melhorar/"
+     },
+     {
+      "data": "2026-12-17",
+      "fonte": "Observador",
+      "titulo": "10h. Provedora de Justiça preocupada com falta de meios",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2558/"
+     },
      {
       "data": "2026-12-16",
       "fonte": "Notícias ao Minuto",
       "titulo": "Provedora de Justiça vai enviar ao Parlamento observações sobre protestos",
       "url": "https://www.noticiasaominuto.com/pais/3100635/provedora-de-justica-envia-ao-parlamento-observacoes-sobre-manifestacoes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     },
-     {
-      "data": "2026-12-16",
-      "fonte": "Público",
-      "titulo": "Provedora de Justiça vai enviar para o Parlamento observações sobre direito de manifestação",
-      "url": "https://www.publico.pt/2026/12/16/sociedade/noticia/provedora-justica-vai-enviar-parlamento-observacoes-direito-manifestacao-2198525"
-     },
-     {
-      "data": "2026-12-16",
-      "fonte": "CNN Portugal",
-      "titulo": "Provedora de Justiça envia ao parlamento observações sobre direito de manifestação",
-      "url": "https://cnnportugal.iol.pt/provedora-de-justica/direito-de-manifestacao/provedora-de-justica-envia-ao-parlamento-observacoes-sobre-direito-de-manifestacao/20261216/6b22a0940cf294b9345ee1ff"
      }
     ],
     "todas": [
+     [
+      "2026-12-17 10:29",
+      "Observador",
+      "\"Não podemos passar para uma administração automática\"",
+      "https://observador.pt/programas/explicador/servicos-publicos-em-portugal-acesso-esta-a-melhorar/"
+     ],
+     [
+      "2026-12-17 10:15",
+      "Observador",
+      "10h. Provedora de Justiça preocupada com falta de meios",
+      "https://observador.pt/programas/noticiario/as-noticias-das-10h-2558/"
+     ],
      [
       "2026-12-16 16:18",
       "Notícias ao Minuto",
@@ -7214,7 +7524,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7276,11 +7586,11 @@
     "Regulamento (UE) 2017/2394"
    ],
    "cobertura": {
-    "n": 6,
+    "n": 5,
     "n7": 0,
-    "n7ant": 2,
+    "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
     "ultima": "2026-12-03 20:50",
     "ultimas": [
@@ -7333,12 +7643,6 @@
       "Healthnews",
       "PSD quer ampliação do Hospital de Santo André reconhecida como prioridade nacional",
       "https://healthnews.pt/2026/10/19/psd-quer-ampliacao-do-hospital-de-santo-andre-reconhecida-como-prioridade-nacional/#utm_source=rss&utm_medium=rss&utm_campaign=psd-quer-ampliacao-do-hospital-de-santo-andre-reconhecida-como-prioridade-nacional"
-     ],
-     [
-      "2026-10-17 07:18",
-      "Healthnews",
-      "Parlamento aprova Estatuto do CNPMA com abstenções à esquerda e críticas do PS",
-      "https://healthnews.pt/2026/10/17/parlamento-aprova-estatuto-do-cnpma-com-abstencoes-a-esquerda-e-criticas-do-ps/#utm_source=rss&utm_medium=rss&utm_campaign=parlamento-aprova-estatuto-do-cnpma-com-abstencoes-a-esquerda-e-criticas-do-ps"
      ]
     ]
    },
@@ -7393,34 +7697,52 @@
     "Câmara Municipal de Lisboa"
    ],
    "cobertura": {
-    "n": 43,
-    "n7": 5,
-    "n7ant": 6,
+    "n": 47,
+    "n7": 7,
+    "n7ant": 5,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
-    "ultima": "2026-12-12 02:14",
+    "ultima": "2026-12-17 12:21",
     "ultimas": [
      {
-      "data": "2026-12-12",
-      "fonte": "Observador",
-      "titulo": "3h. Polícia Municipal monta barreiras na Praça do Município",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2522/"
+      "data": "2026-12-17",
+      "fonte": "Jornal de Negócios",
+      "titulo": "Trabalhadores da higiene urbana de Lisboa marcam greve para o final do ano",
+      "url": "https://www.jornaldenegocios.pt/economia/autarquias/detalhe/trabalhadores-da-higiene-urbana-de-lisboa-marcam-greve-para-o-final-do-ano"
      },
      {
-      "data": "2026-12-12",
-      "fonte": "Observador",
-      "titulo": "2h. Câmara Municipal de Lisboa recusa que Acampada monte tendas na Praça do Município",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2495/"
+      "data": "2026-12-17",
+      "fonte": "Notícias ao Minuto",
+      "titulo": "Trabalhadores da higiene urbana de Lisboa em greve de 28 a 31 de dezembro",
+      "url": "https://www.noticiasaominuto.com/pais/3101216/trabalhadores-da-higiene-urbana-de-lisboa-em-greve-de-28-a-31-de-dezembro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      },
      {
-      "data": "2026-12-11",
-      "fonte": "Observador",
-      "titulo": "Natal em Lisboa com parques grátis e Carris incluída",
-      "url": "https://observador.pt/2026/12/11/camara-de-lisboa-oferece-estacionamento-e-viagens-na-carris-para-ver-luzes-de-natal/"
+      "data": "2026-12-17",
+      "fonte": "Jornal Económico",
+      "titulo": "Trabalhadores da Higiene Urbana de Lisboa em greve de 28 a 31 de dezembro",
+      "url": "https://jornaleconomico.sapo.pt/noticias/trabalhadores-da-higiene-urbana-de-lisboa-em-greve-de-28-a-31-de-dezembro/"
      }
     ],
     "todas": [
+     [
+      "2026-12-17 12:21",
+      "Jornal de Negócios",
+      "Trabalhadores da higiene urbana de Lisboa marcam greve para o final do ano",
+      "https://www.jornaldenegocios.pt/economia/autarquias/detalhe/trabalhadores-da-higiene-urbana-de-lisboa-marcam-greve-para-o-final-do-ano"
+     ],
+     [
+      "2026-12-17 12:13",
+      "Notícias ao Minuto",
+      "Trabalhadores da higiene urbana de Lisboa em greve de 28 a 31 de dezembro",
+      "https://www.noticiasaominuto.com/pais/3101216/trabalhadores-da-higiene-urbana-de-lisboa-em-greve-de-28-a-31-de-dezembro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-12-17 12:04",
+      "Jornal Económico",
+      "Trabalhadores da Higiene Urbana de Lisboa em greve de 28 a 31 de dezembro",
+      "https://jornaleconomico.sapo.pt/noticias/trabalhadores-da-higiene-urbana-de-lisboa-em-greve-de-28-a-31-de-dezembro/"
+     ],
      [
       "2026-12-12 02:14",
       "Observador",
@@ -7452,10 +7774,16 @@
       "https://observador.pt/2026/12/10/habitacao-acampada-de-lisboa-decide-montar-tendas-no-sabado-na-praca-do-municipio/"
      ],
      [
-      "2026-12-09 20:15",
+      "2026-12-09 20:12",
       "ECO",
       "Câmara de Lisboa aprova novo regulamento das Lojas com História com dois níveis de distinção",
       "https://eco.sapo.pt/2026/12/09/camara-de-lisboa-aprova-novo-regulamento-das-lojas-com-historia-com-dois-niveis-de-distincao/"
+     ],
+     [
+      "2026-12-09 18:00",
+      "ECO",
+      "Lisboa aumenta tarifas de resíduos urbanos em 2027. Moradores pagam mais 1,30 euros por mês",
+      "https://eco.sapo.pt/2026/12/09/lisboa-aumenta-tarifas-de-residuos-urbanos-em-2027-moradores-pagam-mais-130-euros-por-mes/"
      ],
      [
       "2026-12-04 19:12",
@@ -7684,9 +8012,85 @@
    "varrimento": "2026-12-16-48952-a-o-clim-tica-e-arboriza-o-urbana"
   },
   {
-   "tema": "Audição de Peticionários (Relator: Deputada Sónia Margarida Fernandes (GP PSD)): Petição n.º 214/XVI/1 - Pelo…",
+   "tema": "Audição da personalidade indigitada para o cargo de Diretor do Serviço de Informações de Segurança , Gil…",
    "data": "2026-12-17",
    "hora": "14h00",
+   "interveniente": "",
+   "tipoLabel": "Comissões de Assuntos Constitucionais, Direitos, Liberdades e Garantias e de Defesa Nacional (audição conjunta) · Sala 6",
+   "resumo": "Audição da personalidade indigitada para o cargo de Diretor do Serviço de Informações de Segurança, Gil Vicente Basílio Ginja, no âmbito da Lei Quadro do Sistema de Informações da República Portuguesa.",
+   "ordemTrabalhos": "Audição da personalidade indigitada para o cargo de Diretor do Serviço de Informações de Segurança , Gil Vicente Basílio Ginja , nos termos do disposto no n.º 5 do artigo 15.º da Lei-Quadro do Sistema de Informações da República Portuguesa (na redação introduzida pela Lei Orgânica n.º 4/2014, de 13 de agosto) ( conjunta com a Comissão de Defesa Nacional ).\n [conjunta com a Comissão de Assuntos Constitucionais, Direitos Liberdades e Garantias]",
+   "orgao": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
+   "id_ar": 48996,
+   "chave": "ar-48996",
+   "dataLabel": "quinta, 17 dez",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "DACDP",
+    "DAPL"
+   ],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "comissão da área de cliente com pedidos à UPE (Ministro da Presidência; Secretário de Estado Adjunto da Presidência e Imigração) → Imediato",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo",
+    "unidade pelo Amália: A DACDP assegura a coordenação técnica de iniciativas legislativas e a DAPL o apoio ao processo legislativo."
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx"
+    }
+   ],
+   "comissoes": [
+    "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
+    "Comissão de Defesa Nacional"
+   ],
+   "conjunta": [
+    "Comissão de Defesa Nacional"
+   ],
+   "orgaoLabel": "Comissões de Assuntos Constitucionais, Direitos, Liberdades e Garantias e de Defesa Nacional (audição conjunta)",
+   "ids_ar": [
+    48996,
+    48997
+   ],
+   "novo": "2026-12-12",
+   "tituloRegras": true,
+   "amalia": {
+    "assunto": "Diretor do Serviço de Informações de Segurança",
+    "resumo": "Audição da personalidade indigitada para o cargo de Diretor do Serviço de Informações de Segurança, Gil Vicente Basílio Ginja, no âmbito da Lei Quadro do Sistema de Informações da República Portuguesa.",
+    "uo": [
+     "DACDP",
+     "DAPL"
+    ],
+    "justificacao": "A DACDP assegura a coordenação técnica de iniciativas legislativas e a DAPL o apoio ao processo legislativo.",
+    "expressoes": [
+     "SIS",
+     "Lei Quadro",
+     "Defesa Nacional",
+     "Assuntos Constitucionais",
+     "Direitos Liberdades Garantias"
+    ]
+   },
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-17",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   },
+   "varrimento": "2026-12-17-48996-audi-o-da-personalidade-indigitada-para-o-c",
+   "alterado": "2026-12-16"
+  },
+  {
+   "tema": "Audição de Peticionários (Relator: Deputada Sónia Margarida Fernandes (GP PSD)): Petição n.º 214/XVI/1 - Pelo…",
+   "data": "2026-12-17",
+   "hora": "14h30",
    "interveniente": "",
    "tipoLabel": "Comissão de Ambiente e Energia · Reunião n.º 6 · Sala 5",
    "resumo": "Audição de peticionários que solicitam a extinção do sistema de depósito, devolução e reutilização de embalagens ('Volta') e a implementação de um modelo de gestão mais equitativo. A deputada Sónia Margarida Fernandes questiona os fundamentos do sistema atual e propõe alternativas para a sustentabilidade ambiental.",
@@ -7732,34 +8136,100 @@
     ]
    },
    "cobertura": {
-    "n": 1066,
-    "n7": 123,
-    "n7ant": 138,
+    "n": 1061,
+    "n7": 106,
+    "n7ant": 140,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
-    "ultima": "2026-12-16 20:35",
+    "ultima": "2026-12-17 11:05",
     "ultimas": [
      {
-      "data": "2026-12-16",
+      "data": "2026-12-17",
       "fonte": "Observador",
-      "titulo": "PSD elogia abono extra e ataca oposição \"perdida\"",
-      "url": "https://observador.pt/2026/12/16/hugo-soares-diz-que-oposicao-esta-perdida-e-defende-abono-extraordinario-como-prova-de-empatia-social-do-governo/"
+      "titulo": "Parlamento retoma debate sobre jogo online após recuo do PSD",
+      "url": "https://observador.pt/2026/12/17/parlamento-volta-a-debater-jogo-online-apos-recuo-do-psd-e-anuncio-do-governo/"
      },
      {
-      "data": "2026-12-16",
-      "fonte": "Observador",
-      "titulo": "20h. Isaltino Morais diz que Montenegro teve razão no OE",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2110/"
+      "data": "2026-12-17",
+      "fonte": "Público",
+      "titulo": "Livre não larga jogo online e quer Governo a dar explicações no Parlamento após recuo",
+      "url": "https://www.publico.pt/2026/12/17/politica/noticia/livre-nao-larga-jogo-online-quer-governo-dar-explicacoes-parlamento-apos-recuo-2198518"
      },
      {
-      "data": "2026-12-16",
-      "fonte": "Notícias ao Minuto",
-      "titulo": "Câmara do Seixal acusa PS, Chega e PSD de \"coligação negativa\"",
-      "url": "https://www.noticiasaominuto.com/politica/3100888/camara-do-seixal-acusa-ps-chega-e-psd-de-coligacao-negativa-para-chumbar-compra-da-platano-editora#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+      "data": "2026-12-17",
+      "fonte": "Jornal Económico",
+      "titulo": "Parlamento debate hoje jogo ‘online’ após recuo do PSD e anúncio do Governo",
+      "url": "https://jornaleconomico.sapo.pt/noticias/parlamento-debate-hoje-jogo-online/"
      }
     ],
     "todas": [
+     [
+      "2026-12-17 11:05",
+      "Observador",
+      "Parlamento retoma debate sobre jogo online após recuo do PSD",
+      "https://observador.pt/2026/12/17/parlamento-volta-a-debater-jogo-online-apos-recuo-do-psd-e-anuncio-do-governo/"
+     ],
+     [
+      "2026-12-17 11:03",
+      "Público",
+      "Livre não larga jogo online e quer Governo a dar explicações no Parlamento após recuo",
+      "https://www.publico.pt/2026/12/17/politica/noticia/livre-nao-larga-jogo-online-quer-governo-dar-explicacoes-parlamento-apos-recuo-2198518"
+     ],
+     [
+      "2026-12-17 08:49",
+      "Jornal Económico",
+      "Parlamento debate hoje jogo ‘online’ após recuo do PSD e anúncio do Governo",
+      "https://jornaleconomico.sapo.pt/noticias/parlamento-debate-hoje-jogo-online/"
+     ],
+     [
+      "2026-12-17 08:41",
+      "RTP Notícias",
+      "Casinos e jogo online em debate no Parlamento",
+      "https://www.rtp.pt/noticias/pais/casinos-e-jogo-online-em-debate-no-parlamento_n1786064"
+     ],
+     [
+      "2026-12-17 08:41",
+      "RTP Notícias",
+      "Casinos e do jogo online em debate no Parlamento",
+      "https://www.rtp.pt/noticias/politica/casinos-e-do-jogo-online-em-debate-no-parlamento_n1786064"
+     ],
+     [
+      "2026-12-17 07:34",
+      "Jornal de Notícias",
+      "Parlamento volta a debater jogo online após recuo do PSD e anúncio do Governo",
+      "https://www.jn.pt/nacional/artigo/parlamento-volta-a-debater-jogo-online-apos-recuo-do-psd-e-anuncio-do-governo/18159854"
+     ],
+     [
+      "2026-12-17 07:19",
+      "Sábado",
+      "Parlamento volta a debater jogo 'online' após recuo do PSD e anúncio do Governo",
+      "https://www.sabado.pt/portugal/detalhe/parlamento-volta-a-debater-jogo-online-apos-recuo-do-psd-e-anuncio-do-governo"
+     ],
+     [
+      "2026-12-17 06:58",
+      "Observador",
+      "Parlamento volta a debater jogo online após recuo do PSD",
+      "https://observador.pt/liveblogs/parlamento-volta-a-debater-jogo-online-apos-recuo-do-psd-e-anuncio-do-governo/"
+     ],
+     [
+      "2026-12-17 06:34",
+      "Notícias ao Minuto",
+      "AR volta a debater jogo online após recuo do PSD e anúncio do Governo",
+      "https://www.noticiasaominuto.com/politica/3101044/parlamento-volta-a-debater-jogo-online-apos-recuo-do-psd-e-anuncio-do-governo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-12-17 06:11",
+      "Lusa",
+      "Parlamento volta a debater jogo ‘online’ após recuo do PSD e anúncio do Governo",
+      "https://www.lusa.pt/article/48309290/parlamento-volta-a-debater-jogo-online-ap%C3%B3s-recuo-do-psd-e-an%C3%BAncio-do-governo"
+     ],
+     [
+      "2026-12-16 23:04",
+      "Observador",
+      "O primeiro dia de Bruno Nunes como deputado não-inscrito",
+      "https://observador.pt/especiais/o-recurso-ao-tc-o-desejo-de-um-lugar-atras-do-cds-pp-e-o-abraco-do-psd-o-primeiro-dia-de-bruno-nunes-como-deputado-nao-inscrito/"
+     ],
      [
       "2026-12-16 20:35",
       "Observador",
@@ -7782,7 +8252,7 @@
       "2026-12-16 17:43",
       "Expresso",
       "Primeiro dia de Bruno Nunes fora do Chega começou com protesto pelo novo lugar e conversas com PSD",
-      "https://expresso.pt/parlamento/2026-12-16-primeiro-dia-de-bruno-nunes-fora-do-chega-comecou-com-protesto-pelo-novo-lugar-e-conversas-com-psd-942651fb?utm_source=expresso&utm_medium=content&utm_campaign=WEB&utm_content=/parlamento/2026-12-16-primeiro-dia-de-bruno-nunes-fora-do-chega-comecou-com-protesto-pelo-novo-lugar-e-conversas-com-psd-942651fb"
+      "https://expresso.pt/parlamento/2026-12-16-primeiro-dia-de-bruno-nunes-fora-do-chega-comecou-com-protesto-pelo-novo-lugar-e-conversas-com-psd-942651fb"
      ],
      [
       "2026-12-16 17:07",
@@ -8511,10 +8981,16 @@
       "https://observador.pt/2026/12/09/pcp-acusa-governo-de-estar-capturado-por-setores-que-jogam-com-vida-dos-portugueses/"
      ],
      [
+      "2026-12-09 19:41",
+      "Observador",
+      "19h. Orçamento do Estado já não segue hoje para Belém",
+      "https://observador.pt/programas/noticiario/as-noticias-das-19h-2244/"
+     ],
+     [
       "2026-12-09 19:06",
       "Expresso",
       "Aguiar-Branco contacta Ventura após chumbo do Chega. PSD acusa partido de “birra” e “infantilidade”",
-      "https://expresso.pt/blogues/blogue_politica/2026-12-09-aguiar-branco-falou-com-ventura-logo-apos-chega-ter-chumbado-redacao-final-do-orcamento-do-estado-0c496d70"
+      "https://expresso.pt/blogues/blogue_politica/2026-12-09-aguiar-branco-falou-com-ventura-logo-apos-chega-ter-chumbado-redacao-final-do-orcamento-do-estado-0c496d70?utm_source=expresso&utm_medium=content&utm_campaign=WEB&utm_content=/blogues/blogue_politica/2026-12-09-aguiar-branco-falou-com-ventura-logo-apos-chega-ter-chumbado-redacao-final-do-orcamento-do-estado-0c496d70"
      ],
      [
       "2026-12-09 18:53",
@@ -8523,7 +8999,7 @@
       "https://expresso.pt/parlamento/2026-12-09-hugo-soares-recusa-que-o-psd-tenha-chumbado-diplomas-sobre-jogo-online-por-pressoes-externas-3b741e13"
      ],
      [
-      "2026-12-09 18:52",
+      "2026-12-09 18:51",
       "Jornal de Negócios",
       "PSD rejeita qualquer pressão no jogo online e acusa PS e Chega de ignorância e má-fé",
       "https://www.jornaldenegocios.pt/economia/detalhe/psd-rejeita-qualquer-pressao-no-jogo-online-e-acusa-ps-e-chega-de-ignorancia-e-ma-fe"
@@ -8535,16 +9011,28 @@
       "https://www.noticiasaominuto.com/politica/3096848/chega-questiona-psd-porque-quis-sabotar-a-votacao-sobre-jogo-online#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ],
      [
-      "2026-12-09 18:41",
+      "2026-12-09 18:19",
       "Observador",
-      "19h. Orçamento do Estado já não segue hoje para Belém",
-      "https://observador.pt/programas/noticiario/as-noticias-das-19h-2244/"
+      "18h. Ventura acusa PSD, CDS e IL de quererem proteger PM",
+      "https://observador.pt/programas/noticiario/noticias-das-18h-5/"
+     ],
+     [
+      "2026-12-09 18:13",
+      "Observador",
+      "Vender 100% da TAP é uma oportunidade ou decisão abrupta?",
+      "https://observador.pt/programas/explicador/vender-100-da-tap-e-uma-oportunidade-ou-decisao-abrupta/"
      ],
      [
       "2026-12-09 18:12",
       "RTP Notícias",
       "PSD acusa Chega de birra na redação final e diz respeitar \"tempo do Presidente da República\"",
       "https://www.rtp.pt/noticias/politica/psd-acusa-chega-de-birra-na-redacao-final-e-diz-respeitar-tempo-do-presidente-da-republica_n1784331"
+     ],
+     [
+      "2026-12-09 18:00",
+      "ECO",
+      "Lisboa aumenta tarifas de resíduos urbanos em 2027. Moradores pagam mais 1,30 euros por mês",
+      "https://eco.sapo.pt/2026/12/09/lisboa-aumenta-tarifas-de-residuos-urbanos-em-2027-moradores-pagam-mais-130-euros-por-mes/"
      ],
      [
       "2026-12-09 17:57",
@@ -8571,28 +9059,16 @@
       "https://rr.pt/noticia/amp/politica/2026/12/09/psd-rejeita-pressoes-no-jogo-online-acusa-ps-e-chega-de-ignorancia-e-ma-fe/496833/"
      ],
      [
-      "2026-12-09 17:19",
-      "Observador",
-      "18h. Ventura acusa PSD, CDS e IL de quererem proteger PM",
-      "https://observador.pt/programas/noticiario/noticias-das-18h-5/"
-     ],
-     [
-      "2026-12-09 17:13",
-      "Observador",
-      "Vender 100% da TAP é uma oportunidade ou decisão abrupta?",
-      "https://observador.pt/programas/explicador/vender-100-da-tap-e-uma-oportunidade-ou-decisao-abrupta/"
+      "2026-12-09 17:04",
+      "Jornal Económico",
+      "“Competitividade europeia é fundamental”, diz Governo",
+      "https://jornaleconomico.sapo.pt/noticias/competitividade-europeia-e-fundamental-diz-governo/"
      ],
      [
       "2026-12-09 17:04",
       "TSF",
       "PSD acusa Chega de \"birra\" na redação final do OE2027 e diz respeitar \"tempo do Presidente da República\"",
       "https://www.tsf.pt/amp/18157084/psd-acusa-chega-de-birra-na-redacao-final-do-oe2027-e-diz-respeitar-tempo-do-presidente-da-republica"
-     ],
-     [
-      "2026-12-09 17:04",
-      "Jornal Económico",
-      "“Competitividade europeia é fundamental”, diz Governo",
-      "https://jornaleconomico.sapo.pt/noticias/competitividade-europeia-e-fundamental-diz-governo/"
      ],
      [
       "2026-12-09 16:56",
@@ -8603,7 +9079,7 @@
      [
       "2026-12-09 16:54",
       "TSF",
-      "PSD rejeita qualquer pressão sobre jogo online e acusa PS e Chega de \"ignorância e má-fé\"",
+      "PSD rejeita qualquer pressão no jogo online e acusa PS e Chega de \"ignorância e má-fé\"",
       "https://www.tsf.pt/politica/artigo/psd-rejeita-qualquer-pressao-no-jogo-online-e-acusa-ps-e-chega-de-ignorancia-e-ma-fe/18157081"
      ],
      [
@@ -8611,12 +9087,6 @@
       "TSF",
       "PSD rejeita qualquer pressão no jogo online e acusa PS e Chega de \\\"ignorância e má-fé\\\"",
       "https://www.tsf.pt/amp/18157081/psd-rejeita-qualquer-pressao-no-jogo-online-e-acusa-ps-e-chega-de-ignorancia-e-ma-fe"
-     ],
-     [
-      "2026-12-09 16:52",
-      "Diário de Notícias",
-      "PSD rejeita qualquer pressão no jogo ‘online’ e acusa PS e Chega de ignorância e má-fé",
-      "https://www.dn.pt/pol%C3%ADtica/psd-rejeita-qualquer-presso-no-jogo-online-e-acusa-ps-e-chega-de-ignorncia-e-m-f"
      ],
      [
       "2026-12-09 16:52",
@@ -8649,6 +9119,12 @@
       "https://observador.pt/2026/12/09/ps-sugere-que-psd-sofreu-pressao-externa-para-mudar-voto-sobre-jogo-online/"
      ],
      [
+      "2026-12-09 16:06",
+      "Observador",
+      "Hugo Soares nega que votação sobre jogo favoreça Solverde",
+      "https://observador.pt/especiais/hugo-soares-assume-responsabilidade-por-voto-sobre-jogo-online-para-evitar-alhada-juridica-e-nega-que-chumbo-favoreca-solverde/"
+     ],
+     [
       "2026-12-09 15:58",
       "Executive Digest",
       "OE2027: PSD acusa Chega de birra na redação final e diz respeitar \"tempo do Presidente da República\"",
@@ -8667,28 +9143,10 @@
       "https://www.dnoticias.pt/2026/12/9/515713-psd-destaca-investimento-de-877-milhoes-na-saude/"
      ],
      [
-      "2026-12-09 15:06",
-      "Observador",
-      "Hugo Soares nega que votação sobre jogo favoreça Solverde",
-      "https://observador.pt/especiais/hugo-soares-assume-responsabilidade-por-voto-sobre-jogo-online-para-evitar-alhada-juridica-e-nega-que-chumbo-favoreca-solverde/"
-     ],
-     [
-      "2026-12-09 14:42",
-      "RTP Notícias",
-      "Jogo online. PS acusa bancada do PSD de sofrer pressões externas",
-      "https://www.rtp.pt/noticias/politica/jogo-online-ps-acusa-grupo-parlamentar-do-psd-de-sofrer-pressoes-externas_v1784284"
-     ],
-     [
       "2026-12-09 14:22",
       "CNN Portugal",
       "PSD jogo online",
       "https://cnnportugal.iol.pt/noticias/PSD-jogo-online"
-     ],
-     [
-      "2026-12-09 14:04",
-      "Sábado",
-      "PS sugere que PSD sofreu \"pressão externa\" para mudar voto sobre jogo 'online'",
-      "https://www.sabado.pt/portugal/detalhe/ps-sugere-que-psd-sofreu-pressao-externa-para-mudar-voto-sobre-jogo-online"
      ],
      [
       "2026-12-09 13:47",
@@ -8697,7 +9155,7 @@
       "https://observador.pt/2026/12/09/mp-acusa-deputada-do-psd-por-alegada-participacao-em-esquema-eleitoral-dulcineia-moura-tera-alterado-morada-para-poder-votar-no-marido/"
      ],
      [
-      "2026-12-09 13:46",
+      "2026-12-09 13:45",
       "ECO",
       "PS sugere que PSD sofreu “pressão externa” para mudar voto sobre jogo online",
       "https://eco.sapo.pt/2026/12/09/ps-sugere-que-psd-sofreu-pressao-externa-para-mudar-voto-sobre-jogo-online/"
@@ -8705,14 +9163,14 @@
      [
       "2026-12-09 13:44",
       "Público",
-      "Jogo online: PS acusa PSD de ceder a “pressão externa”, Livre marca debate | Parlamento",
+      "PS acusa PSD de ceder a “pressão externa” no jogo online e chama ministros da Economia e Saúde",
       "https://www.publico.pt/2026/12/09/politica/noticia/ps-acusa-psd-ceder-pressao-externa-jogo-online-chama-ministros-economia-saude-2197668"
      ],
      [
-      "2026-12-09 13:44",
-      "Público",
-      "PS acusa PSD de ceder a “pressão externa” no jogo online e chama ministros da Economia e Saúde",
-      "https://www.publico.pt/2026/12/09/politica/noticia/ps-acusa-psd-ceder-pressao-externa-jogo-online-chama-ministros-economia-saude-2197668?ref=hp&cx=ultimas_1"
+      "2026-12-09 13:30",
+      "RTP Notícias",
+      "Jogo online. PS acusa bancada do PSD de sofrer pressões externas",
+      "https://www.rtp.pt/noticias/politica/jogo-online-ps-acusa-bancada-do-psd-de-sofrer-pressoes-externas_v1784284"
      ],
      [
       "2026-12-09 13:28",
@@ -8757,28 +9215,10 @@
       "https://www.cmjornal.pt/politica/detalhe/ps-sugere-que-psd-sofreu-pressao-externa-para-mudar-voto-sobre-jogo-online"
      ],
      [
-      "2026-12-09 12:08",
-      "Executive Digest",
-      "PS sugere que PSD sofreu \"pressão externa\" para mudar voto sobre jogo online",
-      "https://executivedigest.sapo.pt/ps-sugere-que-psd-sofreu-pressao-externa-para-mudar-voto-sobre-jogo-online/"
-     ],
-     [
-      "2026-12-09 12:08",
+      "2026-12-09 12:05",
       "Jornal de Negócios",
       "OE 2027: PS e Chega forçam requerimento para Governo enviar lista de alimentos do IVA Zero",
-      "https://www.jornaldenegocios.pt/economia/amp/oe-2027-ps-e-chega-forcam-requerimento-para-governo-enviar-lista-de-alimentos-do-iva-zero"
-     ],
-     [
-      "2026-12-09 10:22",
-      "Diário de Notícias",
-      "Chega opõe-se à redação final e Orçamento segue para Belém sem correções. \"É um partido infantil\", acusa PSD",
-      "https://www.dn.pt/pol%C3%ADtica/oe2027-redao-final-do-oramento-decidida-em-comisso"
-     ],
-     [
-      "2026-12-09 09:34",
-      "Correio da Manhã",
-      "MP acusa deputada do PSD de simular mudança de morada para votar no marido",
-      "https://www.cmjornal.pt/portugal/detalhe/mp-acusa-deputada-do-psd-de-simular-mudanca-de-morada-para-votar-no-marido"
+      "https://www.jornaldenegocios.pt/economia/detalhe/oe-2027-ps-e-chega-forcam-requerimento-para-governo-enviar-lista-de-alimentos-do-iva-zero"
      ],
      [
       "2026-12-09 08:40",
@@ -10123,122 +10563,10 @@
       "Jornal de Negócios",
       "Passos diz que \"crise está cá\" e sugere que Parlamento pode escolher outro Governo",
       "https://www.jornaldenegocios.pt/economia/detalhe/passos-diz-que-crise-esta-ca-e-sugere-que-parlamento-pode-escolher-outro-governo"
-     ],
-     [
-      "2026-11-23 20:06",
-      "CNN Portugal",
-      "\"Face àquilo que se passou com o Orçamento, o PSD estava em condições de na votação final votar contra\"",
-      "https://cnnportugal.iol.pt/videos/face-aquilo-que-se-passou-com-o-orcamento-o-psd-estava-em-condicoes-de-na-votacao-final-votar-contra/6b04930d0cf29f111c0f45e9"
-     ],
-     [
-      "2026-11-23 19:40",
-      "Jornal de Negócios",
-      "Chega gera dúvidas com ideia de \"baixar imposto sobre rendas\" fora do OE. PSD demarca-se",
-      "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/chega-gera-duvidas-com-ideia-de-baixar-imposto-sobre-rendas-fora-do-oe-psd-demarca-se"
-     ],
-     [
-      "2026-11-23 18:38",
-      "JM Madeira",
-      "Deputado do PSD destaca apoio que os governos da República e Regional têm dado às comunidades",
-      "https://www.jm-madeira.pt/not%C3%ADcias/di-spora/30009975/deputado-do-psd-destaca-apoio-que-os-governos-da-republica-e-regional-tem-dado-as-comunidades.html"
-     ],
-     [
-      "2026-11-23 15:59",
-      "JM Madeira",
-      "PSD apresentou solução para desbloquear a habitação e o investimento em Machico, mas PS rejeitou",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009953/psd-apresentou-solucao-para-desbloquear-a-habitacao-e-o-investimento-em-machico-mas-ps-rejeitou.html"
-     ],
-     [
-      "2026-11-23 15:37",
-      "Diário de Notícias da Madeira",
-      "PSD acusa Executivo de Machico de deixar habitação de fora da suspensão do PDM",
-      "https://www.dnoticias.pt/2026/11/23/514041-psd-acusa-executivo-de-machico-de-deixar-habitacao-de-fora-da-suspensao-do-pdm/"
-     ],
-     [
-      "2026-11-23 15:34",
-      "Açoriano Oriental",
-      "CDS-PP/Açores diz que Orçamento 2027 define prioridades e mantém compromissos",
-      "https://www.acorianooriental.pt/noticia/cds-pp-acores-diz-que-orcamento-2027-define-prioridades-e-mantem-compromissos-382349"
      ]
     ]
    },
    "varrimento": "2026-12-17-48959-audi-o-de-peticion-rios-relator-deputada-s"
-  },
-  {
-   "tema": "Audição da personalidade indigitada para o cargo de Diretor do Serviço de Informações de Segurança , Gil…",
-   "data": "2026-12-17",
-   "hora": "14h00",
-   "interveniente": "",
-   "tipoLabel": "Comissões de Assuntos Constitucionais, Direitos, Liberdades e Garantias e de Defesa Nacional (audição conjunta) · Sala 6",
-   "resumo": "Audição da personalidade indigitada para o cargo de Diretor do Serviço de Informações de Segurança, Gil Vicente Basílio Ginja, no âmbito da Lei Quadro do Sistema de Informações da República Portuguesa.",
-   "ordemTrabalhos": "Audição da personalidade indigitada para o cargo de Diretor do Serviço de Informações de Segurança , Gil Vicente Basílio Ginja , nos termos do disposto no n.º 5 do artigo 15.º da Lei-Quadro do Sistema de Informações da República Portuguesa (na redação introduzida pela Lei Orgânica n.º 4/2014, de 13 de agosto) ( conjunta com a Comissão de Defesa Nacional ).\n [conjunta com a Comissão de Assuntos Constitucionais, Direitos Liberdades e Garantias]",
-   "orgao": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
-   "id_ar": 48996,
-   "chave": "ar-48996",
-   "dataLabel": "quinta, 17 dez",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "uo": [
-    "DACDP",
-    "DAPL"
-   ],
-   "pertinencia": "Imediato",
-   "criterio": [
-    "comissão da área de cliente com pedidos à UPE (Ministro da Presidência; Secretário de Estado Adjunto da Presidência e Imigração) → Imediato",
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo",
-    "unidade pelo Amália: A DACDP assegura a coordenação técnica de iniciativas legislativas e a DAPL o apoio ao processo legislativo."
-   ],
-   "periodo": "Tarde",
-   "ligacoes": [
-    {
-     "titulo": "Agenda parlamentar",
-     "url": "https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx"
-    }
-   ],
-   "comissoes": [
-    "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
-    "Comissão de Defesa Nacional"
-   ],
-   "conjunta": [
-    "Comissão de Defesa Nacional"
-   ],
-   "orgaoLabel": "Comissões de Assuntos Constitucionais, Direitos, Liberdades e Garantias e de Defesa Nacional (audição conjunta)",
-   "ids_ar": [
-    48996,
-    48997
-   ],
-   "novo": "2026-12-12",
-   "tituloRegras": true,
-   "amalia": {
-    "assunto": "Diretor do Serviço de Informações de Segurança",
-    "resumo": "Audição da personalidade indigitada para o cargo de Diretor do Serviço de Informações de Segurança, Gil Vicente Basílio Ginja, no âmbito da Lei Quadro do Sistema de Informações da República Portuguesa.",
-    "uo": [
-     "DACDP",
-     "DAPL"
-    ],
-    "justificacao": "A DACDP assegura a coordenação técnica de iniciativas legislativas e a DAPL o apoio ao processo legislativo.",
-    "expressoes": [
-     "SIS",
-     "Lei Quadro",
-     "Defesa Nacional",
-     "Assuntos Constitucionais",
-     "Direitos Liberdades Garantias"
-    ]
-   },
-   "cobertura": {
-    "n": 0,
-    "n7": 0,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-12-16",
-    "metodo": "palavras",
-    "ultima": "",
-    "ultimas": [],
-    "todas": []
-   },
-   "varrimento": "2026-12-17-48996-audi-o-da-personalidade-indigitada-para-o-c",
-   "alterado": "2026-12-16"
   },
   {
    "tema": "Centenário do Distrito de Setúbal",
@@ -10294,10 +10622,10 @@
    ],
    "cobertura": {
     "n": 14,
-    "n7": 3,
-    "n7ant": 1,
+    "n7": 0,
+    "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
     "ultima": "2026-12-10 13:29",
     "ultimas": [
@@ -10416,7 +10744,7 @@
    "interveniente": "",
    "tipoLabel": "Plenário · Reunião n.º 30 · Plenário",
    "resumo": "Debate sobre o impacto social e económico dos casinos e do jogo online em Portugal, com pedidos de esclarecimento e intervenções partidárias.",
-   "ordemTrabalhos": "ORDEM DO DIA  \n 15:30 \n Interpelação ao Governo n.º 7/XVII/2.ª (L) \n A influência dos casinos e do jogo online em Portugal\n Interpelação ao Governo \n (ao abrigo do art.º 227.º do Regimento) \n ABERTURA \n L \n 10 m \n GOV \n 10 m \n Subtotal \n 20 m \n DEBATE \n GOV \n 17 m 30 \n PSD \n 17 m 30 \n CH \n 14 m 30 \n PS \n 14 m \n IL \n 9 m 30 \n L \n 7 m 30 \n PCP \n 6 m \n CDS-PP \n 6 m \n BE \n 3 m \n PAN \n 3 m \n JPP \n 3 m \n Subtotal \n 101 m 30 \n ENCERRAMENTO \n L \n 6 m \n GOV \n 6 m \n Subtotal \n 12 m \n Total \n 133 m 30 \n Nota: \n * Durante o período do debate o partido interpelante tem direito ao tempo máximo. \n Debate: Os pedidos de esclarecimento e as intervenções são feitos por ordem de inscrição, na fase de debate.",
+   "ordemTrabalhos": "ORDEM DO DIA  \n 15:30 \n Interpelação ao Governo n.º 7/XVII/2.ª (L) \n A influência dos casinos e do jogo online em Portugal\n Interpelação ao Governo \n (ao abrigo do art.º 227.º do Regimento) \n ABERTURA \n L \n 10 m \n GOV \n 10 m \n Subtotal \n 20 m \n DEBATE \n GOV \n 17 m 30 \n PSD \n 17 m 30 \n CH \n 14 m 30 \n PS \n 14 m \n IL \n 9 m 30 \n L* \n 17 m 30 \n PCP \n 6 m \n CDS-PP \n 6 m \n BE \n 3 m \n PAN \n 3 m \n JPP \n 3 m \n Subtotal \n 101 m 30 \n ENCERRAMENTO \n L \n 6 m \n GOV \n 6 m \n Subtotal \n 12 m \n Total \n 143 m 30 \n Nota: \n * Durante o período do debate o partido interpelante tem direito ao tempo máximo. \n Debate: Os pedidos de esclarecimento e as intervenções são feitos por ordem de inscrição, na fase de debate.",
    "orgao": "Plenário",
    "id_ar": 48910,
    "chave": "ar-48910",
@@ -10440,7 +10768,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
     "ultima": "2026-12-08 06:07",
     "ultimas": [
@@ -10534,7 +10862,7 @@
     "Programa do Governo",
     "Registo da Pegada Legislativa"
    ],
-   "alterado": "2026-12-16"
+   "alterado": "2026-12-17"
   }
  ],
  "agenda": [
@@ -10571,7 +10899,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10606,7 +10934,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10644,9 +10972,9 @@
    "cobertura": {
     "n": 20,
     "n7": 14,
-    "n7ant": 4,
+    "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "2026-12-13 19:55",
     "ultimas": [
@@ -10820,7 +11148,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10855,7 +11183,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10890,7 +11218,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10930,7 +11258,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10968,7 +11296,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11022,10 +11350,10 @@
    ],
    "cobertura": {
     "n": 86,
-    "n7": 10,
+    "n7": 6,
     "n7ant": 8,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
     "ultima": "2026-12-16 08:27",
     "ultimas": [
@@ -11600,14 +11928,20 @@
     }
    ],
    "cobertura": {
-    "n": 12,
-    "n7": 3,
-    "n7ant": 2,
+    "n": 13,
+    "n7": 4,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
-    "ultima": "2026-12-15 07:02",
+    "ultima": "2026-12-17 11:35",
     "ultimas": [
+     {
+      "data": "2026-12-17",
+      "fonte": "Jornal de Negócios",
+      "titulo": "Veja o programa Negócios desta quinta-feira, 17 de dezembro, no canal NOW",
+      "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/veja-o-programa-negocios-desta-quinta-feira-17-de-dezembro-no-canal-now"
+     },
      {
       "data": "2026-12-15",
       "fonte": "RTP Notícias",
@@ -11619,15 +11953,15 @@
       "fonte": "Notícias ao Minuto",
       "titulo": "UE cria programa para alargar participação do Canadá no programa Erasmus+",
       "url": "https://www.noticiasaominuto.com/mundo/3099668/ue-cria-programa-para-alargar-participacao-do-canada-no-programa-erasmus-#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     },
-     {
-      "data": "2026-12-11",
-      "fonte": "ECO",
-      "titulo": "Bruxelas dá a Portugal margem orçamental para despesa com energia",
-      "url": "https://eco.sapo.pt/2026/12/11/bruxelas-da-a-portugal-margem-orcamental-para-despesa-com-energia/"
      }
     ],
     "todas": [
+     [
+      "2026-12-17 11:35",
+      "Jornal de Negócios",
+      "Veja o programa Negócios desta quinta-feira, 17 de dezembro, no canal NOW",
+      "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/veja-o-programa-negocios-desta-quinta-feira-17-de-dezembro-no-canal-now"
+     ],
      [
       "2026-12-15 07:02",
       "RTP Notícias",
@@ -11728,9 +12062,9 @@
    "cobertura": {
     "n": 4,
     "n7": 0,
-    "n7ant": 3,
+    "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "2026-12-03 14:52",
     "ultimas": [
@@ -11809,7 +12143,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11848,7 +12182,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11908,7 +12242,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -11973,7 +12307,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
     "ultima": "2026-12-09 19:08",
     "ultimas": [
@@ -12106,7 +12440,7 @@
     "n7": 3,
     "n7ant": 13,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "2026-12-16 07:09",
     "ultimas": [
@@ -12169,17 +12503,17 @@
      [
       "2026-12-09 08:06",
       "RTP Notícias",
-      "Relatório do Conselho Nacional de Educação. Portugal vai precisar de 39 mil novos professores dentro de nove anos",
-      "https://www.rtp.pt/noticias/pais/relatorio-do-conselho-nacional-de-educacao-portugal-vai-precisar-de-39-mil-novos-professores-dentro-de-nove-anos_n1784212"
-     ],
-     [
-      "2026-12-09 08:06",
-      "RTP Notícias",
       "Relatório do Conselho Nacional da Educação. Maioria das pessoas que trabalham nas escolas tem mais de 50 anos",
       "https://www.rtp.pt/noticias/pais/relatorio-do-conselho-nacional-da-educacao-maioria-das-pessoas-que-trabalham-nas-escolas-tem-mais-de-50-anos_n1784212"
      ],
      [
-      "2026-12-09 06:43",
+      "2026-12-09 08:06",
+      "RTP Notícias",
+      "Relatório do Conselho Nacional de Educação. Portugal vai precisar de 39 mil novos professores dentro de nove anos",
+      "https://www.rtp.pt/noticias/pais/relatorio-do-conselho-nacional-de-educacao-portugal-vai-precisar-de-39-mil-novos-professores-dentro-de-nove-anos_n1784212"
+     ],
+     [
+      "2026-12-09 07:56",
       "ECO",
       "Alunos estrangeiros no ensino básico e secundário aumentaram quase 40% em dois anos",
       "https://eco.sapo.pt/2026/12/09/alunos-estrangeiros-no-ensino-basico-e-secundario-aumentaram-quase-40-em-dois-anos/"
@@ -12194,16 +12528,16 @@
       "2026-12-09 05:59",
       "Público",
       "Faltam “mentores” para novos professores: um em cada quatro admite deixar o ensino",
-      "https://www.publico.pt/2026/12/09/sociedade/noticia/faltam-mentores-novos-professores-quatro-admite-deixar-ensino-2197546?ref=educacao"
+      "https://www.publico.pt/2026/12/09/sociedade/noticia/faltam-mentores-novos-professores-quatro-admite-deixar-ensino-2197546"
      ],
      [
-      "2026-12-09 04:19",
+      "2026-12-09 05:19",
       "Observador",
       "5h. Prevista para hoje fixação da redação final do OE 2027",
       "https://observador.pt/programas/noticiario/as-noticias-das-5h-1589/"
      ],
      [
-      "2026-12-09 02:17",
+      "2026-12-09 03:17",
       "Observador",
       "3h. FC Porto. Farioli quer que equipa faça o \"impossível\"",
       "https://observador.pt/programas/noticiario/as-noticias-das-3h-2519/"
@@ -12327,11 +12661,11 @@
    ],
    "novo": "2026-12-12",
    "cobertura": {
-    "n": 12,
+    "n": 11,
     "n7": 1,
-    "n7ant": 1,
+    "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "2026-12-12 09:34",
     "ultimas": [
@@ -12420,12 +12754,6 @@
       "RTP Notícias",
       "Castanheiros a Património da UNESCO",
       "https://www.rtp.pt/noticias/pais/castanheiros-a-patrimonio-da-unesco_v1772981"
-     ],
-     [
-      "2026-10-17 06:40",
-      "Notícias ao Minuto",
-      "Dia do Património Cultural Imaterial celebrado na Casa das Artes no Porto",
-      "https://www.noticiasaominuto.com/pais/3068408/dia-internacional-do-patrimonio-cultural-imaterial-celebrado-na-casa-das-artes-no-porto#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ]
     ]
    }
@@ -12458,7 +12786,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12498,7 +12826,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12532,7 +12860,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12567,7 +12895,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -12632,7 +12960,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
     "ultima": "2026-12-08 06:07",
     "ultimas": [
@@ -12829,7 +13157,7 @@
     "n7": 2,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "2026-12-16 10:24",
     "ultimas": [
@@ -13001,11 +13329,11 @@
     "Estatuto da Ordem dos Nutricionistas"
    ],
    "cobertura": {
-    "n": 78,
+    "n": 77,
     "n7": 4,
-    "n7ant": 3,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
     "ultima": "2026-12-16 07:09",
     "ultimas": [
@@ -13490,12 +13818,6 @@
       "Healthnews",
       "Ordem dos Médicos – Que Fazer?",
       "https://healthnews.pt/2026/10/18/ordem-dos-medicos-que-fazer/#utm_source=rss&utm_medium=rss&utm_campaign=ordem-dos-medicos-que-fazer"
-     ],
-     [
-      "2026-10-17 07:18",
-      "Healthnews",
-      "Parlamento aprova Estatuto do CNPMA com abstenções à esquerda e críticas do PS",
-      "https://healthnews.pt/2026/10/17/parlamento-aprova-estatuto-do-cnpma-com-abstencoes-a-esquerda-e-criticas-do-ps/#utm_source=rss&utm_medium=rss&utm_campaign=parlamento-aprova-estatuto-do-cnpma-com-abstencoes-a-esquerda-e-criticas-do-ps"
      ]
     ]
    },
@@ -13524,14 +13846,20 @@
    "periodo": "Manhã",
    "ligacoes": [],
    "cobertura": {
-    "n": 25,
-    "n7": 3,
-    "n7ant": 1,
+    "n": 26,
+    "n7": 4,
+    "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
-    "ultima": "2026-12-16 18:32",
+    "ultima": "2026-12-16 23:04",
     "ultimas": [
+     {
+      "data": "2026-12-16",
+      "fonte": "Observador",
+      "titulo": "O primeiro dia de Bruno Nunes como deputado não-inscrito",
+      "url": "https://observador.pt/especiais/o-recurso-ao-tc-o-desejo-de-um-lugar-atras-do-cds-pp-e-o-abraco-do-psd-o-primeiro-dia-de-bruno-nunes-como-deputado-nao-inscrito/"
+     },
      {
       "data": "2026-12-16",
       "fonte": "CNN Portugal",
@@ -13543,15 +13871,15 @@
       "fonte": "Observador",
       "titulo": "16h. Bruno Nunes na primeira sessão plenária desde renúncia",
       "url": "https://observador.pt/programas/noticiario/as-noticias-das-16h-2446/"
-     },
-     {
-      "data": "2026-12-16",
-      "fonte": "TSF",
-      "titulo": "Chega queria Bruno Nunes sentado entre PS e PSD, mas Conferência de Líderes não deixou",
-      "url": "https://www.tsf.pt/politica/artigo/chega-queria-bruno-nunes-sentado-entre-ps-e-psd-mas-conferenca-de-lideres-nao-deixou/18159518"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 23:04",
+      "Observador",
+      "O primeiro dia de Bruno Nunes como deputado não-inscrito",
+      "https://observador.pt/especiais/o-recurso-ao-tc-o-desejo-de-um-lugar-atras-do-cds-pp-e-o-abraco-do-psd-o-primeiro-dia-de-bruno-nunes-como-deputado-nao-inscrito/"
+     ],
      [
       "2026-12-16 18:32",
       "CNN Portugal",
@@ -13733,7 +14061,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -13777,7 +14105,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -13822,7 +14150,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -13860,9 +14188,9 @@
    "cobertura": {
     "n": 9,
     "n7": 0,
-    "n7ant": 2,
+    "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "2026-12-03 13:41",
     "ultimas": [
@@ -13971,7 +14299,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14005,7 +14333,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14046,7 +14374,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14084,9 +14412,9 @@
    "cobertura": {
     "n": 8,
     "n7": 0,
-    "n7ant": 2,
+    "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "2026-12-03 13:41",
     "ultimas": [
@@ -14188,7 +14516,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14221,10 +14549,10 @@
    "ligacoes": [],
    "cobertura": {
     "n": 47,
-    "n7": 2,
-    "n7ant": 12,
+    "n7": 1,
+    "n7ant": 13,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "2026-12-16 13:00",
     "ultimas": [
@@ -14261,22 +14589,22 @@
       "https://www.acorianooriental.pt/noticia/reembolsos-do-subsidio-de-mobilidade-pagos-em-dois-dias-382790"
      ],
      [
-      "2026-12-09 16:04",
+      "2026-12-09 16:03",
       "Jornal de Negócios",
       "Inventário dos imóveis de empresas e institutos públicos será concluído antes de 2030, diz Pinto Luz",
       "https://www.jornaldenegocios.pt/economia/detalhe/inventario-dos-imoveis-de-empresas-e-institutos-publicos-sera-concluido-antes-de-2030-diz-pinto-luz"
-     ],
-     [
-      "2026-12-09 13:15",
-      "RTP Notícias",
-      "Pinto Luz no Parlamento. Há \"urgência\" em decidir a privatização total da TAP",
-      "https://www.rtp.pt/noticias/economia/pinto-luz-no-parlamento-ha-urgencia-em-decidir-a-privatizacao-total-da-tap_n1784234"
      ],
      [
       "2026-12-09 10:01",
       "RTP Notícias",
       "Privatização da TAP. Proposta para 100% só estará em vigor até que autoridades europeias se pronunciem",
       "https://www.rtp.pt/noticias/economia/privatizacao-da-tap-proposta-para-100-so-estara-em-vigor-ate-que-autoridades-europeias-se-pronunciem_n1784234"
+     ],
+     [
+      "2026-12-09 10:01",
+      "RTP Notícias",
+      "Pinto Luz no Parlamento. Há \"urgência\" em decidir a privatização total da TAP",
+      "https://www.rtp.pt/noticias/economia/pinto-luz-no-parlamento-ha-urgencia-em-decidir-a-privatizacao-total-da-tap_n1784234"
      ],
      [
       "2026-12-07 19:09",
@@ -14574,7 +14902,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14609,7 +14937,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14647,7 +14975,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -14682,7 +15010,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -15065,8 +15393,8 @@
    "hora": "10h00",
    "interveniente": "",
    "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "10h00 – MANEXI Portugal\n11h00 – Fearless-alphabet\n11h00 – FLIXBUS\n11h00 – Confederação Portuguesa das Casas do Povo (CPCP)\n12h00 – Comissão Nacional Trabalhadores (Novobanco)",
-   "ordemTrabalhos": "10h00 – MANEXI Portugal\n11h00 – Fearless-alphabet\n11h00 – FLIXBUS\n11h00 – Confederação Portuguesa das Casas do Povo (CPCP)\n12h00 – Comissão Nacional Trabalhadores (Novobanco)",
+   "resumo": "10h00 – Associação Portuguesa de Transportadores em Automóveis Descaracterizado (APTAD)\n10h00 – MANEXI Portugal\n11h00 – Fearless-alphabet\n11h00 – FLIXBUS\n11h00 – Confederação Portuguesa das Casas do Povo (CPCP)\n12h00 – Comissão Nacional Trabalhadores (novobanco)\n12h00 – Comissão 3ª\n12h00 – Associaçã",
+   "ordemTrabalhos": "10h00 – Associação Portuguesa de Transportadores em Automóveis Descaracterizado (APTAD)\n10h00 – MANEXI Portugal\n11h00 – Fearless-alphabet\n11h00 – FLIXBUS\n11h00 – Confederação Portuguesa das Casas do Povo (CPCP)\n12h00 – Comissão Nacional Trabalhadores (novobanco)\n12h00 – Comissão 3ª\n12h00 – Associação Portuguesa de Seguradores (APS)",
    "orgao": "Audiências do Grupo Parlamentar do CH",
    "id_ar": 49004,
    "chave": "ar-49004",
@@ -15087,12 +15415,13 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
     "todas": []
-   }
+   },
+   "alterado": "2026-12-17"
   },
   {
    "tema": "Audiências do Grupo Parlamentar do PS",
@@ -15121,7 +15450,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -15156,7 +15485,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -15211,34 +15540,46 @@
     "Direção Nacional de Investigação Criminal"
    ],
    "cobertura": {
-    "n": 122,
-    "n7": 19,
-    "n7ant": 11,
+    "n": 123,
+    "n7": 15,
+    "n7ant": 14,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
-    "ultima": "2026-12-16 18:01",
+    "ultima": "2026-12-17 12:37",
     "ultimas": [
+     {
+      "data": "2026-12-17",
+      "fonte": "ECO",
+      "titulo": "UE deu 81 milhões a Portugal para eficiência de edifícios",
+      "url": "https://eco.sapo.pt/2026/12/17/portugal-recebeu-81-milhoes-de-euros-em-2026-para-eficiencia-energetica-de-edificios-publicos/"
+     },
+     {
+      "data": "2026-12-17",
+      "fonte": "Nascer do SOL",
+      "titulo": "Mulher de 66 anos encontrada morta após incêndio em casa em Olhão. Polícia Judiciária foi chamada ao local",
+      "url": "https://sol.iol.pt/sociedade/noticias/mulher-de-66-anos-encontrada-morta-apos-incendio-em-casa-em-olhao-policia-judiciaria-foi-chamada-ao-local/20261217/6b23bcd70cf29f111c0f7253"
+     },
      {
       "data": "2026-12-16",
       "fonte": "Diário de Notícias",
       "titulo": "Associação Sindical dos Funcionários de Investigação Criminal da Polícia Judiciária (ASFIC/PJ)",
       "url": "https://www.dn.pt/topic/associao-sindical-dos-funcionrios-de-investigao-criminal-da-polcia-judiciria-asficpj"
-     },
-     {
-      "data": "2026-12-15",
-      "fonte": "Diário de Notícias da Madeira",
-      "titulo": "Polícia Judiciária chamada a investigar suspeita de violação no Porto da Cruz",
-      "url": "https://www.dnoticias.pt/2026/12/15/516361-policia-judiciaria-chamada-a-investigar-suspeita-de-violacao-no-porto-da-cruz/"
-     },
-     {
-      "data": "2026-12-14",
-      "fonte": "ECO",
-      "titulo": "Operação Inspeção Falhada: PJ detêm 12 suspeitos de corrupção",
-      "url": "https://eco.sapo.pt/2026/12/14/operacao-inspecao-falhada-pj-detem-12-suspeitos-de-corrupcao/"
      }
     ],
     "todas": [
+     [
+      "2026-12-17 12:37",
+      "ECO",
+      "UE deu 81 milhões a Portugal para eficiência de edifícios",
+      "https://eco.sapo.pt/2026/12/17/portugal-recebeu-81-milhoes-de-euros-em-2026-para-eficiencia-energetica-de-edificios-publicos/"
+     ],
+     [
+      "2026-12-17 10:43",
+      "Nascer do SOL",
+      "Mulher de 66 anos encontrada morta após incêndio em casa em Olhão. Polícia Judiciária foi chamada ao local",
+      "https://sol.iol.pt/sociedade/noticias/mulher-de-66-anos-encontrada-morta-apos-incendio-em-casa-em-olhao-policia-judiciaria-foi-chamada-ao-local/20261217/6b23bcd70cf29f111c0f7253"
+     ],
      [
       "2026-12-16 18:01",
       "Diário de Notícias",
@@ -15964,12 +16305,6 @@
       "ECO",
       "PJ deteve dois funcionários do Museu dos Coches por suspeitas de peculato",
       "https://eco.sapo.pt/2026/10/20/pj-deteve-dois-funcionarios-do-museu-dos-coches-por-suspeitas-de-peculato/"
-     ],
-     [
-      "2026-10-17 17:49",
-      "ECO",
-      "Negligência leve ou grave do MAI? A distinção que pode ditar a decisão do TdC",
-      "https://eco.sapo.pt/2026/10/17/negligencia-leve-ou-grave-do-mai-a-distincao-que-pode-ditar-a-decisao-do-tdc/"
      ]
     ]
    },
@@ -16003,7 +16338,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -16039,34 +16374,46 @@
    ],
    "tituloRegras": true,
    "cobertura": {
-    "n": 364,
-    "n7": 20,
-    "n7ant": 26,
+    "n": 365,
+    "n7": 19,
+    "n7ant": 22,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
-    "ultima": "2026-12-16 19:32",
+    "ultima": "2026-12-17 09:28",
     "ultimas": [
+     {
+      "data": "2026-12-17",
+      "fonte": "Healthnews",
+      "titulo": "ULS de Matosinhos acompanha 300 pessoas com esclerose múltipla",
+      "url": "https://healthnews.pt/2026/12/17/uls-de-matosinhos-acompanha-300-pessoas-com-esclerose-multipla/#utm_source=rss&utm_medium=rss&utm_campaign=uls-de-matosinhos-acompanha-300-pessoas-com-esclerose-multipla"
+     },
+     {
+      "data": "2026-12-17",
+      "fonte": "Healthnews",
+      "titulo": "USF de Silves com visto do Tribunal de Contas mas ainda sem data de abertura",
+      "url": "https://healthnews.pt/2026/12/17/usf-de-silves-com-visto-do-tribunal-de-contas-mas-ainda-sem-data-de-abertura/#utm_source=rss&utm_medium=rss&utm_campaign=usf-de-silves-com-visto-do-tribunal-de-contas-mas-ainda-sem-data-de-abertura"
+     },
      {
       "data": "2026-12-16",
       "fonte": "Notícias ao Minuto",
       "titulo": "ULS Lezíria inaugura nova base da VMER para reforçar resposta",
       "url": "https://www.noticiasaominuto.com/pais/3100785/uls-leziria-inaugura-nova-base-da-vmer-para-reforcar-resposta-na-emergencia-medica#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     },
-     {
-      "data": "2026-12-16",
-      "fonte": "Correio da Manhã",
-      "titulo": "ULS Lezíria inaugura nova base da VMER para reforçar resposta na emergência médica",
-      "url": "https://www.cmjornal.pt/sociedade/detalhe/uls-leziria-inaugura-nova-base-da-vmer-para-reforcar-resposta-na-emergencia-medica"
-     },
-     {
-      "data": "2026-12-16",
-      "fonte": "Observador",
-      "titulo": "Unidade de Saúde Familiar de gestão privada ainda sem data",
-      "url": "https://observador.pt/2026/12/16/primeira-unidade-de-saude-familiar-de-gestao-privada-no-algarve-ainda-sem-data-de-abertura/"
      }
     ],
     "todas": [
+     [
+      "2026-12-17 09:28",
+      "Healthnews",
+      "ULS de Matosinhos acompanha 300 pessoas com esclerose múltipla",
+      "https://healthnews.pt/2026/12/17/uls-de-matosinhos-acompanha-300-pessoas-com-esclerose-multipla/#utm_source=rss&utm_medium=rss&utm_campaign=uls-de-matosinhos-acompanha-300-pessoas-com-esclerose-multipla"
+     ],
+     [
+      "2026-12-17 07:09",
+      "Healthnews",
+      "USF de Silves com visto do Tribunal de Contas mas ainda sem data de abertura",
+      "https://healthnews.pt/2026/12/17/usf-de-silves-com-visto-do-tribunal-de-contas-mas-ainda-sem-data-de-abertura/#utm_source=rss&utm_medium=rss&utm_campaign=usf-de-silves-com-visto-do-tribunal-de-contas-mas-ainda-sem-data-de-abertura"
+     ],
      [
       "2026-12-16 19:32",
       "Notícias ao Minuto",
@@ -16216,6 +16563,12 @@
       "Notícias ao Minuto",
       "Sindicato alerta: Risco de colapso na ULS de Trás-os-Montes e Alto Douro",
       "https://www.noticiasaominuto.com/pais/3096562/sindicado-alerta-para-risco-de-colapso-na-ulstmad-administracao-critica-alarmismo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-12-09 10:49",
+      "Healthnews",
+      "Urgência de Obstetrícia de Portalegre reabre após encerramento de dois dias",
+      "https://healthnews.pt/2026/12/09/urgencia-de-obstetricia-de-portalegre-reabre-apos-encerramento-de-dois-dias/#utm_source=rss&utm_medium=rss&utm_campaign=urgencia-de-obstetricia-de-portalegre-reabre-apos-encerramento-de-dois-dias"
      ],
      [
       "2026-12-08 07:10",
@@ -18238,18 +18591,6 @@
       "Agroportal",
       "ULS Médio Tejo alerta para risco de quedas e acidentes na apanha da azeitona",
       "https://www.agroportal.pt/uls-medio-tejo-alerta-para-risco-de-quedas-e-acidentes-na-apanha-da-azeitona/"
-     ],
-     [
-      "2026-10-17 13:18",
-      "Healthnews",
-      "Utentes da tipologia “sem médico não elegível, não são contabilizados para suplementos de lista nem indicadores”: manutenção da inscrição nas USF, dependente das ULS.",
-      "https://healthnews.pt/2026/10/17/utentes-da-tipologia-sem-medico-nao-elegivel-nao-sao-contabilizados-para-suplementos-de-lista-nem-indicadores-manutencao-da-inscricao-nas-usf-dependente-das-uls/#utm_source=rss&utm_medium=rss&utm_campaign=utentes-da-tipologia-sem-medico-nao-elegivel-nao-sao-contabilizados-para-suplementos-de-lista-nem-indicadores-manutencao-da-inscricao-nas-usf-dependente-das-uls"
-     ],
-     [
-      "2026-10-17 09:32",
-      "Renascença",
-      "ULS Coimbra regista mais mães a prosseguir gravidezes com diagnósticos desfavoráveis",
-      "https://rr.pt/noticia/amp/pais/2026/10/17/uls-coimbra-regista-mais-maes-a-prosseguir-gravidezes-com-diagnosticos-desfavoraveis/489576/"
      ]
     ]
    },
@@ -18286,9 +18627,9 @@
    "cobertura": {
     "n": 23,
     "n7": 0,
-    "n7ant": 5,
+    "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "2026-12-09 16:45",
     "ultimas": [
@@ -18454,46 +18795,6 @@
    }
   },
   {
-   "tema": "Comissão de Transparência e Estatuto dos Deputados",
-   "data": "2026-12-17",
-   "hora": "14h30",
-   "interveniente": "",
-   "tipoLabel": "Comissão de Transparência e Estatuto dos Deputados · Reunião n.º 63",
-   "resumo": "1 – Apreciação e votação de parecer relativo a verificação de poderes;\n 2 – Outros assuntos.",
-   "ordemTrabalhos": "1 – Apreciação e votação de parecer relativo a verificação de poderes;\n 2 – Outros assuntos.",
-   "orgao": "Comissão de Transparência e Estatuto dos Deputados",
-   "id_ar": 49030,
-   "chave": "ar-49030",
-   "dataLabel": "quinta, 17 dez",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "periodo": "Tarde",
-   "ligacoes": [
-    {
-     "titulo": "Agenda parlamentar",
-     "url": "https://www.parlamento.pt/sites/com/XVIILeg/15CTED/Paginas/default.aspx"
-    }
-   ],
-   "novo": "2026-12-16",
-   "cobertura": {
-    "n": 0,
-    "n7": 0,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-12-16",
-    "metodo": "palavras",
-    "ultima": "",
-    "ultimas": [],
-    "todas": []
-   }
-  },
-  {
    "tema": "Audiências do Grupo Parlamentar do PCP",
    "data": "2026-12-17",
    "hora": "14h30",
@@ -18521,7 +18822,47 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Comissão de Transparência e Estatuto dos Deputados",
+   "data": "2026-12-17",
+   "hora": "15h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Transparência e Estatuto dos Deputados · Reunião n.º 63 · Sala 9",
+   "resumo": "1 – Apreciação e votação de parecer relativo a verificação de poderes;\n 2 – Outros assuntos.",
+   "ordemTrabalhos": "1 – Apreciação e votação de parecer relativo a verificação de poderes;\n 2 – Outros assuntos.",
+   "orgao": "Comissão de Transparência e Estatuto dos Deputados",
+   "id_ar": 49030,
+   "chave": "ar-49030",
+   "dataLabel": "quinta, 17 dez",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/15CTED/Paginas/default.aspx"
+    }
+   ],
+   "novo": "2026-12-16",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -18556,7 +18897,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -18570,8 +18911,8 @@
    "hora": "18h00",
    "interveniente": "",
    "tipoLabel": "Conselho de Administração · Reunião n.º 33 · Sala 7",
-   "resumo": "",
-   "ordemTrabalhos": "",
+   "resumo": "(Após Sessão Plenária)\n 1 - Informações                           \n 2 - Apreciação da Ata 32/XVII/2ª Sessão (09 dezembro)  \n 3 - Informação 108/DGF/2026 - 10ª alteração ao OAR2026\n 4 - Informação 255/DRHF/2026 - Formação | Udemy - Aquisição de serviços de formação em plataforma online (2026 - 2029)\n",
+   "ordemTrabalhos": "(Após Sessão Plenária)\n 1 - Informações                           \n 2 - Apreciação da Ata 32/XVII/2ª Sessão (09 dezembro)  \n 3 - Informação 108/DGF/2026 - 10ª alteração ao OAR2026\n 4 - Informação 255/DRHF/2026 - Formação | Udemy - Aquisição de serviços de formação em plataforma online (2026 - 2029)\n 5 - Informação 438/DC/2026 - Aquisição serviços de limpeza, desentupimento e tratamento de resíduos separadores de gorduras, central de bombagem águas pluviais e central de bombagem águas residuais\n 6 - Informação 442/DC/2026 - Aquisição de subscrição para software de suporte remoto\n 7 - Informação 455/DC/2026 – Aquisição de serviços de avaliação de 700 títulos da coleção do Livro Antigo\n 8 - Informação 450/DC/2026 - Aquisição de serviços para a elaboração do Estudo Prévio e do Relatório Prévio da intervenção de requalificação e valorização dos sistemas de áudio, iluminação e acústica - Sala das Sessões e do Senado\n 9 - Informação 428/DC/2026 - Pedido de apoio para abertura de procedimento de aquisição de acesso a bases de dados e publicações periódicas especializadas online - EBSCO\n 10 - Informação 390/DC/2026 - Aquisição e implementação de uma solução destinada à gravação, transcrição, proteção, preservação e consulta de procedimentos administrativos\n 11 - Informação 48/GCA/2026 - Relatório de acompanhamento à execução orçamental dos SAR - 3.º trimestre de 2026\n 12 - Informação 259/DRHF/2026 - Recurso à reserva de recrutamento - 15 Técnicos de Apoio Parlamentar\n 13 - Informação 106/DGF/2026 - Abono de deslocação para as despesas com transporte Regiões Autónomas AR - Regiões Autónoma 1º trimestre de 2027\n 14 - Apresentação do Plano de Ação para o Dimensionamento dos Recursos Humanos - Dra. Filipa Cardoso\n 15 - Renovação das avenças do Conselho Nacional de Ética para as Ciências da Vida (CNECV)\n 16 - Informação 98/DGF/2026 - Constituição dos Fundos de Permanentes da Assembleia da República – Ano 2027\n 17 - Informação 113/DGF/2026 - Pagamento de horas excedidas no limite anual em 2026 - superior a 200h anuais – Funcionário(s) que exerce(m) funções de Motorista\n 18 - Aprovação da Ata em minuta para imediata produção de efeitos das deliberações",
    "orgao": "Conselho de Administração",
    "id_ar": 49014,
    "chave": "ar-49014",
@@ -18588,34 +18929,52 @@
    "ligacoes": [],
    "novo": "2026-12-15",
    "cobertura": {
-    "n": 123,
+    "n": 126,
     "n7": 13,
     "n7ant": 6,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
-    "ultima": "2026-12-16 19:49",
+    "ultima": "2026-12-16 23:52",
     "ultimas": [
      {
       "data": "2026-12-16",
-      "fonte": "ECO",
-      "titulo": "L'Oréal adquire 10% da Giorgio Armani",
-      "url": "https://eco.sapo.pt/2026/12/16/loreal-adquire-10-da-giorgio-armani-conforme-testamento-do-estilista/"
+      "fonte": "Jornal Económico",
+      "titulo": "BCP nomeia Henda N’Zinga Teixeira para conselho de administração após luz verde do BCE",
+      "url": "https://jornaleconomico.sapo.pt/noticias/bcp-nomeia-henda-nzinga-teixeira-para-conselho-de-administracao-apos-luz-verde-do-bce/"
      },
      {
       "data": "2026-12-16",
-      "fonte": "RTP Notícias",
-      "titulo": "Teatro Nacional São João teve em 2026 melhor receita de bilheteira em duas décadas",
-      "url": "https://www.rtp.pt/noticias/cultura/teatro-nacional-sao-joao-teve-em-2026-melhor-receita-de-bilheteira-em-duas-decadas_n1785897"
+      "fonte": "Executive Digest",
+      "titulo": "Procuradora do Estado de Nova Iorque está a investigar a Nvidia",
+      "url": "https://executivedigest.sapo.pt/procuradora-do-estado-de-nova-iorque-esta-a-investigar-a-nvidia/"
      },
      {
       "data": "2026-12-16",
-      "fonte": "Observador",
-      "titulo": "Glória. Carris abre processo prévio de inquérito laboral",
-      "url": "https://observador.pt/2026/12/16/carris-abre-processo-previo-de-inquerito-laboral-e-envia-relatorio-do-acidente-da-gloria-ao-ministerio-publico/"
+      "fonte": "Jornal Económico",
+      "titulo": "MAI desmente demissão do presidente do SIRESP e garante que Paulo Viegas Nunes continua no cargo",
+      "url": "https://jornaleconomico.sapo.pt/noticias/mai-desmente-demissao-do-presidente-do-siresp-e-garante-que-paulo-viegas-nunes-continua-no-cargo/"
      }
     ],
     "todas": [
+     [
+      "2026-12-16 23:52",
+      "Jornal Económico",
+      "BCP nomeia Henda N’Zinga Teixeira para conselho de administração após luz verde do BCE",
+      "https://jornaleconomico.sapo.pt/noticias/bcp-nomeia-henda-nzinga-teixeira-para-conselho-de-administracao-apos-luz-verde-do-bce/"
+     ],
+     [
+      "2026-12-16 23:25",
+      "Executive Digest",
+      "Procuradora do Estado de Nova Iorque está a investigar a Nvidia",
+      "https://executivedigest.sapo.pt/procuradora-do-estado-de-nova-iorque-esta-a-investigar-a-nvidia/"
+     ],
+     [
+      "2026-12-16 23:10",
+      "Jornal Económico",
+      "MAI desmente demissão do presidente do SIRESP e garante que Paulo Viegas Nunes continua no cargo",
+      "https://jornaleconomico.sapo.pt/noticias/mai-desmente-demissao-do-presidente-do-siresp-e-garante-que-paulo-viegas-nunes-continua-no-cargo/"
+     ],
      [
       "2026-12-16 19:49",
       "ECO",
@@ -19355,7 +19714,8 @@
       "https://acores.rtp.pt/radio/mandato-do-conselho-de-administracao-do-hdes-termina-a-31-de-outubro/"
      ]
     ]
-   }
+   },
+   "alterado": "2026-12-17"
   },
   {
    "tema": "Academia de Amadores de Música",
@@ -19385,10 +19745,10 @@
    "ligacoes": [],
    "cobertura": {
     "n": 7,
-    "n7": 1,
-    "n7ant": 3,
+    "n7": 0,
+    "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "expressoes",
     "ultima": "2026-12-10 18:00",
     "ultimas": [
@@ -19507,7 +19867,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -19543,7 +19903,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-16",
+    "ref": "2026-12-17",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],

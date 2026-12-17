@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49032@ar-preview
+DTSTAMP:20261217T141337Z
+DTSTART:20270114T143000Z
+DTEND:20270114T163000Z
+SUMMARY:AR · Plenário — 14:30
+LOCATION:Assembleia da República · Sala das Sessões
+DESCRIPTION:Plenário · Reunião n.º 36 · Plenário\nGoverno: Governo (
+ intervenção prevista)\nSíntese: Projeto de Lei n.º 532/XVII/1.ª (CH)
+ \; Reforço dos critérios de prioridade na admissão às creches abrangi
+ das por financiamento público\nPágina na AR: https://agenda.parlamento.
+ pt/?contentAnchor=49032\nEmissões em direto (quando houver): https://can
+ al.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nH
+ ora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49032
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

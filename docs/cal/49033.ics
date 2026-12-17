@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49033@ar-preview
+DTSTAMP:20261217T141337Z
+DTSTART:20270115T100000Z
+DTEND:20270115T120000Z
+SUMMARY:AR · Plenário — 10:00
+LOCATION:Assembleia da República · Sala das Sessões
+DESCRIPTION:Plenário · Reunião n.º 37 · Plenário\nSíntese: Eleiçõ
+ es para Entidades Externas\; Debate setorial com a presença\nPágina na 
+ AR: https://agenda.parlamento.pt/?contentAnchor=49033\nEmissões em diret
+ o (quando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-
+ sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode
+  mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49033
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
