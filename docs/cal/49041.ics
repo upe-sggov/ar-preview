@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49041@ar-preview
+DTSTAMP:20261218T134816Z
+DTSTART:20270113T103000Z
+DTEND:20270113T123000Z
+SUMMARY:AR · Conferência dos Presidentes das Comissões Parlamentares
+LOCATION:Assembleia da República · Sala 7
+DESCRIPTION:Conferência dos Presidentes das Comissões Parlamentares · R
+ eunião n.º 3 · Sala 7\nPágina na AR: https://agenda.parlamento.pt/?co
+ ntentAnchor=49041\nEmissões em direto (quando houver): https://canal.par
+ lamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de
+  fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49041
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

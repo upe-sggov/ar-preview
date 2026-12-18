@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49042@ar-preview
+DTSTAMP:20261218T134816Z
+DTSTART:20270106T110000Z
+DTEND:20270106T130000Z
+SUMMARY:AR · Comissão de Defesa Nacional
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Defesa Nacional · Reunião n.º 55\nSíntese: Di
+ scussão e votação do relatório sobre a Proposta de Resolução n.º 2
+ 2/XVII/2.ª (GOV) – Aprova as Grandes Opções do Conceito Estratégico
+  de…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/3CDN/P
+ aginas/default.aspx\nEmissões em direto (quando houver): https://canal.p
+ arlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora 
+ de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/3CDN/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

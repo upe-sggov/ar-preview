@@ -1,0 +1,998 @@
+{
+ "produto": "AR Preview",
+ "tagline": "a semana na Assembleia da República",
+ "unidades": {
+  "DACDP": "Divisão de Apoio à Coordenação e Decisão Política",
+  "DAPL": "Divisão de Apoio ao Processo Legislativo",
+  "UPE": "Unidade de Pesquisa e Estatísticas",
+  "DCIRI": "Divisão de Cooperação Institucional e Relações Internacionais"
+ },
+ "disclaimer": "O presente levantamento tem por base a Agenda Parlamentar publicada pela Assembleia da República, à data indicada. A agenda está sujeita a alterações após essa data, em particular a das comissões parlamentares, tipicamente publicada com menor antecedência do que a do Plenário. A prioridade é uma sugestão de triagem automática, indicativa e sujeita a validação. As fichas de fundo mediático assentam só em notícias do Radar de Notícias; a síntese e a natureza de cada notícia são automáticas e não revistas.",
+ "metodologia": [
+  "Fundo mediático automático: amostra de notícias do Radar de Notícias da UPE, das mais recentes para as mais antigas — escolhida ao longo dos 60 dias (dias de pico, jornais diferentes e as mais recentes; até 20 notícias nas matérias Imediato e até 8 nas de Vigilância). Só a amostra é lida pelo Amália, que escreve uma síntese de cada notícia e classifica a sua natureza: Crítica (crítica, polémica ou problema que pode ser levantado na reunião), Relevante (sobre a matéria, sem polémica), Positiva (sobre a matéria, em tom favorável) ou Contextual (enquadramento ou menção lateral). As restantes notícias ficam na lista completa, só com título e jornal. Classificação automática, sem revisão; nada vem dos fundos mediáticos elaborados pela equipa.",
+  "Cobertura mediática: contagem das notícias dos órgãos de comunicação social nacionais acompanhados pelo Radar de Notícias da UPE cujo título ou resumo refere o assunto (pelas expressões de pesquisa da matéria ou, na sua falta, pelas palavras do assunto, contagem indicativa; nas reuniões de comissão, cujo tema é só o nome da comissão, o assunto é o da ordem de trabalhos e contam também o nome do membro do Governo ouvido — o escrito nessa reunião ou o que a AR publica para o mesmo cargo noutra reunião da semana — e o nome ou a sigla da entidade ouvida, sempre junto com o assunto; o nome do ministro conta também junto com palavras da sua pasta). Mostra-se o número dos últimos 7 dias, a comparação com os 7 dias anteriores e o total em 60 dias; a lista completa das notícias encontradas está disponível em cada matéria. As fichas de fundo mediático analisam uma amostra escolhida ao longo dos 60 dias (dias de maior cobertura, diversidade de órgãos e notícias mais recentes)."
+ ],
+ "pedidos": "O fundo mediático das matérias sem ficha faz-se a pedido, por email para upe@sggoverno.gov.pt (botão «Pedir fundo mediático» em cada cartão).",
+ "futuro": [
+  {
+   "tema": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
+   "data": "2027-01-06",
+   "hora": "10h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 115",
+   "resumo": "Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n Distribuição de iniciativas europeias;\n Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\na) Projeto de Lei n.º 726/XVII/1.ª (CH) — Altera o regime indemnizatório ",
+   "ordemTrabalhos": "Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n Distribuição de iniciativas europeias;\n Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\na) Projeto de Lei n.º 726/XVII/1.ª (CH) — Altera o regime indemnizatório aplicável ao excesso de legítima defesa perante condutas violentas ou gravemente ameaçadoras\n Relatora: Deputada Inês Sousa Real (PAN);\nb)  Proposta de Lei n.º 112/XVII/2 (GOV) — Altera o Decreto-Lei n.º 15/93, de 22 de janeiro, que aprova o regime jurídico aplicável ao tráfico e consumo de estupefacientes e substâncias psicotrópicas\n Relator: Deputado Pedro Delgado Alves (PS);\nc)  Projeto de Lei n.º 824/XVII/2.ª (JPP) — Estabelece o direito de opção entre a CPAS e o regime de Segurança Social dos trabalhadores independentes e altera o Regulamento da CPAS e Projeto de Lei n.º 842/XVII/2.ª (PAN) — Prevê a possibilidade dos advogados, solicitadores e agentes de execução optarem entre o regime contributivo da Segurança Social ou da CPAS e revoga a competência da Segurança Social na instauração de processos de execução por dívidas à CPAS\n Relator: Deputado Francisco José Martins (PSD);\nd) Projeto de Lei n.º 851/XVII/2.ª (PSD) — Inclui o Presidente da Associação Nacional de Assembleias Municipais na lista de precedências do Protocolo do Estado Português, alterando a Lei n.º 40/2006, de 25 de agosto\n Relator: Deputado Pedro Delgado Alves (PS);\n Discussão e votação na especialidade da Proposta de Lei n.º 87/XVII/1.ª (GOV) — Transpõe a Diretiva (UE) 2022/2381, relativa à melhoria do equilíbrio de género nos cargos dirigentes de empresas cotadas e a outras medidas conexas ; - PA1 – Proposta de alteração do GP do L ;\n Apreciação e votação dos pareceres sobre:\na) o sentido e alcance do artigo 102.º, n.º 4 do RAR na sequência de audições de titulares de administração local e outros, aprovadas na Comissão de Ambiente e Energia\nRelatora: Deputada Inês de Sousa Real (PAN);\nb) Relatório anual de Atividades 2025 da Provedoria de Justiça e o Relatório de 2025 do Mecanismo Nacional de Prevenção da Tortura \nRelatora: Deputada Vanessa Barata (CH)\n Apreciação e votação dos seguintes requerimentos:\na) apresentados pelo GP do CH , para audição da Ministra da Justiça e do Coordenador do Centro Nacional de Cibersegurança, sobre o ataque informático ao site da Plataforma Digital da Justiça e pelo GP do PS , para audição, com carácter de urgência, do Ministro da Presidência, da Ministra da Justiça, e do Coordenador do Centro Nacional de Cibersegurança sobre a vaga de ataques informáticos a sítios de internet de entidades públicas;\nb) apresentado pelo DURP do BE , para audição urgente da Ministra da Justiça sobre a decisão definitiva de exclusão de Rui Pinto do programa especial de segurança, sem nova avaliação de risco;\nc) apresentado pelo GP do L a solicitar a emissão de pareceres escritos a diversas entidades e personalidades, no âmbito da apreciação na especialidade do Projeto de Lei n.º 552/XVII/1.ª (L) — Introduz regras sobre o uso de inteligência artificial no âmbito de campanhas eleitorais .\n Admissão e distribuição de petições;\n Discussão e votação do relatório final da Petição n.º 129/XVII/1.ª — Contra a violência sobre as mulheres\n Relatora: Deputada Paula Santos (PCP);\n Anúncio de projetos de voto e discussão e votação, nos termos dos n.ºs 7, 8 e 10 do artigo 75.º do RAR, do seguinte Projeto de Voto:\na) 847/XVII/2 (IL) — De condenação da ocupação de um prédio na Rua dos Fanqueiros, em Lisboa ;\n Apreciação e votação das atas n.ºs 111 a 114/XVII/2.ª e extraordinárias n.ºs 6 e 7 (correspondentes às reuniões de 2 a 17 de dezembro de 2026);\n Outros assuntos.",
+   "orgao": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
+   "id_ar": 49034,
+   "chave": "ar-49034",
+   "dataLabel": "quarta, 6 jan",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "DACDP",
+    "DAPL"
+   ],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "«proposta de lei» (DAPL)",
+    "«diretiva» (DAPL)",
+    "presença de cliente com pedidos à UPE (Ministro da Presidência) → Imediato",
+    "comissão da área de cliente com pedidos à UPE (Ministro da Presidência; Secretário de Estado Adjunto da Presidência e Imigração) → Imediato"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx"
+    }
+   ],
+   "varrimento": "2027-01-06-49034-comiss-o-de-assuntos-constitucionais-direit",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Conferência de Líderes",
+   "data": "2027-01-06",
+   "hora": "10h30",
+   "interveniente": "",
+   "tipoLabel": "Conferência de Líderes · Reunião n.º 33 · Sala 7",
+   "resumo": "",
+   "ordemTrabalhos": "",
+   "orgao": "Conferência de Líderes",
+   "id_ar": 49031,
+   "chave": "ar-49031",
+   "dataLabel": "quarta, 6 jan",
+   "tipo": [
+    "Conferência de Líderes"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 26,
+    "n7": 4,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "2026-12-16 22:04",
+    "ultimas": [
+     {
+      "data": "2026-12-16",
+      "fonte": "Observador",
+      "titulo": "O primeiro dia de Bruno Nunes como deputado não-inscrito",
+      "url": "https://observador.pt/especiais/o-recurso-ao-tc-o-desejo-de-um-lugar-atras-do-cds-pp-e-o-abraco-do-psd-o-primeiro-dia-de-bruno-nunes-como-deputado-nao-inscrito/"
+     },
+     {
+      "data": "2026-12-16",
+      "fonte": "CNN Portugal",
+      "titulo": "Bruno Nunes recorre de lugar que lhe foi atribuído no plenário e conferência de líderes pode voltar ao tema",
+      "url": "https://cnnportugal.iol.pt/bruno-nunes/lugar-no-plenario/agencia-lusa-bruno-nunes-recorre-de-lugar-que-lhe-foi-atribuido-no-plenario-e-conferencia-de-lideres-pode-voltar-ao-tema/20261216/6b22ba490cf22114c912b543"
+     },
+     {
+      "data": "2026-12-16",
+      "fonte": "Observador",
+      "titulo": "16h. Bruno Nunes na primeira sessão plenária desde renúncia",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-16h-2446/"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-16 22:04",
+      "Observador",
+      "O primeiro dia de Bruno Nunes como deputado não-inscrito",
+      "https://observador.pt/especiais/o-recurso-ao-tc-o-desejo-de-um-lugar-atras-do-cds-pp-e-o-abraco-do-psd-o-primeiro-dia-de-bruno-nunes-como-deputado-nao-inscrito/"
+     ],
+     [
+      "2026-12-16 18:32",
+      "CNN Portugal",
+      "Bruno Nunes recorre de lugar que lhe foi atribuído no plenário e conferência de líderes pode voltar ao tema",
+      "https://cnnportugal.iol.pt/bruno-nunes/lugar-no-plenario/agencia-lusa-bruno-nunes-recorre-de-lugar-que-lhe-foi-atribuido-no-plenario-e-conferencia-de-lideres-pode-voltar-ao-tema/20261216/6b22ba490cf22114c912b543"
+     ],
+     [
+      "2026-12-16 15:15",
+      "Observador",
+      "16h. Bruno Nunes na primeira sessão plenária desde renúncia",
+      "https://observador.pt/programas/noticiario/as-noticias-das-16h-2446/"
+     ],
+     [
+      "2026-12-16 14:24",
+      "TSF",
+      "Chega queria Bruno Nunes sentado entre PS e PSD, mas Conferência de Líderes não deixou",
+      "https://www.tsf.pt/politica/artigo/chega-queria-bruno-nunes-sentado-entre-ps-e-psd-mas-conferenca-de-lideres-nao-deixou/18159518"
+     ],
+     [
+      "2026-12-03 14:39",
+      "ECO",
+      "Governo fala em “trapalhada incompetente contra Constituição”. Medidas “saem da função parlamentar”",
+      "https://eco.sapo.pt/2026/12/03/parlamento-debate-recusa-do-governo-em-aplicar-medidas-aprovadas-no-oe2027-siga-aqui/"
+     ],
+     [
+      "2026-11-26 18:39",
+      "Jornal Económico",
+      "OE2027: Debate de urgência do Chega sobre posição de Montenegro marcado para a próxima quinta-feira",
+      "https://jornaleconomico.sapo.pt/noticias/oe2027-debate-de-urgencia-do-chega-sobre-posicao-de-montenegro-marcado-para-a-proxima-quinta-feira/"
+     ],
+     [
+      "2026-11-26 16:41",
+      "RTP Notícias",
+      "Medidas da oposição. Recusa de Montenegro leva oposição a reacender discussão do Orçamento",
+      "https://www.rtp.pt/noticias/politica/medidas-da-oposicao-recusa-de-montenegro-leva-oposicao-a-reacender-discussao-do-orcamento_e1781811"
+     ],
+     [
+      "2026-11-26 15:26",
+      "Público",
+      "OE2027: Aguiar-Branco convoca conferência de líderes para hoje, Chega pede debate de urgência",
+      "https://www.publico.pt/2026/11/26/politica/noticia/oe2027-aguiarbranco-convoca-conferencia-lideres-hoje-chega-pede-debate-urgencia-2196388"
+     ],
+     [
+      "2026-11-26 14:52",
+      "Observador",
+      "Aguiar-Branco convoca conferência de líderes",
+      "https://observador.pt/2026/11/26/oe2027-aguiar-branco-convoca-conferencia-de-lideres-para-esta-quinta-feira/"
+     ],
+     [
+      "2026-11-26 14:37",
+      "RTP Notícias",
+      "14h Aguiar-Branco convoca conferência de líderes extraordinária",
+      "https://www.rtp.pt/noticias/noticiario-antena1/14h-aguiar-branco-convoca-conferencia-de-lideres-extraordinaria_a1_1781821"
+     ],
+     [
+      "2026-11-26 14:27",
+      "Observador",
+      "Livre pede conferência de líderes \"exclusiva e urgente\"",
+      "https://observador.pt/2026/11/26/livre-pede-conferencia-de-lideres-urgente-e-apela-a-lealdade-institucional-entre-o-executivo-e-a-ar/"
+     ],
+     [
+      "2026-11-26 14:14",
+      "Jornal de Negócios",
+      "OE 2027: Aguiar-Branco convoca conferência de líderes para esta tarde",
+      "https://www.jornaldenegocios.pt/economia/politica/detalhe/oe-2027-aguiar-branco-convoca-conferencia-de-lideres-para-esta-tarde"
+     ],
+     [
+      "2026-11-26 13:55",
+      "CNN Portugal",
+      "Conferência de líderes: Aguiar-Branco convoca reunião extraordinária sobre cumprimento de normas do Orçamento do Estado",
+      "https://cnnportugal.iol.pt/jose-pedro-aguiar-branco/conferencia-de-lideres/aguiar-branco-convoca-reuniao-extraordinaria-sobre-cumprimento-do-orcamento-do-estado/20261126/6b083a440cf2c0fc744b7b2c"
+     ],
+     [
+      "2026-11-26 13:53",
+      "Diário de Notícias",
+      "OE2027: Aguiar-Branco convoca conferência de líderes para esta tarde",
+      "https://www.dn.pt/pol%C3%ADtica/oe2027-aguiar-branco-convoca-conferncia-de-lderes-para-esta-tarde"
+     ],
+     [
+      "2026-11-26 13:52",
+      "RTP Notícias",
+      "Normas orçamentais. Aguiar-Branco convoca conferência de líderes",
+      "https://www.rtp.pt/noticias/politica/normas-orcamentais-aguiar-branco-convoca-conferencia-de-lideres_n1781805"
+     ],
+     [
+      "2026-11-26 13:48",
+      "TSF",
+      "Livre pede conferência de líderes urgente. Aguiar-Branco convoca-a para esta quinta-feira",
+      "https://www.tsf.pt/amp/18152535/livre-pede-conferencia-de-lideres-urgente-aguiar-branco-convoca-a-para-esta-quinta-feira"
+     ],
+     [
+      "2026-11-26 13:17",
+      "Diário de Notícias",
+      "Livre pede conferência de líderes urgente e fala em “quebra do regular funcionamento das instituições”",
+      "https://www.dn.pt/pol%C3%ADtica/livre-pede-conferncia-de-lderes-urgente-e-fala-em-quebra-do-regular-funcionamento-das-instituies"
+     ],
+     [
+      "2026-11-26 13:01",
+      "CNN Portugal",
+      "Livre pede conferência de líderes urgente e fala em \"quebra do regular funcionamento das instituições\"",
+      "https://cnnportugal.iol.pt/livre/conferencia-de-lideres/livre-pede-conferencia-de-lideres-urgente-e-fala-em-quebra-do-regular-funcionamento-das-instituicoes/20261126/6b082dc20cf22114c9129059"
+     ],
+     [
+      "2026-11-26 12:54",
+      "Correio da Manhã",
+      "Aguiar-Branco convoca conferência de líderes para hoje",
+      "https://www.cmjornal.pt/politica/amp/aguiar-branco-convoca-conferencia-de-lideres-para-hoje"
+     ],
+     [
+      "2026-11-26 12:46",
+      "Renascença",
+      "OE2027. Aguiar-Branco convoca conferência de líderes para esta quinta-feira",
+      "https://rr.pt/noticia/politica/2026/11/26/oe2027-aguiar-branco-convoca-conferencia-de-lideres-para-esta-quinta-feira/495221/"
+     ],
+     [
+      "2026-11-26 12:38",
+      "Executive Digest",
+      "OE2027: Aguiar-Branco convoca conferência de líderes para hoje",
+      "https://executivedigest.sapo.pt/oe2027-aguiar-branco-convoca-conferencia-de-lideres-para-hoje/"
+     ],
+     [
+      "2026-11-18 20:07",
+      "Observador",
+      "Eleições para fiscalização das \"secretas\" a 18 de dezembro",
+      "https://observador.pt/2026/11/18/parlamento-marca-para-18-de-dezembro-eleicoes-do-cfsirp-e-da-lusa-apos-dois-adiamentos-na-sessao-legislativa/"
+     ],
+     [
+      "2026-11-18 18:37",
+      "Observador",
+      "Debate quinzenal pós-OE com Montenegro a 10 de dezembro",
+      "https://observador.pt/2026/11/18/montenegro-tem-o-seu-primeiro-debate-quinzenal-pos-orcamento-a-10-de-dezembro/"
+     ],
+     [
+      "2026-11-18 18:04",
+      "Açoriano Oriental",
+      "Montenegro tem o seu primeiro debate quinzenal pós-Orçamento a 10 de dezembro",
+      "https://www.acorianooriental.pt/noticia/montenegro-tem-o-seu-primeiro-debate-quinzenal-pos-orcamento-a-10-de-dezembro-382185"
+     ],
+     [
+      "2026-11-01 15:50",
+      "Observador",
+      "PCP quer debate de urgência no Parlamento sobre cargas",
+      "https://observador.pt/2026/11/01/pcp-aponta-governo-como-o-maior-fator-de-instabilidade-no-pais-e-quer-debate-de-urgencia-no-parlamento/"
+     ],
+     [
+      "2026-10-22 07:54",
+      "Observador",
+      "Rita Matias propõe criação de sala de amamentação na AR",
+      "https://observador.pt/2026/10/22/rita-matias-propoe-criacao-de-sala-de-amamentacao-no-parlamento/"
+     ]
+    ]
+   }
+  },
+  {
+   "tema": "Comissão de Defesa Nacional",
+   "data": "2027-01-06",
+   "hora": "11h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Defesa Nacional · Reunião n.º 55",
+   "resumo": "1 – Discussão e votação do relatório sobre a Proposta de Resolução n.º 22/XVII/2.ª (GOV) – Aprova as Grandes Opções do Conceito Estratégico de Defesa Nacional;\n (Relator a designar pelo GP do PS)\n 2 – Discussão e votação do requerimento, apresentado pelo Grupo Parlamentar do CH, para emissão urgente",
+   "ordemTrabalhos": "1 – Discussão e votação do relatório sobre a Proposta de Resolução n.º 22/XVII/2.ª (GOV) – Aprova as Grandes Opções do Conceito Estratégico de Defesa Nacional;\n (Relator a designar pelo GP do PS)\n 2 – Discussão e votação do requerimento, apresentado pelo Grupo Parlamentar do CH, para emissão urgente de pareceres sobre as Grandes Opções do Conceito Estratégico de Defesa Nacional;\n 3 – Deliberação sobre a admissibilidade da Petição n.º 282/XVII/2.ª - «Garantia de solução habitacional e cumprimento do Princípio da Igualdade na gestão do património do IASFA»;\n 4 - Apreciação e votação das atas n. os 53 e 54/XVII/2.ª, correspondentes às reuniões de 15 e 17 de dezembro de 2026;\n 5 – Outros assuntos.",
+   "orgao": "Comissão de Defesa Nacional",
+   "id_ar": 49042,
+   "chave": "ar-49042",
+   "dataLabel": "quarta, 6 jan",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/3CDN/Paginas/default.aspx"
+    }
+   ],
+   "cobertura": {
+    "n": 20,
+    "n7": 4,
+    "n7ant": 3,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "2026-12-15 22:39",
+    "ultimas": [
+     {
+      "data": "2026-12-15",
+      "fonte": "Observador",
+      "titulo": "Defesa Nacional aprova forças destacadas para 2027",
+      "url": "https://observador.pt/2026/12/15/conselho-superior-de-defesa-nacional-aprova-forcas-destacadas-para-2027-e-debate-novo-conceito-estrategico/"
+     },
+     {
+      "data": "2026-12-15",
+      "fonte": "Público",
+      "titulo": "Conselho Superior de Defesa debateu conceito estratégico e missões no exterior em 2027",
+      "url": "https://www.publico.pt/2026/12/15/politica/noticia/conselho-superior-defesa-debateu-conceito-estrategico-missoes-exterior-2027-2198441?ref=politica"
+     },
+     {
+      "data": "2026-12-12",
+      "fonte": "Observador",
+      "titulo": "Governo quer reforço da NATO e Defesa preparada para a IA",
+      "url": "https://observador.pt/2026/12/12/governo-quer-reforco-do-pilar-europeu-da-nato-e-forcas-armadas-preparadas-para-era-da-ia/"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-15 22:39",
+      "Observador",
+      "Defesa Nacional aprova forças destacadas para 2027",
+      "https://observador.pt/2026/12/15/conselho-superior-de-defesa-nacional-aprova-forcas-destacadas-para-2027-e-debate-novo-conceito-estrategico/"
+     ],
+     [
+      "2026-12-15 20:22",
+      "Público",
+      "Conselho Superior de Defesa debateu conceito estratégico e missões no exterior em 2027",
+      "https://www.publico.pt/2026/12/15/politica/noticia/conselho-superior-defesa-debateu-conceito-estrategico-missoes-exterior-2027-2198441?ref=politica"
+     ],
+     [
+      "2026-12-12 00:21",
+      "Observador",
+      "Governo quer reforço da NATO e Defesa preparada para a IA",
+      "https://observador.pt/2026/12/12/governo-quer-reforco-do-pilar-europeu-da-nato-e-forcas-armadas-preparadas-para-era-da-ia/"
+     ],
+     [
+      "2026-12-12 00:05",
+      "Expresso",
+      "Governo propõe revisão do Conceito Estratégico de Defesa Nacional e pretende integrar IA nas Forças Armadas",
+      "https://expresso.pt/defesa-nacional/2026-12-12-governo-propoe-revisao-do-conceito-estrategico-de-defesa-nacional-e-pretende-integrar-ia-nas-forcas-armadas-c3930ec1"
+     ],
+     [
+      "2026-12-11 21:10",
+      "Diário de Notícias",
+      "Governo entrega no Parlamento proposta que inicia revisão do Conceito Estratégico de Defesa Nacional",
+      "https://www.dn.pt/pol%C3%ADtica/governo-entrega-no-parlamento-proposta-que-inicia-reviso-do-conceito-estratgico-de-defesa-nacional"
+     ],
+     [
+      "2026-12-11 21:10",
+      "Dinheiro Vivo",
+      "Governo entrega no Parlamento proposta que inicia revisão do Conceito Estratégico de Defesa Nacional",
+      "https://www.dn.pt/pol%C3%ADtica/governo-entrega-no-parlamento-proposta-que-inicia-reviso-do-conceito-estratgico-de-defesa-nacional"
+     ],
+     [
+      "2026-12-11 19:28",
+      "Jornal Económico",
+      "Governo inicia revisão do Conceito Estratégico de Defesa Nacional",
+      "https://jornaleconomico.sapo.pt/noticias/governo-inicia-revisao-do-conceito-estrategico-de-defesa-nacional/"
+     ],
+     [
+      "2026-12-04 18:53",
+      "ECO",
+      "IA à solta, trancas de criptografia pós-quântica na Defesa",
+      "https://eco.sapo.pt/opiniao/ia-a-solta-trancas-de-criptografia-pos-quantica-na-defesa/"
+     ],
+     [
+      "2026-12-04 01:17",
+      "Observador",
+      "2h. Governo garante que Conceito Estratégico de Defesa Nacional não compromete contas públicas",
+      "https://observador.pt/programas/noticiario/as-noticias-das-2h-2487/"
+     ],
+     [
+      "2026-12-03 23:18",
+      "Observador",
+      "23h. PS quer evitar cenário de Espanha em Portugal",
+      "https://observador.pt/programas/noticiario/as-noticias-das-23h-2221/"
+     ],
+     [
+      "2026-12-03 19:16",
+      "Público",
+      "União Europeia terá papel reforçado no novo Conceito Estratégico de Defesa Nacional",
+      "https://www.publico.pt/2026/12/03/politica/noticia/uniao-europeia-tera-papel-reforcado-novo-conceito-estrategico-defesa-nacional-2197161"
+     ],
+     [
+      "2026-12-03 18:33",
+      "Expresso",
+      "Governo aprova opções para Conceito Estratégico de Defesa Nacional com foco no ciberespaço e no pilar europeu",
+      "https://expresso.pt/defesa-nacional/2026-12-03-governo-aprova-opcoes-para-conceito-estrategico-de-defesa-nacional-com-foco-no-ciberespaco-e-no-pilar-europeu-48b3d6be"
+     ],
+     [
+      "2026-12-03 18:18",
+      "Observador",
+      "18h. Governo aprova novo Conceito Estratégico de Defesa",
+      "https://observador.pt/programas/noticiario/as-noticias-das-18h-2204/"
+     ],
+     [
+      "2026-12-03 18:01",
+      "ECO",
+      "Governo aprova proposta para Conselho Estratégico de Defesa Nacional",
+      "https://eco.sapo.pt/2026/12/03/governo-aprova-proposta-para-conselho-estrategico-de-defesa-nacional/"
+     ],
+     [
+      "2026-12-03 17:47",
+      "Observador",
+      "Defesa Nacional tem nova estratégia após 13 anos",
+      "https://observador.pt/2026/12/03/governo-aprova-proposta-de-novo-conceito-estrategico-de-defesa-nacional-que-nao-era-revisto-ha-13-anos/"
+     ],
+     [
+      "2026-12-03 17:16",
+      "Diário de Notícias",
+      "Conselho de Ministros. Governo aprova grandes opções de novo conceito estratégico de defesa nacional",
+      "https://www.dn.pt/pol%C3%ADtica/conselho-de-ministros-governo-assegura-financiamento-do-pt-2030-para-projetos-que-saram-do-prr"
+     ],
+     [
+      "2026-12-03 17:06",
+      "Notícias ao Minuto",
+      "Aprovada proposta de grandes opções do Conceito Estratégico de Defesa",
+      "https://www.noticiasaominuto.com/pais/3094102/governo-aprova-proposta-de-grandes-opcoes-de-novo-conceito-estrategico-de-defesa-nacional-c-audio-e-video#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-12-03 16:47",
+      "Observador",
+      "Governo aprova proposta de novo Conceito Estratégico de Defesa Nacional, que não era revisto há 13 anos",
+      "https://observador.pt/2026/12/03/governo-aprova-proposta-de-novo-conceito-estrategico-de-defesa-nacional-que-nao-era-revisto-ha-13-anos/"
+     ],
+     [
+      "2026-11-30 17:44",
+      "Diário de Notícias",
+      "Duque de Bragança assinala 1.º de Dezembro com apelo a \"a reflexão sobre um Conceito Estratégico Nacional\"",
+      "https://www.dn.pt/sociedade/duque-de-bragana-assinala-1-de-dezembro-com-apelo-a-a-reflexo-sobre-um-conceito-estratgico-nacional"
+     ],
+     [
+      "2026-11-04 19:20",
+      "Público",
+      "A novidade no Orçamento do Estado para a Defesa é não haver novidade",
+      "https://www.publico.pt/2026/11/04/opiniao/opiniao/novidade-orcamento-estado-defesa-nao-haver-novidade-2193809"
+     ]
+    ]
+   }
+  },
+  {
+   "tema": "Plenário — 15:00 Fixação da Ordem do Dia, requerida pelo BE, de iniciativas a apresentar, sobre “ Preço certo é o que ca",
+   "data": "2027-01-06",
+   "hora": "15h00",
+   "interveniente": "",
+   "tipoLabel": "Plenário · Reunião n.º 32 · Plenário",
+   "resumo": "ORDEM DO DIA \n 15:00 \n Fixação da Ordem do Dia, requerida pelo BE, de iniciativas a apresentar, sobre “ Preço certo é o que cabe no salário: medidas para controlar a crise do custo de vida ”.\n Tempos \n GOV \n 26 m \n PSD \n 26 m \n CH \n 22 m \n PS \n 21 m \n IL \n 10 m \n L \n 8 m \n PCP \n 6 m \n CDS-PP \n 5 m \n",
+   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n Fixação da Ordem do Dia, requerida pelo BE, de iniciativas a apresentar, sobre “ Preço certo é o que cabe no salário: medidas para controlar a crise do custo de vida ”.\n Tempos \n GOV \n 26 m \n PSD \n 26 m \n CH \n 22 m \n PS \n 21 m \n IL \n 10 m \n L \n 8 m \n PCP \n 6 m \n CDS-PP \n 5 m \n BE* ** *** \n 26 m \n PAN \n 2 m \n JPP \n 2 m \n Total \n 154 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e) ]. \n *** No caso de agendamento potestativo, o proponente dispõe do mesmo tempo do maior GP [artigo 145.º, n.º 2, alínea f ) ]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.",
+   "orgao": "Plenário",
+   "id_ar": 49025,
+   "chave": "ar-49025",
+   "dataLabel": "quarta, 6 jan",
+   "tipo": [
+    "Plenário"
+   ],
+   "uo": [
+    "DACDP"
+   ],
+   "pertinencia": "Vigilância",
+   "criterio": [
+    "presença de membro do Governo → Vigilância"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Audiências do Grupo Parlamentar do PS",
+   "data": "2027-01-07",
+   "hora": "10h30",
+   "interveniente": "",
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "10h30 - Juliet Cristino",
+   "ordemTrabalhos": "10h30 - Juliet Cristino",
+   "orgao": "Audiências do Grupo Parlamentar do PS",
+   "id_ar": 48893,
+   "chave": "ar-48893",
+   "dataLabel": "quinta, 7 jan",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Subcomissão para a Igualdade e Não Discriminação",
+   "data": "2027-01-07",
+   "hora": "14h00",
+   "interveniente": "",
+   "tipoLabel": "Subcomissão · Reunião n.º 17",
+   "resumo": "Discussão e votação indiciárias, na especialidade, das iniciativas legislativas relativas à violência doméstica, em sede de Subcomissão;\n Outros assuntos.",
+   "ordemTrabalhos": "Discussão e votação indiciárias, na especialidade, das iniciativas legislativas relativas à violência doméstica, em sede de Subcomissão;\n Outros assuntos.",
+   "orgao": "Subcomissão para a Igualdade e Não Discriminação",
+   "id_ar": 48931,
+   "chave": "ar-48931",
+   "dataLabel": "quinta, 7 jan",
+   "tipo": [
+    "Subcomissão"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Plenário — 15:00 Declarações Políticas",
+   "data": "2027-01-07",
+   "hora": "15h00",
+   "interveniente": "",
+   "tipoLabel": "Plenário · Reunião n.º 33 · Plenário",
+   "resumo": "ORDEM DO DIA \n 15:00 \n Declarações Políticas",
+   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n Declarações Políticas",
+   "orgao": "Plenário",
+   "id_ar": 49024,
+   "chave": "ar-49024",
+   "dataLabel": "quinta, 7 jan",
+   "tipo": [
+    "Plenário"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 2,
+    "n7": 2,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "2026-12-15 22:56",
+    "ultimas": [
+     {
+      "data": "2026-12-15",
+      "fonte": "Observador",
+      "titulo": "\"Devemos deixar que sejam os políticos a fazer as declarações políticas\". Witkoff e Kushner recusam dizer se a Ucrânia foi invadida",
+      "url": "https://observador.pt/2026/12/15/devemos-deixar-que-sejam-os-politicos-a-fazer-as-declaracoes-politicas-witkoff-e-kushner-recusam-dizer-se-a-ucrania-foi-invadida/"
+     },
+     {
+      "data": "2026-12-14",
+      "fonte": "Açoriano Oriental",
+      "titulo": "Deputados não inscritos continuam no Parlamento mas perdem palco e “voz”",
+      "url": "https://www.acorianooriental.pt/noticia/deputados-nao-inscritos-continuam-no-parlamento-mas-perdem-palco-e-voz-382919"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-15 22:56",
+      "Observador",
+      "\"Devemos deixar que sejam os políticos a fazer as declarações políticas\". Witkoff e Kushner recusam dizer se a Ucrânia foi invadida",
+      "https://observador.pt/2026/12/15/devemos-deixar-que-sejam-os-politicos-a-fazer-as-declaracoes-politicas-witkoff-e-kushner-recusam-dizer-se-a-ucrania-foi-invadida/"
+     ],
+     [
+      "2026-12-14 18:13",
+      "Açoriano Oriental",
+      "Deputados não inscritos continuam no Parlamento mas perdem palco e “voz”",
+      "https://www.acorianooriental.pt/noticia/deputados-nao-inscritos-continuam-no-parlamento-mas-perdem-palco-e-voz-382919"
+     ]
+    ]
+   }
+  },
+  {
+   "tema": "Plenário — 10:00",
+   "data": "2027-01-08",
+   "hora": "10h00",
+   "interveniente": "",
+   "tipoLabel": "Plenário · Reunião n.º 34 · Plenário",
+   "resumo": "ORDEM DO DIA  \n 10:00 \n 1 - Proposta de Lei n.º 113/XVII/2.ª (Governo) \n Aprova o regime aplicável às entidades licenciadas na Zona Franca da Madeira a partir de 1 de janeiro de 2027, procedendo à alteração do Estatuto dos Benefícios Fiscais\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m ",
+   "ordemTrabalhos": "ORDEM DO DIA  \n 10:00 \n 1 - Proposta de Lei n.º 113/XVII/2.ª (Governo) \n Aprova o regime aplicável às entidades licenciadas na Zona Franca da Madeira a partir de 1 de janeiro de 2027, procedendo à alteração do Estatuto dos Benefícios Fiscais\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 2 -  Proposta de Lei n.º 107/XVII/2.ª (Governo) \n Autoriza o Governo a aprovar o regime jurídico da interoperabilidade de dados e documentos para a administração pública\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 3 -  Proposta de Lei n.º 88/XVII/1.ª (Governo) \n Autoriza o Governo a alterar a Lei das Comunicações Eletrónicas\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 4 -  Proposta de Resolução n.º 22/XVII/2.ª (Governo) \n Aprova as Grandes Opções do Conceito Estratégico de Defesa Nacional\n Tempos \n GOV* ** \n 10 m \n PSD \n 10 m \n CH \n 8 m 30 \n PS \n 8 m 30 \n IL \n 6 m \n L \n 5 m \n PCP \n 3 m 30 \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 57 m 30 \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n *** No caso de agendamento potestativo, o proponente dispõe do mesmo tempo do maior GP [artigo 145.º, n.º 2, alínea f)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 5- Votações regimentais",
+   "orgao": "Plenário",
+   "id_ar": 49026,
+   "chave": "ar-49026",
+   "dataLabel": "sexta, 8 jan",
+   "tipo": [
+    "Plenário"
+   ],
+   "uo": [
+    "DAPL"
+   ],
+   "pertinencia": "Registo",
+   "criterio": [
+    "«proposta de lei» (DAPL)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Conferência dos Presidentes das Comissões Parlamentares",
+   "data": "2027-01-13",
+   "hora": "10h30",
+   "interveniente": "",
+   "tipoLabel": "Conferência dos Presidentes das Comissões Parlamentares · Reunião n.º 3 · Sala 7",
+   "resumo": "",
+   "ordemTrabalhos": "",
+   "orgao": "Conferência dos Presidentes das Comissões Parlamentares",
+   "id_ar": 49041,
+   "chave": "ar-49041",
+   "dataLabel": "quarta, 13 jan",
+   "tipo": [
+    "Conferência dos Presidentes das Comissões Parlamentares"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 1,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "2026-11-05 18:37",
+    "ultimas": [
+     {
+      "data": "2026-11-05",
+      "fonte": "Açoriano Oriental",
+      "titulo": "Declaração final de conferência das RUP acolhe reivindicações açorianas",
+      "url": "https://www.acorianooriental.pt/noticia/declaracao-final-de-conferencia-das-rup-acolhe-reivindicacoes-acorianas-381801"
+     }
+    ],
+    "todas": [
+     [
+      "2026-11-05 18:37",
+      "Açoriano Oriental",
+      "Declaração final de conferência das RUP acolhe reivindicações açorianas",
+      "https://www.acorianooriental.pt/noticia/declaracao-final-de-conferencia-das-rup-acolhe-reivindicacoes-acorianas-381801"
+     ]
+    ]
+   }
+  },
+  {
+   "tema": "Plenário — 15:00 Debate com o Primeiro-Ministro Debate com o Primeiro-Ministro [alínea b) do n.º 2 do art.º 224.º-A do R",
+   "data": "2027-01-13",
+   "hora": "15h00",
+   "interveniente": "",
+   "tipoLabel": "Plenário · Reunião n.º 35 · Plenário",
+   "resumo": "ORDEM DO DIA \n 15:00 \n Debate com o Primeiro-Ministro \n Debate com o Primeiro-Ministro \n [alínea b) do n.º 2 do art.º 224.º-A do Regimento: pergunta inicial de partido]\n Perguntas dos Partidos \n Respostas do PM \n Total Ronda \n PSD \n 12 m 30 \n 12 m 30 \n 25 m \n CH \n 10 m \n 10 m \n 20 m \n PS \n 9 m 30 \n ",
+   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n Debate com o Primeiro-Ministro \n Debate com o Primeiro-Ministro \n [alínea b) do n.º 2 do art.º 224.º-A do Regimento: pergunta inicial de partido]\n Perguntas dos Partidos \n Respostas do PM \n Total Ronda \n PSD \n 12 m 30 \n 12 m 30 \n 25 m \n CH \n 10 m \n 10 m \n 20 m \n PS \n 9 m 30 \n 9 m 30 \n 19 m \n IL \n 6 m \n 6 m \n 12 m \n L \n 5 m \n 5 m \n 10 m \n PCP \n 4 m \n 4 m \n 8 m \n CDS-PP* \n 3 m 30 \n 3 m 30 \n 7 m \n BE \n 2 m \n 2 m \n 4 m \n PAN \n 2 m \n 2 m \n 4 m \n JPP \n 2 m \n 2 m \n 4 m \n     Total \n 113 m \n Notas: \n * Abertura do debate pela pergunta deste partido (alternância prevista no n.º 7 do artigo 224.º-A). Seguem-se os restantes partidos, ordem decrescente de representatividade.\n Cada GP e os DURP dispõem de um tempo global para efetuar as suas perguntas, podendo dividi-lo nos termos do n.º 3 do artigo 224.º-A, através de um ou mais Deputados, numa única ronda. \n Cada pergunta é seguida, de imediato, pela resposta do Governo.\n Não há cedência de tempos ao Governo (Súmula CL 8/XVI), exceto do partido que está a colocar perguntas, nessa ronda.",
+   "orgao": "Plenário",
+   "id_ar": 49028,
+   "chave": "ar-49028",
+   "dataLabel": "quarta, 13 jan",
+   "tipo": [
+    "Plenário"
+   ],
+   "uo": [
+    "DACDP"
+   ],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "Plenário: «debate com o primeiro-ministro» → Imediato"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "varrimento": "2027-01-13-49028-plen-rio-15-00-debate-com-o-primeiro-minist",
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Plenário — 14:30",
+   "data": "2027-01-14",
+   "hora": "14h30",
+   "interveniente": "",
+   "tipoLabel": "Plenário · Reunião n.º 36 · Plenário",
+   "resumo": "ORDEM DO DIA \n 14:30 \n 1 -  Projeto de Lei n.º 532/XVII/1.ª (CH) \n Reforço dos critérios de prioridade na admissão às creches abrangidas por financiamento público\n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH* ** \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n ",
+   "ordemTrabalhos": "ORDEM DO DIA \n 14:30 \n 1 -  Projeto de Lei n.º 532/XVII/1.ª (CH) \n Reforço dos critérios de prioridade na admissão às creches abrangidas por financiamento público\n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH* ** \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 2 -  Apreciação Parlamentar n.º 20/XVII/2.ª (PS) \n Decreto-Lei n.º 210/2026, de 3 de novembro, que estabelece o regime jurídico do Sistema Nacional de Ciência, Tecnologia e Inovação\n DEBATE \n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS* \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n ENCERRAMENTO \n PS \n 2 m \n GOV \n 2 m \n Total \n 41 m \n Notas: \n * Os autores das apreciações parlamentares dispõem de mais 1 minuto cada.\n A primeira intervenção é do autor do agendamento, a que se seguem intervenções ou pedidos de esclarecimento por ordem de inscrição.\n 3 -  Projeto de Lei n.º 714/XVII/1.ª (IL) \n Reforma da Lei de Bases da Proteção Civil\n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL* ** \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 4 -  Projeto de Lei n.º 748/XVII/2.ª (L) \n Determina a obrigatoriedade da inclusão de advertências sobre o potencial de adição em todos os jogos e apostas\n Projeto de Lei n.º 752/XVII/2.ª (L) \n Regula a publicidade e patrocínio a jogos e apostas, alterando o Código da Publicidade\n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L* ** \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 5 -  Projeto de Lei n.º 2/XVII/1.ª (PCP) \n Valorização dos profissionais de Saúde\n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP* ** \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 6 -  Projeto de Resolução n.º 1409/XVII/2.ª (CDS-PP) \n Recomenda ao Governo a avaliação dos impostos, taxas e tarifas pagos pelas famílias e da sua evolução em função da dimensão do agregado familiar, para reforçar a justiça tributária das famílias com mais filhos\n Tempos \n GOV \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP* ** \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.",
+   "orgao": "Plenário",
+   "id_ar": 49032,
+   "chave": "ar-49032",
+   "dataLabel": "quinta, 14 jan",
+   "tipo": [
+    "Plenário"
+   ],
+   "uo": [
+    "DACDP"
+   ],
+   "pertinencia": "Vigilância",
+   "criterio": [
+    "presença de membro do Governo → Vigilância"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  },
+  {
+   "tema": "Plenário — 10:00",
+   "data": "2027-01-15",
+   "hora": "10h00",
+   "interveniente": "",
+   "tipoLabel": "Plenário · Reunião n.º 37 · Plenário",
+   "resumo": "ORDEM DO DIA  \n 10:00 \n 1 - Eleições para Entidades Externas \n 2 - Debate setorial com a presença da Ministra Justiça \n Debate setorial com os ministros \n (ao abrigo do artigo 224.º-B do Regimento)\n Intervenção inicial do Ministro \n 10 m     \n Perguntas dos Partidos \n Respostas do Ministro \n Total R",
+   "ordemTrabalhos": "ORDEM DO DIA  \n 10:00 \n 1 - Eleições para Entidades Externas \n 2 - Debate setorial com a presença da Ministra Justiça \n Debate setorial com os ministros \n (ao abrigo do artigo 224.º-B do Regimento)\n Intervenção inicial do Ministro \n 10 m     \n Perguntas dos Partidos \n Respostas do Ministro \n Total Ronda \n PSD  \n 12 m 30 \n 12 m 30 \n 25 m \n CH \n 10 m \n 10 m \n 20 m \n PS \n 9 m 30 \n 9 m 30 \n 19 m \n IL \n 6 m \n 6 m \n 12 m \n L \n 5 m \n 5 m \n 10 m \n PCP \n 4 m \n 4 m \n 8 m \n CDS-PP \n 3 m 30 \n 3 m 30 \n 7 m \n BE \n 2 m \n 2 m \n 4 m \n PAN* \n 2 m \n 2 m \n 4 m \n JPP \n 2 m \n 2 m \n 4 m \n    Total \n 123 m \n Notas: \n *Abertura da fase de debate pela pergunta deste partido (alternância prevista no n.º 7 do artigo 224.º-B). Seguem-se os restantes partidos, ordem decrescente de representatividade. \n Cada GP e os DURP dispõem de um tempo global para efetuar as suas perguntas, podendo dividi-lo nos termos do n.º 3 do artigo 224.º-B, através de um ou mais Deputados. \n Cada pergunta é seguida, de imediato, pela resposta do Governo. \n Não há cedência de tempos ao Governo (Súmula CL 8/XVI), exceto do partido que está a colocar perguntas, nessa ronda. \n 3 - Votações Regimentais",
+   "orgao": "Plenário",
+   "id_ar": 49033,
+   "chave": "ar-49033",
+   "dataLabel": "sexta, 15 jan",
+   "tipo": [
+    "Plenário"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   }
+  }
+ ],
+ "calendarizacao": [],
+ "edicao": {
+  "numero": 10,
+  "ano": 2026,
+  "semana": "21 a 27 de dezembro de 2026",
+  "inicio": "2026-12-21",
+  "fim": "2026-12-27",
+  "fecho": "2026-12-18",
+  "fechoLabel": "18 de dezembro de 2026",
+  "alteracoes": [],
+  "atualizado": "2026-12-18T13:47+00:00",
+  "atualizadoLabel": "18 de dezembro, 13h47"
+ },
+ "fichas": {
+  "2027-01-06-49034-comiss-o-de-assuntos-constitucionais-direit": {
+   "titulo": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
+   "meta": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 115 · quarta, 6 jan, 10h00",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [],
+   "amostra": {
+    "analisadas": 0,
+    "encontradas": 0
+   },
+   "base": {
+    "ultima": "",
+    "em": "2026-12-17"
+   },
+   "novas": 0,
+   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
+  },
+  "2027-01-13-49028-plen-rio-15-00-debate-com-o-primeiro-minist": {
+   "titulo": "Plenário — 15:00 Debate com o Primeiro-Ministro Debate com o Primeiro-Ministro [alínea b) do n.º 2 do art.º 224.º-A do R",
+   "meta": "Plenário · Reunião n.º 35 · Plenário · quarta, 13 jan, 15h00",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [],
+   "amostra": {
+    "analisadas": 0,
+    "encontradas": 0
+   },
+   "base": {
+    "ultima": "",
+    "em": "2026-12-16"
+   },
+   "novas": 0,
+   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
+  }
+ },
+ "destaques": [],
+ "agenda": [
+  {
+   "tema": "Grupo de Trabalho - Registo de Interesses",
+   "data": "2026-12-22",
+   "hora": "14h00",
+   "interveniente": "",
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 16",
+   "resumo": "1 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado Pedro Delgado Alves (PS);\n 2 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado José ",
+   "ordemTrabalhos": "1 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado Pedro Delgado Alves (PS);\n 2 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado José Barreira Soares (CH);\n 3 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado Hugo Carneiro (PSD);\n 4 – Avaliação inicial dos elementos do registo de interesses das Declarações Únicas de Rendimento, Património e Interesses;\n 5 – Outros assuntos.",
+   "orgao": "Grupo de Trabalho - Registo de Interesses",
+   "id_ar": 49023,
+   "chave": "ar-49023",
+   "dataLabel": "terça, 22 dez",
+   "tipo": [
+    "Grupo de Trabalho"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 1,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "2026-11-05 17:10",
+    "ultimas": [
+     {
+      "data": "2026-11-05",
+      "fonte": "TSF",
+      "titulo": "Lei do lóbi: como vai ser feito o registo de interesses?",
+      "url": "https://www.tsf.pt/politica/artigo/lei-do-lobi-como-vai-ser-feito-o-registo-de-interesses/18144973"
+     }
+    ],
+    "todas": [
+     [
+      "2026-11-05 17:10",
+      "TSF",
+      "Lei do lóbi: como vai ser feito o registo de interesses?",
+      "https://www.tsf.pt/politica/artigo/lei-do-lobi-como-vai-ser-feito-o-registo-de-interesses/18144973"
+     ]
+    ]
+   }
+  },
+  {
+   "tema": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
+   "data": "2026-12-22",
+   "hora": "14h30",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas · Reunião n.º 53",
+   "resumo": "Informações Gerais.\n Apresentação e discussão do relatório referente à Proposta de Resolução n.º 21/XVII/2.ª (GOV) - Altera a Resolução da Assembleia da República n.º 80/2014, de 16 de setembro, que aprova a Convenção relativa à Assistência Administrativa Mútua em Matéria Fiscal, adotada em Estrasbu",
+   "ordemTrabalhos": "Informações Gerais.\n Apresentação e discussão do relatório referente à Proposta de Resolução n.º 21/XVII/2.ª (GOV) - Altera a Resolução da Assembleia da República n.º 80/2014, de 16 de setembro, que aprova a Convenção relativa à Assistência Administrativa Mútua em Matéria Fiscal, adotada em Estrasburgo, em 25 de janeiro de 1988, conforme revista pelo Protocolo de Revisão à Convenção relativa à Assistência Mútua em Matéria Fiscal, adotado em Paris, em 27 de maio de 2010.\n Deputado relator: Rodrigo Saraiva (IL)\n Apresentação e discussão na generalidade do Projeto de Resolução n.º 1339/XVII/2.ª (IL) – Recomenda ao Governo que aprofunde a presença diplomática portuguesa e o reforço das relações estratégicas com os parceiros do Indo-Pacífico.\n Apreciação e votação do relatório final relativo à Petição - 196/XVII/1.ª - Pela estabilidade profissional e pela valorização das condições de trabalho dos Coordenadores, Adjuntos, Docentes e Leitores do Ensino de Português no Estrangeiro. \n N.º de peticionários: 8332\n Deputado relator: (CH)\n Votação do texto final relativo aos projetos de voto º 784/XVII/1.ª (PS) - De condenação da detenção de dois cidadãos portugueses pelas Forças de Defesa de Israel na Cisjordânia; e n.º 786/XVII/1.ª (Fabian Figueiredo (BE)) - Pela violência de colonos israelitas contra diplomatas, jornalistas e palestinianos na Cisjordânia ocupada.\n Apresentação, discussão e votação do Projeto de Voto n.º 801/XVII/2.ª (PS) - De saudação ao povo brasileiro pela expressiva participação nas eleições de outubro de 2026 e ao Presidente reeleito, Luiz Inácio Lula da Silva.\n Apresentação, discussão e votação do Projeto de Voto n.º 805/XVII/2.ª (IL) - De solidariedade com os ativistas pró-democracia Joshua Wong e Au Kam San, condenados a penas de prisão em Hong Kong e Macau.\n Apresentação, discussão e votação dos projetos de voto:\n n.º 830/XVII/2.ª (PS) - De condenação pela brutal violação dos direitos humanos da cantora iraniana Parastoo Ahmadi e dos membros da sua equipa de produção;\n n.º 837/XVII/2.ª (CH) - De condenação da República Islâmica do Irão pela brutal punição infligida a Parastoo Ahmadi, artista condenada por recusar o hijab.\n Apresentação, discussão e votação dos projetos de voto:\n n.º 835/XVII/2.ª (Inês de Sousa Real (PAN)) - De condenação pela redução identitária das mulheres e pela proibição do uso dos seus nomes próprios pelo regime talibã\n n.º 848/XVII/2.ª (PS) - De condenação da restrição do uso de nome próprio das mulheres em documentos oficiais no Afeganistão.\n Apresentação, discussão e votação do Projeto de Voto n.º 841/XVII/2.ª (CH) - De Saudação ao povo espanhol pela expressiva participação democrática nas eleições gerais de 29 de Novembro.\n Apresentação, discussão e votação do Projeto de Voto n.º 843/XVII/2.ª (Fabian Figueiredo (BE)) - Pelos ataques de colonos israelitas contra as igrejas de Taybeh e de Abud e contra o mosteiro de São Caritão, na Cisjordânia ocupada.\n Apresentação, discussão e votação do Projeto de Voto n.º 819/XVII/2.ª (PS) - De saudação pelo centenário do Sport Marítimo Murtoense de Newark.\n Apreciação e votação da ata:\n º 68, de 15 de dezembro de 2026.\n Outros assuntos",
+   "orgao": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
+   "id_ar": 49035,
+   "chave": "ar-49035",
+   "dataLabel": "terça, 22 dez",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "DCIRI"
+   ],
+   "pertinencia": "Registo",
+   "criterio": [
+    "«negócios estrangeiros» (DCIRI)",
+    "«comunidades portuguesas» (DCIRI)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/2CNECP/Paginas/default.aspx"
+    }
+   ],
+   "cobertura": {
+    "n": 3,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-18",
+    "metodo": "palavras",
+    "ultima": "2026-10-30 21:02",
+    "ultimas": [
+     {
+      "data": "2026-10-30",
+      "fonte": "ECO",
+      "titulo": "Seguro promulga alterações ao código do IVA e dos Impostos Especiais de Consumo",
+      "url": "https://eco.sapo.pt/2026/10/30/seguro-promulga-alteracoes-ao-codigo-do-iva-e-dos-impostos-especiais-de-consumo/"
+     },
+     {
+      "data": "2026-10-21",
+      "fonte": "ECO",
+      "titulo": "Lei do Tribunal de Contas aprovada: Menos contratos sujeitos a visto prévio e mais fiscalização à posteriori",
+      "url": "https://eco.sapo.pt/2026/10/21/lei-do-tribunal-de-contas-aprovada-menos-contratos-sujeitos-a-visto-previo-e-mais-fiscalizacao-a-posteriori/"
+     },
+     {
+      "data": "2026-10-20",
+      "fonte": "ECO",
+      "titulo": "Seguro promulga diploma que altera código do IRS",
+      "url": "https://eco.sapo.pt/2026/10/20/seguro-promulga-diploma-que-altera-codigo-do-irs/"
+     }
+    ],
+    "todas": [
+     [
+      "2026-10-30 21:02",
+      "ECO",
+      "Seguro promulga alterações ao código do IVA e dos Impostos Especiais de Consumo",
+      "https://eco.sapo.pt/2026/10/30/seguro-promulga-alteracoes-ao-codigo-do-iva-e-dos-impostos-especiais-de-consumo/"
+     ],
+     [
+      "2026-10-21 21:29",
+      "ECO",
+      "Lei do Tribunal de Contas aprovada: Menos contratos sujeitos a visto prévio e mais fiscalização à posteriori",
+      "https://eco.sapo.pt/2026/10/21/lei-do-tribunal-de-contas-aprovada-menos-contratos-sujeitos-a-visto-previo-e-mais-fiscalizacao-a-posteriori/"
+     ],
+     [
+      "2026-10-20 20:38",
+      "ECO",
+      "Seguro promulga diploma que altera código do IRS",
+      "https://eco.sapo.pt/2026/10/20/seguro-promulga-diploma-que-altera-codigo-do-irs/"
+     ]
+    ]
+   }
+  }
+ ]
+}
