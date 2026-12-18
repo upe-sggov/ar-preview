@@ -15,16 +15,16 @@
   "icon": null,
   "documents": [
    {
-    "id": "379",
-    "url": "https://app.parlamento.pt/webutils/docs/doc.pdf?path=5dd8e274-e64f-4108-b30a-983540542954&fich=votacoes.pdf&Inline = true",
-    "type": "GuiaoVotacoes",
-    "title": "Guião de votações (substituído - versão 2)"
+    "id": "382",
+    "url": "https://app.parlamento.pt/webutils/docs/doc.pdf?path=e1841df5-8983-44ca-840a-fa96eb48b2bb&fich=votacoes.pdf&Inline = true",
+    "type": "ResultadoVotacoes",
+    "title": "Resultado de votações"
    },
    {
-    "id": "381",
-    "url": "https://app.parlamento.pt/webutils/docs/doc.pdf?path=c237aa1e-d577-41f3-9949-2140ac6bac1a&fich=votacoes.pdf&Inline = true",
-    "type": "GuiaoVotacoesSuplementar",
-    "title": "Guião de votações suplementar (substituído - versão 2)"
+    "id": "383",
+    "url": "https://app.parlamento.pt/webutils/docs/doc.pdf?path=d6830648-25ec-4bff-bc54-3723f64a0f98&fich=votacoes.pdf&Inline = true",
+    "type": "ResultadoVotacoes",
+    "title": "Resultado de votações (guião suplementar)"
    }
   ],
   "legDes": "XVII",
@@ -127,6 +127,25 @@
   "reuNumero": null
  },
  {
+  "id": 49046,
+  "title": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
+  "subtitle": "Reunião n.º 58",
+  "section": "Comissões Parlamentares",
+  "theme": "Comissões Parlamentares",
+  "eventStartDate": "2027-01-05T09:30:00",
+  "eventStartTime": "23:59:00",
+  "eventEndDate": "2027-01-05T00:00:00",
+  "eventEndTime": "23:59:00",
+  "local": "",
+  "intranetText": "<p style=\"text-align: justify;\"><strong>I Parte - 0</strong><strong>9h30</strong></p>\n<p style=\"text-align: justify;\"><strong>&nbsp;</strong>Audi&ccedil;&atilde;o, ao abrigo do artigo 16.&ordm; do Regime Jur&iacute;dico dos Inqu&eacute;ritos Parlamentares, da Dra. Ana Vieira da Mata, na qualidade de Presidente do Conselho de Administra&ccedil;&atilde;o da Autoridade Nacional da Avia&ccedil;&atilde;o Civil (a confirmar)</p>\n<p style=\"text-align: justify;\">&nbsp;</p>\n<p style=\"text-align: justify;\"><strong>II Parte - </strong><strong>11h30</strong></p>\n<p style=\"text-align: justify;\">Audi&ccedil;&atilde;o, ao abrigo dos n.&ordm;s 1 e 4 do artigo 16.&ordm; do Regime Jur&iacute;dico dos Inqu&eacute;ritos Parlamentares, de Alexandre Carvalho, Presidente da Dire&ccedil;&atilde;o Nacional do Sindicato Independente dos Trabalhadores da Floresta, no seguimento de <a href=\"https://app.parlamento.pt/webutils/docs/doc.pdf?path=a6650cdb-ce41-42b3-8673-e8d3b0ca0944&amp;fich=023+-+Requerimento+potestativo+CH_CPINIR+-+Audi%c3%a7%c3%a3o+SINFAP.pdf&amp;Inline=true\">requerimento potestativo</a> apresentado pelo Grupo Parlamentar do CH (a confirmar)</p>",
+  "link": null,
+  "icon": null,
+  "documents": [],
+  "legDes": "XVII",
+  "selNumero": "2",
+  "reuNumero": "58"
+ },
+ {
   "id": 49034,
   "title": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
   "subtitle": "Reunião n.º 115",
@@ -203,6 +222,25 @@
   "reuNumero": "32"
  },
  {
+  "id": 49045,
+  "title": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
+  "subtitle": "Reunião n.º 59",
+  "section": "Comissões Parlamentares",
+  "theme": "Comissões Parlamentares",
+  "eventStartDate": "2027-01-06T17:00:00",
+  "eventStartTime": "23:59:00",
+  "eventEndDate": "2027-01-06T00:00:00",
+  "eventEndTime": "23:59:00",
+  "local": "",
+  "intranetText": "<p style=\"text-align: justify;\">Audi&ccedil;&atilde;o, ao abrigo dos n.&ordm;s 1 e 4 do artigo 16.&ordm; do Regime Jur&iacute;dico dos Inqu&eacute;ritos Parlamentares, de Carlos Adelino Correia dos Santos Craveiro, na qualidade de Representante da Agro-Montiar - Sociedade de Servi&ccedil;os A&eacute;reos para Agricultura e Fogos Unipessoal, Lda</p>",
+  "link": null,
+  "icon": null,
+  "documents": [],
+  "legDes": "XVII",
+  "selNumero": "2",
+  "reuNumero": "59"
+ },
+ {
   "id": 48931,
   "title": "Subcomissão para a Igualdade e Não Discriminação | Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias ",
   "subtitle": "Reunião n.º 17",
@@ -241,6 +279,25 @@
   "reuNumero": "33"
  },
  {
+  "id": 49044,
+  "title": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
+  "subtitle": "Reunião n.º 60",
+  "section": "Comissões Parlamentares",
+  "theme": "Comissões Parlamentares",
+  "eventStartDate": "2027-01-07T17:00:00",
+  "eventStartTime": "23:59:00",
+  "eventEndDate": "2027-01-07T00:00:00",
+  "eventEndTime": "23:59:00",
+  "local": "",
+  "intranetText": "<p style=\"text-align: justify;\">Audi&ccedil;&atilde;o, ao abrigo dos n.&ordm;s 1 e 4 do artigo 16.&ordm; do Regime Jur&iacute;dico dos Inqu&eacute;ritos Parlamentares, de Marta Raquel Duque Mora Feria Barros, na qualidade de Representante da HTA Helic&oacute;pteros - Opera&ccedil;&otilde;es, Atividades e Servi&ccedil;o A&eacute;reo, Lda</p>",
+  "link": null,
+  "icon": null,
+  "documents": [],
+  "legDes": "XVII",
+  "selNumero": "2",
+  "reuNumero": "60"
+ },
+ {
   "id": 48893,
   "title": "Audiências do Grupo Parlamentar do PS",
   "subtitle": null,
@@ -277,6 +334,25 @@
   "legDes": "XVII",
   "selNumero": "2",
   "reuNumero": "34"
+ },
+ {
+  "id": 49043,
+  "title": "Audiências do Grupo Parlamentar do PS",
+  "subtitle": null,
+  "section": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+  "theme": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+  "eventStartDate": "2027-01-12T00:00:00",
+  "eventStartTime": null,
+  "eventEndDate": "2027-01-12T00:00:00",
+  "eventEndTime": null,
+  "local": null,
+  "intranetText": null,
+  "link": null,
+  "icon": null,
+  "documents": [],
+  "legDes": "XVII",
+  "selNumero": null,
+  "reuNumero": null
  },
  {
   "id": 49041,

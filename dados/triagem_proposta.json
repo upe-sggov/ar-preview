@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-21",
  "fim": "2026-12-27",
- "recolha": "2026-12-18T14:22",
+ "recolha": "2026-12-18T21:49",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [
   {
@@ -52,6 +52,30 @@
   }
  ],
  "futuro": [
+  {
+   "id_ar": 49046,
+   "data": "2027-01-05",
+   "hora": "09h30",
+   "tema": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
+   "orgao": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 58",
+   "resumo": "I Parte - 0 9h30 \n   Audição, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, da Dra. Ana Vieira da Mata, na qualidade de Presidente do Conselho de Administração da Autoridade Nacional da Aviação Civil (a confirmar)\n II Parte - 11h30 \n Audição, ao abrigo dos n.ºs 1 e 4 do a",
+   "ordemTrabalhos": "I Parte - 0 9h30 \n   Audição, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, da Dra. Ana Vieira da Mata, na qualidade de Presidente do Conselho de Administração da Autoridade Nacional da Aviação Civil (a confirmar)\n II Parte - 11h30 \n Audição, ao abrigo dos n.ºs 1 e 4 do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, de Alexandre Carvalho, Presidente da Direção Nacional do Sindicato Independente dos Trabalhadores da Floresta, no seguimento de requerimento potestativo apresentado pelo Grupo Parlamentar do CH (a confirmar)",
+   "ligacao": "",
+   "uo": [
+    "DACDP"
+   ],
+   "pertinencia": "Vigilância",
+   "criterio": [
+    "«comissão parlamentar de inquérito» → Vigilância",
+    "dossier acompanhado: Incêndios (UPE-2026-014) → Vigilância"
+   ],
+   "validado": false
+  },
   {
    "id_ar": 49034,
    "data": "2027-01-06",
@@ -145,6 +169,30 @@
    "validado": false
   },
   {
+   "id_ar": 49045,
+   "data": "2027-01-06",
+   "hora": "17h00",
+   "tema": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
+   "orgao": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 59",
+   "resumo": "Audição, ao abrigo dos n.ºs 1 e 4 do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, de Carlos Adelino Correia dos Santos Craveiro, na qualidade de Representante da Agro-Montiar - Sociedade de Serviços Aéreos para Agricultura e Fogos Unipessoal, Lda",
+   "ordemTrabalhos": "Audição, ao abrigo dos n.ºs 1 e 4 do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, de Carlos Adelino Correia dos Santos Craveiro, na qualidade de Representante da Agro-Montiar - Sociedade de Serviços Aéreos para Agricultura e Fogos Unipessoal, Lda",
+   "ligacao": "",
+   "uo": [
+    "DACDP"
+   ],
+   "pertinencia": "Vigilância",
+   "criterio": [
+    "«comissão parlamentar de inquérito» → Vigilância",
+    "dossier acompanhado: Incêndios (UPE-2026-014) → Vigilância"
+   ],
+   "validado": false
+  },
+  {
    "id_ar": 48931,
    "data": "2027-01-07",
    "hora": "14h00",
@@ -187,9 +235,33 @@
    "validado": false
   },
   {
+   "id_ar": 49044,
+   "data": "2027-01-07",
+   "hora": "17h00",
+   "tema": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
+   "orgao": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 60",
+   "resumo": "Audição, ao abrigo dos n.ºs 1 e 4 do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, de Marta Raquel Duque Mora Feria Barros, na qualidade de Representante da HTA Helicópteros - Operações, Atividades e Serviço Aéreo, Lda",
+   "ordemTrabalhos": "Audição, ao abrigo dos n.ºs 1 e 4 do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, de Marta Raquel Duque Mora Feria Barros, na qualidade de Representante da HTA Helicópteros - Operações, Atividades e Serviço Aéreo, Lda",
+   "ligacao": "",
+   "uo": [
+    "DACDP"
+   ],
+   "pertinencia": "Vigilância",
+   "criterio": [
+    "«comissão parlamentar de inquérito» → Vigilância",
+    "dossier acompanhado: Incêndios (UPE-2026-014) → Vigilância"
+   ],
+   "validado": false
+  },
+  {
    "id_ar": 48893,
    "data": "2027-01-07",
-   "hora": "10h30",
+   "hora": "10h00",
    "tema": "Audiências do Grupo Parlamentar do PS",
    "orgao": "Audiências do Grupo Parlamentar do PS",
    "interveniente": "",
@@ -197,8 +269,8 @@
     "Grupos Parlamentares / Partidos / DURP / Ninsc"
    ],
    "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "10h30 - Juliet Cristino",
-   "ordemTrabalhos": "10h30 - Juliet Cristino",
+   "resumo": "10h00 - Federação Nacional de Entidades de Reabilitação de Doentes Mentais (FNERDM)\n10h30 - Juliet Cristino",
+   "ordemTrabalhos": "10h00 - Federação Nacional de Entidades de Reabilitação de Doentes Mentais (FNERDM)\n10h30 - Juliet Cristino",
    "ligacao": "",
    "uo": [],
    "pertinencia": "Registo",
@@ -227,6 +299,27 @@
    "pertinencia": "Registo",
    "criterio": [
     "«proposta de lei» (DAPL)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49043,
+   "data": "2027-01-12",
+   "hora": "17h00",
+   "tema": "Audiências do Grupo Parlamentar do PS",
+   "orgao": "Audiências do Grupo Parlamentar do PS",
+   "interveniente": "",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "17h00 - Florbela Tavares Montenegro Resende",
+   "ordemTrabalhos": "17h00 - Florbela Tavares Montenegro Resende",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
     "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49045@ar-preview
+DTSTAMP:20261218T214954Z
+DTSTART:20270106T170000Z
+DTEND:20270106T190000Z
+SUMMARY:AR · Comissão Parlamentar de Inquérito aos Negócios dos Incên
+ dios Rurais
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão Parlamentar de Inquérito aos Negócios dos Incêndi
+ os Rurais · Reunião n.º 59\nSíntese: Audição\, ao abrigo dos n.ºs 
+ 1 e 4 do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares\,
+  de Carlos Adelino Correia dos Santos…\nPágina na AR: https://agenda.p
+ arlamento.pt/?contentAnchor=49045\nEmissões em direto (quando houver): h
+ ttps://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-p
+ review/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49045
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
