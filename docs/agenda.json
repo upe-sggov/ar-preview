@@ -40,11 +40,11 @@
    "periodo": "Manhã",
    "ligacoes": [],
    "cobertura": {
-    "n": 2,
+    "n": 1,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "2026-10-22 00:35",
     "ultimas": [
@@ -53,12 +53,6 @@
       "fonte": "Observador",
       "titulo": "Comissões suspensas durante debate do OE2027",
       "url": "https://observador.pt/2026/10/22/parlamento-suspende-comissoes-permanentes-e-inquerito-aos-incendios-durante-debate-do-orcamento-para-2027/"
-     },
-     {
-      "data": "2026-10-21",
-      "fonte": "Notícias ao Minuto",
-      "titulo": "Inquérito aos negócios dos incêndios suspenso durante debate do OE2027",
-      "url": "https://www.noticiasaominuto.com/politica/3070770/inquerito-aos-negocios-dos-incendios-suspenso-durante-debate-do-oe2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      }
     ],
     "todas": [
@@ -67,12 +61,83 @@
       "Observador",
       "Comissões suspensas durante debate do OE2027",
       "https://observador.pt/2026/10/22/parlamento-suspende-comissoes-permanentes-e-inquerito-aos-incendios-durante-debate-do-orcamento-para-2027/"
+     ]
+    ]
+   }
+  },
+  {
+   "tema": "Comissão de Educação e Ciência",
+   "data": "2027-01-05",
+   "hora": "15h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Educação e Ciência · Reunião n.º 63",
+   "resumo": "Aprovação da proposta de Ordem do Dia\n Audições a requerimentos do Ministro da Educação, Ciência e Inovação – 15h00\n Por requerimento do Grupo Parlamentar do PCP , sobre o Regime Jurídico do Sistema Nacional de Ciência, Tecnologia e Inovação – Lei da Ciência.\n Por requerimento do Grupo Parlamentar d",
+   "ordemTrabalhos": "Aprovação da proposta de Ordem do Dia\n Audições a requerimentos do Ministro da Educação, Ciência e Inovação – 15h00\n Por requerimento do Grupo Parlamentar do PCP , sobre o Regime Jurídico do Sistema Nacional de Ciência, Tecnologia e Inovação – Lei da Ciência.\n Por requerimento do Grupo Parlamentar do PS , sobre o cancelamento da 2.ª edição do programa FCT-Tenure e a descontinuação do programa Aliança Ciência.\n Por requerimento do Grupo Parlamentar do CH , sobre os compromissos de financiamento do emprego científico, a avaliação dos programas FCT-Tenure e Aliança Ciência e as medidas previstas para a sua continuidade.\n Aprovação das atas das reuniões anteriores\n Comunicações da Presidente\n Outros assuntos\n Datas das próximas reuniões",
+   "orgao": "Comissão de Educação e Ciência",
+   "id_ar": 49047,
+   "chave": "ar-49047",
+   "dataLabel": "terça, 5 jan",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [],
+   "pertinencia": "Vigilância",
+   "criterio": [
+    "requerimento de audição de membro do Governo (Ministro da Educação) → Vigilância"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Paginas/default.aspx"
+    }
+   ],
+   "cobertura": {
+    "n": 3,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-21",
+    "metodo": "palavras",
+    "ultima": "2026-12-03 11:48",
+    "ultimas": [
+     {
+      "data": "2026-12-03",
+      "fonte": "Notícias ao Minuto",
+      "titulo": "PS pede apreciação do decreto-lei do Sistema Nacional de Ciência",
+      "url": "https://www.noticiasaominuto.com/politica/3093887/ps-pede-apreciacao-do-decreto-lei-do-sistema-nacional-de-ciencia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     },
+     {
+      "data": "2026-11-25",
+      "fonte": "Ambiente Magazine",
+      "titulo": "Conferência ESEIA: “tudo depende sempre do envolvimento e da participação ativa de cada cidadão europeu”",
+      "url": "https://www.ambientemagazine.com/conferencia-eseia-tudo-depende-sempre-do-envolvimento-e-da-participacao-ativa-de-cada-cidadao-europeu/"
+     },
+     {
+      "data": "2026-11-18",
+      "fonte": "JM Madeira",
+      "titulo": "PS defende pertinência do Plano Regional para a Ciência, Tecnologia e Inovação — Madeira 2030",
+      "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009609/ps-defende-pertinencia-do-plano-regional-para-a-ciencia-tecnologia-e-inovacao-madeira-2030.html"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-03 11:48",
+      "Notícias ao Minuto",
+      "PS pede apreciação do decreto-lei do Sistema Nacional de Ciência",
+      "https://www.noticiasaominuto.com/politica/3093887/ps-pede-apreciacao-do-decreto-lei-do-sistema-nacional-de-ciencia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ],
      [
-      "2026-10-21 20:45",
-      "Notícias ao Minuto",
-      "Inquérito aos negócios dos incêndios suspenso durante debate do OE2027",
-      "https://www.noticiasaominuto.com/politica/3070770/inquerito-aos-negocios-dos-incendios-suspenso-durante-debate-do-oe2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+      "2026-11-25 11:18",
+      "Ambiente Magazine",
+      "Conferência ESEIA: “tudo depende sempre do envolvimento e da participação ativa de cada cidadão europeu”",
+      "https://www.ambientemagazine.com/conferencia-eseia-tudo-depende-sempre-do-envolvimento-e-da-participacao-ativa-de-cada-cidadao-europeu/"
+     ],
+     [
+      "2026-11-18 11:50",
+      "JM Madeira",
+      "PS defende pertinência do Plano Regional para a Ciência, Tecnologia e Inovação — Madeira 2030",
+      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30009609/ps-defende-pertinencia-do-plano-regional-para-a-ciencia-tecnologia-e-inovacao-madeira-2030.html"
      ]
     ]
    }
@@ -84,7 +149,7 @@
    "interveniente": "",
    "tipoLabel": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 115",
    "resumo": "Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n Distribuição de iniciativas europeias;\n Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\na) Projeto de Lei n.º 726/XVII/1.ª (CH) — Altera o regime indemnizatório ",
-   "ordemTrabalhos": "Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n Distribuição de iniciativas europeias;\n Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\na) Projeto de Lei n.º 726/XVII/1.ª (CH) — Altera o regime indemnizatório aplicável ao excesso de legítima defesa perante condutas violentas ou gravemente ameaçadoras\n Relatora: Deputada Inês Sousa Real (PAN);\nb)  Proposta de Lei n.º 112/XVII/2 (GOV) — Altera o Decreto-Lei n.º 15/93, de 22 de janeiro, que aprova o regime jurídico aplicável ao tráfico e consumo de estupefacientes e substâncias psicotrópicas\n Relator: Deputado Pedro Delgado Alves (PS);\nc)  Projeto de Lei n.º 824/XVII/2.ª (JPP) — Estabelece o direito de opção entre a CPAS e o regime de Segurança Social dos trabalhadores independentes e altera o Regulamento da CPAS e Projeto de Lei n.º 842/XVII/2.ª (PAN) — Prevê a possibilidade dos advogados, solicitadores e agentes de execução optarem entre o regime contributivo da Segurança Social ou da CPAS e revoga a competência da Segurança Social na instauração de processos de execução por dívidas à CPAS\n Relator: Deputado Francisco José Martins (PSD);\nd) Projeto de Lei n.º 851/XVII/2.ª (PSD) — Inclui o Presidente da Associação Nacional de Assembleias Municipais na lista de precedências do Protocolo do Estado Português, alterando a Lei n.º 40/2006, de 25 de agosto\n Relator: Deputado Pedro Delgado Alves (PS);\n Discussão e votação na especialidade da Proposta de Lei n.º 87/XVII/1.ª (GOV) — Transpõe a Diretiva (UE) 2022/2381, relativa à melhoria do equilíbrio de género nos cargos dirigentes de empresas cotadas e a outras medidas conexas ; - PA1 – Proposta de alteração do GP do L ;\n Apreciação e votação dos pareceres sobre:\na) o sentido e alcance do artigo 102.º, n.º 4 do RAR na sequência de audições de titulares de administração local e outros, aprovadas na Comissão de Ambiente e Energia\nRelatora: Deputada Inês de Sousa Real (PAN);\nb) Relatório anual de Atividades 2025 da Provedoria de Justiça e o Relatório de 2025 do Mecanismo Nacional de Prevenção da Tortura \nRelatora: Deputada Vanessa Barata (CH)\n Apreciação e votação dos seguintes requerimentos:\na) apresentados pelo GP do CH , para audição da Ministra da Justiça e do Coordenador do Centro Nacional de Cibersegurança, sobre o ataque informático ao site da Plataforma Digital da Justiça e pelo GP do PS , para audição, com carácter de urgência, do Ministro da Presidência, da Ministra da Justiça, e do Coordenador do Centro Nacional de Cibersegurança sobre a vaga de ataques informáticos a sítios de internet de entidades públicas;\nb) apresentados pelo DURP do BE , para audição urgente da Ministra da Justiça sobre a decisão definitiva de exclusão de Rui Pinto do programa especial de segurança, sem nova avaliação de risco e pelo DURP do BE , para audição urgente do Presidente da Comissão de Programas Especiais de Segurança sobre a divulgação do contacto telefónico reservado de Rui Pinto e a decisão de encerramento do seu programa especial de segurança;\nc) apresentado pelo GP do L a solicitar a emissão de pareceres escritos a diversas entidades e personalidades, no âmbito da apreciação na especialidade do Projeto de Lei n.º 552/XVII/1.ª (L) — Introduz regras sobre o uso de inteligência artificial no âmbito de campanhas eleitorais; \n Admissão e distribuição de petições;\n Discussão e votação do relatório final da Petição n.º 129/XVII/1.ª - Contra a violência sobre as mulheres\n Relatora: Deputada Paula Santos (PCP);\n Anúncio de projetos de voto e discussão e votação, nos termos dos n.ºs 7, 8 e 10 do artigo 75.º do RAR, do seguinte Projeto de Voto:\na) 847/XVII/2 (IL) — De condenação da ocupação de um prédio na Rua dos Fanqueiros, em Lisboa ;\n Apreciação e votação das atas n.ºs 111 a 114/XVII/2.ª e extraordinárias n.ºs 6 e 7 (correspondentes às reuniões de 2 a 17 de dezembro de 2026);\n Outros assuntos.",
+   "ordemTrabalhos": "Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n Distribuição de iniciativas europeias;\n Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\na) Projeto de Lei n.º 726/XVII/1.ª (CH) — Altera o regime indemnizatório aplicável ao excesso de legítima defesa perante condutas violentas ou gravemente ameaçadoras\n Relatora: Deputada Inês Sousa Real (PAN);\nb)  Proposta de Lei n.º 112/XVII/2 (GOV) — Altera o Decreto-Lei n.º 15/93, de 22 de janeiro, que aprova o regime jurídico aplicável ao tráfico e consumo de estupefacientes e substâncias psicotrópicas\n Relator: Deputado Pedro Delgado Alves (PS);\nc)  Projeto de Lei n.º 824/XVII/2.ª (JPP) — Estabelece o direito de opção entre a CPAS e o regime de Segurança Social dos trabalhadores independentes e altera o Regulamento da CPAS e Projeto de Lei n.º 842/XVII/2.ª (PAN) — Prevê a possibilidade dos advogados, solicitadores e agentes de execução optarem entre o regime contributivo da Segurança Social ou da CPAS e revoga a competência da Segurança Social na instauração de processos de execução por dívidas à CPAS\n Relator: Deputado Francisco José Martins (PSD);\nd) Projeto de Lei n.º 851/XVII/2.ª (PSD) — Inclui o Presidente da Associação Nacional de Assembleias Municipais na lista de precedências do Protocolo do Estado Português, alterando a Lei n.º 40/2006, de 25 de agosto\n Relator: Deputado Pedro Delgado Alves (PS);\n Discussão e votação na especialidade da Proposta de Lei n.º 87/XVII/1.ª (GOV) — Transpõe a Diretiva (UE) 2022/2381, relativa à melhoria do equilíbrio de género nos cargos dirigentes de empresas cotadas e a outras medidas conexas ; - PA1 – Proposta de alteração do GP do L ;\n Apreciação e votação dos pareceres sobre:\na) o sentido e alcance do artigo 102.º, n.º 4 do RAR na sequência de audições de titulares de administração local e outros, aprovadas na Comissão de Ambiente e Energia\nRelatora: Deputada Inês de Sousa Real (PAN);\nb) Relatório anual de Atividades 2025 da Provedoria de Justiça e o Relatório de 2025 do Mecanismo Nacional de Prevenção da Tortura \nRelatora: Deputada Vanessa Barata (CH)\n Apreciação e votação dos seguintes requerimentos:\na) apresentados pelo GP do CH , para audição da Ministra da Justiça e do Coordenador do Centro Nacional de Cibersegurança, sobre o ataque informático ao site da Plataforma Digital da Justiça e pelo GP do PS , para audição, com carácter de urgência, do Ministro da Presidência, da Ministra da Justiça, e do Coordenador do Centro Nacional de Cibersegurança sobre a vaga de ataques informáticos a sítios de internet de entidades públicas;\nb) apresentados pelo DURP do BE , para audição urgente da Ministra da Justiça sobre a decisão definitiva de exclusão de Rui Pinto do programa especial de segurança, sem nova avaliação de risco e pelo DURP do BE , para audição urgente do Presidente da Comissão de Programas Especiais de Segurança sobre a divulgação do contacto telefónico reservado de Rui Pinto e a decisão de encerramento do seu programa especial de segurança;\nc) apresentado pelo GP do L a solicitar a emissão de pareceres escritos a diversas entidades e personalidades, no âmbito da apreciação na especialidade do Projeto de Lei n.º 552/XVII/1.ª (L) — Introduz regras sobre o uso de inteligência artificial no âmbito de campanhas eleitorais; d) apresentados pelo DURP do BE para audição, com carácter de urgência, da Senhora Ministra da Justiça , do Senhor Diretor Nacional da Polícia Judiciária e do Senhor Ministro da Administração Interna , sobre a detenção, com algemas, de um repórter de imagem da CMTV em serviço na via pública, em Cascais, a 18 de dezembro, e à apreensão do seu equipamento de reportagem.\n Admissão e distribuição de petições;\n Discussão e votação do relatório final da Petição n.º 129/XVII/1.ª - Contra a violência sobre as mulheres\n Relatora: Deputada Paula Santos (PCP);\n Anúncio de projetos de voto e discussão e votação, nos termos dos n.ºs 7, 8 e 10 do artigo 75.º do RAR, do seguinte Projeto de Voto:\na) 847/XVII/2 (IL) — De condenação da ocupação de um prédio na Rua dos Fanqueiros, em Lisboa ;\n Apreciação e votação das atas n.ºs 111 a 114/XVII/2.ª e extraordinárias n.ºs 6 e 7 (correspondentes às reuniões de 2 a 17 de dezembro de 2026);\n Outros assuntos.",
    "orgao": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
    "id_ar": 49034,
    "chave": "ar-49034",
@@ -116,7 +181,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -150,7 +215,7 @@
     "n7": 4,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "2026-12-16 22:04",
     "ultimas": [
@@ -361,14 +426,20 @@
     }
    ],
    "cobertura": {
-    "n": 19,
-    "n7": 2,
+    "n": 20,
+    "n7": 3,
     "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
-    "ultima": "2026-12-15 22:39",
+    "ultima": "2026-12-21 01:06",
     "ultimas": [
+     {
+      "data": "2026-12-21",
+      "fonte": "Diário de Notícias",
+      "titulo": "Grandes Opções da Defesa Nacional",
+      "url": "https://www.dn.pt/topic/grandes-opes-da-defesa-nacional"
+     },
      {
       "data": "2026-12-15",
       "fonte": "Observador",
@@ -380,15 +451,15 @@
       "fonte": "Público",
       "titulo": "Conselho Superior de Defesa debateu conceito estratégico e missões no exterior em 2027",
       "url": "https://www.publico.pt/2026/12/15/politica/noticia/conselho-superior-defesa-debateu-conceito-estrategico-missoes-exterior-2027-2198441?ref=politica"
-     },
-     {
-      "data": "2026-12-12",
-      "fonte": "Observador",
-      "titulo": "Governo quer reforço da NATO e Defesa preparada para a IA",
-      "url": "https://observador.pt/2026/12/12/governo-quer-reforco-do-pilar-europeu-da-nato-e-forcas-armadas-preparadas-para-era-da-ia/"
      }
     ],
     "todas": [
+     [
+      "2026-12-21 01:06",
+      "Diário de Notícias",
+      "Grandes Opções da Defesa Nacional",
+      "https://www.dn.pt/topic/grandes-opes-da-defesa-nacional"
+     ],
      [
       "2026-12-15 22:39",
       "Observador",
@@ -535,7 +606,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -568,11 +639,11 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 2,
+    "n": 1,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "2026-10-22 00:35",
     "ultimas": [
@@ -581,12 +652,6 @@
       "fonte": "Observador",
       "titulo": "Comissões suspensas durante debate do OE2027",
       "url": "https://observador.pt/2026/10/22/parlamento-suspende-comissoes-permanentes-e-inquerito-aos-incendios-durante-debate-do-orcamento-para-2027/"
-     },
-     {
-      "data": "2026-10-21",
-      "fonte": "Notícias ao Minuto",
-      "titulo": "Inquérito aos negócios dos incêndios suspenso durante debate do OE2027",
-      "url": "https://www.noticiasaominuto.com/politica/3070770/inquerito-aos-negocios-dos-incendios-suspenso-durante-debate-do-oe2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      }
     ],
     "todas": [
@@ -595,12 +660,6 @@
       "Observador",
       "Comissões suspensas durante debate do OE2027",
       "https://observador.pt/2026/10/22/parlamento-suspende-comissoes-permanentes-e-inquerito-aos-incendios-durante-debate-do-orcamento-para-2027/"
-     ],
-     [
-      "2026-10-21 20:45",
-      "Notícias ao Minuto",
-      "Inquérito aos negócios dos incêndios suspenso durante debate do OE2027",
-      "https://www.noticiasaominuto.com/politica/3070770/inquerito-aos-negocios-dos-incendios-suspenso-durante-debate-do-oe2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ]
     ]
    }
@@ -632,7 +691,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -666,7 +725,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -697,10 +756,10 @@
    "ligacoes": [],
    "cobertura": {
     "n": 2,
-    "n7": 2,
-    "n7ant": 0,
+    "n7": 1,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "2026-12-15 22:56",
     "ultimas": [
@@ -759,11 +818,11 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 2,
+    "n": 1,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "2026-10-22 00:35",
     "ultimas": [
@@ -772,12 +831,6 @@
       "fonte": "Observador",
       "titulo": "Comissões suspensas durante debate do OE2027",
       "url": "https://observador.pt/2026/10/22/parlamento-suspende-comissoes-permanentes-e-inquerito-aos-incendios-durante-debate-do-orcamento-para-2027/"
-     },
-     {
-      "data": "2026-10-21",
-      "fonte": "Notícias ao Minuto",
-      "titulo": "Inquérito aos negócios dos incêndios suspenso durante debate do OE2027",
-      "url": "https://www.noticiasaominuto.com/politica/3070770/inquerito-aos-negocios-dos-incendios-suspenso-durante-debate-do-oe2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      }
     ],
     "todas": [
@@ -786,12 +839,6 @@
       "Observador",
       "Comissões suspensas durante debate do OE2027",
       "https://observador.pt/2026/10/22/parlamento-suspende-comissoes-permanentes-e-inquerito-aos-incendios-durante-debate-do-orcamento-para-2027/"
-     ],
-     [
-      "2026-10-21 20:45",
-      "Notícias ao Minuto",
-      "Inquérito aos negócios dos incêndios suspenso durante debate do OE2027",
-      "https://www.noticiasaominuto.com/politica/3070770/inquerito-aos-negocios-dos-incendios-suspenso-durante-debate-do-oe2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ]
     ]
    }
@@ -826,7 +873,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -860,7 +907,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -894,7 +941,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "2026-11-05 18:37",
     "ultimas": [
@@ -945,7 +992,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -981,7 +1028,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1015,7 +1062,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1032,9 +1079,16 @@
   "fim": "2026-12-27",
   "fecho": "2026-12-18",
   "fechoLabel": "18 de dezembro de 2026",
-  "alteracoes": [],
-  "atualizado": "2026-12-20T21:23+00:00",
-  "atualizadoLabel": "20 de dezembro, 21h23",
+  "alteracoes": [
+   {
+    "data": "2026-12-21",
+    "novos": 0,
+    "alterados": 1,
+    "retirados": 0
+   }
+  ],
+  "atualizado": "2026-12-21T11:38+00:00",
+  "atualizadoLabel": "21 de dezembro, 11h38",
   "desdeLabel": "18 de dezembro"
  },
  "fichas": {
@@ -1110,7 +1164,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
     "ultima": "2026-11-05 17:10",
     "ultimas": [
@@ -1138,7 +1192,7 @@
    "interveniente": "",
    "tipoLabel": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas · Reunião n.º 53",
    "resumo": "Informações Gerais.\n Apresentação e discussão do relatório referente à Proposta de Resolução n.º 21/XVII/2.ª (GOV) - Altera a Resolução da Assembleia da República n.º 80/2014, de 16 de setembro, que aprova a Convenção relativa à Assistência Administrativa Mútua em Matéria Fiscal, adotada em Estrasbu",
-   "ordemTrabalhos": "Informações Gerais.\n Apresentação e discussão do relatório referente à Proposta de Resolução n.º 21/XVII/2.ª (GOV) - Altera a Resolução da Assembleia da República n.º 80/2014, de 16 de setembro, que aprova a Convenção relativa à Assistência Administrativa Mútua em Matéria Fiscal, adotada em Estrasburgo, em 25 de janeiro de 1988, conforme revista pelo Protocolo de Revisão à Convenção relativa à Assistência Mútua em Matéria Fiscal, adotado em Paris, em 27 de maio de 2010.\n Deputado relator: Rodrigo Saraiva (IL)\n Apresentação e discussão na generalidade do Projeto de Resolução n.º 1339/XVII/2.ª (IL) – Recomenda ao Governo que aprofunde a presença diplomática portuguesa e o reforço das relações estratégicas com os parceiros do Indo-Pacífico.\n Apreciação e votação do relatório final relativo à Petição - 196/XVII/1.ª - Pela estabilidade profissional e pela valorização das condições de trabalho dos Coordenadores, Adjuntos, Docentes e Leitores do Ensino de Português no Estrangeiro. \n N.º de peticionários: 8332\n Deputado relator: (CH)\n Votação do texto final relativo aos projetos de voto º 784/XVII/1.ª (PS) - De condenação da detenção de dois cidadãos portugueses pelas Forças de Defesa de Israel na Cisjordânia; e n.º 786/XVII/1.ª (Fabian Figueiredo (BE)) - Pela violência de colonos israelitas contra diplomatas, jornalistas e palestinianos na Cisjordânia ocupada.\n Apresentação, discussão e votação do Projeto de Voto n.º 801/XVII/2.ª (PS) - De saudação ao povo brasileiro pela expressiva participação nas eleições de outubro de 2026 e ao Presidente reeleito, Luiz Inácio Lula da Silva.\n Apresentação, discussão e votação do Projeto de Voto n.º 805/XVII/2.ª (IL) - De solidariedade com os ativistas pró-democracia Joshua Wong e Au Kam San, condenados a penas de prisão em Hong Kong e Macau.\n Apresentação, discussão e votação dos projetos de voto:\n n.º 830/XVII/2.ª (PS) - De condenação pela brutal violação dos direitos humanos da cantora iraniana Parastoo Ahmadi e dos membros da sua equipa de produção;\n n.º 837/XVII/2.ª (CH) - De condenação da República Islâmica do Irão pela brutal punição infligida a Parastoo Ahmadi, artista condenada por recusar o hijab.\n Apresentação, discussão e votação dos projetos de voto:\n n.º 835/XVII/2.ª (Inês de Sousa Real (PAN)) - De condenação pela redução identitária das mulheres e pela proibição do uso dos seus nomes próprios pelo regime talibã\n n.º 848/XVII/2.ª (PS) - De condenação da restrição do uso de nome próprio das mulheres em documentos oficiais no Afeganistão.\n Apresentação, discussão e votação do Projeto de Voto n.º 841/XVII/2.ª (CH) - De Saudação ao povo espanhol pela expressiva participação democrática nas eleições gerais de 29 de Novembro.\n Apresentação, discussão e votação do Projeto de Voto n.º 843/XVII/2.ª (Fabian Figueiredo (BE)) - Pelos ataques de colonos israelitas contra as igrejas de Taybeh e de Abud e contra o mosteiro de São Caritão, na Cisjordânia ocupada.\n Apresentação, discussão e votação do Projeto de Voto n.º 819/XVII/2.ª (PS) - De saudação pelo centenário do Sport Marítimo Murtoense de Newark.\n Apreciação e votação da ata:\n º 68, de 15 de dezembro de 2026.\n Outros assuntos",
+   "ordemTrabalhos": "Informações Gerais.\n Apresentação e discussão do relatório referente à Proposta de Resolução n.º 21/XVII/2.ª (GOV) - Altera a Resolução da Assembleia da República n.º 80/2014, de 16 de setembro, que aprova a Convenção relativa à Assistência Administrativa Mútua em Matéria Fiscal, adotada em Estrasburgo, em 25 de janeiro de 1988, conforme revista pelo Protocolo de Revisão à Convenção relativa à Assistência Mútua em Matéria Fiscal, adotado em Paris, em 27 de maio de 2010.\n Deputado relator: Rodrigo Saraiva (IL)\n Apresentação e discussão na generalidade do Projeto de Resolução n.º 1339/XVII/2.ª (IL) – Recomenda ao Governo que aprofunde a presença diplomática portuguesa e o reforço das relações estratégicas com os parceiros do Indo-Pacífico.\n Apreciação e votação do relatório final relativo à Petição - 196/XVII/1.ª - Pela estabilidade profissional e pela valorização das condições de trabalho dos Coordenadores, Adjuntos, Docentes e Leitores do Ensino de Português no Estrangeiro. \n N.º de peticionários: 8332\n Deputado relator: (CH)\n Votação do texto final relativo aos projetos de voto º 784/XVII/1.ª (PS) - De condenação da detenção de dois cidadãos portugueses pelas Forças de Defesa de Israel na Cisjordânia; e n.º 786/XVII/1.ª (Fabian Figueiredo (BE)) - Pela violência de colonos israelitas contra diplomatas, jornalistas e palestinianos na Cisjordânia ocupada.\n Apresentação, discussão e votação do Projeto de Voto n.º 801/XVII/2.ª (PS) - De saudação ao povo brasileiro pela expressiva participação nas eleições de outubro de 2026 e ao Presidente reeleito, Luiz Inácio Lula da Silva.\n Apresentação, discussão e votação do Projeto de Voto n.º 805/XVII/2.ª (IL) - De solidariedade com os ativistas pró-democracia Joshua Wong e Au Kam San, condenados a penas de prisão em Hong Kong e Macau.\n Apresentação, discussão e votação dos projetos de voto:\n n.º 830/XVII/2.ª (PS) - De condenação pela brutal violação dos direitos humanos da cantora iraniana Parastoo Ahmadi e dos membros da sua equipa de produção;\n n.º 837/XVII/2.ª (CH) - De condenação da República Islâmica do Irão pela brutal punição infligida a Parastoo Ahmadi, artista condenada por recusar o hijab.\n Apresentação, discussão e votação dos projetos de voto:\n n.º 835/XVII/2.ª (Inês de Sousa Real (PAN)) - De condenação pela redução identitária das mulheres e pela proibição do uso dos seus nomes próprios pelo regime talibã\n n.º 848/XVII/2.ª (PS) - De condenação da restrição do uso de nome próprio das mulheres em documentos oficiais no Afeganistão.\n Apresentação, discussão e votação do Projeto de Voto n.º 841/XVII/2.ª (CH) - De Saudação ao povo espanhol pela expressiva participação democrática nas eleições gerais de 29 de Novembro.\n Apresentação, discussão e votação do Projeto de Voto n.º 843/XVII/2.ª (Fabian Figueiredo (BE)) - Pelos ataques de colonos israelitas contra as igrejas de Taybeh e de Abud e contra o mosteiro de São Caritão, na Cisjordânia ocupada.\n Apresentação, discussão e votação do Projeto de Voto n.º 819/XVII/2.ª (PS) - De saudação pelo centenário do Sport Marítimo Murtoense de Newark.\n Apreciação e votação da ata:\n n.º 68, de 15 de dezembro de 2026.\n Outros assuntos",
    "orgao": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
    "id_ar": 49035,
    "chave": "ar-49035",
@@ -1165,40 +1219,41 @@
    "cobertura": {
     "n": 2,
     "n7": 0,
-    "n7ant": 0,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-20",
+    "ref": "2026-12-21",
     "metodo": "palavras",
-    "ultima": "2026-10-30 21:02",
+    "ultima": "2026-12-13 10:19",
     "ultimas": [
+     {
+      "data": "2026-12-13",
+      "fonte": "ECO",
+      "titulo": "Visto prévio do Tribunal de Contas tem novas regras",
+      "url": "https://eco.sapo.pt/2026/12/13/visto-previo-do-tribunal-de-contas-tem-novas-regras/"
+     },
      {
       "data": "2026-10-30",
       "fonte": "ECO",
       "titulo": "Seguro promulga alterações ao código do IVA e dos Impostos Especiais de Consumo",
       "url": "https://eco.sapo.pt/2026/10/30/seguro-promulga-alteracoes-ao-codigo-do-iva-e-dos-impostos-especiais-de-consumo/"
-     },
-     {
-      "data": "2026-10-21",
-      "fonte": "ECO",
-      "titulo": "Lei do Tribunal de Contas aprovada: Menos contratos sujeitos a visto prévio e mais fiscalização à posteriori",
-      "url": "https://eco.sapo.pt/2026/10/21/lei-do-tribunal-de-contas-aprovada-menos-contratos-sujeitos-a-visto-previo-e-mais-fiscalizacao-a-posteriori/"
      }
     ],
     "todas": [
+     [
+      "2026-12-13 10:19",
+      "ECO",
+      "Visto prévio do Tribunal de Contas tem novas regras",
+      "https://eco.sapo.pt/2026/12/13/visto-previo-do-tribunal-de-contas-tem-novas-regras/"
+     ],
      [
       "2026-10-30 21:02",
       "ECO",
       "Seguro promulga alterações ao código do IVA e dos Impostos Especiais de Consumo",
       "https://eco.sapo.pt/2026/10/30/seguro-promulga-alteracoes-ao-codigo-do-iva-e-dos-impostos-especiais-de-consumo/"
-     ],
-     [
-      "2026-10-21 21:29",
-      "ECO",
-      "Lei do Tribunal de Contas aprovada: Menos contratos sujeitos a visto prévio e mais fiscalização à posteriori",
-      "https://eco.sapo.pt/2026/10/21/lei-do-tribunal-de-contas-aprovada-menos-contratos-sujeitos-a-visto-previo-e-mais-fiscalizacao-a-posteriori/"
      ]
     ]
-   }
+   },
+   "alterado": "2026-12-21"
   }
  ]
 }
