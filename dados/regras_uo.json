@@ -345,6 +345,16 @@
     "padrao": "or[cç]amento do estado|proposta de lei n\\.? ?º? ?110/xvii",
     "motivo": "Orçamento do Estado para 2027 — levantamento das propostas de alteração (DACDP, com apoio da UPE)"
    }
+  ],
+  "comissoes_vigilancia": [
+   {
+    "_nota": "Decisão de 21/12/2026: as matérias do MNE (política externa, convenções, votos internacionais) relacionam-se com o trabalho da DCIRI.",
+    "motivo": "matérias do MNE, relacionadas com a DCIRI",
+    "uo": "DCIRI",
+    "comissoes": [
+     "Comissão de Negócios Estrangeiros e Comunidades Portuguesas"
+    ]
+   }
   ]
  }
 }

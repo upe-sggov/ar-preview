@@ -22,6 +22,7 @@ PLEN_IME = [(norm(t), t) for t in PERT.get('plenario_imediato', [])]
 # comissões da área de cada cliente: as suas reuniões são Imediato mesmo sem o cliente presente (decisão de 7/11/2026)
 COM_CLI = [(norm(cm), c['ministerio']) for c in PERT.get('clientes', []) for cm in c.get('comissoes', [])]
 COM_AREA = [(norm(cm), c['motivo']) for c in PERT.get('comissoes_imediato', []) for cm in c.get('comissoes', [])]
+COM_VIG = [(norm(cm), c['motivo'], c.get('uo')) for c in PERT.get('comissoes_vigilancia', []) for cm in c.get('comissoes', [])]
 
 def ler_csv(nome):
     f = pathlib.Path('dados') / nome
@@ -83,6 +84,11 @@ def triar(item):
         bg = [t for t in regras.get('governo', {}).get('termos', []) if t in texto]
         if bg and pert == 'Registo':
             pert = 'Vigilância'; crit.append(f'«{bg[0]}» → Vigilância'); uos.add('DACDP')
+        comvig = next(((m, u) for cm, m, u in COM_VIG if orgao and (orgao == cm or orgao.startswith(cm))), None)
+        if comvig:
+            if pert == 'Registo': pert = 'Vigilância'
+            crit.append(f'comissão acompanhada pela área ({comvig[0]}) → Vigilância')
+            if comvig[1]: uos.add(comvig[1])
     for u, dossier, es in DOSSIERS:
         if any(tem(e, tn) for e in es):
             if u: uos.add(u)
