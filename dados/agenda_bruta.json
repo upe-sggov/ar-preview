@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-21",
  "fim": "2026-12-27",
- "recolha": "2026-12-21T11:38",
+ "recolha": "2026-12-21T11:45",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [
   {
@@ -36,6 +36,21 @@
   }
  ],
  "futuro": [
+  {
+   "id_ar": 49048,
+   "data": "2026-12-29",
+   "hora": "14h30",
+   "tema": "Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado",
+   "orgao": "Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado",
+   "interveniente": "",
+   "tipo": [
+    "Grupo de Trabalho"
+   ],
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 13 · Sala 1",
+   "resumo": "1. Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n 2. Outros assuntos.",
+   "ordemTrabalhos": "1. Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n 2. Outros assuntos.",
+   "ligacao": ""
+  },
   {
    "id_ar": 49046,
    "data": "2027-01-05",
