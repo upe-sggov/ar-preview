@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-21",
  "fim": "2026-12-27",
- "recolha": "2026-12-21T12:02",
+ "recolha": "2026-12-21T16:49",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [
   {
@@ -63,8 +63,8 @@
     "Grupo de Trabalho"
    ],
    "tipoLabel": "Grupo de Trabalho · Reunião n.º 13 · Sala 1",
-   "resumo": "Formato Misto [Presencial + Videoconferência]\n 1. Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n 2. Outros assuntos.",
-   "ordemTrabalhos": "Formato Misto [Presencial + Videoconferência]\n 1. Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n 2. Outros assuntos.",
+   "resumo": "Formato Misto\n [Presencial + Videoconferência]\n Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n Outros assuntos.",
+   "ordemTrabalhos": "Formato Misto\n [Presencial + Videoconferência]\n Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n Outros assuntos.",
    "ligacao": "",
    "uo": [
     "Transversal",
@@ -75,6 +75,27 @@
     "«orçamento do estado» (UPE)",
     "«orçamento do estado» (transversal)",
     "assunto acompanhado pela área: Orçamento do Estado para 2027 — levantamento das propostas de alteração (DACDP, com apoio da UPE) → Imediato"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49049,
+   "data": "2027-01-04",
+   "hora": "10h30",
+   "tema": "Visitas guiadas ao Palácio de São Bento",
+   "orgao": "Visitas guiadas ao Palácio de São Bento",
+   "interveniente": "",
+   "tipo": [
+    "Visitas ao Palácio de S. Bento"
+   ],
+   "tipoLabel": "Visitas ao Palácio de S. Bento",
+   "resumo": "10h30 - Um grupo de 30 alunos e professores da Escola Profissional de Imagem - Lisboa\n11h00 - Um grupo de 30 alunos e professores da Escola Profissional de Imagem - Lisboa\n11h30 - Um grupo de 30 alunos e professores da Escola Profissional de Imagem - Lisboa\n14h30 - Um grupo de 30 alunos e professore",
+   "ordemTrabalhos": "10h30 - Um grupo de 30 alunos e professores da Escola Profissional de Imagem - Lisboa\n11h00 - Um grupo de 30 alunos e professores da Escola Profissional de Imagem - Lisboa\n11h30 - Um grupo de 30 alunos e professores da Escola Profissional de Imagem - Lisboa\n14h30 - Um grupo de 30 alunos e professores da Escola Profissional de Imagem - Lisboa\n15h00 - Um grupo de 30 alunos e professores da Escola Profissional de Imagem - Lisboa\n15h30 - Um grupo de 30 alunos e professores da Escola Profissional de Imagem - Lisboa",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
   },
@@ -124,6 +145,27 @@
    "validado": false
   },
   {
+   "id_ar": 49050,
+   "data": "2027-01-05",
+   "hora": "14h30",
+   "tema": "Visitas guiadas ao Palácio de São Bento",
+   "orgao": "Visitas guiadas ao Palácio de São Bento",
+   "interveniente": "",
+   "tipo": [
+    "Visitas ao Palácio de S. Bento"
+   ],
+   "tipoLabel": "Visitas ao Palácio de S. Bento",
+   "resumo": "14h30 - Um grupo de 27 alunos e professores do Agrupamento de Escolas do Restelo - Lisboa\n15h00 - Um grupo de 27 alunos e professores do Agrupamento de Escolas do Restelo - Lisboa\n15h30 - Um grupo de 26 alunos e professores do Agrupamento de Escolas do Restelo - Lisboa\n16h00 - Um grupo de 20 cidadãs",
+   "ordemTrabalhos": "14h30 - Um grupo de 27 alunos e professores do Agrupamento de Escolas do Restelo - Lisboa\n15h00 - Um grupo de 27 alunos e professores do Agrupamento de Escolas do Restelo - Lisboa\n15h30 - Um grupo de 26 alunos e professores do Agrupamento de Escolas do Restelo - Lisboa\n16h00 - Um grupo de 20 cidadãs da Associação Mulheres sem Fronteiras - Lisboa",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
    "id_ar": 49034,
    "data": "2027-01-06",
    "hora": "10h00",
@@ -134,8 +176,8 @@
     "Comissões Parlamentares"
    ],
    "tipoLabel": "Comissões Parlamentares · Reunião n.º 115",
-   "resumo": "Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n Distribuição de iniciativas europeias;\n Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\na) Projeto de Lei n.º 726/XVII/1.ª (CH) — Altera o regime indemnizatório ",
-   "ordemTrabalhos": "Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover;\n Distribuição de iniciativas europeias;\n Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\na) Projeto de Lei n.º 726/XVII/1.ª (CH) — Altera o regime indemnizatório aplicável ao excesso de legítima defesa perante condutas violentas ou gravemente ameaçadoras\n Relatora: Deputada Inês Sousa Real (PAN);\nb)  Proposta de Lei n.º 112/XVII/2 (GOV) — Altera o Decreto-Lei n.º 15/93, de 22 de janeiro, que aprova o regime jurídico aplicável ao tráfico e consumo de estupefacientes e substâncias psicotrópicas\n Relator: Deputado Pedro Delgado Alves (PS);\nc)  Projeto de Lei n.º 824/XVII/2.ª (JPP) — Estabelece o direito de opção entre a CPAS e o regime de Segurança Social dos trabalhadores independentes e altera o Regulamento da CPAS e Projeto de Lei n.º 842/XVII/2.ª (PAN) — Prevê a possibilidade dos advogados, solicitadores e agentes de execução optarem entre o regime contributivo da Segurança Social ou da CPAS e revoga a competência da Segurança Social na instauração de processos de execução por dívidas à CPAS\n Relator: Deputado Francisco José Martins (PSD);\nd) Projeto de Lei n.º 851/XVII/2.ª (PSD) — Inclui o Presidente da Associação Nacional de Assembleias Municipais na lista de precedências do Protocolo do Estado Português, alterando a Lei n.º 40/2006, de 25 de agosto\n Relator: Deputado Pedro Delgado Alves (PS);\n Discussão e votação na especialidade da Proposta de Lei n.º 87/XVII/1.ª (GOV) — Transpõe a Diretiva (UE) 2022/2381, relativa à melhoria do equilíbrio de género nos cargos dirigentes de empresas cotadas e a outras medidas conexas ; - PA1 – Proposta de alteração do GP do L ;\n Apreciação e votação dos pareceres sobre:\na) o sentido e alcance do artigo 102.º, n.º 4 do RAR na sequência de audições de titulares de administração local e outros, aprovadas na Comissão de Ambiente e Energia\nRelatora: Deputada Inês de Sousa Real (PAN);\nb) Relatório anual de Atividades 2025 da Provedoria de Justiça e o Relatório de 2025 do Mecanismo Nacional de Prevenção da Tortura \nRelatora: Deputada Vanessa Barata (CH)\n Apreciação e votação dos seguintes requerimentos:\na) apresentados pelo GP do CH , para audição da Ministra da Justiça e do Coordenador do Centro Nacional de Cibersegurança, sobre o ataque informático ao site da Plataforma Digital da Justiça e pelo GP do PS , para audição, com carácter de urgência, do Ministro da Presidência, da Ministra da Justiça, e do Coordenador do Centro Nacional de Cibersegurança sobre a vaga de ataques informáticos a sítios de internet de entidades públicas;\nb) apresentados pelo DURP do BE , para audição urgente da Ministra da Justiça sobre a decisão definitiva de exclusão de Rui Pinto do programa especial de segurança, sem nova avaliação de risco e pelo DURP do BE , para audição urgente do Presidente da Comissão de Programas Especiais de Segurança sobre a divulgação do contacto telefónico reservado de Rui Pinto e a decisão de encerramento do seu programa especial de segurança;\nc) apresentado pelo GP do L a solicitar a emissão de pareceres escritos a diversas entidades e personalidades, no âmbito da apreciação na especialidade do Projeto de Lei n.º 552/XVII/1.ª (L) — Introduz regras sobre o uso de inteligência artificial no âmbito de campanhas eleitorais; d) apresentados pelo DURP do BE para audição, com carácter de urgência, da Senhora Ministra da Justiça , do Senhor Diretor Nacional da Polícia Judiciária e do Senhor Ministro da Administração Interna , sobre a detenção, com algemas, de um repórter de imagem da CMTV em serviço na via pública, em Cascais, a 18 de dezembro, e à apreensão do seu equipamento de reportagem.\n Admissão e distribuição de petições;\n Discussão e votação do relatório final da Petição n.º 129/XVII/1.ª - Contra a violência sobre as mulheres\n Relatora: Deputada Paula Santos (PCP);\n Anúncio de projetos de voto e discussão e votação, nos termos dos n.ºs 7, 8 e 10 do artigo 75.º do RAR, do seguinte Projeto de Voto:\na) 847/XVII/2 (IL) — De condenação da ocupação de um prédio na Rua dos Fanqueiros, em Lisboa ;\n Apreciação e votação das atas n.ºs 111 a 114/XVII/2.ª e extraordinárias n.ºs 6 e 7 (correspondentes às reuniões de 2 a 17 de dezembro de 2026);\n Outros assuntos.",
+   "resumo": "Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover e nomeação de relator para elaboração do parecer sobre a Estratégia Nacional de Segurança do Ciberespaço 2027-2031, nos termos do disposto no artigo 242.º do RAR, em cumprimento do n.º 4 do artig",
+   "ordemTrabalhos": "Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover e nomeação de relator para elaboração do parecer sobre a Estratégia Nacional de Segurança do Ciberespaço 2027-2031, nos termos do disposto no artigo 242.º do RAR, em cumprimento do n.º 4 do artigo 12.º do Regime Jurídico da Cibersegurança, aprovado em anexo ao Decreto-Lei n.º 125/2025, de 4.12;\n Distribuição de iniciativas europeias;\n Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\na) Projeto de Lei n.º 726/XVII/1.ª (CH) — Altera o regime indemnizatório aplicável ao excesso de legítima defesa perante condutas violentas ou gravemente ameaçadoras\n Relatora: Deputada Inês Sousa Real (PAN);\nb)  Proposta de Lei n.º 112/XVII/2 (GOV) — Altera o Decreto-Lei n.º 15/93, de 22 de janeiro, que aprova o regime jurídico aplicável ao tráfico e consumo de estupefacientes e substâncias psicotrópicas\n Relator: Deputado Pedro Delgado Alves (PS);\nc)  Projeto de Lei n.º 824/XVII/2.ª (JPP) — Estabelece o direito de opção entre a CPAS e o regime de Segurança Social dos trabalhadores independentes e altera o Regulamento da CPAS e Projeto de Lei n.º 842/XVII/2.ª (PAN) — Prevê a possibilidade dos advogados, solicitadores e agentes de execução optarem entre o regime contributivo da Segurança Social ou da CPAS e revoga a competência da Segurança Social na instauração de processos de execução por dívidas à CPAS\n Relator: Deputado Francisco José Martins (PSD);\nd) Projeto de Lei n.º 851/XVII/2.ª (PSD) — Inclui o Presidente da Associação Nacional de Assembleias Municipais na lista de precedências do Protocolo do Estado Português, alterando a Lei n.º 40/2006, de 25 de agosto\n Relator: Deputado Pedro Delgado Alves (PS);\n Discussão e votação na especialidade da Proposta de Lei n.º 87/XVII/1.ª (GOV) — Transpõe a Diretiva (UE) 2022/2381, relativa à melhoria do equilíbrio de género nos cargos dirigentes de empresas cotadas e a outras medidas conexas ; - PA1 – Proposta de alteração do GP do L ;\n Apreciação e votação dos pareceres sobre:\na) o sentido e alcance do artigo 102.º, n.º 4 do RAR na sequência de audições de titulares de administração local e outros, aprovadas na Comissão de Ambiente e Energia\nRelatora: Deputada Inês de Sousa Real (PAN);\nb) Relatório anual de Atividades 2025 da Provedoria de Justiça e o Relatório de 2025 do Mecanismo Nacional de Prevenção da Tortura \nRelatora: Deputada Vanessa Barata (CH)\n Apreciação e votação dos seguintes requerimentos:\na) apresentados pelo GP do CH , para audição da Ministra da Justiça e do Coordenador do Centro Nacional de Cibersegurança, sobre o ataque informático ao site da Plataforma Digital da Justiça e pelo GP do PS , para audição, com carácter de urgência, do Ministro da Presidência, da Ministra da Justiça, e do Coordenador do Centro Nacional de Cibersegurança sobre a vaga de ataques informáticos a sítios de internet de entidades públicas;\nb) apresentados pelo DURP do BE , para audição urgente da Ministra da Justiça sobre a decisão definitiva de exclusão de Rui Pinto do programa especial de segurança, sem nova avaliação de risco e pelo DURP do BE , para audição urgente do Presidente da Comissão de Programas Especiais de Segurança sobre a divulgação do contacto telefónico reservado de Rui Pinto e a decisão de encerramento do seu programa especial de segurança;\nc) apresentado pelo GP do L a solicitar a emissão de pareceres escritos a diversas entidades e personalidades, no âmbito da apreciação na especialidade do Projeto de Lei n.º 552/XVII/1.ª (L) — Introduz regras sobre o uso de inteligência artificial no âmbito de campanhas eleitorais;\n d) apresentados pelo DURP do BE para audição, com carácter de urgência, da Senhora Ministra da Justiça , do Senhor Diretor Nacional da Polícia Judiciária e do Senhor Ministro da Administração Interna , sobre a detenção, com algemas, de um repórter de imagem da CMTV em serviço na via pública, em Cascais, a 18 de dezembro, e à apreensão do seu equipamento de reportagem;\n Admissão e distribuição de petições;\n Discussão e votação do relatório final da Petição n.º 129/XVII/1.ª - Contra a violência sobre as mulheres\n Relatora: Deputada Paula Santos (PCP);\n Anúncio de projetos de voto e discussão e votação, nos termos dos n.ºs 7, 8 e 10 do artigo 75.º do RAR, do seguinte Projeto de Voto:\na) 847/XVII/2 (IL) — De condenação da ocupação de um prédio na Rua dos Fanqueiros, em Lisboa ;\n Apreciação e votação das atas n.ºs 111 a 114/XVII/2.ª e extraordinárias n.ºs 6 e 7 (correspondentes às reuniões de 2 a 17 de dezembro de 2026);\n Outros assuntos.",
    "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx",
    "uo": [
     "DACDP",
@@ -196,22 +238,27 @@
    "id_ar": 49025,
    "data": "2027-01-06",
    "hora": "15h00",
-   "tema": "Plenário — 15:00 Fixação da Ordem do Dia, requerida pelo BE, de iniciativas a apresentar, sobre “ Preço certo é o que ca",
+   "tema": "Plenário — 15:00",
    "orgao": "Plenário",
    "interveniente": "",
    "tipo": [
     "Plenário"
    ],
    "tipoLabel": "Plenário · Reunião n.º 32 · Plenário",
-   "resumo": "ORDEM DO DIA \n 15:00 \n Fixação da Ordem do Dia, requerida pelo BE, de iniciativas a apresentar, sobre “ Preço certo é o que cabe no salário: medidas para controlar a crise do custo de vida ”.\n Tempos \n GOV \n 26 m \n PSD \n 26 m \n CH \n 22 m \n PS \n 21 m \n IL \n 10 m \n L \n 8 m \n PCP \n 6 m \n CDS-PP \n 5 m \n",
-   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n Fixação da Ordem do Dia, requerida pelo BE, de iniciativas a apresentar, sobre “ Preço certo é o que cabe no salário: medidas para controlar a crise do custo de vida ”.\n Tempos \n GOV \n 26 m \n PSD \n 26 m \n CH \n 22 m \n PS \n 21 m \n IL \n 10 m \n L \n 8 m \n PCP \n 6 m \n CDS-PP \n 5 m \n BE* ** *** \n 26 m \n PAN \n 2 m \n JPP \n 2 m \n Total \n 154 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e) ]. \n *** No caso de agendamento potestativo, o proponente dispõe do mesmo tempo do maior GP [artigo 145.º, n.º 2, alínea f ) ]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição.",
+   "resumo": "ORDEM DO DIA \n 15:00 \n 1 - Fixação da Ordem do Dia, requerida pelo BE \n Projeto de Lei n.º 850/XVII/2.ª (BE) \n Repõe em vigor a isenção temporária de IVA sobre produtos alimentares, dando cumprimento ao Orçamento do Estado para 2027 (terceira alteração à Lei n.º 17/2023, de 14 de abril)\n Projeto de ",
+   "ordemTrabalhos": "ORDEM DO DIA \n 15:00 \n 1 - Fixação da Ordem do Dia, requerida pelo BE \n Projeto de Lei n.º 850/XVII/2.ª (BE) \n Repõe em vigor a isenção temporária de IVA sobre produtos alimentares, dando cumprimento ao Orçamento do Estado para 2027 (terceira alteração à Lei n.º 17/2023, de 14 de abril)\n Projeto de Lei n.º 873/XVII/2.ª (BE) \n Fixa margens máximas de comercialização dos bens essenciais do cabaz alimentar\n Projeto de Lei n.º 874/XVII/2.ª (BE) \n Fixa margens máximas de comercialização e o preço máximo de venda ao público da gasolina e do gasóleo\n Projeto de Lei n.º 875/XVII/2.ª (BE) \n Estabelece um regime excecional e temporário de preços máximos de venda ao público do gás de petróleo liquefeito engarrafado\n Projeto de Lei n.º 876/XVII/2.ª (BE) \n Limita a 1 % a atualização das rendas no ano de 2027\n Projeto de Lei n.º 877/XVII/2.ª (BE) \n Estabelece um regime excecional e temporário de estabilização das tarifas e dos preços dos serviços essenciais de água, eletricidade, gás canalizado e comunicações eletrónicas e de suspensão da atualização das portagens durante o ano de 2027\n Projeto de Lei n.º 878/XVII/2.ª (BE) \n Cria uma contribuição sobre os lucros extraordinários da banca, da grande distribuição, das elétricas e das petrolíferas\n Tempos \n GOV \n 26 m \n PSD \n 26 m \n CH \n 22 m \n PS \n 21 m \n IL \n 10 m \n L \n 8 m \n PCP \n 6 m \n CDS-PP \n 5 m \n BE* ** *** \n 26 m \n PAN \n 2 m \n JPP \n 2 m \n Total \n 154 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e) ]. \n *** No caso de agendamento potestativo, o proponente dispõe do mesmo tempo do maior GP [artigo 145.º, n.º 2, alínea f ) ]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 2 - Votações",
    "ligacao": "",
    "uo": [
-    "DACDP"
+    "DACDP",
+    "Transversal",
+    "UPE"
    ],
-   "pertinencia": "Vigilância",
+   "pertinencia": "Imediato",
    "criterio": [
-    "presença de membro do Governo → Vigilância"
+    "«orçamento do estado» (UPE)",
+    "«orçamento do estado» (transversal)",
+    "Plenário: «orçamento do estado» → Imediato",
+    "dossier acompanhado: Cabaz alimentar (UPE-2026-018) → Vigilância"
    ],
    "validado": false
   },
@@ -236,6 +283,48 @@
    "criterio": [
     "«comissão parlamentar de inquérito» → Vigilância",
     "dossier acompanhado: Incêndios (UPE-2026-014) → Vigilância"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49051,
+   "data": "2027-01-06",
+   "hora": "10h30",
+   "tema": "Visitas guiadas ao Palácio de São Bento",
+   "orgao": "Visitas guiadas ao Palácio de São Bento",
+   "interveniente": "",
+   "tipo": [
+    "Visitas ao Palácio de S. Bento"
+   ],
+   "tipoLabel": "Visitas ao Palácio de S. Bento",
+   "resumo": "10h30 - Um grupo de 26 cidadãos da Junta de freguesia de Vilela\n11h00 - Um grupo de 26 cidadãos da Junta de freguesia de Vilela",
+   "ordemTrabalhos": "10h30 - Um grupo de 26 cidadãos da Junta de freguesia de Vilela\n11h00 - Um grupo de 26 cidadãos da Junta de freguesia de Vilela",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49053,
+   "data": "2027-01-06",
+   "hora": "15h00",
+   "tema": "Assistências à Sessão Plenária",
+   "orgao": "Assistências à Sessão Plenária",
+   "interveniente": "",
+   "tipo": [
+    "Assistências ao Plenário"
+   ],
+   "tipoLabel": "Assistências ao Plenário",
+   "resumo": "15h00 - 16h15 - Um grupo de 128 alunos e professores do Colégio Valsassina - Lisboa\n15h00 - 16h15 - Um grupo de 22 alunos e professores da Escola Secundária Seomara da Costa Primo - Amadora\n15h00 - 16h15 - Um grupo de 28 alunos e professores da Escola Básica EB2,3 Delfim Santos - Lisboa",
+   "ordemTrabalhos": "15h00 - 16h15 - Um grupo de 128 alunos e professores do Colégio Valsassina - Lisboa\n15h00 - 16h15 - Um grupo de 22 alunos e professores da Escola Secundária Seomara da Costa Primo - Amadora\n15h00 - 16h15 - Um grupo de 28 alunos e professores da Escola Básica EB2,3 Delfim Santos - Lisboa",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
   },
@@ -327,6 +416,27 @@
    "validado": false
   },
   {
+   "id_ar": 49054,
+   "data": "2027-01-07",
+   "hora": "15h00",
+   "tema": "Assistências à Sessão Plenária",
+   "orgao": "Assistências à Sessão Plenária",
+   "interveniente": "",
+   "tipo": [
+    "Assistências ao Plenário"
+   ],
+   "tipoLabel": "Assistências ao Plenário",
+   "resumo": "15h00 - 16h15 - Um grupo de 20 cidadãos da Assembleia Municipal de Penela\n15h00 - 16h15 - Um grupo de 22 alunos e professores da Escola Básica e Secundária de Caminha - Vilarelho\n15h00 - 16h15 - Um grupo de 43 cidadãos do Instituto Nuno Alvarez - Santo Tirso\n15h00 - 16h15 - Um grupo de 52 alunos e p",
+   "ordemTrabalhos": "15h00 - 16h15 - Um grupo de 20 cidadãos da Assembleia Municipal de Penela\n15h00 - 16h15 - Um grupo de 22 alunos e professores da Escola Básica e Secundária de Caminha - Vilarelho\n15h00 - 16h15 - Um grupo de 43 cidadãos do Instituto Nuno Alvarez - Santo Tirso\n15h00 - 16h15 - Um grupo de 52 alunos e professores do Agrupamento de Escolas de Pedrouços - Maia\n15h00 - 16h15 - Um grupo de 23 alunos e professores da Escola Básica e Secundária de Caminha\n16h15 - 18h00 - Um grupo de 210 alunos e professores da Escola Secundária Infanta D. Maria - Coimbra",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
    "id_ar": 49026,
    "data": "2027-01-08",
    "hora": "10h00",
@@ -346,6 +456,48 @@
    "pertinencia": "Registo",
    "criterio": [
     "«proposta de lei» (DAPL)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49052,
+   "data": "2027-01-08",
+   "hora": "14h30",
+   "tema": "Visitas guiadas ao Palácio de São Bento",
+   "orgao": "Visitas guiadas ao Palácio de São Bento",
+   "interveniente": "",
+   "tipo": [
+    "Visitas ao Palácio de S. Bento"
+   ],
+   "tipoLabel": "Visitas ao Palácio de S. Bento",
+   "resumo": "14h30 - Um grupo de 15 alunos e professores do Colégio do Sagrado Coração de Maria - Lisboa\n15h00 - Um grupo de 25 alunos e professores da Escola Secundária D. Inês de Castro - Alcobaça\n15h30 - Um grupo de 25 alunos e professores da Escola Secundária D. Inês de Castro - Alcobaça\n16h00 - Um grupo de ",
+   "ordemTrabalhos": "14h30 - Um grupo de 15 alunos e professores do Colégio do Sagrado Coração de Maria - Lisboa\n15h00 - Um grupo de 25 alunos e professores da Escola Secundária D. Inês de Castro - Alcobaça\n15h30 - Um grupo de 25 alunos e professores da Escola Secundária D. Inês de Castro - Alcobaça\n16h00 - Um grupo de 30 alunos e professores da Academia Profissional Prof. Albino de Matos - Paços de Ferreira",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49055,
+   "data": "2027-01-08",
+   "hora": "10h00",
+   "tema": "Assistências à Sessão Plenária",
+   "orgao": "Assistências à Sessão Plenária",
+   "interveniente": "",
+   "tipo": [
+    "Assistências ao Plenário"
+   ],
+   "tipoLabel": "Assistências ao Plenário",
+   "resumo": "10h00 - 11h15 - Um grupo de 23 alunos e professores da Escola secundária Filipa de Lencastre - Lisboa\n10h00 - 11h15 - Um grupo de 76 alunos e professores da Escola Secundária de Santo André - Barreiro\n10h00 - 11h15 - Um grupo de 17 alunos e professores da CIEE - Council on International Educational ",
+   "ordemTrabalhos": "10h00 - 11h15 - Um grupo de 23 alunos e professores da Escola secundária Filipa de Lencastre - Lisboa\n10h00 - 11h15 - Um grupo de 76 alunos e professores da Escola Secundária de Santo André - Barreiro\n10h00 - 11h15 - Um grupo de 17 alunos e professores da CIEE - Council on International Educational Exchange - Lisboa\n10h00 - 11h15 - Um grupo de 45 alunos e professores da ATEC - Associação De Formação para a Industria - Palmela\n11h30 - 13h00 - Um grupo de 15 alunos e professores do Colégio do Sagrado Coração de Maria - Lisboa\n11h30 - 13h00 - Um grupo de 50 alunos e professores da Escola Secundária D. Inês de Castro - Alcobaça\n11h30 - 13h00 - Um grupo de 30 alunos e professores da Academia Profissional Prof. Albino de Matos - Paços de Ferreira\n11h30 - 13h00 - Um grupo de 28 alunos e professores da Escola Básica e Secundária Alfredo da Silva - Barreiro\n11h30 - 13h00 - Um grupo de 20 alunos e professores do Agrupamento de Escolas de Alvide - Cascais",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
     "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
