@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-21",
  "fim": "2026-12-27",
- "recolha": "2026-12-21T11:45",
+ "recolha": "2026-12-21T12:02",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [
   {
@@ -42,11 +42,11 @@
    "uo": [
     "DCIRI"
    ],
-   "pertinencia": "Registo",
+   "pertinencia": "Vigilância",
    "criterio": [
     "«negócios estrangeiros» (DCIRI)",
     "«comunidades portuguesas» (DCIRI)",
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+    "comissão acompanhada pela área (matérias do MNE, relacionadas com a DCIRI) → Vigilância"
    ],
    "validado": false
   }
@@ -63,8 +63,8 @@
     "Grupo de Trabalho"
    ],
    "tipoLabel": "Grupo de Trabalho · Reunião n.º 13 · Sala 1",
-   "resumo": "1. Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n 2. Outros assuntos.",
-   "ordemTrabalhos": "1. Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n 2. Outros assuntos.",
+   "resumo": "Formato Misto [Presencial + Videoconferência]\n 1. Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n 2. Outros assuntos.",
+   "ordemTrabalhos": "Formato Misto [Presencial + Videoconferência]\n 1. Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n 2. Outros assuntos.",
    "ligacao": "",
    "uo": [
     "Transversal",

@@ -20,8 +20,8 @@
    "hora": "14h30",
    "interveniente": "",
    "tipoLabel": "Grupo de Trabalho · Reunião n.º 13 · Sala 1",
-   "resumo": "1. Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n 2. Outros assuntos.",
-   "ordemTrabalhos": "1. Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n 2. Outros assuntos.",
+   "resumo": "Formato Misto [Presencial + Videoconferência]\n 1. Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n 2. Outros assuntos.",
+   "ordemTrabalhos": "Formato Misto [Presencial + Videoconferência]\n 1. Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n 2. Outros assuntos.",
    "orgao": "Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado",
    "id_ar": 49048,
    "chave": "ar-49048",
@@ -41,6 +41,7 @@
    ],
    "periodo": "Tarde",
    "ligacoes": [],
+   "varrimento": "2026-12-29-49048-grupo-de-trabalho-de-acompanhamento-da-plat",
    "cobertura": {
     "n": 0,
     "n7": 0,
@@ -51,8 +52,7 @@
     "ultima": "",
     "ultimas": [],
     "todas": []
-   },
-   "varrimento": "2026-12-29-49048-grupo-de-trabalho-de-acompanhamento-da-plat"
+   }
   },
   {
    "tema": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais",
@@ -1127,9 +1127,11 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-12-21T11:45+00:00",
-  "atualizadoLabel": "21 de dezembro, 11h45",
-  "desdeLabel": "18 de dezembro"
+  "atualizado": "2026-12-21T12:02+00:00",
+  "atualizadoLabel": "21 de dezembro, 12h02",
+  "desdeLabel": "18 de dezembro",
+  "estado": "Classificação automática",
+  "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números."
  },
  "fichas": {
   "2027-01-06-49034-comiss-o-de-assuntos-constitucionais-direit": {
@@ -1194,6 +1196,124 @@
    },
    "novas": 0,
    "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
+  },
+  "2026-12-22-49035-comiss-o-de-neg-cios-estrangeiros-e-comunid": {
+   "titulo": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
+   "meta": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas · Reunião n.º 53 · terça, 22 dez, 14h30",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [
+    {
+     "data": "2026-10-27",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/colonos-israelitas-incendiaram-tres-carros-na-cisjordania_n1774640",
+     "sintese": "Colonos israelitas incendiaram três carros na Cisjordânia durante as eleições gerais em Israel.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-04",
+     "fonte": "Executive Digest",
+     "url": "https://executivedigest.sapo.pt/medio-oriente-colonos-israelitas-ocupam-oito-casas-e-criam-assentamento-em-jerico/",
+     "sintese": "Colonos israelitas ocupam oito casas e criam um assentamento em Jericó.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-05",
+     "fonte": "The Guardian · Mundo",
+     "url": "https://www.theguardian.com/world/2026/nov/05/hong-kong-joshua-wong-sentenced-national-security-case",
+     "sintese": "Colonos israelitas queimam presépio e incendeiam carro de padre durante um ato de terrorismo contra igrejas.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-05",
+     "fonte": "The Washington Post · Mundo",
+     "url": "https://www.washingtonpost.com/world/2026/11/05/hong-kong-sentences-joshua-wong-face-democracy-protests-10-more-years/",
+     "sintese": "Em Taybeh, a última vila cristã da Cisjordânia, colonos limpam as paredes e perdem as pedras vivas.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-06",
+     "fonte": "TSF",
+     "url": "https://www.tsf.pt/politica/artigo/rangel-repudia-condenacao-em-macau-de-cidadao-portugues-au-kam-san-a-12-anos-de-prisao/18145442",
+     "sintese": "Colonos israelitas queimam uma igreja na Cisjordânia após um ataque.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-10",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/11/10/mundo/noticia/human-rights-watch-apela-libertacao-incondicional-imediata-activista-macau-au-kam-san-2194390",
+     "sintese": "A Cimeira do Quad em Manila discute a segurança no Indo-Pacífico.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-23",
+     "fonte": "El País",
+     "url": "https://elpais.com/internacional/2026-11-23/iran-flagela-con-74-latigazos-a-la-cantante-parastoo-ahmadi-por-cantar-sin-velo-en-youtube.html",
+     "sintese": "Colonos israelitas queimam presépio e incendeiam carro de padre durante um ato de terrorismo contra igrejas.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-01",
+     "fonte": "Sábado",
+     "url": "https://www.sabado.pt/mundo/detalhe/colonos-israelitas-queimam-presepio-e-incendeiam-carro-de-padre-durante-ato-de-terrorismo-contra-igrejas",
+     "sintese": "Em Taybeh, a última vila cristã da Cisjordânia, colonos limpam as paredes e perdem as pedras vivas.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-03",
+     "fonte": "Expresso",
+     "url": "https://expresso.pt/opiniao/analise/2026-12-03-em-taybeh-a-ultima-vila-crista-da-cisjordania-limpam-se-as-paredes-perdem-se-as-pedras-vivas-b4380592",
+     "sintese": "Cisjordânia prepara Natal após incêndio numa igreja provocado por colonos israelitas.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-04",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/mundo/cisjordania-prepara-natal-apos-incendio-numa-igreja-provocado-por-colonos-israelitas_n1783425",
+     "sintese": "Colonos israelitas atacam uma igreja na Cisjordânia.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-15",
+     "fonte": "Jornal de Notícias",
+     "url": "https://www.jn.pt/topico/colonos-israelitas?page=3",
+     "sintese": "Colonos israelitas atacam uma igreja na Cisjordânia.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-20",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/mundo/3102803/pelo-menos-tres-feridos-em-ataques-de-colonos-israelitas-na-palestina#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "Pelo menos três feridos em ataques de colonos israelitas na Palestina.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    }
+   ],
+   "amostra": {
+    "analisadas": 12,
+    "encontradas": 127
+   },
+   "base": {
+    "ultima": "2026-12-20 20:35",
+    "em": "2026-12-21"
+   },
+   "novas": 0,
+   "enquadramento": "Durante o período de 60 dias, a cobertura noticiosa focou-se principalmente em eventos relacionados com a violência de colonos israelitas na Cisjordânia, incluindo incêndios de igrejas e veículos, destruição de monumentos e ataques a propriedades. Estes incidentes foram reportados como atos de terrorismo e provocaram condenações internacionais de organizações de direitos humanos e governos. A cobertura também incluiu a condenação de cidadãos portugueses em Macau e a sua subsequente apelação, que foi noticiada como um caso de direitos humanos. Não foram reportadas notícias diretamente relacionadas com a Proposta de Resolução n.º 21/XVII/2.ª ou a Convenção de Assistência Administrativa Mútua em Matéria Fiscal."
   }
  },
  "destaques": [],
@@ -1216,35 +1336,164 @@
    "uo": [],
    "pertinencia": "Registo",
    "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo",
+    "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 1,
-    "n7": 0,
-    "n7ant": 0,
+    "n": 19,
+    "n7": 2,
+    "n7ant": 1,
     "dias": 60,
     "ref": "2026-12-21",
-    "metodo": "palavras",
-    "ultima": "2026-11-05 17:10",
+    "metodo": "expressoes",
+    "ultima": "2026-12-17 00:50",
     "ultimas": [
      {
-      "data": "2026-11-05",
-      "fonte": "TSF",
-      "titulo": "Lei do lóbi: como vai ser feito o registo de interesses?",
-      "url": "https://www.tsf.pt/politica/artigo/lei-do-lobi-como-vai-ser-feito-o-registo-de-interesses/18144973"
+      "data": "2026-12-17",
+      "fonte": "ECO",
+      "titulo": "PM foge ao jogo online, mas Spinumviva é \"ferida aberta\"",
+      "url": "https://eco.sapo.pt/2026/12/17/montenegro-foge-ao-jogo-online-mas-spinumviva-continua-a-ser-uma-ferida-aberta/"
+     },
+     {
+      "data": "2026-12-16",
+      "fonte": "Observador",
+      "titulo": "Água e café da marca Trump a três dólares na cimeira do G20",
+      "url": "https://observador.pt/2026/12/16/agua-e-cafe-da-marca-trump-a-tres-dolares-na-cimeira-do-g20-no-seu-clube-de-golfe/"
+     },
+     {
+      "data": "2026-12-11",
+      "fonte": "RTP Notícias",
+      "titulo": "Conselho da Europa pede mais determinação a Portugal nas medidas anticorrupção",
+      "url": "https://www.rtp.pt/noticias/mundo/conselho-da-europa-pede-mais-determinacao-a-portugal-nas-medidas-anticorrupcao_n1784761"
      }
     ],
     "todas": [
+     [
+      "2026-12-17 00:50",
+      "ECO",
+      "PM foge ao jogo online, mas Spinumviva é \"ferida aberta\"",
+      "https://eco.sapo.pt/2026/12/17/montenegro-foge-ao-jogo-online-mas-spinumviva-continua-a-ser-uma-ferida-aberta/"
+     ],
+     [
+      "2026-12-16 10:09",
+      "Observador",
+      "Água e café da marca Trump a três dólares na cimeira do G20",
+      "https://observador.pt/2026/12/16/agua-e-cafe-da-marca-trump-a-tres-dolares-na-cimeira-do-g20-no-seu-clube-de-golfe/"
+     ],
+     [
+      "2026-12-11 09:21",
+      "RTP Notícias",
+      "Conselho da Europa pede mais determinação a Portugal nas medidas anticorrupção",
+      "https://www.rtp.pt/noticias/mundo/conselho-da-europa-pede-mais-determinacao-a-portugal-nas-medidas-anticorrupcao_n1784761"
+     ],
+     [
+      "2026-12-04 16:20",
+      "ECO",
+      "Parlamento aprova novas regras para abuso de mercado e conflitos de interesse",
+      "https://eco.sapo.pt/2026/12/04/parlamento-aprova-novas-regras-do-governo-para-abuso-de-mercado-e-conflitos-de-interesse/"
+     ],
+     [
+      "2026-12-04 15:38",
+      "Notícias ao Minuto",
+      "AR aprova regras do Governo para abuso de mercado e conflitos de interesses",
+      "https://www.noticiasaominuto.com/politica/3094646/ar-aprova-novas-regras-do-governo-para-abuso-de-mercado-e-conflitos-de-interesses#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-11-24 15:05",
+      "Observador",
+      "MENAC. \"Abrimos 70 de processos de contra-ordenação\"",
+      "https://observador.pt/programas/justica-cega/menac-abrimos-70-de-processos-de-contra-ordenacao/"
+     ],
+     [
+      "2026-11-16 16:18",
+      "Expresso",
+      "Montenegro queixa-se da Entidade para a Transparência: um \"tratamento singular, ad hoc e sem precedente\"",
+      "https://expresso.pt/politica/spinumviva/2026-11-16-montenegro-queixa-se-da-entidade-para-a-transparencia-um-tratamento-singular-ad-hoc-e-sem-precedente-18f7659c"
+     ],
+     [
+      "2026-11-16 16:18",
+      "Expresso",
+      "Montenegro queixa-se da Entidade para a Transparência : um \"tratamento singular, ad hoc e sem precedente\"",
+      "https://expresso.pt/politica/spinumviva/2026-11-16-montenegro-queixa-se-da-entidade-para-a-transparencia--um-tratamento-singular-ad-hoc-e-sem-precedente-18f7659c"
+     ],
+     [
+      "2026-11-16 14:16",
+      "Jornal Económico",
+      "Spinumviva. Montenegro alegou “perceções enviesadas” e “suspeição social” para travar divulgação",
+      "https://jornaleconomico.sapo.pt/noticias/spinumviva-montenegro-alegou-percecoes-enviesadas-e-suspeicao-social-para-travar-divulgacao/"
+     ],
+     [
+      "2026-11-15 08:09",
+      "Sábado",
+      "Quem escreve as nossas leis? A “Operação Influencer” à luz da lei do lóbi",
+      "https://www.sabado.pt/opiniao/convidados/nuno-cunha-rolo/detalhe/quem-escreve-as-nossas-leis-a-operacao-influencer-a-luz-da-lei-do-lobi"
+     ],
+     [
+      "2026-11-13 13:41",
+      "RTP Notícias",
+      "Escrutínio de titulares de cargos políticos e públicos pode estar comprometido",
+      "https://www.rtp.pt/noticias/pais/pode-estar-comprometido-o-escrutinio-de-titulares-de-cargos-politicos-e-de-altos-cargos-publicos_v1778948"
+     ],
+     [
+      "2026-11-12 11:15",
+      "Jornal de Negócios",
+      "A lei do lóbi e a obrigação de registo",
+      "https://www.jornaldenegocios.pt/opiniao/detalhe/a-lei-do-lobi-e-a-obrigacao-de-registo"
+     ],
+     [
+      "2026-11-10 08:57",
+      "Jornal Económico",
+      "Transparência: Governo trava verba e só dá mais 2620 euros por mês",
+      "https://jornaleconomico.sapo.pt/noticias/transparencia-governo-trava-verba-e-so-da-mais-2620-euros-por-mes/"
+     ],
+     [
+      "2026-11-06 10:54",
+      "ECO",
+      "Political Intelligence muda de nome para Public Impact. Lei do lóbi fomenta procura",
+      "https://eco.sapo.pt/2026/11/06/political-intelligence-muda-de-nome-para-public-impact-lei-do-lobi-fomenta-procura/"
+     ],
      [
       "2026-11-05 17:10",
       "TSF",
       "Lei do lóbi: como vai ser feito o registo de interesses?",
       "https://www.tsf.pt/politica/artigo/lei-do-lobi-como-vai-ser-feito-o-registo-de-interesses/18144973"
+     ],
+     [
+      "2026-11-05 15:26",
+      "Observador",
+      "Lóbi. Parlamento promete registo simples e objetivo",
+      "https://observador.pt/2026/11/05/parlamento-promete-registo-simples-e-objetivo-para-as-entidades-que-fazem-lobi/"
+     ],
+     [
+      "2026-11-05 10:01",
+      "Jornal de Negócios",
+      "Lei do Lóbi: a sua próxima reunião pode ser pública",
+      "https://www.jornaldenegocios.pt/opiniao/detalhe/lei-do-lobby-a-sua-proxima-reuniao-pode-ser-publica"
+     ],
+     [
+      "2026-10-28 22:25",
+      "Público",
+      "Os candidatos à gestão da RTP têm \"conflitos de interesses graves\"?",
+      "https://www.publico.pt/2026/10/28/newsletter/livre-estilo"
+     ],
+     [
+      "2026-10-23 12:29",
+      "Visão",
+      "Opinião | Lei do Lóbi: O livro de visitas que faltava a Portugal",
+      "https://visao.pt/opiniao/ponto-de-vista/2026-10-23-opiniao-lei-do-lobi-o-livro-de-visitas-que-faltava-a-portugal/?utm_source=rss&utm_medium=rss&utm_campaign=opiniao-lei-do-lobi-o-livro-de-visitas-que-faltava-a-portugal"
      ]
     ]
-   }
+   },
+   "expressoes": [
+    "registo de interesses",
+    "Entidade para a Transparência",
+    "lei do lóbi",
+    "conflitos de interesses"
+   ],
+   "expressoesFixas": true,
+   "expressoesRevistas": true
   },
   {
    "tema": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
@@ -1264,11 +1513,11 @@
    "uo": [
     "DCIRI"
    ],
-   "pertinencia": "Registo",
+   "pertinencia": "Vigilância",
    "criterio": [
     "«negócios estrangeiros» (DCIRI)",
     "«comunidades portuguesas» (DCIRI)",
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo",
+    "comissão acompanhada pela área (matérias do MNE, relacionadas com a DCIRI) → Vigilância",
     "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Tarde",
@@ -2082,7 +2331,8 @@
     "ensino de português no estrangeiro"
    ],
    "expressoesFixas": true,
-   "expressoesRevistas": true
+   "expressoesRevistas": true,
+   "varrimento": "2026-12-22-49035-comiss-o-de-neg-cios-estrangeiros-e-comunid"
   }
  ]
 }
