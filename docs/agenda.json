@@ -816,6 +816,14 @@
    ],
    "periodo": "Tarde",
    "ligacoes": [],
+   "varrimento": "2027-01-06-49025-plen-rio-15-00",
+   "expressoes": [
+    "OE 2027",
+    "OE2027",
+    "Orçamento do Estado para 2027",
+    "Orçamento do Estado 2027",
+    "Proposta de Lei n.º 110/XVII"
+   ],
    "cobertura": {
     "n": 231,
     "n7": 10,
@@ -2232,16 +2240,7 @@
       "https://www.rtp.pt/noticias/economia/oe2027-comissao-politica-do-ps-manifestou-consenso-total-sobre-abstencao_n1773385"
      ]
     ]
-   },
-   "expressoes": [
-    "OE 2027",
-    "OE2027",
-    "Orçamento do Estado para 2027",
-    "Orçamento do Estado 2027",
-    "Proposta de Lei n.º 110/XVII"
-   ],
-   "expressoesFixas": true,
-   "varrimento": "2027-01-06-49025-plen-rio-15-00"
+   }
   },
   {
    "tema": "Assistências à Sessão Plenária",
@@ -2853,8 +2852,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-12-21T16:49+00:00",
-  "atualizadoLabel": "21 de dezembro, 16h49",
+  "atualizado": "2026-12-21T17:12+00:00",
+  "atualizadoLabel": "21 de dezembro, 17h12",
   "desdeLabel": "18 de dezembro",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números."
