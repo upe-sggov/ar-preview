@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-21",
  "fim": "2026-12-27",
- "recolha": "2026-12-22T00:19",
+ "recolha": "2026-12-22T14:56",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [
   {
@@ -35,7 +35,7 @@
    "tipo": [
     "Comissões Parlamentares"
    ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 53",
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 53 · Sala 7",
    "resumo": "Informações Gerais.\n Apresentação e discussão do relatório referente à Proposta de Resolução n.º 21/XVII/2.ª (GOV) - Altera a Resolução da Assembleia da República n.º 80/2014, de 16 de setembro, que aprova a Convenção relativa à Assistência Administrativa Mútua em Matéria Fiscal, adotada em Estrasbu",
    "ordemTrabalhos": "Informações Gerais.\n Apresentação e discussão do relatório referente à Proposta de Resolução n.º 21/XVII/2.ª (GOV) - Altera a Resolução da Assembleia da República n.º 80/2014, de 16 de setembro, que aprova a Convenção relativa à Assistência Administrativa Mútua em Matéria Fiscal, adotada em Estrasburgo, em 25 de janeiro de 1988, conforme revista pelo Protocolo de Revisão à Convenção relativa à Assistência Mútua em Matéria Fiscal, adotado em Paris, em 27 de maio de 2010.\n Deputado relator: Rodrigo Saraiva (IL)\n Apresentação e discussão na generalidade do Projeto de Resolução n.º 1339/XVII/2.ª (IL) – Recomenda ao Governo que aprofunde a presença diplomática portuguesa e o reforço das relações estratégicas com os parceiros do Indo-Pacífico.\n Apreciação e votação do relatório final relativo à Petição - 196/XVII/1.ª - Pela estabilidade profissional e pela valorização das condições de trabalho dos Coordenadores, Adjuntos, Docentes e Leitores do Ensino de Português no Estrangeiro. \n N.º de peticionários: 8332\n Deputado relator: (CH)\n Votação do texto final relativo aos projetos de voto º 784/XVII/1.ª (PS) - De condenação da detenção de dois cidadãos portugueses pelas Forças de Defesa de Israel na Cisjordânia; e n.º 786/XVII/1.ª (Fabian Figueiredo (BE)) - Pela violência de colonos israelitas contra diplomatas, jornalistas e palestinianos na Cisjordânia ocupada.\n Apresentação, discussão e votação do Projeto de Voto n.º 801/XVII/2.ª (PS) - De saudação ao povo brasileiro pela expressiva participação nas eleições de outubro de 2026 e ao Presidente reeleito, Luiz Inácio Lula da Silva.\n Apresentação, discussão e votação do Projeto de Voto n.º 805/XVII/2.ª (IL) - De solidariedade com os ativistas pró-democracia Joshua Wong e Au Kam San, condenados a penas de prisão em Hong Kong e Macau.\n Apresentação, discussão e votação dos projetos de voto:\n n.º 830/XVII/2.ª (PS) - De condenação pela brutal violação dos direitos humanos da cantora iraniana Parastoo Ahmadi e dos membros da sua equipa de produção;\n n.º 837/XVII/2.ª (CH) - De condenação da República Islâmica do Irão pela brutal punição infligida a Parastoo Ahmadi, artista condenada por recusar o hijab.\n Apresentação, discussão e votação dos projetos de voto:\n n.º 835/XVII/2.ª (Inês de Sousa Real (PAN)) - De condenação pela redução identitária das mulheres e pela proibição do uso dos seus nomes próprios pelo regime talibã\n n.º 848/XVII/2.ª (PS) - De condenação da restrição do uso de nome próprio das mulheres em documentos oficiais no Afeganistão.\n Apresentação, discussão e votação do Projeto de Voto n.º 841/XVII/2.ª (CH) - De Saudação ao povo espanhol pela expressiva participação democrática nas eleições gerais de 29 de Novembro.\n Apresentação, discussão e votação do Projeto de Voto n.º 843/XVII/2.ª (Fabian Figueiredo (BE)) - Pelos ataques de colonos israelitas contra as igrejas de Taybeh e de Abud e contra o mosteiro de São Caritão, na Cisjordânia ocupada.\n Apresentação, discussão e votação do Projeto de Voto n.º 819/XVII/2.ª (PS) - De saudação pelo centenário do Sport Marítimo Murtoense de Newark.\n Apreciação e votação da ata:\n n.º 68, de 15 de dezembro de 2026.\n Outros assuntos",
    "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/2CNECP/Paginas/default.aspx",
@@ -47,6 +47,27 @@
     "«negócios estrangeiros» (DCIRI)",
     "«comunidades portuguesas» (DCIRI)",
     "comissão acompanhada pela área (matérias do MNE, relacionadas com a DCIRI) → Vigilância"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49057,
+   "data": "2026-12-22",
+   "hora": "15h00",
+   "tema": "Audiências do Grupo Parlamentar do PCP",
+   "orgao": "Audiências do Grupo Parlamentar do PCP",
+   "interveniente": "",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "15h00 - Liga Portuguesa de Ambulâncias",
+   "ordemTrabalhos": "15h00 - Liga Portuguesa de Ambulâncias",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
   }
@@ -177,7 +198,7 @@
    ],
    "tipoLabel": "Comissões Parlamentares · Reunião n.º 115",
    "resumo": "Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover e nomeação de relator para elaboração do parecer sobre a Estratégia Nacional de Segurança do Ciberespaço 2027-2031, nos termos do disposto no artigo 242.º do RAR, em cumprimento do n.º 4 do artig",
-   "ordemTrabalhos": "Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover e nomeação de relator para elaboração do parecer sobre a Estratégia Nacional de Segurança do Ciberespaço 2027-2031, nos termos do disposto no artigo 242.º do RAR, em cumprimento do n.º 4 do artigo 12.º do Regime Jurídico da Cibersegurança, aprovado em anexo ao Decreto-Lei n.º 125/2025, de 4.12;\n Distribuição de iniciativas europeias;\n Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\na) Projeto de Lei n.º 726/XVII/1.ª (CH) — Altera o regime indemnizatório aplicável ao excesso de legítima defesa perante condutas violentas ou gravemente ameaçadoras\n Relatora: Deputada Inês Sousa Real (PAN);\nb)  Proposta de Lei n.º 112/XVII/2 (GOV) — Altera o Decreto-Lei n.º 15/93, de 22 de janeiro, que aprova o regime jurídico aplicável ao tráfico e consumo de estupefacientes e substâncias psicotrópicas\n Relator: Deputado Pedro Delgado Alves (PS);\nc)  Projeto de Lei n.º 824/XVII/2.ª (JPP) — Estabelece o direito de opção entre a CPAS e o regime de Segurança Social dos trabalhadores independentes e altera o Regulamento da CPAS e Projeto de Lei n.º 842/XVII/2.ª (PAN) — Prevê a possibilidade dos advogados, solicitadores e agentes de execução optarem entre o regime contributivo da Segurança Social ou da CPAS e revoga a competência da Segurança Social na instauração de processos de execução por dívidas à CPAS\n Relator: Deputado Francisco José Martins (PSD);\nd) Projeto de Lei n.º 851/XVII/2.ª (PSD) — Inclui o Presidente da Associação Nacional de Assembleias Municipais na lista de precedências do Protocolo do Estado Português, alterando a Lei n.º 40/2006, de 25 de agosto\n Relator: Deputado Pedro Delgado Alves (PS);\n Discussão e votação na especialidade da Proposta de Lei n.º 87/XVII/1.ª (GOV) — Transpõe a Diretiva (UE) 2022/2381, relativa à melhoria do equilíbrio de género nos cargos dirigentes de empresas cotadas e a outras medidas conexas ; - PA1 – Proposta de alteração do GP do L ;\n Apreciação e votação dos pareceres sobre:\na) o sentido e alcance do artigo 102.º, n.º 4 do RAR na sequência de audições de titulares de administração local e outros, aprovadas na Comissão de Ambiente e Energia\nRelatora: Deputada Inês de Sousa Real (PAN);\nb) Relatório anual de Atividades 2025 da Provedoria de Justiça e o Relatório de 2025 do Mecanismo Nacional de Prevenção da Tortura \nRelatora: Deputada Vanessa Barata (CH)\n Apreciação e votação dos seguintes requerimentos:\na) apresentados pelo GP do CH , para audição da Ministra da Justiça e do Coordenador do Centro Nacional de Cibersegurança, sobre o ataque informático ao site da Plataforma Digital da Justiça e pelo GP do PS , para audição, com carácter de urgência, do Ministro da Presidência, da Ministra da Justiça, e do Coordenador do Centro Nacional de Cibersegurança sobre a vaga de ataques informáticos a sítios de internet de entidades públicas;\nb) apresentados pelo DURP do BE , para audição urgente da Ministra da Justiça sobre a decisão definitiva de exclusão de Rui Pinto do programa especial de segurança, sem nova avaliação de risco e pelo DURP do BE , para audição urgente do Presidente da Comissão de Programas Especiais de Segurança sobre a divulgação do contacto telefónico reservado de Rui Pinto e a decisão de encerramento do seu programa especial de segurança;\nc) apresentado pelo GP do L a solicitar a emissão de pareceres escritos a diversas entidades e personalidades, no âmbito da apreciação na especialidade do Projeto de Lei n.º 552/XVII/1.ª (L) — Introduz regras sobre o uso de inteligência artificial no âmbito de campanhas eleitorais;\n d) apresentados pelo DURP do BE para audição, com carácter de urgência, da Senhora Ministra da Justiça , do Senhor Diretor Nacional da Polícia Judiciária e do Senhor Ministro da Administração Interna , sobre a detenção, com algemas, de um repórter de imagem da CMTV em serviço na via pública, em Cascais, a 18 de dezembro, e à apreensão do seu equipamento de reportagem;\n Admissão e distribuição de petições;\n Discussão e votação do relatório final da Petição n.º 129/XVII/1.ª - Contra a violência sobre as mulheres\n Relatora: Deputada Paula Santos (PCP);\n Anúncio de projetos de voto e discussão e votação, nos termos dos n.ºs 7, 8 e 10 do artigo 75.º do RAR, do seguinte Projeto de Voto:\na) 847/XVII/2 (IL) — De condenação da ocupação de um prédio na Rua dos Fanqueiros, em Lisboa ;\n Apreciação e votação das atas n.ºs 111 a 114/XVII/2.ª e extraordinárias n.ºs 6 e 7 (correspondentes às reuniões de 2 a 17 de dezembro de 2026);\n Outros assuntos.",
+   "ordemTrabalhos": "Distribuição de iniciativas legislativas: nomeação de relatores e deliberação sobre consultas a promover e nomeação de relator para elaboração do parecer sobre a Estratégia Nacional de Segurança do Ciberespaço 2027-2031, nos termos do disposto no artigo 242.º do RAR, em cumprimento do n.º 4 do artigo 12.º do Regime Jurídico da Cibersegurança, aprovado em anexo ao Decreto-Lei n.º 125/2025, de 4.12;\n Distribuição de iniciativas europeias;\n Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:\na) Projeto de Lei n.º 726/XVII/1.ª (CH) — Altera o regime indemnizatório aplicável ao excesso de legítima defesa perante condutas violentas ou gravemente ameaçadoras\n Relatora: Deputada Inês Sousa Real (PAN);\nb)  Proposta de Lei n.º 112/XVII/2 (GOV) — Altera o Decreto-Lei n.º 15/93, de 22 de janeiro, que aprova o regime jurídico aplicável ao tráfico e consumo de estupefacientes e substâncias psicotrópicas\n Relator: Deputado Pedro Delgado Alves (PS);\nc)  Projeto de Lei n.º 824/XVII/2.ª (JPP) — Estabelece o direito de opção entre a CPAS e o regime de Segurança Social dos trabalhadores independentes e altera o Regulamento da CPAS e Projeto de Lei n.º 842/XVII/2.ª (PAN) — Prevê a possibilidade dos advogados, solicitadores e agentes de execução optarem entre o regime contributivo da Segurança Social ou da CPAS e revoga a competência da Segurança Social na instauração de processos de execução por dívidas à CPAS\n Relator: Deputado Francisco José Martins (PSD);\nd) Projeto de Lei n.º 851/XVII/2.ª (PSD) — Inclui o Presidente da Associação Nacional de Assembleias Municipais na lista de precedências do Protocolo do Estado Português, alterando a Lei n.º 40/2006, de 25 de agosto\n Relator: Deputado Pedro Delgado Alves (PS);\n Discussão e votação na especialidade da Proposta de Lei n.º 87/XVII/1.ª (GOV) — Transpõe a Diretiva (UE) 2022/2381, relativa à melhoria do equilíbrio de género nos cargos dirigentes de empresas cotadas e a outras medidas conexas ; - PA1 – Proposta de alteração do GP do L ;\n Apreciação e votação dos pareceres sobre:\na) o sentido e alcance do artigo 102.º, n.º 4 do RAR na sequência de audições de titulares de administração local e outros, aprovadas na Comissão de Ambiente e Energia\nRelatora: Deputada Inês de Sousa Real (PAN);\nb) Relatório anual de Atividades 2025 da Provedoria de Justiça e o Relatório de 2025 do Mecanismo Nacional de Prevenção da Tortura \nRelatora: Deputada Vanessa Barata (CH)\n Apreciação e votação dos seguintes requerimentos:\na) apresentados pelo GP do CH , para audição urgente da Ministra da Justiça, do Coordenador do Centro Nacional de Cibersegurança, do Secretário-Geral do SIRP, do Presidente do Conselho de Administração da Caixa Geral de Depósitos, do Presidente da Comissão Executiva da Caixa Geral de Depósitos e da Diretora da Direção de Sistemas de Informação da Caixa Geral de Depósitos, sobre a vaga de ataques informáticos a sítios de internet de entidades públicas e pelo GP do PS , para audição, com carácter de urgência, do Ministro da Presidência, da Ministra da Justiça, e do Coordenador do Centro Nacional de Cibersegurança sobre a vaga de ataques informáticos a sítios de internet de entidades públicas;\nb) apresentados pelo DURP do BE , para audição urgente da Ministra da Justiça sobre a decisão definitiva de exclusão de Rui Pinto do programa especial de segurança, sem nova avaliação de risco e pelo DURP do BE , para audição urgente do Presidente da Comissão de Programas Especiais de Segurança sobre a divulgação do contacto telefónico reservado de Rui Pinto e a decisão de encerramento do seu programa especial de segurança;\nc) apresentado pelo GP do L a solicitar a emissão de pareceres escritos a diversas entidades e personalidades, no âmbito da apreciação na especialidade do Projeto de Lei n.º 552/XVII/1.ª (L) — Introduz regras sobre o uso de inteligência artificial no âmbito de campanhas eleitorais;\n d) apresentados pelo DURP do BE para audição, com carácter de urgência, da Senhora Ministra da Justiça , do Senhor Diretor Nacional da Polícia Judiciária e do Senhor Ministro da Administração Interna , sobre a detenção, com algemas, de um repórter de imagem da CMTV em serviço na via pública, em Cascais, a 18 de dezembro, e à apreensão do seu equipamento de reportagem e pelo GP do L para realização, com caráter de urgência, de audições ao Ministro da Administração Interna, à Ministra da Justiça, ao Diretor Nacional da Polícia Judiciária e à Comissão da Carteira Profissional de Jornalista, sobre a detenção de um jornalista em exercício de funções e as limitações ao exercício do trabalho jornalístico;\n Admissão e distribuição de petições;\n Discussão e votação do relatório final da Petição n.º 129/XVII/1.ª - Contra a violência sobre as mulheres\n Relatora: Deputada Paula Santos (PCP);\n Anúncio de projetos de voto e discussão e votação, nos termos dos n.ºs 7, 8 e 10 do artigo 75.º do RAR, do seguinte Projeto de Voto:\na) 847/XVII/2 (IL) — De condenação da ocupação de um prédio na Rua dos Fanqueiros, em Lisboa ;\n Apreciação e votação das atas n.ºs 111 a 114/XVII/2.ª e extraordinárias n.ºs 6 e 7 (correspondentes às reuniões de 2 a 17 de dezembro de 2026);\n Outros assuntos.",
    "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx",
    "uo": [
     "DACDP",
@@ -231,6 +252,27 @@
    "pertinencia": "Registo",
    "criterio": [
     "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49058,
+   "data": "2027-01-06",
+   "hora": "11h00",
+   "tema": "Comissão de Economia e Coesão Territorial",
+   "orgao": "Comissão de Economia e Coesão Territorial",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 59",
+   "resumo": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 74, de 16 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores\n Apreciação e votação do relatório f",
+   "ordemTrabalhos": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 74, de 16 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores\n Apreciação e votação do relatório final da Petição n.º 194/XVII/1.ª - Parar o Hotel no Quartel da Graça – Relator: Deputado Filipe Melo (CH);\n Outros assuntos.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx",
+   "uo": [],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "comissão da área de cliente com pedidos à UPE (Secretário de Estado da Economia; Secretário de Estado do Turismo, Comércio e Serviços) → Imediato"
    ],
    "validado": false
   },
@@ -456,6 +498,27 @@
    "pertinencia": "Registo",
    "criterio": [
     "«proposta de lei» (DAPL)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49056,
+   "data": "2027-01-08",
+   "hora": "15h00",
+   "tema": "Audiências do Grupo Parlamentar do PCP",
+   "orgao": "Audiências do Grupo Parlamentar do PCP",
+   "interveniente": "",
+   "tipo": [
+    "Grupos Parlamentares / Partidos / DURP / Ninsc"
+   ],
+   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
+   "resumo": "15h00 - Pedro Nuno F. Pinheiro",
+   "ordemTrabalhos": "15h00 - Pedro Nuno F. Pinheiro",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
     "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
