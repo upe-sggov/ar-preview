@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49062@ar-preview
+DTSTAMP:20261222T225614Z
+DTSTART:20270107T140000Z
+DTEND:20270107T160000Z
+SUMMARY:AR · Grupo de Trabalho - Audiências
+LOCATION:Assembleia da República
+DESCRIPTION:Grupo de Trabalho · Reunião n.º 26\nSíntese: Audiência co
+ m a Associação Nacional de Unidades de Diagnóstico por Imagem (ANAUDI)
+  sobre a situação crítica da rede convencionada de…\nPágina na AR: 
+ https://agenda.parlamento.pt/?contentAnchor=49062\nEmissões em direto (q
+ uando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggo
+ v.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mud
+ ar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49062
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

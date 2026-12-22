@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49061@ar-preview
+DTSTAMP:20261222T225614Z
+DTSTART:20270106T140000Z
+DTEND:20270106T160000Z
+SUMMARY:AR · Comissão de Saúde
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Saúde · Reunião n.º 71\nSíntese: Audição\,
+  a requerimento do BE \, do ex-diretor do Departamento de Emergência\, U
+ rgência e Cuidados Intensivos\, Daniel Nunez sobre as falhas…\nPágina
+  na AR: https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.a
+ spx\nEmissões em direto (quando houver): https://canal.parlamento.pt/\nA
+ R Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim indicativ
+ a\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

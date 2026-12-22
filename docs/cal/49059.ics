@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49059@ar-preview
+DTSTAMP:20261222T225614Z
+DTSTART:20270105T170000Z
+DTEND:20270105T190000Z
+SUMMARY:AR · Audição dos peticionários da Petição n.º 237/XVII/2.ª
+  - «Pela transparência\, equidade e justiça no processo…
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Saúde · Reunião n.º 25\nPágina na AR: https:
+ //www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx\nEmissões
+  em direto (quando houver): https://canal.parlamento.pt/\nAR Preview: htt
+ ps://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda d
+ a AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
