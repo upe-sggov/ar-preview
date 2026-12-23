@@ -396,7 +396,7 @@
     "dias": 60,
     "ref": "2026-12-23",
     "metodo": "palavras",
-    "ultima": "2026-12-23 12:11",
+    "ultima": "2026-12-23 12:12",
     "ultimas": [
      {
       "data": "2026-12-23",
@@ -419,7 +419,7 @@
     ],
     "todas": [
      [
-      "2026-12-23 12:11",
+      "2026-12-23 12:12",
       "Jornal de Negócios",
       "Vice de Moedas \"poupou\" 605 mil euros em impostos por \"assessoria\" ter sido faturada através da empresa unipessoal",
       "https://www.jornaldenegocios.pt/economia/autarquias/detalhe/vice-de-moedas-poupou-605-mil-euros-em-impostos-por-assessoria-ter-sido-faturada-atraves-da-empresa-unipessoal"
@@ -1821,6 +1821,49 @@
    }
   },
   {
+   "tema": "Comissão de Assuntos Europeus",
+   "data": "2027-01-06",
+   "hora": "11h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Assuntos Europeus · Reunião n.º 69",
+   "resumo": "Informações;\n Grupo de Trabalho – Escrutínio de Iniciativas Europeias;\n Apreciação e votação de pareceres da CAE no âmbito do escrutínio de iniciativas europeias:\n COM(2026) 1037 – Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à digitalização da gestão de processos no domínio ",
+   "ordemTrabalhos": "Informações;\n Grupo de Trabalho – Escrutínio de Iniciativas Europeias;\n Apreciação e votação de pareceres da CAE no âmbito do escrutínio de iniciativas europeias:\n COM(2026) 1037 – Proposta de REGULAMENTO DO PARLAMENTO EUROPEU E DO CONSELHO relativo à digitalização da gestão de processos no domínio do regresso, da readmissão e da reintegração, e que altera os Regulamentos (UE) 2018/1726, (UE) 2018/1860, (UE) 2019/817 e (UE) 2019/818 do Parlamento Europeu e do Conselho – Relatório da 1.ª CACDLG e da 13.ª CREPL.\nAutora de Parecer: Deputada Patrícia Nascimento (CH)\nIniciativa sinalizada pela CAE: Prazo de envio – 15/01/2026\n Preparação de uma Conferência sobre Inteligência Artificial;\n Outros assuntos;\n Apreciação e votação das atas n.º 56 de 16 de setembro de 2026 e n.º 57, de 22 de setembro de 2026.",
+   "orgao": "Comissão de Assuntos Europeus",
+   "id_ar": 49064,
+   "chave": "ar-49064",
+   "dataLabel": "quarta, 6 jan",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "DACDP"
+   ],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "«assuntos europeus» (DACDP)",
+    "comissão acompanhada pela área (apoio da UPE à DCIRI em assuntos europeus) → Imediato"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/4CAE/Paginas/default.aspx"
+    }
+   ],
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-23",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   },
+   "varrimento": "2027-01-06-49064-comiss-o-de-assuntos-europeus"
+  },
+  {
    "tema": "Audição dos peticionários da Petição n.º 234/XVII/2.ª - «Pelo acesso universal e gratuito a terapias…",
    "data": "2027-01-06",
    "hora": "14h00",
@@ -1898,34 +1941,64 @@
     "Proposta de Lei n.º 110/XVII"
    ],
    "cobertura": {
-    "n": 222,
-    "n7": 7,
+    "n": 227,
+    "n7": 12,
     "n7ant": 19,
     "dias": 60,
     "ref": "2026-12-23",
     "metodo": "expressoes",
-    "ultima": "2026-12-22 12:16",
+    "ultima": "2026-12-23 19:26",
     "ultimas": [
      {
-      "data": "2026-12-22",
-      "fonte": "CNN Portugal",
-      "titulo": "Montenegro aguarda decisão de Seguro sobre o OE 2027 e diz que PR é um pilar da estabilidade",
-      "url": "https://cnnportugal.iol.pt/orcamento-do-estado-2027/presidente-da-republica/montenegro-aguarda-decisao-de-seguro-sobre-o-oe-2027-e-diz-que-pr-e-um-pilar-da-estabilidade/20261222/6b2a6a390cf29f111c0f7bb5"
-     },
-     {
-      "data": "2026-12-19",
-      "fonte": "Jornal de Negócios",
-      "titulo": "João Leão defende promulgação do OE 2027: \"Preferia garantia de estabilidade\"",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/joao-leao-defende-promulgacao-do-oe-2027-preferia-garantia-de-estabilidade"
-     },
-     {
-      "data": "2026-12-19",
+      "data": "2026-12-23",
       "fonte": "RTP Notícias",
-      "titulo": "OE2027. Paulo Raimundo sugere ao Presidente da República que vete decreto",
-      "url": "https://www.rtp.pt/noticias/economia/oe2027-paulo-raimundo-sugere-ao-presidente-da-republica-que-vete-decreto_n1786736"
+      "titulo": "Centromarca diz que fiscalização sucessiva é atitude sensata do PR",
+      "url": "https://www.rtp.pt/noticias/politica/centromarca-diz-que-fiscalizacao-sucessiva-e-atitude-sensata-do-pr_n1787517"
+     },
+     {
+      "data": "2026-12-23",
+      "fonte": "RTP Notícias",
+      "titulo": "Fiscalização das normas não é problema porque \"não têm aplicação imediata\"",
+      "url": "https://www.rtp.pt/noticias/economia/fiscalizacao-das-normas-nao-e-problema-porque-nao-tem-aplicacao-imediata_n1787512"
+     },
+     {
+      "data": "2026-12-23",
+      "fonte": "Jornal Económico",
+      "titulo": "Chega diz que PR deveria sinalizar ao Governo que a “lei é para cumprir”",
+      "url": "https://jornaleconomico.sapo.pt/noticias/chega-diz-que-pr-deveria-sinalizar-ao-governo-que-a-lei-e-para-cumprir/"
      }
     ],
     "todas": [
+     [
+      "2026-12-23 19:26",
+      "RTP Notícias",
+      "Centromarca diz que fiscalização sucessiva é atitude sensata do PR",
+      "https://www.rtp.pt/noticias/politica/centromarca-diz-que-fiscalizacao-sucessiva-e-atitude-sensata-do-pr_n1787517"
+     ],
+     [
+      "2026-12-23 19:02",
+      "RTP Notícias",
+      "Fiscalização das normas não é problema porque \"não têm aplicação imediata\"",
+      "https://www.rtp.pt/noticias/economia/fiscalizacao-das-normas-nao-e-problema-porque-nao-tem-aplicacao-imediata_n1787512"
+     ],
+     [
+      "2026-12-23 17:55",
+      "Jornal Económico",
+      "Chega diz que PR deveria sinalizar ao Governo que a “lei é para cumprir”",
+      "https://jornaleconomico.sapo.pt/noticias/chega-diz-que-pr-deveria-sinalizar-ao-governo-que-a-lei-e-para-cumprir/"
+     ],
+     [
+      "2026-12-23 15:14",
+      "RTP Notícias",
+      "Seguro promulga OE2027 mas requer fiscalização sucessiva de algumas normas no TC",
+      "https://www.rtp.pt/noticias/politica/seguro-promulga-oe2027-mas-requer-fiscalizacao-sucessiva-de-algumas-normas-no-tc_n1787472"
+     ],
+     [
+      "2026-12-22 23:05",
+      "Observador",
+      "OE 2027: envelhecer continua a ser um risco de pobreza",
+      "https://observador.pt/opiniao/orcamento-de-2027-envelhecer-continua-a-ser-um-risco-de-pobreza/"
+     ],
      [
       "2026-12-22 12:16",
       "CNN Portugal",
@@ -3917,8 +3990,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-12-23T15:11+00:00",
-  "atualizadoLabel": "23 de dezembro, 15h11",
+  "atualizado": "2026-12-23T22:46+00:00",
+  "atualizadoLabel": "23 de dezembro, 22h46",
   "desdeLabel": "18 de dezembro",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números."
@@ -4229,34 +4302,34 @@
    "tabelas": [],
    "fundo": [
     {
-     "data": "2026-10-23",
-     "fonte": "JM Madeira",
-     "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30007742/pedro-coelho-destaca-aumento-das-transferencias-do-estado-para-a-madeira-no-oe-2027.html",
-     "sintese": "Pedro Coelho destaca aumento das transferências do Estado para a Madeira no OE 2027 — A notícia refere um aumento de transferências para a Madeira, mas não está diretamente relacionada com a matéria do OE2027 discutida no plenário.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
      "data": "2026-10-27",
      "fonte": "Visão",
      "url": "https://visao.pt/atualidade/economia/2026-10-27-parlamento-comeca-hoje-a-debater-da-proposta-de-oe2027-do-governo/?utm_source=rss&utm_medium=rss&utm_campaign=parlamento-comeca-hoje-a-debater-da-proposta-de-oe2027-do-governo",
-     "sintese": "Parlamento começa hoje a debater da proposta de OE2027 do Governo — A notícia informa sobre o início do debate na Assembleia da República sobre a proposta de Orçamento do Estado para 2027.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "O Parlamento iniciou o debate da proposta de Orçamento do Estado para 2027, com o primeiro-ministro Montenegro a apresentar a proposta na Assembleia da República.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-10-29",
      "fonte": "Healthnews",
      "url": "https://healthnews.pt/2026/10/29/montenegro-aponta-despesa-controlada-e-critica-alarmismo-de-centeno-no-debate-do-oe2027/#utm_source=rss&utm_medium=rss&utm_campaign=montenegro-aponta-despesa-controlada-e-critica-alarmismo-de-centeno-no-debate-do-oe2027",
-     "sintese": "Montenegro aponta despesa controlada e critica “alarmismo” de Centeno no debate do OE2027 — A notícia relata críticas do primeiro-ministro ao antigo governador do Banco de Portugal durante o debate sobre o OE2027.",
+     "sintese": "Montenegro aponta a despesa controlada e critica o 'alarmismo' de Centeno no debate do OE2027, enquanto o PS foca-se no custo de vida.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-11-02",
+     "fonte": "Agroportal",
+     "url": "https://www.agroportal.pt/orcamento-do-estado-2027-fica-aquem-em-areas-como-a-protecao-da-floresta-a-adaptacao-climatica-e-a-fiscalidade-verde/",
+     "sintese": "O Orçamento do Estado 2027 fica aquém em áreas como a proteção da floresta, a adaptação climática e a fiscalidade verde.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-11-06",
      "fonte": "Expresso",
      "url": "https://expresso.pt/orcamento-do-estado/orcamento-do-estado-2027/2026-11-06-do-irc-trocado-por-combustiveis-a-descida-do-irs-veja-aqui-algumas-das-mais-duas-mil-alteracoes-que-os-partidos-querem-fazer-ao-oe-2027-257a06b8",
-     "sintese": "Do IRC trocado por combustíveis à descida do IRS: veja aqui algumas das mais duas mil alterações que os partidos querem fazer ao OE2027 — A notícia destaca alterações propostas por partidos ao OE2027, incluindo a reposição da isenção de IVA sobre produtos alimentares (BE).",
+     "sintese": "O PS e o Chega propõem alterações ao OE2027, incluindo a reposição da isenção temporária de IVA sobre produtos alimentares.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4264,7 +4337,7 @@
      "data": "2026-11-14",
      "fonte": "Açoriano Oriental",
      "url": "https://www.acorianooriental.pt/noticia/oe2027-chega-apresenta-22-medidas-especificas-para-os-acores-382068",
-     "sintese": "OE2027: Chega apresenta 22 medidas específicas para os Açores — A notícia refere a apresentação de medidas específicas para os Açores pelo partido Chega no âmbito do OE2027.",
+     "sintese": "O grupo parlamentar do Chega apresenta 22 medidas específicas para os Açores no âmbito do Orçamento do Estado para 2027.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4272,7 +4345,7 @@
      "data": "2026-11-18",
      "fonte": "Público",
      "url": "https://www.publico.pt/2026/11/18/politica/noticia/ad-alerta-coligacoes-negativas-oe2027-sai-descansada-chega-2195395",
-     "sintese": "AD alerta para “coligações negativas” no OE2027, mas sai “mais descansada” pelo Chega | Orçamento do Estado 2027 — A notícia aborda preocupações sobre coligações negativas no OE2027 e a posição do Chega.",
+     "sintese": "A AD alerta para 'coligações negativas' no OE2027, mas sai 'mais descansada' pelo Chega.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -4280,7 +4353,7 @@
      "data": "2026-11-21",
      "fonte": "SIC Notícias",
      "url": "https://sicnoticias.pt/programas/linhas-vermelhas/2026-11-21-video-oe-2027-as-medidas-do-ps-e-do-chega-vao-trazer-de-volta-o-defice--c12f2574",
-     "sintese": "OE 2027: As medidas do PS e do Chega vão trazer de volta o défice? — A notícia questiona se as medidas propostas pelo PS e pelo Chega no OE2027 podem levar ao regresso do défice.",
+     "sintese": "O PS questiona se as medidas do PS e do Chega vão trazer de volta o défice no OE2027.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4288,15 +4361,15 @@
      "data": "2026-11-24",
      "fonte": "Notícias ao Minuto",
      "url": "https://www.noticiasaominuto.com/politica/3089597/orcamento-do-estado-2027-aprovado-com-apoio-de-psd-e-cds-pp#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "Orçamento do Estado 2027 aprovado com apoio de PSD e CDS-PP — A notícia informa sobre a aprovação do OE2027 com apoio do PSD e CDS-PP.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "O Orçamento do Estado 2027 é aprovado com apoio do PSD e CDS-PP.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
     },
     {
      "data": "2026-11-25",
      "fonte": "Sábado",
      "url": "https://www.sabado.pt/dinheiro/amp/oe-2027-iva-dos-bilhetes-de-jogos-de-futebol-fica-nos-23",
-     "sintese": "OE 2027: IVA dos bilhetes de jogos de futebol fica nos 23% — A notícia refere a manutenção do IVA nos 23% para bilhetes de jogos de futebol no OE2027.",
+     "sintese": "O IVA dos bilhetes de jogos de futebol mantém-se nos 23%.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4304,47 +4377,23 @@
      "data": "2026-11-26",
      "fonte": "TSF",
      "url": "https://www.tsf.pt/programa/tem-a-palavra?ep=18152647",
-     "sintese": "Pedro Neto: OE 2027 — A notícia apresenta declarações de Pedro Neto sobre o OE2027.",
+     "sintese": "Pedro Neto comenta o OE2027, mas a notícia não detalha posições específicas.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
     {
-     "data": "2026-12-03",
-     "fonte": "Observador",
-     "url": "https://observador.pt/programas/explicador/crise-oe-2027-espero-que-exista-bom-senso-do-governo/",
-     "sintese": "Crise OE 2027. “Espero que exista bom senso do Governo” — A notícia relata preocupações sobre a crise do OE2027 e a necessidade de bom senso do Governo.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-09",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/nacional/artigo/chega-chumba-redacao-final-do-oe-2027-e-texto-segue-como-ficou-na-especialidade/18157045",
-     "sintese": "Chega chumba redação final do OE 2027 e texto segue como ficou na especialidade — A notícia informa que o Chega chumbou a redação final do OE2027.",
+     "data": "2026-12-04",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/04/oe2027-utao-preve-so-ter-em-junho-avaliacao-de-impacto-de-todas-as-propostas-de-alteracao/",
+     "sintese": "A UTAO prevê concluir em junho de 2027 um relatório final com a avaliação do impacto orçamental das propostas de alteração ao OE2027.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-15",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/15/seguro-ja-recebeu-o-orcamento-do-estado/",
-     "sintese": "Seguro já recebeu o Orçamento do Estado para 2027 — A notícia informa que António José Seguro recebeu o decreto do OE2027.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-15",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/15/seguro-deve-promulgar-o-orcamento-de-estado-ou-chamar-o-constitucional/",
-     "sintese": "Seguro deve promulgar o Orçamento de Estado ou chamar o Constitucional — A notícia aborda a decisão de António José Seguro sobre a promulgação do OE2027.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-12-18",
      "fonte": "Nascer do SOL",
      "url": "https://sol.iol.pt/politica/noticias/oe-2027-chegou-a-belem-com-menos-uma-folha/20261218/6b24262e0cf29f111c0f7344",
-     "sintese": "OE 2027 chegou a Belém com menos uma folha — A notícia refere que o OE2027 chegou a Belém com uma folha a menos.",
+     "sintese": "O OE2027 chega a Belém com menos uma folha.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -4352,15 +4401,15 @@
      "data": "2026-12-19",
      "fonte": "Executive Digest",
      "url": "https://executivedigest.sapo.pt/oe2027-paulo-raimundo-sugere-ao-presidente-da-republica-que-vete-decreto/",
-     "sintese": "OE 2027 chegou a Belém com menos uma folha — A notícia repete a informação sobre a folha a menos no OE2027.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "O secretário-geral do PCP sugere ao Presidente da República que vete o Orçamento do Estado para 2027.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-12-19",
      "fonte": "Renascença",
      "url": "https://rr.pt/noticia/politica/2026/12/19/oe-2027-paulo-raimundo-sugere-ao-presidente-da-republica-que-vete-decreto/498230/",
-     "sintese": "OE 2027. Paulo Raimundo sugere ao Presidente da República que vete decreto — A notícia informa que Paulo Raimundo, secretário-geral do PCP, sugere ao Presidente da República que vete o OE2027.",
+     "sintese": "João Leão defende a promulgação do OE2027, considerando que serve o país.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4368,37 +4417,53 @@
      "data": "2026-12-19",
      "fonte": "Jornal Económico",
      "url": "https://jornaleconomico.sapo.pt/noticias/oe2027-paulo-raimundo-sugere-ao-presidente-da-republica-que-vete-decreto/",
-     "sintese": "OE 2027. Paulo Raimundo sugere ao Presidente da República que vete decreto — A notícia repete a sugestão de Paulo Raimundo para vetar o OE2027.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-19",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/economia/oe2027-paulo-raimundo-sugere-ao-presidente-da-republica-que-vete-decreto_n1786736",
-     "sintese": "OE 2027. Paulo Raimundo sugere ao Presidente da República que vete decreto — A notícia repete a sugestão de Paulo Raimundo para vetar o OE2027.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Montenegro aguarda a decisão de Seguro sobre o OE2027 e diz que o PR é um pilar da estabilidade.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-12-19",
      "fonte": "Jornal de Negócios",
      "url": "https://www.jornaldenegocios.pt/economia/detalhe/joao-leao-defende-promulgacao-do-oe-2027-preferia-garantia-de-estabilidade",
-     "sintese": "João Leão defende promulgação do OE 2027: “Preferia garantia de estabilidade” — A notícia apresenta a defesa da promulgação do OE2027 por João Leão, ex-ministro socialista.",
+     "sintese": "O envelhecimento continua a ser um risco de pobreza no OE2027.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-22",
+     "fonte": "CNN Portugal",
+     "url": "https://cnnportugal.iol.pt/orcamento-do-estado-2027/presidente-da-republica/montenegro-aguarda-decisao-de-seguro-sobre-o-oe-2027-e-diz-que-pr-e-um-pilar-da-estabilidade/20261222/6b2a6a390cf29f111c0f7bb5",
+     "sintese": "Seguro promulga o OE2027, mas requer a fiscalização sucessiva de algumas normas ao TC.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-22",
+     "fonte": "Observador",
+     "url": "https://observador.pt/opiniao/orcamento-de-2027-envelhecer-continua-a-ser-um-risco-de-pobreza/",
+     "sintese": "O Presidente da República promulga o OE2027, mas requer a fiscalização sucessiva do Tribunal Constitucional das normas do IVA Zero.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-23",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/politica/seguro-promulga-oe2027-mas-requer-fiscalizacao-sucessiva-de-algumas-normas-no-tc_n1787472",
+     "sintese": "O OE2027 é promulgado, mas algumas normas são submetidas à fiscalização sucessiva do TC.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     }
    ],
    "amostra": {
-    "analisadas": 20,
-    "encontradas": 222
+    "analisadas": 19,
+    "encontradas": 227
    },
    "base": {
-    "ultima": "2026-12-19 21:00",
-    "em": "2026-12-21"
+    "ultima": "2026-12-23 19:26",
+    "em": "2026-12-23"
    },
-   "novas": 1,
-   "enquadramento": "O debate sobre o Orçamento do Estado para 2027 (OE2027) tem sido um foco central na Assembleia da República, com discussões sobre alterações propostas por vários partidos, como a reposição da isenção temporária de IVA sobre produtos alimentares (Projeto de Lei n.º 850/XVII/2.ª do BE). O processo legislativo tem sido marcado por posições divergentes entre partidos, com críticas ao Governo e sugestões de vetos presidenciais, como o proposto pelo PCP e defendido pelo PSD. O OE2027 foi finalmente aprovado com apoio do PSD e CDS-PP, embora o Chega tenha chumbado a redação final. O debate tem sido acompanhado por notícias que enquadram o contexto político e económico, incluindo a análise de propostas de alteração e a avaliação de potenciais impactos."
+   "novas": 0,
+   "enquadramento": "O debate sobre o Orçamento do Estado para 2027 (OE2027) começou em outubro de 2026, com o primeiro-ministro Montenegro a apresentar a proposta na Assembleia da República. O OE2027 tem sido alvo de críticas e discussões sobre a despesa controlada, o custo de vida e as alterações fiscais propostas. Várias medidas, como as do Chega para os Açores e as sugestões de veto do PCP, foram apresentadas durante o debate. O documento foi aprovado com apoio do PSD e CDS-PP, embora tenha recebido oposição de partidos como o Chega e o PCP. O Presidente da República promulgou o OE2027 após requerer a fiscalização sucessiva de algumas normas ao Tribunal Constitucional."
   },
   "2027-01-06-49058-comiss-o-de-economia-e-coes-o-territorial": {
    "titulo": "Comissão de Economia e Coesão Territorial",
@@ -4417,6 +4482,27 @@
    "base": {
     "ultima": "",
     "em": "2026-12-22"
+   },
+   "novas": 0,
+   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
+  },
+  "2027-01-06-49064-comiss-o-de-assuntos-europeus": {
+   "titulo": "Comissão de Assuntos Europeus",
+   "meta": "Comissão de Assuntos Europeus · Reunião n.º 69 · quarta, 6 jan, 11h00",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [],
+   "amostra": {
+    "analisadas": 0,
+    "encontradas": 0
+   },
+   "base": {
+    "ultima": "",
+    "em": "2026-12-23"
    },
    "novas": 0,
    "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
