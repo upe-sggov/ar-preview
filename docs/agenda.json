@@ -47,7 +47,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -81,7 +81,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -118,7 +118,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -152,7 +152,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -191,7 +191,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "2026-12-03 11:48",
     "ultimas": [
@@ -237,6 +237,89 @@
    }
   },
   {
+   "tema": "Comissão de Saúde",
+   "data": "2027-01-05",
+   "hora": "15h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Saúde · Reunião n.º 71",
+   "resumo": "1. Audição, a requerimento do BE , do ex-diretor do Departamento de Emergência, Urgência e Cuidados Intensivos, Daniel Nunez, sobre as falhas graves de assistência no Hospital de Portimão \n 2. Audição, a requerimento do BE , do ex-diretor do Serviço de Urgência do Hospital de Portimão, João Coucelo,",
+   "ordemTrabalhos": "1. Audição, a requerimento do BE , do ex-diretor do Departamento de Emergência, Urgência e Cuidados Intensivos, Daniel Nunez, sobre as falhas graves de assistência no Hospital de Portimão \n 2. Audição, a requerimento do BE , do ex-diretor do Serviço de Urgência do Hospital de Portimão, João Coucelo, sobre as falhas graves de assistência no Hospital de Portimão .",
+   "orgao": "Comissão de Saúde",
+   "id_ar": 49061,
+   "chave": "ar-49061",
+   "dataLabel": "terça, 5 jan",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx"
+    }
+   ],
+   "cobertura": {
+    "n": 4,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-23",
+    "metodo": "palavras",
+    "ultima": "2026-11-22 12:04",
+    "ultimas": [
+     {
+      "data": "2026-11-22",
+      "fonte": "Jornal Económico",
+      "titulo": "Jair Bolsonaro internado nos cuidados intensivos devido a obstrução intestinal",
+      "url": "https://jornaleconomico.sapo.pt/noticias/jair-bolsonaro-internado-nos-cuidados-intensivos-devido-a-obstrucao-intestinal/"
+     },
+     {
+      "data": "2026-11-21",
+      "fonte": "El País",
+      "titulo": "Jair Bolsonaro, ingresado en cuidados intensivos y sin previsión de alta",
+      "url": "https://elpais.com/internacional/2026-11-21/jair-bolsonaro-ingresado-en-cuidados-intensivos-y-sin-prevision-de-alta-pero-estable.html"
+     },
+     {
+      "data": "2026-11-17",
+      "fonte": "Observador",
+      "titulo": "Infanta Margarita, irmã de Juan Carlos, internada em Espanha",
+      "url": "https://observador.pt/2026/11/17/infanta-margarita-irma-de-juan-carlos-internada-nos-cuidados-intensivos/"
+     }
+    ],
+    "todas": [
+     [
+      "2026-11-22 12:04",
+      "Jornal Económico",
+      "Jair Bolsonaro internado nos cuidados intensivos devido a obstrução intestinal",
+      "https://jornaleconomico.sapo.pt/noticias/jair-bolsonaro-internado-nos-cuidados-intensivos-devido-a-obstrucao-intestinal/"
+     ],
+     [
+      "2026-11-21 19:18",
+      "El País",
+      "Jair Bolsonaro, ingresado en cuidados intensivos y sin previsión de alta",
+      "https://elpais.com/internacional/2026-11-21/jair-bolsonaro-ingresado-en-cuidados-intensivos-y-sin-prevision-de-alta-pero-estable.html"
+     ],
+     [
+      "2026-11-17 16:22",
+      "Observador",
+      "Infanta Margarita, irmã de Juan Carlos, internada em Espanha",
+      "https://observador.pt/2026/11/17/infanta-margarita-irma-de-juan-carlos-internada-nos-cuidados-intensivos/"
+     ],
+     [
+      "2026-11-13 07:15",
+      "Healthnews",
+      "OMS denuncia novo bombardeamento israelita contra hospital no sul de Gaza",
+      "https://healthnews.pt/2026/11/13/oms-denuncia-novo-bombardeamento-israelita-contra-hospital-no-sul-de-gaza/#utm_source=rss&utm_medium=rss&utm_campaign=oms-denuncia-novo-bombardeamento-israelita-contra-hospital-no-sul-de-gaza"
+     ]
+    ]
+   }
+  },
+  {
    "tema": "Audição dos peticionários da Petição n.º 237/XVII/2.ª - «Pela transparência, equidade e justiça no processo…",
    "data": "2027-01-05",
    "hora": "17h00",
@@ -263,18 +346,18 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx"
     }
    ],
-   "tituloRegras": true,
    "cobertura": {
     "n": 0,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
     "todas": []
-   }
+   },
+   "tituloRegras": true
   },
   {
    "tema": "Comissão de Saúde",
@@ -307,14 +390,20 @@
     }
    ],
    "cobertura": {
-    "n": 137,
-    "n7": 9,
-    "n7ant": 11,
+    "n": 138,
+    "n7": 8,
+    "n7ant": 10,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
-    "ultima": "2026-12-22 18:09",
+    "ultima": "2026-12-23 12:11",
     "ultimas": [
+     {
+      "data": "2026-12-23",
+      "fonte": "Jornal de Negócios",
+      "titulo": "Vice de Moedas \"poupou\" 605 mil euros em impostos por \"assessoria\" ter sido faturada através da empresa unipessoal",
+      "url": "https://www.jornaldenegocios.pt/economia/autarquias/detalhe/vice-de-moedas-poupou-605-mil-euros-em-impostos-por-assessoria-ter-sido-faturada-atraves-da-empresa-unipessoal"
+     },
      {
       "data": "2026-12-22",
       "fonte": "ECO",
@@ -326,15 +415,15 @@
       "fonte": "Público",
       "titulo": "Hospitais de Portalegre e Elvas com constrangimentos em urgências por falta de médicos",
       "url": "https://www.publico.pt/2026/12/21/sociedade/noticia/hospitais-portalegre-elvas-constrangimentos-urgencias-falta-medicos-2199122"
-     },
-     {
-      "data": "2026-12-19",
-      "fonte": "Healthnews",
-      "titulo": "Júri sem médicos do trabalho no concurso da ULS do Médio Ave motiva indignação da ANaMeT",
-      "url": "https://healthnews.pt/2026/12/19/juri-sem-medicos-do-trabalho-no-concurso-da-uls-do-medio-ave-motiva-indignacao-da-anamet/#utm_source=rss&utm_medium=rss&utm_campaign=juri-sem-medicos-do-trabalho-no-concurso-da-uls-do-medio-ave-motiva-indignacao-da-anamet"
      }
     ],
     "todas": [
+     [
+      "2026-12-23 12:11",
+      "Jornal de Negócios",
+      "Vice de Moedas \"poupou\" 605 mil euros em impostos por \"assessoria\" ter sido faturada através da empresa unipessoal",
+      "https://www.jornaldenegocios.pt/economia/autarquias/detalhe/vice-de-moedas-poupou-605-mil-euros-em-impostos-por-assessoria-ter-sido-faturada-atraves-da-empresa-unipessoal"
+     ],
      [
       "2026-12-22 18:09",
       "ECO",
@@ -1199,7 +1288,7 @@
     "n7": 2,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "2026-12-21 14:23",
     "ultimas": [
@@ -1298,10 +1387,10 @@
    "ligacoes": [],
    "cobertura": {
     "n": 25,
-    "n7": 4,
-    "n7ant": 0,
+    "n7": 0,
+    "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "2026-12-16 22:04",
     "ultimas": [
@@ -1505,7 +1594,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1544,7 +1633,7 @@
     "n7": 1,
     "n7ant": 6,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "2026-12-21 01:06",
     "ultimas": [
@@ -1724,100 +1813,11 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
     "todas": []
-   }
-  },
-  {
-   "tema": "Comissão de Saúde",
-   "data": "2027-01-06",
-   "hora": "14h00",
-   "interveniente": "",
-   "tipoLabel": "Comissão de Saúde · Reunião n.º 71",
-   "resumo": "1. Audição, a requerimento do BE , do ex-diretor do Departamento de Emergência, Urgência e Cuidados Intensivos, Daniel Nunez, sobre as falhas graves de assistência no Hospital de Portimão (a confirmar).\n 2. Audição, a requerimento do BE , do ex-diretor do Serviço de Urgência do Hospital de Portimão,",
-   "ordemTrabalhos": "1. Audição, a requerimento do BE , do ex-diretor do Departamento de Emergência, Urgência e Cuidados Intensivos, Daniel Nunez, sobre as falhas graves de assistência no Hospital de Portimão (a confirmar).\n 2. Audição, a requerimento do BE , do ex-diretor do Serviço de Urgência do Hospital de Portimão, João Coucelo, sobre as falhas graves de assistência no Hospital de Portimão .",
-   "orgao": "Comissão de Saúde",
-   "id_ar": 49061,
-   "chave": "ar-49061",
-   "dataLabel": "quarta, 6 jan",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "periodo": "Tarde",
-   "ligacoes": [
-    {
-     "titulo": "Agenda parlamentar",
-     "url": "https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx"
-    }
-   ],
-   "cobertura": {
-    "n": 5,
-    "n7": 0,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-12-22",
-    "metodo": "palavras",
-    "ultima": "2026-11-22 12:04",
-    "ultimas": [
-     {
-      "data": "2026-11-22",
-      "fonte": "Jornal Económico",
-      "titulo": "Jair Bolsonaro internado nos cuidados intensivos devido a obstrução intestinal",
-      "url": "https://jornaleconomico.sapo.pt/noticias/jair-bolsonaro-internado-nos-cuidados-intensivos-devido-a-obstrucao-intestinal/"
-     },
-     {
-      "data": "2026-11-21",
-      "fonte": "El País",
-      "titulo": "Jair Bolsonaro, ingresado en cuidados intensivos y sin previsión de alta",
-      "url": "https://elpais.com/internacional/2026-11-21/jair-bolsonaro-ingresado-en-cuidados-intensivos-y-sin-prevision-de-alta-pero-estable.html"
-     },
-     {
-      "data": "2026-11-17",
-      "fonte": "Observador",
-      "titulo": "Infanta Margarita, irmã de Juan Carlos, internada em Espanha",
-      "url": "https://observador.pt/2026/11/17/infanta-margarita-irma-de-juan-carlos-internada-nos-cuidados-intensivos/"
-     }
-    ],
-    "todas": [
-     [
-      "2026-11-22 12:04",
-      "Jornal Económico",
-      "Jair Bolsonaro internado nos cuidados intensivos devido a obstrução intestinal",
-      "https://jornaleconomico.sapo.pt/noticias/jair-bolsonaro-internado-nos-cuidados-intensivos-devido-a-obstrucao-intestinal/"
-     ],
-     [
-      "2026-11-21 19:18",
-      "El País",
-      "Jair Bolsonaro, ingresado en cuidados intensivos y sin previsión de alta",
-      "https://elpais.com/internacional/2026-11-21/jair-bolsonaro-ingresado-en-cuidados-intensivos-y-sin-prevision-de-alta-pero-estable.html"
-     ],
-     [
-      "2026-11-17 16:22",
-      "Observador",
-      "Infanta Margarita, irmã de Juan Carlos, internada em Espanha",
-      "https://observador.pt/2026/11/17/infanta-margarita-irma-de-juan-carlos-internada-nos-cuidados-intensivos/"
-     ],
-     [
-      "2026-11-13 07:15",
-      "Healthnews",
-      "OMS denuncia novo bombardeamento israelita contra hospital no sul de Gaza",
-      "https://healthnews.pt/2026/11/13/oms-denuncia-novo-bombardeamento-israelita-contra-hospital-no-sul-de-gaza/#utm_source=rss&utm_medium=rss&utm_campaign=oms-denuncia-novo-bombardeamento-israelita-contra-hospital-no-sul-de-gaza"
-     ],
-     [
-      "2026-10-23 17:31",
-      "Jornal de Notícias",
-      "Desabou parte do teto falso dos cuidados intensivos do hospital de Viana",
-      "https://www.jn.pt/pais/artigo/desabou-parte-do-teto-falso-dos-cuidados-intensivos-do-hospital-de-viana/18140402"
-     ]
-    ]
    }
   },
   {
@@ -1847,18 +1847,18 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx"
     }
    ],
-   "tituloRegras": true,
    "cobertura": {
     "n": 0,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
     "todas": []
-   }
+   },
+   "tituloRegras": true
   },
   {
    "tema": "Plenário — 15:00",
@@ -1898,11 +1898,11 @@
     "Proposta de Lei n.º 110/XVII"
    ],
    "cobertura": {
-    "n": 229,
+    "n": 222,
     "n7": 7,
-    "n7ant": 29,
+    "n7ant": 19,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "expressoes",
     "ultima": "2026-12-22 12:16",
     "ultimas": [
@@ -1969,16 +1969,10 @@
       "https://sol.iol.pt/politica/noticias/oe-2027-chegou-a-belem-com-menos-uma-folha/20261218/6b24262e0cf29f111c0f7344"
      ],
      [
-      "2026-12-15 18:05",
+      "2026-12-15 18:02",
       "ECO",
       "Seguro deve promulgar o Orçamento de Estado ou chamar o Constitucional",
       "https://eco.sapo.pt/2026/12/15/seguro-deve-promulgar-o-orcamento-de-estado-ou-chamar-o-constitucional/"
-     ],
-     [
-      "2026-12-15 18:04",
-      "ECO",
-      "Vetar, promulgar ou enviar para o Constitucional? O destino do Orçamento do Estado está nas mãos de Seguro",
-      "https://eco.sapo.pt/2026/12/15/vetar-promulgar-ou-enviar-para-o-constitucional-o-destino-do-orcamento-de-estado-esta-nas-maos-de-seguro/"
      ],
      [
       "2026-12-15 17:18",
@@ -1987,10 +1981,16 @@
       "https://eco.sapo.pt/2026/12/15/ong-animal-pede-a-seguro-fiscalizacao-preventiva-da-constitucionalidade-de-touradas-na-rtp/"
      ],
      [
-      "2026-12-15 09:59",
+      "2026-12-15 11:12",
       "ECO",
       "Seguro já recebeu o Orçamento do Estado para 2027",
       "https://eco.sapo.pt/2026/12/15/seguro-ja-recebeu-o-orcamento-do-estado/"
+     ],
+     [
+      "2026-12-15 06:37",
+      "ECO",
+      "Vetar, promulgar ou enviar para o Constitucional? O destino do Orçamento do Estado está nas mãos de Seguro",
+      "https://eco.sapo.pt/2026/12/15/vetar-promulgar-ou-enviar-para-o-constitucional-o-destino-do-orcamento-de-estado-esta-nas-maos-de-seguro/"
      ],
      [
       "2026-12-14 17:42",
@@ -3257,48 +3257,6 @@
       "Jornal de Negócios",
       "CFP: Juros sobrestimados e mais inflação podem aumentar “pequeno excedente” do OE 2027",
       "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/cfp-juros-sobrestimados-e-mais-inflacao-podem-aumentar-pequeno-excedente-do-oe-2027"
-     ],
-     [
-      "2026-10-23 15:52",
-      "JM Madeira",
-      "Pedro Coelho destaca aumento das transferências do Estado para a Madeira no OE 2027",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30007742/pedro-coelho-destaca-aumento-das-transferencias-do-estado-para-a-madeira-no-oe-2027.html"
-     ],
-     [
-      "2026-10-23 12:18",
-      "Jornal Económico",
-      "OE2027: PS promete que propostas de alteração não vão agravar saldo orçamental",
-      "https://jornaleconomico.sapo.pt/noticias/oe2027-ps-promete-que-propostas-de-alteracao-nao-vao-agravar-saldo-orcamental/"
-     ],
-     [
-      "2026-10-23 12:18",
-      "RTP Notícias",
-      "OE2027: ministro das Finanças ouvido no Parlamento no arranque da discussão na generalidade",
-      "https://www.rtp.pt/noticias/economia/oe2027-ministro-das-financas-ouvido-no-parlamento-no-arranque-da-discussao-na-generalidade_n1773704"
-     ],
-     [
-      "2026-10-23 11:34",
-      "ECO",
-      "PS exige medidas para combater o custo de vida no Orçamento do Estado para 2027",
-      "https://eco.sapo.pt/2026/10/23/ps-so-viabiliza-oe2027-se-houver-medidas-para-combater-o-custo-de-vida/"
-     ],
-     [
-      "2026-10-23 10:57",
-      "ECO",
-      "Miranda Sarmento alerta para “riscos” e defende “prudência orçamental” no OE2027",
-      "https://eco.sapo.pt/2026/10/23/miranda-sarmento-alerta-para-riscos-e-defende-prudencia-orcamental-no-oe2027/"
-     ],
-     [
-      "2026-10-23 10:33",
-      "Executive Digest",
-      "AGEFE quer incentivos fiscais para acelerar transição verde e digital no OE 2027",
-      "https://executivedigest.sapo.pt/agefe-quer-incentivos-fiscais-para-acelerar-transicao-verde-e-digital-no-oe-2027/"
-     ],
-     [
-      "2026-10-23 08:35",
-      "Renascença",
-      "🔴 Ministro das Finanças no Parlamento: Veja em direto a audição sobre o OE 2027",
-      "https://rr.pt/noticia/amp/490405/ministro-das-financas-no-parlamento-veja-em-direto-a-audicao-sobre-o-oe-2027"
      ]
     ]
    }
@@ -3330,7 +3288,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3367,7 +3325,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3401,7 +3359,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3435,7 +3393,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3469,7 +3427,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3503,7 +3461,7 @@
     "n7": 0,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "2026-12-15 22:56",
     "ultimas": [
@@ -3563,7 +3521,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3600,7 +3558,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3637,7 +3595,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3671,7 +3629,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3705,7 +3663,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3739,7 +3697,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3773,7 +3731,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3807,7 +3765,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "2026-11-05 18:37",
     "ultimas": [
@@ -3858,7 +3816,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3894,7 +3852,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3928,7 +3886,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3959,8 +3917,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-12-22T22:55+00:00",
-  "atualizadoLabel": "22 de dezembro, 22h55",
+  "atualizado": "2026-12-23T14:48+00:00",
+  "atualizadoLabel": "23 de dezembro, 14h48",
   "desdeLabel": "18 de dezembro",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números."
@@ -4251,13 +4209,13 @@
    ],
    "amostra": {
     "analisadas": 19,
-    "encontradas": 125
+    "encontradas": 124
    },
    "base": {
     "ultima": "2026-12-20 21:03",
     "em": "2026-12-21"
    },
-   "novas": 2,
+   "novas": 3,
    "enquadramento": "Ao longo de 60 dias, a cobertura noticiosa focou-se principalmente em ações de colonos israelitas na Cisjordânia, incluindo incêndios de veículos, casas e igrejas, bem como ataques a instituições religiosas e civis. Estes incidentes foram acompanhados por declarações de oposição internacional, como a União Europeia e a Human Rights Watch, que expressaram preocupação com a situação dos direitos humanos em Macau e na Palestina. A cobertura também incluiu a condenação de ativistas, como Joshua Wong em Hong Kong e Au Kam San em Macau, com apelos à libertação e críticas à aplicação de leis de segurança nacional. Embora nenhuma das notícias diretamente aborde a Proposta de Resolução n.º 21/XVII/2.ª, a cobertura fornece um contexto de tensão geopolítica e desafios à cooperação internacional em matéria fiscal e de segurança."
   },
   "2027-01-06-49025-plen-rio-15-00": {
@@ -4433,7 +4391,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 229
+    "encontradas": 222
    },
    "base": {
     "ultima": "2026-12-19 21:00",
@@ -4490,11 +4448,11 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 19,
-    "n7": 2,
-    "n7ant": 1,
+    "n": 18,
+    "n7": 1,
+    "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "expressoes",
     "ultima": "2026-12-17 00:50",
     "ultimas": [
@@ -4625,12 +4583,6 @@
       "Público",
       "Os candidatos à gestão da RTP têm \"conflitos de interesses graves\"?",
       "https://www.publico.pt/2026/10/28/newsletter/livre-estilo"
-     ],
-     [
-      "2026-10-23 12:29",
-      "Visão",
-      "Opinião | Lei do Lóbi: O livro de visitas que faltava a Portugal",
-      "https://visao.pt/opiniao/ponto-de-vista/2026-10-23-opiniao-lei-do-lobi-o-livro-de-visitas-que-faltava-a-portugal/?utm_source=rss&utm_medium=rss&utm_campaign=opiniao-lei-do-lobi-o-livro-de-visitas-que-faltava-a-portugal"
      ]
     ]
    },
@@ -4676,14 +4628,20 @@
     }
    ],
    "cobertura": {
-    "n": 125,
-    "n7": 6,
+    "n": 124,
+    "n7": 7,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "expressoes",
-    "ultima": "2026-12-21 21:48",
+    "ultima": "2026-12-22 19:38",
     "ultimas": [
+     {
+      "data": "2026-12-22",
+      "fonte": "CNN Portugal",
+      "titulo": "\"As pessoas continuam a ser mortas em Gaza, os colonos israelitas continuam a atacar cidadãos árabes israelitas\"",
+      "url": "https://cnnportugal.iol.pt/videos/as-pessoas-continuam-a-ser-mortas-em-gaza-os-colonos-israelitas-continuam-a-atacar-cidadaos-arabes-israelitas/6b2ad1c00cf2c0fc744babab"
+     },
      {
       "data": "2026-12-21",
       "fonte": "Correio da Manhã",
@@ -4695,15 +4653,15 @@
       "fonte": "Correio da Manhã",
       "titulo": "Imagens de videovigilância mostram colonos israelitas a invadir propriedade e a incendiar carro na Cisjordânia",
       "url": "https://www.cmjornal.pt/cmtv/videos/detalhe/imagens-de-videovigilancia-mostram-colonos-israelitas-a-invadir-propriedade-e-a-incendiar-veiculo-na-cisjordania"
-     },
-     {
-      "data": "2026-12-20",
-      "fonte": "Notícias ao Minuto",
-      "titulo": "Pelo menos três feridos em ataques de colonos israelitas na Palestina",
-      "url": "https://www.noticiasaominuto.com/mundo/3102803/pelo-menos-tres-feridos-em-ataques-de-colonos-israelitas-na-palestina#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      }
     ],
     "todas": [
+     [
+      "2026-12-22 19:38",
+      "CNN Portugal",
+      "\"As pessoas continuam a ser mortas em Gaza, os colonos israelitas continuam a atacar cidadãos árabes israelitas\"",
+      "https://cnnportugal.iol.pt/videos/as-pessoas-continuam-a-ser-mortas-em-gaza-os-colonos-israelitas-continuam-a-atacar-cidadaos-arabes-israelitas/6b2ad1c00cf2c0fc744babab"
+     ],
      [
       "2026-12-21 21:48",
       "Correio da Manhã",
@@ -5441,18 +5399,6 @@
       "CNN Portugal",
       "Colonos israelitas assaltaram Muaad quatro vezes e incendiaram-lhe o café: \"Querem ameaçar-me e tirar-me daqui para fora\"",
       "https://cnnportugal.iol.pt/videos/colonos-israelitas-assaltaram-muaad-quatro-vezes-e-incendiaram-lhe-o-cafe-querem-ameacar-me-e-tirar-me-daqui-para-fora/6add036c0cf22b9f89052949"
-     ],
-     [
-      "2026-10-23 23:40",
-      "Notícias ao Minuto",
-      "Colonos israelitas destruem monumento à jornalista Shireen Abu Akleh",
-      "https://www.noticiasaominuto.com/mundo/3072138/colonos-israelitas-destruem-monumento-a-jornalista-shireen-abu-akleh#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-23 23:17",
-      "Correio da Manhã",
-      "Colonos israelitas destroem monumento à jornalista assassinada Shireen Abu Akleh",
-      "https://www.cmjornal.pt/mundo/amp/colonos-israelitas-destroem-monumento-a-jornalista-assassinada-shireen-abu-akleh"
      ]
     ]
    },
@@ -5498,7 +5444,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-22",
+    "ref": "2026-12-23",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
