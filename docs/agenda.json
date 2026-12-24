@@ -47,7 +47,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -81,7 +81,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -118,7 +118,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -152,7 +152,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -191,7 +191,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "2026-12-03 11:48",
     "ultimas": [
@@ -268,7 +268,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "2026-11-22 12:04",
     "ultimas": [
@@ -351,7 +351,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -390,11 +390,11 @@
     }
    ],
    "cobertura": {
-    "n": 138,
-    "n7": 8,
+    "n": 139,
+    "n7": 7,
     "n7ant": 10,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "2026-12-23 12:12",
     "ultimas": [
@@ -477,6 +477,12 @@
       "RTP Notícias",
       "Teatro Nacional São João teve em 2026 melhor receita de bilheteira em duas décadas",
       "https://www.rtp.pt/noticias/cultura/teatro-nacional-sao-joao-teve-em-2026-melhor-receita-de-bilheteira-em-duas-decadas_n1785897"
+     ],
+     [
+      "2026-12-16 09:46",
+      "Healthnews",
+      "Évora terá unidade de investigação clínica no novo hospital",
+      "https://healthnews.pt/2026/12/16/evora-tera-unidade-de-investigacao-clinica-no-novo-hospital/#utm_source=rss&utm_medium=rss&utm_campaign=evora-tera-unidade-de-investigacao-clinica-no-novo-hospital"
      ],
      [
       "2026-12-15 06:31",
@@ -1284,14 +1290,20 @@
    ],
    "varrimento": "2027-01-06-49034-comiss-o-de-assuntos-constitucionais-direit",
    "cobertura": {
-    "n": 8,
-    "n7": 2,
+    "n": 9,
+    "n7": 3,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
-    "ultima": "2026-12-21 14:23",
+    "ultima": "2026-12-24 08:56",
     "ultimas": [
+     {
+      "data": "2026-12-24",
+      "fonte": "SAPO Tek",
+      "titulo": "Estratégia Nacional de Segurança do Ciberespaço está em consulta pública até 20 de janeiro",
+      "url": "https://tek.sapo.pt/extras/site-do-dia/artigos/estrategia-nacional-de-seguranca-do-ciberespaco-esta-em-consulta-publica-ate-20-de-janeiro/"
+     },
      {
       "data": "2026-12-21",
       "fonte": "SAPO Tek",
@@ -1303,15 +1315,15 @@
       "fonte": "Público",
       "titulo": "Das fábricas aos abrigos, Japão prepara toda a sociedade para uma guerra",
       "url": "https://www.publico.pt/2026/12/18/mundo/noticia/fabricas-abrigos-japao-prepara-sociedade-guerra-2198820"
-     },
-     {
-      "data": "2026-11-12",
-      "fonte": "Jornal Económico",
-      "titulo": "Banco de Portugal define estratégia para os pagamentos de retalho até 2030 com foco na segurança e inovação",
-      "url": "https://jornaleconomico.sapo.pt/noticias/banco-de-portugal-define-estrategia-para-os-pagamentos-de-retalho-ate-2030-com-foco-na-seguranca-e-inovacao/"
      }
     ],
     "todas": [
+     [
+      "2026-12-24 08:56",
+      "SAPO Tek",
+      "Estratégia Nacional de Segurança do Ciberespaço está em consulta pública até 20 de janeiro",
+      "https://tek.sapo.pt/extras/site-do-dia/artigos/estrategia-nacional-de-seguranca-do-ciberespaco-esta-em-consulta-publica-ate-20-de-janeiro/"
+     ],
      [
       "2026-12-21 14:23",
       "SAPO Tek",
@@ -1390,9 +1402,9 @@
     "n7": 0,
     "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
-    "ultima": "2026-12-16 22:04",
+    "ultima": "2026-12-16 23:04",
     "ultimas": [
      {
       "data": "2026-12-16",
@@ -1415,7 +1427,7 @@
     ],
     "todas": [
      [
-      "2026-12-16 22:04",
+      "2026-12-16 23:04",
       "Observador",
       "O primeiro dia de Bruno Nunes como deputado não-inscrito",
       "https://observador.pt/especiais/o-recurso-ao-tc-o-desejo-de-um-lugar-atras-do-cds-pp-e-o-abraco-do-psd-o-primeiro-dia-de-bruno-nunes-como-deputado-nao-inscrito/"
@@ -1427,7 +1439,7 @@
       "https://cnnportugal.iol.pt/bruno-nunes/lugar-no-plenario/agencia-lusa-bruno-nunes-recorre-de-lugar-que-lhe-foi-atribuido-no-plenario-e-conferencia-de-lideres-pode-voltar-ao-tema/20261216/6b22ba490cf22114c912b543"
      ],
      [
-      "2026-12-16 15:15",
+      "2026-12-16 16:15",
       "Observador",
       "16h. Bruno Nunes na primeira sessão plenária desde renúncia",
       "https://observador.pt/programas/noticiario/as-noticias-das-16h-2446/"
@@ -1594,7 +1606,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1633,7 +1645,7 @@
     "n7": 1,
     "n7ant": 6,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "2026-12-21 01:06",
     "ultimas": [
@@ -1813,7 +1825,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1850,18 +1862,18 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/4CAE/Paginas/default.aspx"
     }
    ],
+   "varrimento": "2027-01-06-49064-comiss-o-de-assuntos-europeus",
    "cobertura": {
     "n": 0,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
     "todas": []
-   },
-   "varrimento": "2027-01-06-49064-comiss-o-de-assuntos-europeus"
+   }
   },
   {
    "tema": "Audição dos peticionários da Petição n.º 234/XVII/2.ª - «Pelo acesso universal e gratuito a terapias…",
@@ -1895,7 +1907,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1941,39 +1953,45 @@
     "Proposta de Lei n.º 110/XVII"
    ],
    "cobertura": {
-    "n": 227,
-    "n7": 12,
-    "n7ant": 19,
+    "n": 228,
+    "n7": 13,
+    "n7ant": 12,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "expressoes",
-    "ultima": "2026-12-23 19:26",
+    "ultima": "2026-12-23 20:41",
     "ultimas": [
+     {
+      "data": "2026-12-23",
+      "fonte": "Jornal de Notícias",
+      "titulo": "Seguro promulga OE 2027, IGAS investiga morte e ASAE desmantela matadouro",
+      "url": "https://www.jn.pt/nacional/artigo/notas-do-dia-seguro-envia-normas-do-oe-para-o-constitucional-igas-investiga-morte-no-sao-joao-e-asae-desmantela-matadouro-ilegal/18162236"
+     },
      {
       "data": "2026-12-23",
       "fonte": "RTP Notícias",
       "titulo": "Centromarca diz que fiscalização sucessiva é atitude sensata do PR",
-      "url": "https://www.rtp.pt/noticias/politica/centromarca-diz-que-fiscalizacao-sucessiva-e-atitude-sensata-do-pr_n1787517"
+      "url": "https://www.rtp.pt/noticias/economia/centromarca-diz-que-fiscalizacao-sucessiva-e-atitude-sensata-do-pr_n1787517"
      },
      {
       "data": "2026-12-23",
       "fonte": "RTP Notícias",
       "titulo": "Fiscalização das normas não é problema porque \"não têm aplicação imediata\"",
       "url": "https://www.rtp.pt/noticias/economia/fiscalizacao-das-normas-nao-e-problema-porque-nao-tem-aplicacao-imediata_n1787512"
-     },
-     {
-      "data": "2026-12-23",
-      "fonte": "Jornal Económico",
-      "titulo": "Chega diz que PR deveria sinalizar ao Governo que a “lei é para cumprir”",
-      "url": "https://jornaleconomico.sapo.pt/noticias/chega-diz-que-pr-deveria-sinalizar-ao-governo-que-a-lei-e-para-cumprir/"
      }
     ],
     "todas": [
      [
+      "2026-12-23 20:41",
+      "Jornal de Notícias",
+      "Seguro promulga OE 2027, IGAS investiga morte e ASAE desmantela matadouro",
+      "https://www.jn.pt/nacional/artigo/notas-do-dia-seguro-envia-normas-do-oe-para-o-constitucional-igas-investiga-morte-no-sao-joao-e-asae-desmantela-matadouro-ilegal/18162236"
+     ],
+     [
       "2026-12-23 19:26",
       "RTP Notícias",
       "Centromarca diz que fiscalização sucessiva é atitude sensata do PR",
-      "https://www.rtp.pt/noticias/politica/centromarca-diz-que-fiscalizacao-sucessiva-e-atitude-sensata-do-pr_n1787517"
+      "https://www.rtp.pt/noticias/economia/centromarca-diz-que-fiscalizacao-sucessiva-e-atitude-sensata-do-pr_n1787517"
      ],
      [
       "2026-12-23 19:02",
@@ -3361,7 +3379,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3398,7 +3416,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3432,7 +3450,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3466,7 +3484,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3500,7 +3518,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3534,7 +3552,7 @@
     "n7": 0,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "2026-12-15 22:56",
     "ultimas": [
@@ -3594,7 +3612,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3631,7 +3649,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3668,7 +3686,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3702,7 +3720,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3736,7 +3754,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3770,7 +3788,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3804,7 +3822,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3838,7 +3856,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "2026-11-05 18:37",
     "ultimas": [
@@ -3889,7 +3907,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3925,7 +3943,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3959,7 +3977,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3990,8 +4008,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-12-23T22:46+00:00",
-  "atualizadoLabel": "23 de dezembro, 22h46",
+  "atualizado": "2026-12-24T14:48+00:00",
+  "atualizadoLabel": "24 de dezembro, 14h48",
   "desdeLabel": "18 de dezembro",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números."
@@ -4066,13 +4084,13 @@
    ],
    "amostra": {
     "analisadas": 7,
-    "encontradas": 8
+    "encontradas": 9
    },
    "base": {
     "ultima": "2026-12-21 14:23",
     "em": "2026-12-21"
    },
-   "novas": 0,
+   "novas": 1,
    "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente na aprovação da Estratégia Nacional de Segurança Rodoviária 2030, com o objetivo de reduzir a metade os mortos e feridos graves até 2030. Esta estratégia inclui medidas como o novo Código da Estrada, a reativação da Brigada de Trânsito da GNR e o combate à condução sob o efeito de álcool e drogas. A cobertura também destacou a importância da prevenção e da inovação no setor dos pagamentos de retalho, conforme a estratégia do Banco de Portugal. Não foram reportadas notícias diretamente relacionadas com a Estratégia Nacional de Segurança do Ciberespaço 2027-2031."
   },
   "2027-01-13-49028-plen-rio-15-00-debate-com-o-primeiro-minist": {
@@ -4282,7 +4300,7 @@
    ],
    "amostra": {
     "analisadas": 19,
-    "encontradas": 124
+    "encontradas": 123
    },
    "base": {
     "ultima": "2026-12-20 21:03",
@@ -4456,13 +4474,13 @@
    ],
    "amostra": {
     "analisadas": 19,
-    "encontradas": 227
+    "encontradas": 228
    },
    "base": {
     "ultima": "2026-12-23 19:26",
     "em": "2026-12-23"
    },
-   "novas": 0,
+   "novas": 1,
    "enquadramento": "O debate sobre o Orçamento do Estado para 2027 (OE2027) começou em outubro de 2026, com o primeiro-ministro Montenegro a apresentar a proposta na Assembleia da República. O OE2027 tem sido alvo de críticas e discussões sobre a despesa controlada, o custo de vida e as alterações fiscais propostas. Várias medidas, como as do Chega para os Açores e as sugestões de veto do PCP, foram apresentadas durante o debate. O documento foi aprovado com apoio do PSD e CDS-PP, embora tenha recebido oposição de partidos como o Chega e o PCP. O Presidente da República promulgou o OE2027 após requerer a fiscalização sucessiva de algumas normas ao Tribunal Constitucional."
   },
   "2027-01-06-49058-comiss-o-de-economia-e-coes-o-territorial": {
@@ -4535,10 +4553,10 @@
    "ligacoes": [],
    "cobertura": {
     "n": 18,
-    "n7": 1,
-    "n7ant": 2,
+    "n7": 0,
+    "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "expressoes",
     "ultima": "2026-12-17 00:50",
     "ultimas": [
@@ -4714,11 +4732,11 @@
     }
    ],
    "cobertura": {
-    "n": 124,
+    "n": 123,
     "n7": 7,
     "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "expressoes",
     "ultima": "2026-12-22 19:38",
     "ultimas": [
@@ -5479,12 +5497,6 @@
       "Notícias ao Minuto",
       "Realizador acusa UE de ser cúmplice de crimes de colonos israelitas",
       "https://www.noticiasaominuto.com/mundo/3072537/medio-oriente-realizador-palestiniano-acusa-ue-de-ser-cumplice-de-crimes-de-colonos-israelitas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-24 20:53",
-      "CNN Portugal",
-      "Colonos israelitas assaltaram Muaad quatro vezes e incendiaram-lhe o café: \"Querem ameaçar-me e tirar-me daqui para fora\"",
-      "https://cnnportugal.iol.pt/videos/colonos-israelitas-assaltaram-muaad-quatro-vezes-e-incendiaram-lhe-o-cafe-querem-ameacar-me-e-tirar-me-daqui-para-fora/6add036c0cf22b9f89052949"
      ]
     ]
    },
@@ -5530,7 +5542,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-23",
+    "ref": "2026-12-24",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
