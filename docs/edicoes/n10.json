@@ -4008,8 +4008,8 @@
     "retirados": 0
    }
   ],
-  "atualizado": "2026-12-24T14:48+00:00",
-  "atualizadoLabel": "24 de dezembro, 14h48",
+  "atualizado": "2026-12-24T15:06+00:00",
+  "atualizadoLabel": "24 de dezembro, 15h06",
   "desdeLabel": "18 de dezembro",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números."
@@ -4029,7 +4029,7 @@
      "data": "2026-11-05",
      "fonte": "Notícias ao Minuto",
      "url": "https://www.noticiasaominuto.com/auto/3079337/governo-aprova-estrategia-nacional-de-seguranca-rodoviaria-2030#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "O Governo aprovou a Estratégia Nacional de Segurança Rodoviária 2030, com o objetivo de reduzir a metade os mortos e feridos graves nas estradas até 2030.",
+     "sintese": "O Governo aprovou a Estratégia Nacional de Segurança Rodoviária 2030, com o objetivo de reduzir a metade os mortos e feridos graves nas estradas até 2030, através de medidas como o novo Código da Estrada e a reativação da Brigada de Trânsito da GNR.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4037,7 +4037,7 @@
      "data": "2026-11-05",
      "fonte": "Observador",
      "url": "https://observador.pt/2026/11/05/governo-aprova-estrategia-nacional-de-seguranca-rodoviaria-2030/",
-     "sintese": "A Estratégia Nacional de Segurança Rodoviária 2030 foi aprovada, com metas de redução de mortes e feridos graves, e medidas associadas como o novo Código da Estrada e a reativação da Brigada de Trânsito da GNR.",
+     "sintese": "A Estratégia Nacional de Segurança Rodoviária 2030 foi aprovada, com foco na redução da sinistralidade através de programas específicos para combater a condução sob o efeito de álcool e drogas, gestão de velocidades e correção de zonas de acidentes.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4045,7 +4045,7 @@
      "data": "2026-11-06",
      "fonte": "Açoriano Oriental",
      "url": "https://www.acorianooriental.pt/noticia/estrategia-nacional-de-seguranca-rodoviaria-quer-combater-conducao-com-alcool-e-droga-381831",
-     "sintese": "A Estratégia Nacional de Segurança Rodoviária 2030 inclui programas para combater a condução sob o efeito de álcool e drogas, gestão de velocidades e correção de zonas de acidentes.",
+     "sintese": "A Estratégia Nacional de Segurança Rodoviária 2030 inclui 15 programas para combater a condução sob o efeito de álcool e drogas, gestão de velocidades e correção de zonas de acidentes, visando reduzir a sinistralidade nas estradas.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4053,7 +4053,7 @@
      "data": "2026-11-07",
      "fonte": "Healthnews",
      "url": "https://healthnews.pt/2026/11/07/alcool-e-drogas-na-conducao-entre-as-prioridades-da-visao-zero-2030/#utm_source=rss&utm_medium=rss&utm_campaign=alcool-e-drogas-na-conducao-entre-as-prioridades-da-visao-zero-2030",
-     "sintese": "A Estratégia Nacional de Segurança Rodoviária 2030 aposta na prevenção da condução sob o efeito de álcool e substâncias psicotrópicas, como prioridade para reduzir a sinistralidade nas estradas.",
+     "sintese": "A Visão Zero 2030, associada à Estratégia Nacional de Segurança Rodoviária, visa reduzir para metade as mortes e feridos graves nas estradas até 2030, com foco na prevenção da condução sob o efeito de álcool e substâncias psicotrópicas.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4061,7 +4061,7 @@
      "data": "2026-11-07",
      "fonte": "Notícias ao Minuto",
      "url": "https://www.noticiasaominuto.com/auto/3079947/explicador-o-que-preve-a-estrategia-nacional-de-seguranca-rodoviaria#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "A Estratégia Nacional de Segurança Rodoviária 2030 prevê medidas para reduzir a sinistralidade, incluindo a prevenção da condução sob o efeito de álcool e drogas.",
+     "sintese": "A Estratégia Nacional de Segurança Rodoviária 2030 foi explicada, detalhando as suas metas, programas e medidas para reduzir a sinistralidade nas estradas.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4069,7 +4069,15 @@
      "data": "2026-11-12",
      "fonte": "Jornal Económico",
      "url": "https://jornaleconomico.sapo.pt/noticias/banco-de-portugal-define-estrategia-para-os-pagamentos-de-retalho-ate-2030-com-foco-na-seguranca-e-inovacao/",
-     "sintese": "O Banco de Portugal publicou a terceira Estratégia Nacional para os Pagamentos de Retalho até 2030, com foco na segurança e inovação no setor.",
+     "sintese": "O Banco de Portugal publicou a terceira Estratégia Nacional para os Pagamentos de Retalho até 2030, com foco na segurança e inovação no setor dos pagamentos.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-18",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/12/18/mundo/noticia/fabricas-abrigos-japao-prepara-sociedade-guerra-2198820",
+     "sintese": "O Governo apresentou uma nova estratégia nacional de segurança que visa aumentar a capacidade do Japão para resistir a um conflito, incluindo a propulsão nuclear de submarinos.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -4078,20 +4086,28 @@
      "fonte": "SAPO Tek",
      "url": "https://tek.sapo.pt/noticias/computadores/artigos/plano-de-resposta-a-incidentes-em-grande-escala-ja-esta-publicado-em-diario-da-republica/",
      "sintese": "O Plano de resposta a incidentes em grande escala foi publicado no Diário da República, em conjunto com a Estratégia Nacional de Segurança do Ciberespaço 2027-2031.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-24",
+     "fonte": "SAPO Tek",
+     "url": "https://tek.sapo.pt/extras/site-do-dia/artigos/estrategia-nacional-de-seguranca-do-ciberespaco-esta-em-consulta-publica-ate-20-de-janeiro/",
+     "sintese": "A Estratégia Nacional de Segurança do Ciberespaço foi aprovada pelo Governo e está em consulta pública até 20 de janeiro, detalhando 5 objetivos estratégicos e 42 medidas para a cibersegurança.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     }
    ],
    "amostra": {
-    "analisadas": 7,
+    "analisadas": 9,
     "encontradas": 9
    },
    "base": {
-    "ultima": "2026-12-21 14:23",
-    "em": "2026-12-21"
+    "ultima": "2026-12-24 08:56",
+    "em": "2026-12-24"
    },
-   "novas": 1,
-   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente na aprovação da Estratégia Nacional de Segurança Rodoviária 2030, com o objetivo de reduzir a metade os mortos e feridos graves até 2030. Esta estratégia inclui medidas como o novo Código da Estrada, a reativação da Brigada de Trânsito da GNR e o combate à condução sob o efeito de álcool e drogas. A cobertura também destacou a importância da prevenção e da inovação no setor dos pagamentos de retalho, conforme a estratégia do Banco de Portugal. Não foram reportadas notícias diretamente relacionadas com a Estratégia Nacional de Segurança do Ciberespaço 2027-2031."
+   "novas": 0,
+   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente na Estratégia Nacional de Segurança Rodoviária 2030, que foi aprovada pelo Governo e delineia metas ambiciosas para reduzir a metade os mortos e feridos graves até 2030. Esta estratégia inclui medidas como o novo Código da Estrada, a reativação da Brigada de Trânsito da GNR e programas específicos para combater a condução sob o efeito de álcool e drogas. A cobertura também abrangeu discussões sobre a implementação e os desafios associados a esta iniciativa, com explicações e análises sobre as suas implicações. Entretanto, a Estratégia Nacional de Segurança do Ciberespaço 2027-2031 foi mencionada brevemente em notícias relacionadas com a cibersegurança, mas não foi o foco principal da cobertura."
   },
   "2027-01-13-49028-plen-rio-15-00-debate-com-o-primeiro-minist": {
    "titulo": "Plenário — 15:00 Debate com o Primeiro-Ministro Debate com o Primeiro-Ministro [alínea b) do n.º 2 do art.º 224.º-A do R",
@@ -4331,7 +4347,7 @@
      "data": "2026-10-29",
      "fonte": "Healthnews",
      "url": "https://healthnews.pt/2026/10/29/montenegro-aponta-despesa-controlada-e-critica-alarmismo-de-centeno-no-debate-do-oe2027/#utm_source=rss&utm_medium=rss&utm_campaign=montenegro-aponta-despesa-controlada-e-critica-alarmismo-de-centeno-no-debate-do-oe2027",
-     "sintese": "Montenegro aponta a despesa controlada e critica o 'alarmismo' de Centeno no debate do OE2027, enquanto o PS foca-se no custo de vida.",
+     "sintese": "Montenegro aponta despesa controlada e critica o 'alarmismo' de Centeno no debate do OE2027, no primeiro dia de debate à generalidade.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     },
@@ -4347,7 +4363,7 @@
      "data": "2026-11-06",
      "fonte": "Expresso",
      "url": "https://expresso.pt/orcamento-do-estado/orcamento-do-estado-2027/2026-11-06-do-irc-trocado-por-combustiveis-a-descida-do-irs-veja-aqui-algumas-das-mais-duas-mil-alteracoes-que-os-partidos-querem-fazer-ao-oe-2027-257a06b8",
-     "sintese": "O PS e o Chega propõem alterações ao OE2027, incluindo a reposição da isenção temporária de IVA sobre produtos alimentares.",
+     "sintese": "Do IRC trocado por combustíveis à descida do IRS: veja aqui algumas das mais duas mil alterações que os partidos querem fazer ao OE 2027.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4355,23 +4371,23 @@
      "data": "2026-11-14",
      "fonte": "Açoriano Oriental",
      "url": "https://www.acorianooriental.pt/noticia/oe2027-chega-apresenta-22-medidas-especificas-para-os-acores-382068",
-     "sintese": "O grupo parlamentar do Chega apresenta 22 medidas específicas para os Açores no âmbito do Orçamento do Estado para 2027.",
+     "sintese": "Chega apresenta 22 medidas específicas para os Açores no âmbito do Orçamento do Estado para 2027, abrangendo áreas fundamentais para os açorianos.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-11-18",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/18/politica/noticia/ad-alerta-coligacoes-negativas-oe2027-sai-descansada-chega-2195395",
-     "sintese": "A AD alerta para 'coligações negativas' no OE2027, mas sai 'mais descansada' pelo Chega.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "fonte": "Diário de Notícias",
+     "url": "https://www.dn.pt/pol%C3%ADtica/oe-2027-assembleia-comea-debate-na-especialidade-esta-quarta-feira",
+     "sintese": "OE2027: Chega vota contra a redação final do Orçamento do Estado para 2027, rejeitando as sugestões de alteração à redação do documento propostas por partidos e pelos serviços da Assembleia.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-11-21",
      "fonte": "SIC Notícias",
      "url": "https://sicnoticias.pt/programas/linhas-vermelhas/2026-11-21-video-oe-2027-as-medidas-do-ps-e-do-chega-vao-trazer-de-volta-o-defice--c12f2574",
-     "sintese": "O PS questiona se as medidas do PS e do Chega vão trazer de volta o défice no OE2027.",
+     "sintese": "OE 2027: Governo diz que propostas da oposição condenariam país a 'procedimento por défice excessivo'.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4379,55 +4395,55 @@
      "data": "2026-11-24",
      "fonte": "Notícias ao Minuto",
      "url": "https://www.noticiasaominuto.com/politica/3089597/orcamento-do-estado-2027-aprovado-com-apoio-de-psd-e-cds-pp#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "O Orçamento do Estado 2027 é aprovado com apoio do PSD e CDS-PP.",
-     "natureza": "positivo",
-     "naturezaLabel": "Positiva"
+     "sintese": "OE 2027: As medidas do PS e do Chega vão trazer de volta o défice?",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-11-25",
      "fonte": "Sábado",
      "url": "https://www.sabado.pt/dinheiro/amp/oe-2027-iva-dos-bilhetes-de-jogos-de-futebol-fica-nos-23",
-     "sintese": "O IVA dos bilhetes de jogos de futebol mantém-se nos 23%.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "OE 2027 aprovado com apoio de PSD e CDS-PP.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
     },
     {
      "data": "2026-11-26",
      "fonte": "TSF",
      "url": "https://www.tsf.pt/programa/tem-a-palavra?ep=18152647",
-     "sintese": "Pedro Neto comenta o OE2027, mas a notícia não detalha posições específicas.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "IVA dos bilhetes de jogos de futebol fica nos 23%.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-12-04",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/12/04/politica/noticia/ventura-quer-saber-seguro-deu-respaldo-governo-condena-cedencia-ps-2197238",
+     "sintese": "Ventura quer saber se Seguro 'deu respaldo' ao Governo e condena 'cedência' do PS no OE2027.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-12-09",
      "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/04/oe2027-utao-preve-so-ter-em-junho-avaliacao-de-impacto-de-todas-as-propostas-de-alteracao/",
-     "sintese": "A UTAO prevê concluir em junho de 2027 um relatório final com a avaliação do impacto orçamental das propostas de alteração ao OE2027.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "url": "https://eco.sapo.pt/2026/12/09/chega-vota-contra-redacao-final-do-orcamento-do-estado-para-2027/",
+     "sintese": "Chega vota contra a redação final do Orçamento do Estado para 2027, rejeitando as sugestões de alteração à redação do documento propostas por partidos e pelos serviços da Assembleia.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-12-18",
      "fonte": "Nascer do SOL",
      "url": "https://sol.iol.pt/politica/noticias/oe-2027-chegou-a-belem-com-menos-uma-folha/20261218/6b24262e0cf29f111c0f7344",
-     "sintese": "O OE2027 chega a Belém com menos uma folha.",
+     "sintese": "OE 2027 chegou a Belém com menos uma folha.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-12-19",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/oe2027-paulo-raimundo-sugere-ao-presidente-da-republica-que-vete-decreto/",
-     "sintese": "O secretário-geral do PCP sugere ao Presidente da República que vete o Orçamento do Estado para 2027.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-12-19",
      "fonte": "Renascença",
      "url": "https://rr.pt/noticia/politica/2026/12/19/oe-2027-paulo-raimundo-sugere-ao-presidente-da-republica-que-vete-decreto/498230/",
-     "sintese": "João Leão defende a promulgação do OE2027, considerando que serve o país.",
+     "sintese": "OE 2027: Paulo Raimundo sugere ao Presidente da República que vete decreto.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4435,15 +4451,15 @@
      "data": "2026-12-19",
      "fonte": "Jornal Económico",
      "url": "https://jornaleconomico.sapo.pt/noticias/oe2027-paulo-raimundo-sugere-ao-presidente-da-republica-que-vete-decreto/",
-     "sintese": "Montenegro aguarda a decisão de Seguro sobre o OE2027 e diz que o PR é um pilar da estabilidade.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "OE 2027: Paulo Raimundo sugere ao Presidente da República que vete decreto.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-12-19",
      "fonte": "Jornal de Negócios",
      "url": "https://www.jornaldenegocios.pt/economia/detalhe/joao-leao-defende-promulgacao-do-oe-2027-preferia-garantia-de-estabilidade",
-     "sintese": "O envelhecimento continua a ser um risco de pobreza no OE2027.",
+     "sintese": "João Leão defende promulgação do OE 2027: 'Preferia garantia de estabilidade'.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4451,15 +4467,15 @@
      "data": "2026-12-22",
      "fonte": "CNN Portugal",
      "url": "https://cnnportugal.iol.pt/orcamento-do-estado-2027/presidente-da-republica/montenegro-aguarda-decisao-de-seguro-sobre-o-oe-2027-e-diz-que-pr-e-um-pilar-da-estabilidade/20261222/6b2a6a390cf29f111c0f7bb5",
-     "sintese": "Seguro promulga o OE2027, mas requer a fiscalização sucessiva de algumas normas ao TC.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "Montenegro aguarda decisão de Seguro sobre o OE 2027 e diz que PR é um pilar da estabilidade.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-12-22",
      "fonte": "Observador",
      "url": "https://observador.pt/opiniao/orcamento-de-2027-envelhecer-continua-a-ser-um-risco-de-pobreza/",
-     "sintese": "O Presidente da República promulga o OE2027, mas requer a fiscalização sucessiva do Tribunal Constitucional das normas do IVA Zero.",
+     "sintese": "OE 2027: envelhecer continua a ser um risco de pobreza.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -4467,21 +4483,29 @@
      "data": "2026-12-23",
      "fonte": "RTP Notícias",
      "url": "https://www.rtp.pt/noticias/politica/seguro-promulga-oe2027-mas-requer-fiscalizacao-sucessiva-de-algumas-normas-no-tc_n1787472",
-     "sintese": "O OE2027 é promulgado, mas algumas normas são submetidas à fiscalização sucessiva do TC.",
+     "sintese": "Seguro promulpa OE2027 mas requer fiscalização sucessiva de algumas normas no TC.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-23",
+     "fonte": "Jornal de Notícias",
+     "url": "https://www.jn.pt/nacional/artigo/notas-do-dia-seguro-envia-normas-do-oe-para-o-constitucional-igas-investiga-morte-no-sao-joao-e-asae-desmantela-matadouro-ilegal/18162236",
+     "sintese": "Seguro promulpa OE 2027, IGAS investiga morte e ASAE desmantela matadouro.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     }
    ],
    "amostra": {
-    "analisadas": 19,
+    "analisadas": 20,
     "encontradas": 228
    },
    "base": {
-    "ultima": "2026-12-23 19:26",
-    "em": "2026-12-23"
+    "ultima": "2026-12-23 20:41",
+    "em": "2026-12-24"
    },
-   "novas": 1,
-   "enquadramento": "O debate sobre o Orçamento do Estado para 2027 (OE2027) começou em outubro de 2026, com o primeiro-ministro Montenegro a apresentar a proposta na Assembleia da República. O OE2027 tem sido alvo de críticas e discussões sobre a despesa controlada, o custo de vida e as alterações fiscais propostas. Várias medidas, como as do Chega para os Açores e as sugestões de veto do PCP, foram apresentadas durante o debate. O documento foi aprovado com apoio do PSD e CDS-PP, embora tenha recebido oposição de partidos como o Chega e o PCP. O Presidente da República promulgou o OE2027 após requerer a fiscalização sucessiva de algumas normas ao Tribunal Constitucional."
+   "novas": 0,
+   "enquadramento": "O debate sobre o Orçamento do Estado para 2027 (OE2027) começou em outubro de 2026, com o primeiro-ministro Montenegro a apresentar a proposta na Assembleia da República. A cobertura mediática focou-se em temas como despesa controlada, críticas ao aumento da despesa corrente primária e propostas de alteração por parte de partidos como o Chega e o PS. O OE2027 foi aprovado com apoio do PSD e CDS-PP, mas o Chega votou contra a redação final, levando a que o documento fosse enviado para o Palácio de Belém. O Presidente da República promulgou o OE2027, mas requereu a fiscalização sucessiva do Tribunal Constitucional sobre normas como o IVA Zero. A cobertura evoluiu de debates iniciais sobre a despesa e o custo de vida para a análise das alterações propostas e a eventual contestação judicial."
   },
   "2027-01-06-49058-comiss-o-de-economia-e-coes-o-territorial": {
    "titulo": "Comissão de Economia e Coesão Territorial",
