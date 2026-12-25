@@ -3955,10 +3955,11 @@
   "fecho": "2026-12-25",
   "fechoLabel": "25 de dezembro de 2026",
   "alteracoes": [],
-  "atualizado": "2026-12-25T14:42+00:00",
-  "atualizadoLabel": "25 de dezembro, 14h42",
+  "atualizado": "2026-12-25T15:09+00:00",
+  "atualizadoLabel": "25 de dezembro, 15h09",
   "estado": "Classificação automática",
-  "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números."
+  "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
+  "desdeLabel": "25 de dezembro"
  },
  "fichas": {
   "2026-12-29-49048-grupo-de-trabalho-de-acompanhamento-da-plat": {
@@ -3970,17 +3971,26 @@
    "atencao": [],
    "blocos": [],
    "tabelas": [],
-   "fundo": [],
+   "fundo": [
+    {
+     "data": "2026-10-26",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/economia/bruxelas-aceita-plano-da-temu-para-corrigir-falhas-no-combate-a-produtos-ilegais-na-ue_n1774422",
+     "sintese": "A Comissão Europeia aceitou o plano de ação da plataforma eletrónica Temu para corrigir falhas no combate a produtos ilegais na UE.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    }
+   ],
    "amostra": {
-    "analisadas": 0,
+    "analisadas": 1,
     "encontradas": 1
    },
    "base": {
-    "ultima": "",
-    "em": "2026-12-21"
+    "ultima": "2026-10-26 12:26",
+    "em": "2026-12-25"
    },
-   "novas": 1,
-   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
+   "novas": 0,
+   "enquadramento": "A cobertura mediática relativa à Plataforma Eletrónica do Orçamento do Estado, conforme a agenda da Assembleia da República, centra-se na avaliação do progresso técnico da plataforma digital para o Orçamento do Estado. O grupo de trabalho discute a implementação de funcionalidades e a resolução de desafios no sistema informático. A informação disponível, contudo, limita-se a uma única notícia num período de 60 dias, não permitindo uma evolução detalhada da cobertura. A notícia de 26 de outubro de 2026, relativa à aceitação do plano da Temu por Bruxelas, não se relaciona diretamente com esta matéria."
   },
   "2027-01-06-49034-comiss-o-de-assuntos-constitucionais-direit": {
    "titulo": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
