@@ -3,25 +3,20 @@ VERSION:2.0
 PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:AR Preview · 21 a 27 de dezembro de 2026
+X-WR-CALNAME:AR Preview · 28 de dezembro a 3 de janeiro de 2027
 BEGIN:VEVENT
-UID:ar-49035@ar-preview
-DTSTAMP:20261224T224217Z
-DTSTART:20261222T143000Z
-DTEND:20261222T163000Z
-SUMMARY:AR · Comissão de Negócios Estrangeiros e Comunidades Portuguesa
- s
-LOCATION:Assembleia da República · Sala 7
-DESCRIPTION:Comissão de Negócios Estrangeiros e Comunidades Portuguesas 
- · Reunião n.º 53 · Sala 7\nSíntese: Informações Gerais\; Apresenta
- ção e discussão do relatório referente à Proposta de Resolução n.
- º 21/XVII/2.ª (GOV) - Altera a Resolução da…\nPágina na AR: https:
- //www.parlamento.pt/sites/com/XVIILeg/2CNECP/Paginas/default.aspx\nEmiss
- ões em direto (quando houver): https://canal.parlamento.pt/\nAR Preview:
-  https://upe-sggov.github.io/ar-preview/\nHora de fim indicativa\; a agen
- da da AR pode mudar.
-URL:https://www.parlamento.pt/sites/com/XVIILeg/2CNECP/Paginas/default.asp
- x
+UID:ar-49048@ar-preview
+DTSTAMP:20261225T144540Z
+DTSTART:20261229T143000Z
+DTEND:20261229T163000Z
+SUMMARY:AR · Plataforma Eletrónica do Orçamento do Estado
+LOCATION:Assembleia da República · Sala 1
+DESCRIPTION:Grupo de Trabalho · Reunião n.º 13 · Sala 1\nSíntese: For
+ mato Misto\; [Presencial + Videoconferência]\nPágina na AR: https://age
+ nda.parlamento.pt/?contentAnchor=49048\nEmissões em direto (quando houve
+ r): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io
+ /ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49048
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

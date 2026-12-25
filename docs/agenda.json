@@ -15,46 +15,6 @@
  "pedidos": "O fundo mediático das matérias sem ficha faz-se a pedido, por email para upe@sggoverno.gov.pt (botão «Pedir fundo mediático» em cada cartão).",
  "futuro": [
   {
-   "tema": "Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado",
-   "data": "2026-12-29",
-   "hora": "14h30",
-   "interveniente": "",
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 13 · Sala 1",
-   "resumo": "Formato Misto\n [Presencial + Videoconferência]\n Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n Outros assuntos.",
-   "ordemTrabalhos": "Formato Misto\n [Presencial + Videoconferência]\n Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n Outros assuntos.",
-   "orgao": "Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado",
-   "id_ar": 49048,
-   "chave": "ar-49048",
-   "dataLabel": "terça, 29 dez",
-   "tipo": [
-    "Grupo de Trabalho"
-   ],
-   "uo": [
-    "Transversal",
-    "UPE"
-   ],
-   "pertinencia": "Imediato",
-   "criterio": [
-    "«orçamento do estado» (UPE)",
-    "«orçamento do estado» (transversal)",
-    "assunto acompanhado pela área: Orçamento do Estado para 2027 — levantamento das propostas de alteração (DACDP, com apoio da UPE) → Imediato"
-   ],
-   "periodo": "Tarde",
-   "ligacoes": [],
-   "varrimento": "2026-12-29-49048-grupo-de-trabalho-de-acompanhamento-da-plat",
-   "cobertura": {
-    "n": 0,
-    "n7": 0,
-    "n7ant": 0,
-    "dias": 60,
-    "ref": "2026-12-24",
-    "metodo": "palavras",
-    "ultima": "",
-    "ultimas": [],
-    "todas": []
-   }
-  },
-  {
    "tema": "Visitas guiadas ao Palácio de São Bento",
    "data": "2027-01-04",
    "hora": "10h30",
@@ -81,7 +41,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -118,7 +78,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -152,7 +112,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -191,7 +151,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "2026-12-03 11:48",
     "ultimas": [
@@ -268,7 +228,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "2026-11-22 12:04",
     "ultimas": [
@@ -351,7 +311,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -391,13 +351,19 @@
    ],
    "cobertura": {
     "n": 139,
-    "n7": 7,
-    "n7ant": 10,
+    "n7": 5,
+    "n7ant": 12,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
-    "ultima": "2026-12-23 12:12",
+    "ultima": "2026-12-25 07:18",
     "ultimas": [
+     {
+      "data": "2026-12-25",
+      "fonte": "Healthnews",
+      "titulo": "Médicos do Algarve colocam cargos à disposição e contestam demissão de Tiago Botelho",
+      "url": "https://healthnews.pt/2026/12/25/medicos-do-algarve-colocam-cargos-a-disposicao-e-contestam-demissao-de-tiago-botelho/#utm_source=rss&utm_medium=rss&utm_campaign=medicos-do-algarve-colocam-cargos-a-disposicao-e-contestam-demissao-de-tiago-botelho"
+     },
      {
       "data": "2026-12-23",
       "fonte": "Jornal de Negócios",
@@ -409,15 +375,15 @@
       "fonte": "ECO",
       "titulo": "Teresa Brantuas é a nova presidente da SanlamAllianz",
       "url": "https://eco.sapo.pt/2026/12/22/teresa-brantuas-assume-presidencia-da-sanlamallianz-em-angola/"
-     },
-     {
-      "data": "2026-12-21",
-      "fonte": "Público",
-      "titulo": "Hospitais de Portalegre e Elvas com constrangimentos em urgências por falta de médicos",
-      "url": "https://www.publico.pt/2026/12/21/sociedade/noticia/hospitais-portalegre-elvas-constrangimentos-urgencias-falta-medicos-2199122"
      }
     ],
     "todas": [
+     [
+      "2026-12-25 07:18",
+      "Healthnews",
+      "Médicos do Algarve colocam cargos à disposição e contestam demissão de Tiago Botelho",
+      "https://healthnews.pt/2026/12/25/medicos-do-algarve-colocam-cargos-a-disposicao-e-contestam-demissao-de-tiago-botelho/#utm_source=rss&utm_medium=rss&utm_campaign=medicos-do-algarve-colocam-cargos-a-disposicao-e-contestam-demissao-de-tiago-botelho"
+     ],
      [
       "2026-12-23 12:12",
       "Jornal de Negócios",
@@ -459,12 +425,6 @@
       "Healthnews",
       "Hospitais do Oeste cortam emissões com 4,2 milhões em eficiência energética",
       "https://healthnews.pt/2026/12/18/hospitais-do-oeste-cortam-emissoes-com-42-milhoes-em-eficiencia-energetica/#utm_source=rss&utm_medium=rss&utm_campaign=hospitais-do-oeste-cortam-emissoes-com-42-milhoes-em-eficiencia-energetica"
-     ],
-     [
-      "2026-12-17 09:28",
-      "Healthnews",
-      "ULS de Matosinhos acompanha 300 pessoas com esclerose múltipla",
-      "https://healthnews.pt/2026/12/17/uls-de-matosinhos-acompanha-300-pessoas-com-esclerose-multipla/#utm_source=rss&utm_medium=rss&utm_campaign=uls-de-matosinhos-acompanha-300-pessoas-com-esclerose-multipla"
      ],
      [
       "2026-12-16 23:10",
@@ -1291,10 +1251,10 @@
    "varrimento": "2027-01-06-49034-comiss-o-de-assuntos-constitucionais-direit",
    "cobertura": {
     "n": 9,
-    "n7": 3,
-    "n7ant": 0,
+    "n7": 2,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "2026-12-24 08:56",
     "ultimas": [
@@ -1402,7 +1362,7 @@
     "n7": 0,
     "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "2026-12-16 23:04",
     "ultimas": [
@@ -1606,7 +1566,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1643,9 +1603,9 @@
    "cobertura": {
     "n": 20,
     "n7": 1,
-    "n7ant": 6,
+    "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "2026-12-21 01:06",
     "ultimas": [
@@ -1825,7 +1785,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1868,7 +1828,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1907,7 +1867,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1954,10 +1914,10 @@
    ],
    "cobertura": {
     "n": 228,
-    "n7": 13,
+    "n7": 12,
     "n7ant": 12,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "expressoes",
     "ultima": "2026-12-23 20:41",
     "ultimas": [
@@ -3379,7 +3339,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3416,7 +3376,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3450,7 +3410,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3484,7 +3444,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3518,7 +3478,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3552,7 +3512,7 @@
     "n7": 0,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "2026-12-15 22:56",
     "ultimas": [
@@ -3612,7 +3572,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3649,7 +3609,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3686,7 +3646,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3720,7 +3680,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3754,7 +3714,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3788,7 +3748,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3822,7 +3782,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3856,7 +3816,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "2026-11-05 18:37",
     "ultimas": [
@@ -3907,7 +3867,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3943,7 +3903,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3977,7 +3937,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
+    "ref": "2026-12-25",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3987,34 +3947,41 @@
  ],
  "calendarizacao": [],
  "edicao": {
-  "numero": 10,
+  "numero": 11,
   "ano": 2026,
-  "semana": "21 a 27 de dezembro de 2026",
-  "inicio": "2026-12-21",
-  "fim": "2026-12-27",
-  "fecho": "2026-12-18",
-  "fechoLabel": "18 de dezembro de 2026",
-  "alteracoes": [
-   {
-    "data": "2026-12-21",
-    "novos": 0,
-    "alterados": 1,
-    "retirados": 0
-   },
-   {
-    "data": "2026-12-22",
-    "novos": 1,
-    "alterados": 0,
-    "retirados": 0
-   }
-  ],
-  "atualizado": "2026-12-24T22:41+00:00",
-  "atualizadoLabel": "24 de dezembro, 22h41",
-  "desdeLabel": "18 de dezembro",
+  "semana": "28 de dezembro a 3 de janeiro de 2027",
+  "inicio": "2026-12-28",
+  "fim": "2027-01-03",
+  "fecho": "2026-12-25",
+  "fechoLabel": "25 de dezembro de 2026",
+  "alteracoes": [],
+  "atualizado": "2026-12-25T14:42+00:00",
+  "atualizadoLabel": "25 de dezembro, 14h42",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números."
  },
  "fichas": {
+  "2026-12-29-49048-grupo-de-trabalho-de-acompanhamento-da-plat": {
+   "titulo": "Plataforma Eletrónica do Orçamento do Estado",
+   "meta": "Grupo de Trabalho · Reunião n.º 13 · Sala 1 · terça, 29 dez, 14h30",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [],
+   "amostra": {
+    "analisadas": 0,
+    "encontradas": 1
+   },
+   "base": {
+    "ultima": "",
+    "em": "2026-12-21"
+   },
+   "novas": 1,
+   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
+  },
   "2027-01-06-49034-comiss-o-de-assuntos-constitucionais-direit": {
    "titulo": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
    "meta": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 115 · quarta, 6 jan, 10h00",
@@ -4109,9 +4076,9 @@
    "novas": 0,
    "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente na Estratégia Nacional de Segurança Rodoviária 2030, que foi aprovada pelo Governo e delineia metas ambiciosas para reduzir a metade os mortos e feridos graves até 2030. Esta estratégia inclui medidas como o novo Código da Estrada, a reativação da Brigada de Trânsito da GNR e programas específicos para combater a condução sob o efeito de álcool e drogas. A cobertura também abrangeu discussões sobre a implementação e os desafios associados a esta iniciativa, com explicações e análises sobre as suas implicações. Entretanto, a Estratégia Nacional de Segurança do Ciberespaço 2027-2031 foi mencionada brevemente em notícias relacionadas com a cibersegurança, mas não foi o foco principal da cobertura."
   },
-  "2027-01-13-49028-plen-rio-15-00-debate-com-o-primeiro-minist": {
-   "titulo": "Plenário — 15:00 Debate com o Primeiro-Ministro Debate com o Primeiro-Ministro [alínea b) do n.º 2 do art.º 224.º-A do R",
-   "meta": "Plenário · Reunião n.º 35 · Plenário · quarta, 13 jan, 15h00",
+  "2027-01-06-49058-comiss-o-de-economia-e-coes-o-territorial": {
+   "titulo": "Comissão de Economia e Coesão Territorial",
+   "meta": "Comissão de Economia e Coesão Territorial · Reunião n.º 59 · quarta, 6 jan, 11h00",
    "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -4125,14 +4092,14 @@
    },
    "base": {
     "ultima": "",
-    "em": "2026-12-16"
+    "em": "2026-12-22"
    },
    "novas": 0,
    "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
   },
-  "2026-12-29-49048-grupo-de-trabalho-de-acompanhamento-da-plat": {
-   "titulo": "Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado",
-   "meta": "Grupo de Trabalho · Reunião n.º 13 · Sala 1 · terça, 29 dez, 14h30",
+  "2027-01-06-49064-comiss-o-de-assuntos-europeus": {
+   "titulo": "Comissão de Assuntos Europeus",
+   "meta": "Comissão de Assuntos Europeus · Reunião n.º 69 · quarta, 6 jan, 11h00",
    "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -4146,184 +4113,10 @@
    },
    "base": {
     "ultima": "",
-    "em": "2026-12-21"
+    "em": "2026-12-23"
    },
    "novas": 0,
    "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
-  },
-  "2026-12-22-49035-comiss-o-de-neg-cios-estrangeiros-e-comunid": {
-   "titulo": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
-   "meta": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas · Reunião n.º 53 · Sala 7 · terça, 22 dez, 14h30",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-27",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/colonos-israelitas-incendiaram-tres-carros-na-cisjordania_n1774640",
-     "sintese": "Colonos israelitas incendiaram três carros na Cisjordânia durante as eleições gerais em Israel.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-04",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/medio-oriente-colonos-israelitas-ocupam-oito-casas-e-criam-assentamento-em-jerico/",
-     "sintese": "Colonos israelitas ocupam oito casas e criam um assentamento em Jericó.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-05",
-     "fonte": "The Guardian · Mundo",
-     "url": "https://www.theguardian.com/world/2026/nov/05/hong-kong-joshua-wong-sentenced-national-security-case",
-     "sintese": "Joshua Wong, ativista pró-democracia em Hong Kong, é condenado a 10 anos de prisão num caso de segurança nacional.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-05",
-     "fonte": "The Washington Post · Mundo",
-     "url": "https://www.washingtonpost.com/world/2026/11/05/hong-kong-sentences-joshua-wong-face-democracy-protests-10-more-years/",
-     "sintese": "Joshua Wong, ativista pró-democracia em Hong Kong, é condenado a 10 anos de prisão num caso de segurança nacional.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-06",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/macau/cidadao-portugues/uniao-europeia-lamenta-condenacao-de-cidadao-portugues-au-kam-san-em-macau/20261106/6aee0c2fd34e5a653d7333b9",
-     "sintese": "União Europeia lamenta a condenação do cidadão português Au Kam San em Macau.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-06",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/mundo/2026-11-06-filha-de-au-kam-san-teme-que-ativista-de-macau-nao-sobreviva-a-pena-de-prisao-ddf1210d",
-     "sintese": "Filha de Au Kam San expressa receios pela sobrevivência do pai na prisão.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-07",
-     "fonte": "Dinheiro Vivo",
-     "url": "https://www.dn.pt/internacional/macau-expressa-forte-oposio-a-crticas-internacionais-condenao-de-au-kam-san",
-     "sintese": "Macau expressa forte oposição a críticas internacionais à condenação de Au Kam San.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-10",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/10/mundo/noticia/human-rights-watch-apela-libertacao-incondicional-imediata-activista-macau-au-kam-san-2194390",
-     "sintese": "Human Rights Watch apela à libertação incondicional e imediata de Au Kam San.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-19",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/opiniao-dn/sociedade-aberta/reemergente-realismo-no-indo-pacfico-a-histrica-cimeira-do-quad-em-manila-e-os-seus-resultados-estratgicos",
-     "sintese": "Cimeira do Quad em Manila discute estratégias no Indo-Pacífico.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-23",
-     "fonte": "El País",
-     "url": "https://elpais.com/internacional/2026-11-23/iran-flagela-con-74-latigazos-a-la-cantante-parastoo-ahmadi-por-cantar-sin-velo-en-youtube.html",
-     "sintese": "Irão flagela quatro membros de um grupo musical com 74 chicotadas por cantar sem véu no YouTube.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-01",
-     "fonte": "Sábado",
-     "url": "https://www.sabado.pt/mundo/detalhe/colonos-israelitas-queimam-presepio-e-incendeiam-carro-de-padre-durante-ato-de-terrorismo-contra-igrejas",
-     "sintese": "Colonos israelitas queimam presépio e incendeiam carro de padre durante um ataque terrorista contra igrejas.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/opiniao/analise/2026-12-03-em-taybeh-a-ultima-vila-crista-da-cisjordania-limpam-se-as-paredes-perdem-se-as-pedras-vivas-b4380592",
-     "sintese": "Em Taybeh, a última vila cristã da Cisjordânia, iniciam-se os preparativos para o Natal após um ataque de colonos.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/mundo/cisjordania-prepara-natal-apos-incendio-numa-igreja-provocado-por-colonos-israelitas_n1783425",
-     "sintese": "Cisjordânia prepara o Natal após um ataque de colonos a uma igreja.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-15",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/topico/colonos-israelitas?page=3",
-     "sintese": "Colonos israelitas atacam a última vila cristã da Cisjordânia.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-18",
-     "fonte": "Lusa",
-     "url": "https://www.lusa.pt/article/48316875/mp-de-macau-e-au-kam-san-recorrem-de-senten%C3%A7a-do-ativista-e-cidad%C3%A3o-portugu%C3%AAs",
-     "sintese": "MP de Macau e Au Kam San recorrem da sentença do ativista.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-18",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/mundo/3101847/mp-de-macau-e-au-kam-san-recorrem-de-sentenca-do-ativista-e-cidadao-portugues#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "MP de Macau e Au Kam San recorrem da sentença do ativista.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-18",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/18/ministerio-publico-de-macau-e-au-kam-san-recorrem-de-sentenca-do-ativista-e-cidadao-portugues/",
-     "sintese": "MP de Macau e Au Kam San recorrem da sentença do ativista.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-20",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/mundo/3102803/pelo-menos-tres-feridos-em-ataques-de-colonos-israelitas-na-palestina#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "Pelo menos três feridos em ataques de colonos israelitas na Palestina.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-20",
-     "fonte": "TSF",
-     "url": "https://www.tsf.pt/mundo/artigo/pelo-menos-tres-feridos-em-ataques-de-colonos-israelitas-na-palestina/18161134",
-     "sintese": "Pelo menos três feridos em ataques de colonos israelitas na Palestina.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    }
-   ],
-   "amostra": {
-    "analisadas": 19,
-    "encontradas": 123
-   },
-   "base": {
-    "ultima": "2026-12-20 21:03",
-    "em": "2026-12-21"
-   },
-   "novas": 3,
-   "enquadramento": "Ao longo de 60 dias, a cobertura noticiosa focou-se principalmente em ações de colonos israelitas na Cisjordânia, incluindo incêndios de veículos, casas e igrejas, bem como ataques a instituições religiosas e civis. Estes incidentes foram acompanhados por declarações de oposição internacional, como a União Europeia e a Human Rights Watch, que expressaram preocupação com a situação dos direitos humanos em Macau e na Palestina. A cobertura também incluiu a condenação de ativistas, como Joshua Wong em Hong Kong e Au Kam San em Macau, com apelos à libertação e críticas à aplicação de leis de segurança nacional. Embora nenhuma das notícias diretamente aborde a Proposta de Resolução n.º 21/XVII/2.ª, a cobertura fornece um contexto de tensão geopolítica e desafios à cooperação internacional em matéria fiscal e de segurança."
   },
   "2027-01-06-49025-plen-rio-15-00": {
    "titulo": "Plenário — 15:00",
@@ -4507,9 +4300,9 @@
    "novas": 0,
    "enquadramento": "O debate sobre o Orçamento do Estado para 2027 (OE2027) começou em outubro de 2026, com o primeiro-ministro Montenegro a apresentar a proposta na Assembleia da República. A cobertura mediática focou-se em temas como despesa controlada, críticas ao aumento da despesa corrente primária e propostas de alteração por parte de partidos como o Chega e o PS. O OE2027 foi aprovado com apoio do PSD e CDS-PP, mas o Chega votou contra a redação final, levando a que o documento fosse enviado para o Palácio de Belém. O Presidente da República promulgou o OE2027, mas requereu a fiscalização sucessiva do Tribunal Constitucional sobre normas como o IVA Zero. A cobertura evoluiu de debates iniciais sobre a despesa e o custo de vida para a análise das alterações propostas e a eventual contestação judicial."
   },
-  "2027-01-06-49058-comiss-o-de-economia-e-coes-o-territorial": {
-   "titulo": "Comissão de Economia e Coesão Territorial",
-   "meta": "Comissão de Economia e Coesão Territorial · Reunião n.º 59 · quarta, 6 jan, 11h00",
+  "2027-01-13-49028-plen-rio-15-00-debate-com-o-primeiro-minist": {
+   "titulo": "Plenário — 15:00 Debate com o Primeiro-Ministro Debate com o Primeiro-Ministro [alínea b) do n.º 2 do art.º 224.º-A do R",
+   "meta": "Plenário · Reunião n.º 35 · Plenário · quarta, 13 jan, 15h00",
    "nivel": "completa",
    "origem": "amalia",
    "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
@@ -4523,1055 +4316,88 @@
    },
    "base": {
     "ultima": "",
-    "em": "2026-12-22"
-   },
-   "novas": 0,
-   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
-  },
-  "2027-01-06-49064-comiss-o-de-assuntos-europeus": {
-   "titulo": "Comissão de Assuntos Europeus",
-   "meta": "Comissão de Assuntos Europeus · Reunião n.º 69 · quarta, 6 jan, 11h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [],
-   "amostra": {
-    "analisadas": 0,
-    "encontradas": 0
-   },
-   "base": {
-    "ultima": "",
-    "em": "2026-12-23"
+    "em": "2026-12-16"
    },
    "novas": 0,
    "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
   }
  },
- "destaques": [],
- "agenda": [
+ "destaques": [
   {
-   "tema": "Grupo de Trabalho - Registo de Interesses",
-   "data": "2026-12-22",
-   "hora": "14h00",
+   "tema": "Plataforma Eletrónica do Orçamento do Estado",
+   "data": "2026-12-29",
+   "hora": "14h30",
    "interveniente": "",
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 16 · Sala 4",
-   "resumo": "1 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado Pedro Delgado Alves (PS);\n 2 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado José ",
-   "ordemTrabalhos": "1 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado Pedro Delgado Alves (PS);\n 2 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado José Barreira Soares (CH);\n 3 – Apreciação de parecer sobre incompatibilidades, incapacidades, impedimentos e conflitos de interesse - Autor do parecer: Deputado Hugo Carneiro (PSD);\n 4 – Avaliação inicial dos elementos do registo de interesses das Declarações Únicas de Rendimento, Património e Interesses;\n 5 – Outros assuntos.",
-   "orgao": "Grupo de Trabalho - Registo de Interesses",
-   "id_ar": 49023,
-   "chave": "ar-49023",
-   "dataLabel": "terça, 22 dez",
+   "tipoLabel": "Grupo de Trabalho · Reunião n.º 13 · Sala 1",
+   "resumo": "O grupo de trabalho avalia o progresso técnico da plataforma digital para o Orçamento do Estado. Discute-se a implementação de funcionalidades e a resolução de desafios no sistema informático.",
+   "ordemTrabalhos": "Formato Misto\n [Presencial + Videoconferência]\n Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n Outros assuntos.",
+   "orgao": "Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado",
+   "id_ar": 49048,
+   "chave": "ar-49048",
+   "dataLabel": "terça, 29 dez",
    "tipo": [
     "Grupo de Trabalho"
    ],
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo",
-    "expressões de pesquisa revistas pela UPE"
-   ],
-   "periodo": "Tarde",
-   "ligacoes": [],
-   "cobertura": {
-    "n": 18,
-    "n7": 0,
-    "n7ant": 3,
-    "dias": 60,
-    "ref": "2026-12-24",
-    "metodo": "expressoes",
-    "ultima": "2026-12-17 00:50",
-    "ultimas": [
-     {
-      "data": "2026-12-17",
-      "fonte": "ECO",
-      "titulo": "PM foge ao jogo online, mas Spinumviva é \"ferida aberta\"",
-      "url": "https://eco.sapo.pt/2026/12/17/montenegro-foge-ao-jogo-online-mas-spinumviva-continua-a-ser-uma-ferida-aberta/"
-     },
-     {
-      "data": "2026-12-16",
-      "fonte": "Observador",
-      "titulo": "Água e café da marca Trump a três dólares na cimeira do G20",
-      "url": "https://observador.pt/2026/12/16/agua-e-cafe-da-marca-trump-a-tres-dolares-na-cimeira-do-g20-no-seu-clube-de-golfe/"
-     },
-     {
-      "data": "2026-12-11",
-      "fonte": "RTP Notícias",
-      "titulo": "Conselho da Europa pede mais determinação a Portugal nas medidas anticorrupção",
-      "url": "https://www.rtp.pt/noticias/mundo/conselho-da-europa-pede-mais-determinacao-a-portugal-nas-medidas-anticorrupcao_n1784761"
-     }
-    ],
-    "todas": [
-     [
-      "2026-12-17 00:50",
-      "ECO",
-      "PM foge ao jogo online, mas Spinumviva é \"ferida aberta\"",
-      "https://eco.sapo.pt/2026/12/17/montenegro-foge-ao-jogo-online-mas-spinumviva-continua-a-ser-uma-ferida-aberta/"
-     ],
-     [
-      "2026-12-16 10:09",
-      "Observador",
-      "Água e café da marca Trump a três dólares na cimeira do G20",
-      "https://observador.pt/2026/12/16/agua-e-cafe-da-marca-trump-a-tres-dolares-na-cimeira-do-g20-no-seu-clube-de-golfe/"
-     ],
-     [
-      "2026-12-11 09:21",
-      "RTP Notícias",
-      "Conselho da Europa pede mais determinação a Portugal nas medidas anticorrupção",
-      "https://www.rtp.pt/noticias/mundo/conselho-da-europa-pede-mais-determinacao-a-portugal-nas-medidas-anticorrupcao_n1784761"
-     ],
-     [
-      "2026-12-04 16:20",
-      "ECO",
-      "Parlamento aprova novas regras para abuso de mercado e conflitos de interesse",
-      "https://eco.sapo.pt/2026/12/04/parlamento-aprova-novas-regras-do-governo-para-abuso-de-mercado-e-conflitos-de-interesse/"
-     ],
-     [
-      "2026-12-04 15:38",
-      "Notícias ao Minuto",
-      "AR aprova regras do Governo para abuso de mercado e conflitos de interesses",
-      "https://www.noticiasaominuto.com/politica/3094646/ar-aprova-novas-regras-do-governo-para-abuso-de-mercado-e-conflitos-de-interesses#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-24 15:05",
-      "Observador",
-      "MENAC. \"Abrimos 70 de processos de contra-ordenação\"",
-      "https://observador.pt/programas/justica-cega/menac-abrimos-70-de-processos-de-contra-ordenacao/"
-     ],
-     [
-      "2026-11-16 16:18",
-      "Expresso",
-      "Montenegro queixa-se da Entidade para a Transparência: um \"tratamento singular, ad hoc e sem precedente\"",
-      "https://expresso.pt/politica/spinumviva/2026-11-16-montenegro-queixa-se-da-entidade-para-a-transparencia-um-tratamento-singular-ad-hoc-e-sem-precedente-18f7659c"
-     ],
-     [
-      "2026-11-16 16:18",
-      "Expresso",
-      "Montenegro queixa-se da Entidade para a Transparência : um \"tratamento singular, ad hoc e sem precedente\"",
-      "https://expresso.pt/politica/spinumviva/2026-11-16-montenegro-queixa-se-da-entidade-para-a-transparencia--um-tratamento-singular-ad-hoc-e-sem-precedente-18f7659c"
-     ],
-     [
-      "2026-11-16 14:16",
-      "Jornal Económico",
-      "Spinumviva. Montenegro alegou “perceções enviesadas” e “suspeição social” para travar divulgação",
-      "https://jornaleconomico.sapo.pt/noticias/spinumviva-montenegro-alegou-percecoes-enviesadas-e-suspeicao-social-para-travar-divulgacao/"
-     ],
-     [
-      "2026-11-15 08:09",
-      "Sábado",
-      "Quem escreve as nossas leis? A “Operação Influencer” à luz da lei do lóbi",
-      "https://www.sabado.pt/opiniao/convidados/nuno-cunha-rolo/detalhe/quem-escreve-as-nossas-leis-a-operacao-influencer-a-luz-da-lei-do-lobi"
-     ],
-     [
-      "2026-11-13 13:41",
-      "RTP Notícias",
-      "Escrutínio de titulares de cargos políticos e públicos pode estar comprometido",
-      "https://www.rtp.pt/noticias/pais/pode-estar-comprometido-o-escrutinio-de-titulares-de-cargos-politicos-e-de-altos-cargos-publicos_v1778948"
-     ],
-     [
-      "2026-11-12 11:15",
-      "Jornal de Negócios",
-      "A lei do lóbi e a obrigação de registo",
-      "https://www.jornaldenegocios.pt/opiniao/detalhe/a-lei-do-lobi-e-a-obrigacao-de-registo"
-     ],
-     [
-      "2026-11-10 08:57",
-      "Jornal Económico",
-      "Transparência: Governo trava verba e só dá mais 2620 euros por mês",
-      "https://jornaleconomico.sapo.pt/noticias/transparencia-governo-trava-verba-e-so-da-mais-2620-euros-por-mes/"
-     ],
-     [
-      "2026-11-06 10:54",
-      "ECO",
-      "Political Intelligence muda de nome para Public Impact. Lei do lóbi fomenta procura",
-      "https://eco.sapo.pt/2026/11/06/political-intelligence-muda-de-nome-para-public-impact-lei-do-lobi-fomenta-procura/"
-     ],
-     [
-      "2026-11-05 17:10",
-      "TSF",
-      "Lei do lóbi: como vai ser feito o registo de interesses?",
-      "https://www.tsf.pt/politica/artigo/lei-do-lobi-como-vai-ser-feito-o-registo-de-interesses/18144973"
-     ],
-     [
-      "2026-11-05 15:26",
-      "Observador",
-      "Lóbi. Parlamento promete registo simples e objetivo",
-      "https://observador.pt/2026/11/05/parlamento-promete-registo-simples-e-objetivo-para-as-entidades-que-fazem-lobi/"
-     ],
-     [
-      "2026-11-05 10:01",
-      "Jornal de Negócios",
-      "Lei do Lóbi: a sua próxima reunião pode ser pública",
-      "https://www.jornaldenegocios.pt/opiniao/detalhe/lei-do-lobby-a-sua-proxima-reuniao-pode-ser-publica"
-     ],
-     [
-      "2026-10-28 22:25",
-      "Público",
-      "Os candidatos à gestão da RTP têm \"conflitos de interesses graves\"?",
-      "https://www.publico.pt/2026/10/28/newsletter/livre-estilo"
-     ]
-    ]
-   },
-   "expressoes": [
-    "registo de interesses",
-    "Entidade para a Transparência",
-    "lei do lóbi",
-    "conflitos de interesses"
-   ],
-   "expressoesFixas": true,
-   "expressoesRevistas": true
-  },
-  {
-   "tema": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
-   "data": "2026-12-22",
-   "hora": "14h30",
-   "interveniente": "",
-   "tipoLabel": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas · Reunião n.º 53 · Sala 7",
-   "resumo": "Informações Gerais.\n Apresentação e discussão do relatório referente à Proposta de Resolução n.º 21/XVII/2.ª (GOV) - Altera a Resolução da Assembleia da República n.º 80/2014, de 16 de setembro, que aprova a Convenção relativa à Assistência Administrativa Mútua em Matéria Fiscal, adotada em Estrasbu",
-   "ordemTrabalhos": "Informações Gerais.\n Apresentação e discussão do relatório referente à Proposta de Resolução n.º 21/XVII/2.ª (GOV) - Altera a Resolução da Assembleia da República n.º 80/2014, de 16 de setembro, que aprova a Convenção relativa à Assistência Administrativa Mútua em Matéria Fiscal, adotada em Estrasburgo, em 25 de janeiro de 1988, conforme revista pelo Protocolo de Revisão à Convenção relativa à Assistência Mútua em Matéria Fiscal, adotado em Paris, em 27 de maio de 2010.\n Deputado relator: Rodrigo Saraiva (IL)\n Apresentação e discussão na generalidade do Projeto de Resolução n.º 1339/XVII/2.ª (IL) – Recomenda ao Governo que aprofunde a presença diplomática portuguesa e o reforço das relações estratégicas com os parceiros do Indo-Pacífico.\n Apreciação e votação do relatório final relativo à Petição - 196/XVII/1.ª - Pela estabilidade profissional e pela valorização das condições de trabalho dos Coordenadores, Adjuntos, Docentes e Leitores do Ensino de Português no Estrangeiro. \n N.º de peticionários: 8332\n Deputado relator: (CH)\n Votação do texto final relativo aos projetos de voto º 784/XVII/1.ª (PS) - De condenação da detenção de dois cidadãos portugueses pelas Forças de Defesa de Israel na Cisjordânia; e n.º 786/XVII/1.ª (Fabian Figueiredo (BE)) - Pela violência de colonos israelitas contra diplomatas, jornalistas e palestinianos na Cisjordânia ocupada.\n Apresentação, discussão e votação do Projeto de Voto n.º 801/XVII/2.ª (PS) - De saudação ao povo brasileiro pela expressiva participação nas eleições de outubro de 2026 e ao Presidente reeleito, Luiz Inácio Lula da Silva.\n Apresentação, discussão e votação do Projeto de Voto n.º 805/XVII/2.ª (IL) - De solidariedade com os ativistas pró-democracia Joshua Wong e Au Kam San, condenados a penas de prisão em Hong Kong e Macau.\n Apresentação, discussão e votação dos projetos de voto:\n n.º 830/XVII/2.ª (PS) - De condenação pela brutal violação dos direitos humanos da cantora iraniana Parastoo Ahmadi e dos membros da sua equipa de produção;\n n.º 837/XVII/2.ª (CH) - De condenação da República Islâmica do Irão pela brutal punição infligida a Parastoo Ahmadi, artista condenada por recusar o hijab.\n Apresentação, discussão e votação dos projetos de voto:\n n.º 835/XVII/2.ª (Inês de Sousa Real (PAN)) - De condenação pela redução identitária das mulheres e pela proibição do uso dos seus nomes próprios pelo regime talibã\n n.º 848/XVII/2.ª (PS) - De condenação da restrição do uso de nome próprio das mulheres em documentos oficiais no Afeganistão.\n Apresentação, discussão e votação do Projeto de Voto n.º 841/XVII/2.ª (CH) - De Saudação ao povo espanhol pela expressiva participação democrática nas eleições gerais de 29 de Novembro.\n Apresentação, discussão e votação do Projeto de Voto n.º 843/XVII/2.ª (Fabian Figueiredo (BE)) - Pelos ataques de colonos israelitas contra as igrejas de Taybeh e de Abud e contra o mosteiro de São Caritão, na Cisjordânia ocupada.\n Apresentação, discussão e votação do Projeto de Voto n.º 819/XVII/2.ª (PS) - De saudação pelo centenário do Sport Marítimo Murtoense de Newark.\n Apreciação e votação da ata:\n n.º 68, de 15 de dezembro de 2026.\n Outros assuntos",
-   "orgao": "Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
-   "id_ar": 49035,
-   "chave": "ar-49035",
-   "dataLabel": "terça, 22 dez",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
    "uo": [
-    "DCIRI"
+    "Transversal",
+    "UPE"
    ],
-   "pertinencia": "Vigilância",
+   "pertinencia": "Imediato",
    "criterio": [
-    "«negócios estrangeiros» (DCIRI)",
-    "«comunidades portuguesas» (DCIRI)",
-    "comissão acompanhada pela área (matérias do MNE, relacionadas com a DCIRI) → Vigilância",
-    "expressões de pesquisa revistas pela UPE"
-   ],
-   "periodo": "Tarde",
-   "ligacoes": [
-    {
-     "titulo": "Agenda parlamentar",
-     "url": "https://www.parlamento.pt/sites/com/XVIILeg/2CNECP/Paginas/default.aspx"
-    }
-   ],
-   "cobertura": {
-    "n": 123,
-    "n7": 7,
-    "n7ant": 3,
-    "dias": 60,
-    "ref": "2026-12-24",
-    "metodo": "expressoes",
-    "ultima": "2026-12-22 19:38",
-    "ultimas": [
-     {
-      "data": "2026-12-22",
-      "fonte": "CNN Portugal",
-      "titulo": "\"As pessoas continuam a ser mortas em Gaza, os colonos israelitas continuam a atacar cidadãos árabes israelitas\"",
-      "url": "https://cnnportugal.iol.pt/videos/as-pessoas-continuam-a-ser-mortas-em-gaza-os-colonos-israelitas-continuam-a-atacar-cidadaos-arabes-israelitas/6b2ad1c00cf2c0fc744babab"
-     },
-     {
-      "data": "2026-12-21",
-      "fonte": "Correio da Manhã",
-      "titulo": "Colonos israelitas atacam casa e incendeiam viatura na Cisjordânia",
-      "url": "https://www.cmjornal.pt/cmtv/videos/detalhe/colonos-israelitas-atacam-casa-e-incendeiam-viatura-na-cisjordania"
-     },
-     {
-      "data": "2026-12-21",
-      "fonte": "Correio da Manhã",
-      "titulo": "Imagens de videovigilância mostram colonos israelitas a invadir propriedade e a incendiar carro na Cisjordânia",
-      "url": "https://www.cmjornal.pt/cmtv/videos/detalhe/imagens-de-videovigilancia-mostram-colonos-israelitas-a-invadir-propriedade-e-a-incendiar-veiculo-na-cisjordania"
-     }
-    ],
-    "todas": [
-     [
-      "2026-12-22 19:38",
-      "CNN Portugal",
-      "\"As pessoas continuam a ser mortas em Gaza, os colonos israelitas continuam a atacar cidadãos árabes israelitas\"",
-      "https://cnnportugal.iol.pt/videos/as-pessoas-continuam-a-ser-mortas-em-gaza-os-colonos-israelitas-continuam-a-atacar-cidadaos-arabes-israelitas/6b2ad1c00cf2c0fc744babab"
-     ],
-     [
-      "2026-12-21 21:48",
-      "Correio da Manhã",
-      "Colonos israelitas atacam casa e incendeiam viatura na Cisjordânia",
-      "https://www.cmjornal.pt/cmtv/videos/detalhe/colonos-israelitas-atacam-casa-e-incendeiam-viatura-na-cisjordania"
-     ],
-     [
-      "2026-12-21 14:42",
-      "Correio da Manhã",
-      "Imagens de videovigilância mostram colonos israelitas a invadir propriedade e a incendiar carro na Cisjordânia",
-      "https://www.cmjornal.pt/cmtv/videos/detalhe/imagens-de-videovigilancia-mostram-colonos-israelitas-a-invadir-propriedade-e-a-incendiar-veiculo-na-cisjordania"
-     ],
-     [
-      "2026-12-20 20:35",
-      "Notícias ao Minuto",
-      "Pelo menos três feridos em ataques de colonos israelitas na Palestina",
-      "https://www.noticiasaominuto.com/mundo/3102803/pelo-menos-tres-feridos-em-ataques-de-colonos-israelitas-na-palestina#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-12-18 13:34",
-      "Observador",
-      "MP de Macau e Au Kam San recorrem de sentença do ativista",
-      "https://observador.pt/2026/12/18/ministerio-publico-de-macau-e-au-kam-san-recorrem-de-sentenca-do-ativista-e-cidadao-portugues/"
-     ],
-     [
-      "2026-12-18 10:29",
-      "Notícias ao Minuto",
-      "MP de Macau e Au Kam San recorrem de sentença do ativista (e português)",
-      "https://www.noticiasaominuto.com/mundo/3101847/mp-de-macau-e-au-kam-san-recorrem-de-sentenca-do-ativista-e-cidadao-portugues#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-12-18 10:16",
-      "Lusa",
-      "MP de Macau e Au Kam San recorrem de sentença do ativista e cidadão português",
-      "https://www.lusa.pt/article/48316875/mp-de-macau-e-au-kam-san-recorrem-de-senten%C3%A7a-do-ativista-e-cidad%C3%A3o-portugu%C3%AAs"
-     ],
-     [
-      "2026-12-15 15:27",
-      "Jornal de Notícias",
-      "Colonos israelitas",
-      "https://www.jn.pt/topico/colonos-israelitas?page=3"
-     ],
-     [
-      "2026-12-14 08:23",
-      "Notícias ao Minuto",
-      "Taiwan considera cooperação com EUA essencial para paz no Indo-Pacífico",
-      "https://www.noticiasaominuto.com/mundo/3099043/taiwan-considera-cooperacao-militar-com-eua-essencial-para-paz-no-indo-pacifico#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-12-14 07:38",
-      "RTP Notícias",
-      "Taiwan considera cooperação militar com EUA essencial para paz no Indo-Pacífico",
-      "https://www.rtp.pt/noticias/mundo/taiwan-considera-cooperacao-militar-com-eua-essencial-para-paz-no-indo-pacifico_n1785306"
-     ],
-     [
-      "2026-12-04 17:26",
-      "RTP Notícias",
-      "Cisjordânia prepara Natal após incêndio numa igreja provocado por colonos israelitas",
-      "https://www.rtp.pt/noticias/mundo/cisjordania-prepara-natal-apos-incendio-numa-igreja-provocado-por-colonos-israelitas_n1783425"
-     ],
-     [
-      "2026-12-04 13:03",
-      "Notícias ao Minuto",
-      "Três colonos israelitas detidos por vandalizar aldeia palestiniana",
-      "https://www.noticiasaominuto.com/mundo/3094529/tres-colonos-israelitas-detidos-por-vandalizar-aldeia-palestiniana-na-cisjordania#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-12-04 11:56",
-      "Expresso",
-      "Ativista pró-democracia Joshua Wong recorre de condenação a 10 anos de prisão em Hong Kong",
-      "https://expresso.pt/china/2026-12-04-ativista-pro-democracia-joshua-wong-recorre-de-condenacao-a-10-anos-de-prisao-em-hong-kong-a787af06?utm_source=expresso&utm_medium=category&utm_campaign=WEB&utm_content=/china/2026-12-04-ativista-pro-democracia-joshua-wong-recorre-de-condenacao-a-10-anos-de-prisao-em-hong-kong-a787af06"
-     ],
-     [
-      "2026-12-04 08:02",
-      "Observador",
-      "Ativista Joshua Wong recorre condenação de 10 anos de prisão",
-      "https://observador.pt/2026/12/04/ativista-joshua-wong-recorre-de-condenacao-a-dez-anos-de-prisao-em-hong-kong/"
-     ],
-     [
-      "2026-12-04 06:39",
-      "RTP Notícias",
-      "Ativista Joshua Wong recorre de condenação a 10 anos de prisão em Hong Kong",
-      "https://www.rtp.pt/noticias/mundo/ativista-joshua-wong-recorre-de-condenacao-a-10-anos-de-prisao-em-hong-kong_n1783281"
-     ],
-     [
-      "2026-12-04 06:04",
-      "Notícias ao Minuto",
-      "Joshua Wong recorre de condenação a 10 anos por segurança nacional",
-      "https://www.noticiasaominuto.com/mundo/3094313/joshua-wong-recorre-de-condenacao-a-10-anos-por-seguranca-nacional#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-12-03 11:51",
-      "Expresso",
-      "Em Taybeh, a última vila cristã da Cisjordânia, limpam-se as paredes, perdem-se as pedras vivas",
-      "https://expresso.pt/opiniao/analise/2026-12-03-em-taybeh-a-ultima-vila-crista-da-cisjordania-limpam-se-as-paredes-perdem-se-as-pedras-vivas-b4380592"
-     ],
-     [
-      "2026-12-03 05:00",
-      "La Vanguardia",
-      "¿Cómo convertir en rehén a China? Todos miran al estrecho de Malaca",
-      "https://www.lavanguardia.com/internacional/vanguardia-dossier/revista/20261203/11640060/como-convertir-rehen-china-todos-miran-estrecho-malaca.html"
-     ],
-     [
-      "2026-12-02 15:42",
-      "SIC Notícias",
-      "Papa Leão XIV denuncia \"ataques racistas\" de colonos israelitas na Cisjordânia",
-      "https://sicnoticias.pt/mundo/medio-oriente/2026-12-02-video-papa-leao-xiv-denuncia-ataques-racistas-e-anticristaos-de-colonos-israelitas-na-cisjordania-55c4397a"
-     ],
-     [
-      "2026-12-02 15:33",
-      "Diário de Notícias",
-      "Leão XIV condena ataques de \"origem racista e anticristã\" de colonos israelitas contra igrejas na Cisjordânia",
-      "https://www.dn.pt/internacional/leo-xiv-condena-ataques-de-origem-racista-e-anticrist-de-colonos-israelitas-contra-igrejas-na-cisjordnia"
-     ],
-     [
-      "2026-12-02 11:35",
-      "Observador",
-      "Papa condena ataques a igrejas cristãs na Cisjordânia",
-      "https://observador.pt/2026/12/02/papa-condena-ataques-a-igrejas-cristas-na-cisjordania/"
-     ],
-     [
-      "2026-12-02 08:46",
-      "Renascença",
-      "\"Queremos viver em paz. Esta terra é nossa\". Colonos israelitas incendeiam e vandalizam igrejas católicas na Cisjordânia",
-      "https://rr.pt/video/actualidade/2026/12/02/queremos-viver-em-paz-esta-terra-e-nossa-colonos-israelitas-incendeiam-e-vandalizam-igrejas-catolicas-na-cisjordania/499461/"
-     ],
-     [
-      "2026-12-02 08:19",
-      "La Vanguardia",
-      "Israel lanza una operación contra colonos radicales tras la quema de iglesias en Cisjordania",
-      "https://www.lavanguardia.com/internacional/20261202/11698731/israel-lanza-operacion-colonos-radicales-quema-iglesias-cisjordania.html"
-     ],
-     [
-      "2026-12-01 22:21",
-      "Observador",
-      "Colonos atacam igrejas cristãs na Cisjordânia ocupada",
-      "https://observador.pt/2026/12/01/colonos-incendeiam-igrejas-na-cisjordania-com-graffiti-de-guerra-religiosa-israel-investiga-e-promete-restauro/"
-     ],
-     [
-      "2026-12-01 21:11",
-      "Jornal de Notícias",
-      "Ataques de colonos israelitas a igrejas causam indignação internacional",
-      "https://www.jn.pt/mundo/artigo/ataques-de-colonos-israelitas-a-igrejas-causam-indignacao-internacional/18154356"
-     ],
-     [
-      "2026-12-01 19:28",
-      "Notícias ao Minuto",
-      "Guterres condena ataques de colonos israelitas contra igrejas",
-      "https://www.noticiasaominuto.com/mundo/3092998/medio-oriente-guterres-condena-ataques-de-colonos-israelitas-contra-igrejas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-12-01 16:26",
-      "Sábado",
-      "Colonos israelitas queimam presépio e incendeiam carro de padre durante \"ato de terrorismo\" contra igrejas",
-      "https://www.sabado.pt/mundo/detalhe/colonos-israelitas-queimam-presepio-e-incendeiam-carro-de-padre-durante-ato-de-terrorismo-contra-igrejas"
-     ],
-     [
-      "2026-12-01 14:33",
-      "Jornal de Notícias",
-      "Itália ameaça com sanções após ataques de colonos israelitas a igrejas",
-      "https://www.jn.pt/mundo/artigo/italia-ameaca-com-sancoes-apos-ataques-de-colonos-israelitas-a-igrejas/18154227"
-     ],
-     [
-      "2026-12-01 13:07",
-      "Público",
-      "Colonos israelitas incendeiam igrejas e tentam destruir mosteiro cristão na Cisjordânia",
-      "https://www.publico.pt/2026/12/01/mundo/noticia/colonos-israelitas-incendeiam-igrejas-tentam-destruir-mosteiro-cristao-cisjordania-2196868"
-     ],
-     [
-      "2026-12-01 12:23",
-      "Jornal de Notícias",
-      "Colonos israelitas atacaram duas igrejas católicas na Cisjordânia",
-      "https://www.jn.pt/mundo/artigo/colonos-israelitas-atacaram-duas-igrejas-catolicas-na-cisjordania/18154177"
-     ],
-     [
-      "2026-12-01 10:32",
-      "CNN Portugal",
-      "\"Guerra religiosa\". Colonos israelitas incendiaram igreja na Cisjordânia",
-      "https://cnnportugal.iol.pt/videos/guerra-religiosa-colonos-israelitas-incendiaram-igreja-na-cisjordania/6b0ea0a20cf29f111c0f54c7"
-     ],
-     [
-      "2026-12-01 09:13",
-      "Executive Digest",
-      "Médio Oriente: Colonos israelitas atacaram duas igrejas católicas na Cisjordânia",
-      "https://executivedigest.sapo.pt/medio-oriente-colonos-israelitas-atacaram-duas-igrejas-catolicas-na-cisjordania/"
-     ],
-     [
-      "2026-11-30 17:41",
-      "Observador",
-      "Advogado de Au Kam San pede medidas diplomáticas de Portugal",
-      "https://observador.pt/2026/11/30/advogado-de-au-kam-san-insta-portugal-a-tomar-medidas-diplomaticas-apos-resolucao-do-parlamento-europeu/"
-     ],
-     [
-      "2026-11-30 16:41",
-      "Observador",
-      "Advogado de Au Kam San insta Portugal a tomar medidas diplomáticas após resolução do Parlamento Europeu",
-      "https://observador.pt/2026/11/30/advogado-de-au-kam-san-insta-portugal-a-tomar-medidas-diplomaticas-apos-resolucao-do-parlamento-europeu/"
-     ],
-     [
-      "2026-11-30 16:39",
-      "Notícias ao Minuto",
-      "Advogado de Au Kam San saúda PE e pede \"medidas diplomáticas\" de Portugal",
-      "https://www.noticiasaominuto.com/mundo/3092549/advogado-de-au-kam-san-sauda-pe-e-pede-medidas-diplomaticas-de-portugal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-30 01:47",
-      "The Guardian · Mundo",
-      "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
-      "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china"
-     ],
-     [
-      "2026-11-27 10:34",
-      "Observador",
-      "Au Kam San. Macau condena \"difamações infundadas\" da Europa",
-      "https://observador.pt/2026/11/27/macau-condena-difamacoes-infundadas-do-parlamento-europeu-no-caso-de-au-kam-san/"
-     ],
-     [
-      "2026-11-27 02:17",
-      "Notícias ao Minuto",
-      "Macau condena \"difamações infundadas\" do PE no caso de Au Kam San",
-      "https://www.noticiasaominuto.com/mundo/3091044/macau-condena-difamacoes-infundadas-do-pe-no-caso-de-au-kam-san#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-26 19:38",
-      "Expresso",
-      "Eurodeputados pedem “libertação imediata” do português Au Kam San. Macau critica “ingerência”",
-      "https://expresso.pt/china/2026-11-26-eurodeputados-pedem-libertacao-imediata-do-portugues-au-kam-san.-macau-critica-ingerencia-ee698c40"
-     ],
-     [
-      "2026-11-26 15:24",
-      "Público",
-      "Parlamento Europeu exige libertação imediata de activista de Macau Au Kam San",
-      "https://www.publico.pt/2026/11/26/mundo/noticia/parlamento-europeu-exige-libertacao-imediata-activista-macau-au-kam-san-2196376"
-     ],
-     [
-      "2026-11-25 08:01",
-      "Renascença",
-      "Cantou sem véu e foi castigada com 74 chicotadas no Irão. Quem é Parastoo Ahmadi?",
-      "https://rr.pt/artigo/explicador-renascenca/2026/11/25/cantou-sem-veu-e-foi-castigada-com-74-chicotadas-no-irao-quem-e-parastoo-ahmadi/494999/"
-     ],
-     [
-      "2026-11-24 12:34",
-      "The New York Times · Mundo",
-      "Iranian Singer Receives 74 Lashes for Performing With No Hijab",
-      "https://www.nytimes.com/2026/11/24/world/middleeast/iran-singer-parastoo-ahmadi-flogging-lashes.html"
-     ],
-     [
-      "2026-11-24 12:02",
-      "Observador",
-      "Cantora iraniana Parastoo Ahmadi chicoteada 74 vezes",
-      "https://observador.pt/2026/11/24/chicoteada-74-vezes-cantora-iraniana-parastoo-ahmadi-castigada-apos-atuacao-sem-hijab/"
-     ],
-     [
-      "2026-11-23 21:19",
-      "BBC Mundo",
-      "La cantante iraní que recibió 74 latigazos por actuar en YouTube sin el velo",
-      "https://www.bbc.com/mundo/articles/cmly7qnw55z4o?at_medium=RSS&at_campaign=rss"
-     ],
-     [
-      "2026-11-23 16:21",
-      "El País",
-      "Irán flagela con 74 latigazos a la cantante Parastoo Ahmadi por cantar sin velo en YouTube",
-      "https://elpais.com/internacional/2026-11-23/iran-flagela-con-74-latigazos-a-la-cantante-parastoo-ahmadi-por-cantar-sin-velo-en-youtube.html"
-     ],
-     [
-      "2026-11-23 14:41",
-      "La Vanguardia",
-      "Una cantante recibe 74 latigazos por emitir un concierto virtual sin velo",
-      "https://www.lavanguardia.com/internacional/20261123/11691352/cantante-recibe-74-latigazos-emitir-concierto-virtual-velo.html"
-     ],
-     [
-      "2026-11-19 21:52",
-      "Diário de Notícias",
-      "Reemergente realismo no Indo-Pacífico: A histórica Cimeira do Quad em Manila e os seus resultados estratégicos",
-      "https://www.dn.pt/opiniao-dn/sociedade-aberta/reemergente-realismo-no-indo-pacfico-a-histrica-cimeira-do-quad-em-manila-e-os-seus-resultados-estratgicos"
-     ],
-     [
-      "2026-11-19 21:52",
-      "Diário de Notícias",
-      "Índo-Pacífico",
-      "https://www.dn.pt/topic/ndo-pacfico"
-     ],
-     [
-      "2026-11-18 08:31",
-      "Notícias ao Minuto",
-      "EUA, Japão, Índia e Austrália lançam iniciativa marítima no Indo-Pacífico",
-      "https://www.noticiasaominuto.com/mundo/3085849/eua-japao-india-e-australia-lancam-iniciativa-maritima-no-indo-pacifico#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-18 06:10",
-      "RTP Notícias",
-      "Quad acorda reforçar vigilância marítima e cibersegurança no Indo-Pacífico",
-      "https://www.rtp.pt/noticias/mundo/quad-acorda-reforcar-vigilancia-maritima-e-ciberseguranca-no-indo-pacifico_n1779892"
-     ],
-     [
-      "2026-11-17 09:28",
-      "SIC Notícias",
-      "ONG apresentam queixa na ONU contra nova condenação do ativista Joshua Wong",
-      "https://sicnoticias.pt/mundo/2026-11-17-ong-apresentam-queixa-na-onu-contra-nova-condenacao-do-ativista-joshua-wong-a9e731da"
-     ],
-     [
-      "2026-11-17 06:15",
-      "Notícias ao Minuto",
-      "ONG enviam queixa à ONU contra condenação de ativista Joshua Wong",
-      "https://www.noticiasaominuto.com/mundo/3085202/ong-enviam-queixa-a-onu-contra-condenacao-de-ativista-de-hong-kong-joshua-wong#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-13 03:00",
-      "The Guardian · Mundo",
-      "Teen prodigy, Netflix star, prisoner: the story of Hong Kong dissident Joshua Wong – podcast",
-      "https://www.theguardian.com/news/audio/2026/nov/13/teen-prodigy-netflix-star-prisoner-the-story-of-hong-kong-dissident-joshua-wong-podcast"
-     ],
-     [
-      "2026-11-12 16:16",
-      "Agroportal",
-      "Conselho de Ministros aprova apoio a sapadores florestais e valoriza ensino de português no estrangeiro",
-      "https://www.agroportal.pt/conselho-de-ministros-aprova-apoio-a-sapadores-florestais-e-valoriza-ensino-de-portugues-no-estrangeiro/"
-     ],
-     [
-      "2026-11-11 08:59",
-      "Correio da Manhã",
-      "Imagens mostram confrontos entre colonos israelitas e palestinianos durante a apanha da azeitona na Cisjordânia",
-      "https://www.cmjornal.pt/cmtv/videos/detalhe/imagens-mostram-confrontos-entre-colonos-israelitas-e-palestinianos-durante-a-apanha-da-azeitona-na-cisjordania"
-     ],
-     [
-      "2026-11-10 09:45",
-      "Observador",
-      "Human Rights Watch apela à libertação de Au Kam San",
-      "https://observador.pt/2026/11/10/human-rights-watch-apela-a-libertacao-incondicional-e-imediata-de-ativista-de-macau-au-kam-san/"
-     ],
-     [
-      "2026-11-10 08:47",
-      "Público",
-      "Human Rights Watch apela à libertação “incondicional e imediata” de activista de Macau Au Kam San",
-      "https://www.publico.pt/2026/11/10/mundo/noticia/human-rights-watch-apela-libertacao-incondicional-imediata-activista-macau-au-kam-san-2194390"
-     ],
-     [
-      "2026-11-10 07:27",
-      "Observador",
-      "EUA condenam sentença de Au Kam San em Macau",
-      "https://observador.pt/2026/11/10/eua-condena-sentenca-de-ativista-de-macau-e-cidadao-portugues-au-kam-san/"
-     ],
-     [
-      "2026-11-10 07:18",
-      "RTP Notícias",
-      "Human Rights Watch apela à libertação \"incondicional e imediata\" de ativista de Macau Au Kam San",
-      "https://www.rtp.pt/noticias/mundo/human-rights-watch-apela-a-libertacao-incondicional-e-imediata-de-ativista-de-macau-au-kam-san_n1778022"
-     ],
-     [
-      "2026-11-10 07:05",
-      "RTP Notícias",
-      "EUA condena sentença de ativista de Macau e cidadão português Au Kam San",
-      "https://www.rtp.pt/noticias/mundo/eua-condena-sentenca-de-ativista-de-macau-e-cidadao-portugues-au-kam-san_n1778015"
-     ],
-     [
-      "2026-11-10 06:44",
-      "Notícias ao Minuto",
-      "HRW apela à libertação \"incondicional e imediata\" de Au Kam San",
-      "https://www.noticiasaominuto.com/mundo/3081409/human-rights-watch-apela-a-libertacao-incondicional-e-imediata-de-ativista-de-macau-au-kam-san#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-10 06:27",
-      "Observador",
-      "EUA condenam sentença de ativista de Macau e cidadão português Au Kam San",
-      "https://observador.pt/2026/11/10/eua-condena-sentenca-de-ativista-de-macau-e-cidadao-portugues-au-kam-san/"
-     ],
-     [
-      "2026-11-10 05:57",
-      "Notícias ao Minuto",
-      "EUA condena sentença de Au Kam San, ativista de Macau e cidadão português",
-      "https://www.noticiasaominuto.com/mundo/3081397/eua-condena-sentenca-de-au-kam-san-ativista-de-macau-e-cidadao-portugues#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-07 11:24",
-      "Diário de Notícias",
-      "Au Kam San",
-      "https://www.dn.pt/topic/au-kam-san"
-     ],
-     [
-      "2026-11-07 11:24",
-      "Dinheiro Vivo",
-      "Macau expressa \"forte oposição\" a críticas internacionais à condenação do cidadão português Au Kam San",
-      "https://www.dn.pt/internacional/macau-expressa-forte-oposio-a-crticas-internacionais-condenao-de-au-kam-san"
-     ],
-     [
-      "2026-11-07 10:16",
-      "Observador",
-      "Macau rejeita críticas à condenação de Au Kam San",
-      "https://observador.pt/2026/11/07/macau-expressa-forte-oposicao-a-criticas-internacionais-a-condenacao-de-au-kam-san/"
-     ],
-     [
-      "2026-11-07 08:06",
-      "RTP Notícias",
-      "Macau expressa \"forte oposição\" a críticas internacionais à condenação de Au Kam San",
-      "https://www.rtp.pt/noticias/mundo/macau-expressa-forte-oposicao-a-criticas-internacionais-a-condenacao-de-au-kam-san_n1777554"
-     ],
-     [
-      "2026-11-07 06:16",
-      "Notícias ao Minuto",
-      "Macau rejeita críticas internacionais à condenação de Au Kam San",
-      "https://www.noticiasaominuto.com/mundo/3080195/macau-rejeita-criticas-internacionais-a-condenacao-de-au-kam-san#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-06 19:07",
-      "Notícias ao Minuto",
-      "Amnistia Internacional considera condenação de Au Kam San \"inaceitável\"",
-      "https://www.noticiasaominuto.com/mundo/3080073/amnistia-internacional-considera-condenacao-de-au-kam-san-inaceitavel#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-06 18:41",
-      "Diário de Notícias",
-      "União Europeia deplora condenação de cidadão português Au Kam San em Macau",
-      "https://www.dn.pt/internacional/unio-europeia-deplora-condenao-de-cidado-portugus-au-kam-san-em-macau"
-     ],
-     [
-      "2026-11-06 18:30",
-      "SIC Notícias",
-      "Filha de Au Kam San teme que ativista de Macau não sobreviva à pena de prisão",
-      "https://sicnoticias.pt/mundo/2026-11-06-filha-de-au-kam-san-teme-que-ativista-de-macau-nao-sobreviva-a-pena-de-prisao-ddf1210d"
-     ],
-     [
-      "2026-11-06 17:55",
-      "RTP Notícias",
-      "Portugal e União Europeia repudiam condenação em Macau de cidadão português",
-      "https://www.rtp.pt/noticias/mundo/portugal-e-uniao-europeia-repudiam-condenacao-em-macau-de-cidadao-portugues_n1777444"
-     ],
-     [
-      "2026-11-06 17:44",
-      "RTP Notícias",
-      "Filha teme que ativista de Macau Au Kam San morra na prisão após condenação",
-      "https://www.rtp.pt/noticias/mundo/filha-teme-que-ativista-de-macau-au-kam-san-morra-na-prisao-apos-condenacao_n1777473"
-     ],
-     [
-      "2026-11-06 17:22",
-      "CNN Portugal",
-      "União Europeia lamenta condenação de cidadão português Au Kam San em Macau",
-      "https://cnnportugal.iol.pt/macau/cidadao-portugues/uniao-europeia-lamenta-condenacao-de-cidadao-portugues-au-kam-san-em-macau/20261106/6aee0c2fd34e5a653d7333b9"
-     ],
-     [
-      "2026-11-06 17:06",
-      "Observador",
-      "Portugal repudia condenação de Au Kam San",
-      "https://observador.pt/2026/11/06/portugal-repudia-condenacao-a-12-anos-e-meio-de-prisao-do-cidadao-portugues-au-kam-san-em-macau/"
-     ],
-     [
-      "2026-11-06 16:22",
-      "TSF",
-      "Rangel repudia condenação em Macau de cidadão português Au Kam San a 12 anos de prisão",
-      "https://www.tsf.pt/politica/artigo/rangel-repudia-condenacao-em-macau-de-cidadao-portugues-au-kam-san-a-12-anos-de-prisao/18145442"
-     ],
-     [
-      "2026-11-06 16:10",
-      "Público",
-      "Au Kam San punido com 12 anos e meio de prisão num “julgamento político” e “perseguição infundada”",
-      "https://www.publico.pt/2026/11/06/mundo/noticia/au-kam-san-punido-12-anos-meio-prisao-julgamento-politico-perseguicao-infundada-2194038"
-     ],
-     [
-      "2026-11-06 16:04",
-      "Notícias ao Minuto",
-      "Ministério português repudia condenação de Au Kam San em Macau",
-      "https://www.noticiasaominuto.com/mundo/3079961/ministerio-portugues-repudia-condenacao-de-au-kam-san-em-macau#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-06 16:04",
-      "Lusa",
-      "MNE português repudia condenação em Macau de cidadão português Au Kam San",
-      "https://www.lusa.pt/article/48082248/mne-portugu%C3%AAs-repudia-condena%C3%A7%C3%A3o-em-macau-de-cidad%C3%A3o-portugu%C3%AAs-au-kam-san"
-     ],
-     [
-      "2026-11-06 15:54",
-      "Expresso",
-      "Paulo Rangel exprimiu “repúdio” à China pela condenação do ex-deputado português Au Kam San",
-      "https://expresso.pt/china/2026-11-06-paulo-rangel-exprimiu-repudio-a-china-pela-condenacao-do-ex-deputado-portugues-au-kam-san-f74b8ec9"
-     ],
-     [
-      "2026-11-06 15:54",
-      "Expresso",
-      "Paulo Rangel exprime “repúdio” à China pela condenação do ex-deputado português Au Kam San",
-      "https://expresso.pt/china/2026-11-06-paulo-rangel-exprime-repudio-a-china-pela-condenacao-do-ex-deputado-portugues-au-kam-san-f74b8ec9"
-     ],
-     [
-      "2026-11-06 09:10",
-      "Expresso",
-      "Ex-deputado português Au Kam San condenado em Macau a 12 anos e seis meses de prisão por crimes contra a segurança do Estado",
-      "https://expresso.pt/china/2026-11-06-ex-deputado-portugues-au-kam-san-condenado-em-macau-a-12-anos-e-seis-meses-de-prisao-por-crimes-contra-a-seguranca-do-estado-e9db7d15?utm_source=expresso&utm_medium=category&utm_campaign=WEB&utm_content=/china/2026-11-06-ex-deputado-portugues-au-kam-san-condenado-em-macau-a-12-anos-e-seis-meses-de-prisao-por-crimes-contra-a-seguranca-do-estado-e9db7d15"
-     ],
-     [
-      "2026-11-06 08:59",
-      "Público",
-      "Activista português Au Kam San condenado a 12 anos e meio de prisão em Macau",
-      "https://www.publico.pt/2026/11/06/mundo/noticia/activista-portugues-au-kam-san-condenado-12-anos-meio-prisao-macau-2193979"
-     ],
-     [
-      "2026-11-06 08:44",
-      "Notícias ao Minuto",
-      "Au Kam San: Advogados de Macau levantam dúvidas sobre falta de informação",
-      "https://www.noticiasaominuto.com/mundo/3079577/advogados-de-macau-levantam-duvidas-sobre-falta-de-informacao-no-caso-do-ex-deputado-au-kam-san#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-06 08:32",
-      "RTP Notícias",
-      "Advogados de Macau levantam dúvidas sobre falta de informação no caso do ex-deputado Au Kam San",
-      "https://www.rtp.pt/noticias/mundo/advogados-de-macau-levantam-duvidas-sobre-falta-de-informacao-no-caso-do-ex-deputado-au-kam-san_n1777303"
-     ],
-     [
-      "2026-11-06 07:38",
-      "Jornal de Notícias",
-      "Mulher do ativista pró-democracia Au Kam San considera condenação \"inaceitável\"",
-      "https://www.jn.pt/mundo/artigo/mulher-do-ativista-pro-democracia-au-kam-san-considera-condenacao-inaceitavel/18145189"
-     ],
-     [
-      "2026-11-06 07:30",
-      "Jornal de Notícias",
-      "Ativista pró-democracia português Au Kam San condenado em Macau",
-      "https://www.jn.pt/mundo/artigo/ativista-pro-democracia-portugues-au-kam-san-condenado-em-macau/18145184"
-     ],
-     [
-      "2026-11-06 07:27",
-      "RTP Notícias",
-      "Pequim afirma após sentença de ativista que \"forças hostis\" querem prejudicar Macau",
-      "https://www.rtp.pt/noticias/mundo/pequim-afirma-apos-sentenca-de-ativista-que-forcas-hostis-querem-prejudicar-macau_n1777290"
-     ],
-     [
-      "2026-11-06 07:16",
-      "RTP Notícias",
-      "Mulher do ativista pró-democracia de Macau Au Kam San considera \"inaceitável\" condenação do tribunal",
-      "https://www.rtp.pt/noticias/mundo/mulher-do-ativista-pro-democracia-de-macau-au-kam-san-considera-inaceitavel-condenacao-do-tribunal_n1777283"
-     ],
-     [
-      "2026-11-06 07:12",
-      "RTP Notícias",
-      "Portugal devia exigir libertação do ativista de Macau Au Kam San diz advogado",
-      "https://www.rtp.pt/noticias/mundo/portugal-devia-exigir-libertacao-do-ativista-de-macau-au-kam-san-diz-advogado_n1777281"
-     ],
-     [
-      "2026-11-06 07:00",
-      "Notícias ao Minuto",
-      "Mulher do ativista de Macau Au Kam San considera \"inaceitável\" condenação",
-      "https://www.noticiasaominuto.com/mundo/3079550/mulher-do-ativista-pro-democracia-de-macau-au-kam-san-considera-inaceitavel-condenacao-do-tribunal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-06 06:33",
-      "RTP Notícias",
-      "Ativista pró-democracia de Macau Au Kam San condenado a 12 anos e meio de prisão",
-      "https://www.rtp.pt/noticias/mundo/ativista-pro-democracia-de-macau-au-kam-san-condenado-a-12-anos-e-meio-de-prisao_n1777267"
-     ],
-     [
-      "2026-11-06 06:13",
-      "Notícias ao Minuto",
-      "Advogado de Au Kam San afirma que Portugal devia exigir libertação",
-      "https://www.noticiasaominuto.com/mundo/3079539/advogado-de-au-kam-san-afirma-que-portugal-devia-exigir-libertacao-de-ativista#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-06 05:21",
-      "Correio da Manhã",
-      "Portugal devia exigir libertação do ativista de Macau Au Kam San, diz advogado do ex-deputado português",
-      "https://www.cmjornal.pt/mundo/detalhe/portugal-devia-exigir-libertacao-do-ativista-de-macau-au-kam-san-diz-advogado-do-ex-deputado-portugues"
-     ],
-     [
-      "2026-11-06 04:21",
-      "Executive Digest",
-      "Portugal devia exigir libertação do ativista de Macau Au Kam San – advogado",
-      "https://executivedigest.sapo.pt/portugal-devia-exigir-libertacao-do-ativista-de-macau-au-kam-san-advogado/"
-     ],
-     [
-      "2026-11-06 01:54",
-      "Executive Digest",
-      "URGENTE: Ativista pró-democracia de Macau Au Kam San condenado a 12 anos e meio de prisão",
-      "https://executivedigest.sapo.pt/urgente-ativista-pro-democracia-de-macau-au-kam-san-condenado-a-12-anos-e-meio-de-prisao/"
-     ],
-     [
-      "2026-11-05 18:50",
-      "The Washington Post · Mundo",
-      "Hong Kong sentences Joshua Wong, face of democracy protests, to 10 more years",
-      "https://www.washingtonpost.com/world/2026/11/05/hong-kong-sentences-joshua-wong-face-democracy-protests-10-more-years/"
-     ],
-     [
-      "2026-11-05 16:35",
-      "Expresso",
-      "Joshua Wong: o “rosto de uma nova geração do movimento democrático” de Hong Kong é condenado a mais 10 anos de prisão",
-      "https://expresso.pt/china/2026-11-05-joshua-wong-o-rosto-de-uma-nova-geracao-do-movimento-democratico-de-hong-kong-e-condenado-a-mais-10-anos-de-prisao-f86f8d1e"
-     ],
-     [
-      "2026-11-05 09:15",
-      "Público",
-      "Activista pró-democracia Joshua Wong condenado em Hong Kong a dez anos de prisão",
-      "https://www.publico.pt/2026/11/05/mundo/noticia/activista-prodemocracia-joshua-wong-condenado-hong-kong-dez-anos-prisao-2193835"
-     ],
-     [
-      "2026-11-05 09:04",
-      "RTP Notícias",
-      "Taiwan condena pena de prisão de Joshua Wong e denuncia perseguição política em Hong Kong",
-      "https://www.rtp.pt/noticias/mundo/taiwan-condena-pena-de-prisao-de-joshua-wong-e-denuncia-perseguicao-politica-em-hong-kong_n1777034"
-     ],
-     [
-      "2026-11-05 08:40",
-      "RTP Notícias",
-      "Sentença de primeiro caso de segurança do Estado em Macau é proferida à porta aberta",
-      "https://www.rtp.pt/noticias/mundo/sentenca-de-primeiro-caso-de-seguranca-do-estado-em-macau-e-proferida-a-porta-aberta_n1777027"
-     ],
-     [
-      "2026-11-05 08:31",
-      "Jornal de Notícias",
-      "EUA pedem libertação de Joshua Wong, China denuncia crítica \"irresponsável\"",
-      "https://www.jn.pt/mundo/artigo/eua-pedem-libertacao-de-joshua-wong-china-denuncia-critica-irresponsavel/18144754"
-     ],
-     [
-      "2026-11-05 08:16",
-      "Notícias ao Minuto",
-      "EUA pedem libertação de Joshua Wong condenado a mais 10 anos em Hong Kong",
-      "https://www.noticiasaominuto.com/mundo/3078856/eua-pedem-libertacao-de-joshua-wong-condenado-a-mais-10-anos-em-hong-kong#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-05 08:14",
-      "Notícias ao Minuto",
-      "China denuncia crítica \"irresponsável\" dos EUA à condenação de Joshua Wong",
-      "https://www.noticiasaominuto.com/mundo/3078851/china-denuncia-critica-irresponsavel-dos-eua-a-condenacao-de-joshua-wong#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-05 07:56",
-      "The Guardian · Mundo",
-      "Hong Kong pro-democracy activist Joshua Wong sentenced to 10 years in prison in national security case",
-      "https://www.theguardian.com/world/2026/nov/05/hong-kong-joshua-wong-sentenced-national-security-case"
-     ],
-     [
-      "2026-11-05 07:54",
-      "Observador",
-      "Ativista pró-democracia condenado a mais 10 anos de prisão",
-      "https://observador.pt/2026/11/05/ativista-pro-democracia-joshua-wong-condenado-a-mais-10-anos-de-prisao-em-hong-kong/"
-     ],
-     [
-      "2026-11-05 07:42",
-      "El País",
-      "Hong Kong condena a otros 10 años de prisión al activista Joshua Wong, que debía salir de prisión el próximo enero",
-      "https://elpais.com/internacional/2026-11-05/hong-kong-condena-a-otros-10-anos-de-prision-al-activista-joshua-wong-que-debia-salir-de-prision-el-proximo-enero.html"
-     ],
-     [
-      "2026-11-05 07:24",
-      "Jornal de Notícias",
-      "Ativista pró-democracia Joshua Wong condenado a mais dez anos de prisão",
-      "https://www.jn.pt/mundo/artigo/ativista-pro-democracia-joshua-wong-condenado-a-mais-dez-anos-de-prisao/18144734"
-     ],
-     [
-      "2026-11-05 06:56",
-      "The New York Times · Mundo",
-      "Joshua Wong, Hong Kong Democracy Activist, Is Sentenced to 10 Years in Prison",
-      "https://www.nytimes.com/2026/11/04/world/asia/joshua-wong-hong-kong-sentenced.html"
-     ],
-     [
-      "2026-11-05 06:52",
-      "RTP Notícias",
-      "HRW classifica como \"cruel e injusta\" condenação do ativista de Hong Kong Joshua Wong",
-      "https://www.rtp.pt/noticias/mundo/hrw-classifica-como-cruel-e-injusta-condenacao-do-ativista-de-hong-kong-joshua-wong_n1776999"
-     ],
-     [
-      "2026-11-05 06:30",
-      "Notícias ao Minuto",
-      "HRW classifica como \"cruel e injusta\" condenação do ativista Joshua Wong",
-      "https://www.noticiasaominuto.com/mundo/3078822/hrw-classifica-como-cruel-e-injusta-condenacao-do-ativista-de-hong-kong-joshua-wong#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-05 06:22",
-      "RTP Notícias",
-      "Ativista pró-democracia Joshua Wong condenado a mais 10 anos de prisão em Hong Kong",
-      "https://www.rtp.pt/noticias/mundo/ativista-pro-democracia-joshua-wong-condenado-a-mais-10-anos-de-prisao-em-hong-kong_n1776989"
-     ],
-     [
-      "2026-11-05 06:11",
-      "Notícias ao Minuto",
-      "Ativista Joshua Wong condenado a mais 10 anos de prisão em Hong Kong",
-      "https://www.noticiasaominuto.com/mundo/3078812/ativista-pro-democracia-joshua-wong-condenado-a-mais-10-anos-de-prisao-em-hong-kong#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-05 05:13",
-      "La Vanguardia",
-      "Condenado a 10 años de prisión el activista pro democracia hongkonés Joshua Wong",
-      "https://www.lavanguardia.com/internacional/20261105/11676548/condena-10-anos-activista-hong-kong-joshua-wong.html"
-     ],
-     [
-      "2026-11-05 02:26",
-      "Executive Digest",
-      "URGENTE: Ativista pró-democracia Joshua Wong condenado a mais 10 anos de prisão em Hong Kong",
-      "https://executivedigest.sapo.pt/urgente-ativista-pro-democracia-joshua-wong-condenado-a-mais-10-anos-de-prisao-em-hong-kong/"
-     ],
-     [
-      "2026-11-05 00:46",
-      "RTP Notícias",
-      "Colonos israelitas ocupam oito casas e criam assentamento em Jericó",
-      "https://www.rtp.pt/noticias/mundo/colonos-israelitas-ocupam-oito-casas-e-criam-assentamento-em-jerico_n1776965"
-     ],
-     [
-      "2026-11-04 23:03",
-      "Observador",
-      "Colonos israelitas ocupam casas de palestinianos em Jericó",
-      "https://observador.pt/2026/11/04/colonos-israelitas-ocupam-casas-de-palestinianos-em-jerico-perto-da-area-de-controlo-da-autoridade-palestiniana/"
-     ],
-     [
-      "2026-11-04 21:21",
-      "Executive Digest",
-      "Médio Oriente: Colonos israelitas ocupam oito casas e criam assentamento em Jericó",
-      "https://executivedigest.sapo.pt/medio-oriente-colonos-israelitas-ocupam-oito-casas-e-criam-assentamento-em-jerico/"
-     ],
-     [
-      "2026-11-01 17:20",
-      "Notícias ao Minuto",
-      "ONU alerta sobre aumento de ataques de colonos israelitas na Cisjordânia",
-      "https://www.noticiasaominuto.com/mundo/3076658/onu-alerta-sobre-aumento-de-ataques-de-colonos-israelitas-na-cisjordania#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-10-27 09:17",
-      "RTP Notícias",
-      "Colonos israelitas incendiaram três carros na Cisjordânia",
-      "https://www.rtp.pt/noticias/guerra-no-medio-oriente/colonos-israelitas-incendiaram-tres-carros-na-cisjordania_n1774640"
-     ],
-     [
-      "2026-10-27 09:13",
-      "Sábado",
-      "Israel/Eleições: Colonos israelitas incendiaram três carros na Cisjordânia",
-      "https://www.sabado.pt/mundo/detalhe/israel-eleicoes-colonos-israelitas-incendiaram-tres-carros-na-cisjordania"
-     ],
-     [
-      "2026-10-27 06:38",
-      "ECO",
-      "Deve a geopolítica influenciar as compras militares?",
-      "https://eco.sapo.pt/especiais/deve-a-geopolitica-influenciar-as-compras-militares/"
-     ],
-     [
-      "2026-10-25 22:32",
-      "Notícias ao Minuto",
-      "Realizador acusa UE de ser cúmplice de crimes de colonos israelitas",
-      "https://www.noticiasaominuto.com/mundo/3072537/medio-oriente-realizador-palestiniano-acusa-ue-de-ser-cumplice-de-crimes-de-colonos-israelitas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ]
-    ]
-   },
-   "alterado": "2026-12-21",
-   "expressoes": [
-    "Au Kam San",
-    "Joshua Wong",
-    "Parastoo Ahmadi",
-    "colonos israelitas",
-    "Taybeh",
-    "Indo-Pacífico",
-    "ensino de português no estrangeiro"
-   ],
-   "expressoesFixas": true,
-   "expressoesRevistas": true,
-   "varrimento": "2026-12-22-49035-comiss-o-de-neg-cios-estrangeiros-e-comunid"
-  },
-  {
-   "tema": "Audiências do Grupo Parlamentar do PCP",
-   "data": "2026-12-22",
-   "hora": "15h00",
-   "interveniente": "",
-   "tipoLabel": "Grupos Parlamentares / Partidos / DURP / Ninsc",
-   "resumo": "15h00 - Liga Portuguesa de Ambulâncias",
-   "ordemTrabalhos": "15h00 - Liga Portuguesa de Ambulâncias",
-   "orgao": "Audiências do Grupo Parlamentar do PCP",
-   "id_ar": 49057,
-   "chave": "ar-49057",
-   "dataLabel": "terça, 22 dez",
-   "tipo": [
-    "Grupos Parlamentares / Partidos / DURP / Ninsc"
-   ],
-   "uo": [],
-   "pertinencia": "Registo",
-   "criterio": [
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+    "«orçamento do estado» (UPE)",
+    "«orçamento do estado» (transversal)",
+    "assunto acompanhado pela área: Orçamento do Estado para 2027 — levantamento das propostas de alteração (DACDP, com apoio da UPE) → Imediato"
    ],
    "periodo": "Tarde",
    "ligacoes": [],
-   "novo": "2026-12-22",
+   "varrimento": "2026-12-29-49048-grupo-de-trabalho-de-acompanhamento-da-plat",
    "cobertura": {
-    "n": 0,
+    "n": 1,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-24",
-    "metodo": "palavras",
-    "ultima": "",
-    "ultimas": [],
-    "todas": []
-   }
+    "ref": "2026-12-25",
+    "metodo": "expressoes",
+    "ultima": "2026-10-26 12:26",
+    "ultimas": [
+     {
+      "data": "2026-10-26",
+      "fonte": "RTP Notícias",
+      "titulo": "Bruxelas aceita plano da Temu para corrigir falhas no combate a produtos ilegais na UE",
+      "url": "https://www.rtp.pt/noticias/economia/bruxelas-aceita-plano-da-temu-para-corrigir-falhas-no-combate-a-produtos-ilegais-na-ue_n1774422"
+     }
+    ],
+    "todas": [
+     [
+      "2026-10-26 12:26",
+      "RTP Notícias",
+      "Bruxelas aceita plano da Temu para corrigir falhas no combate a produtos ilegais na UE",
+      "https://www.rtp.pt/noticias/economia/bruxelas-aceita-plano-da-temu-para-corrigir-falhas-no-combate-a-produtos-ilegais-na-ue_n1774422"
+     ]
+    ]
+   },
+   "amalia": {
+    "assunto": "Plataforma Eletrónica do Orçamento do Estado",
+    "resumo": "O grupo de trabalho avalia o progresso técnico da plataforma digital para o Orçamento do Estado. Discute-se a implementação de funcionalidades e a resolução de desafios no sistema informático.",
+    "uo": [
+     "DACDP",
+     "DAPL"
+    ],
+    "justificacao": "A DACDP coordena iniciativas legislativas e técnicas interministeriais, incluindo sistemas de apoio à decisão orçamental. A DAPL acompanha o processo legislativo e a implementação de diplomas relacionados com a gestão orçamental.",
+    "expressoes": [
+     "Orçamento do Estado",
+     "Plataforma Eletrónica",
+     "sistema informático",
+     "DACDP",
+     "DAPL"
+    ]
+   },
+   "expressoes": [
+    "Plataforma Eletrónica",
+    "DACDP",
+    "DAPL"
+   ]
   }
- ]
+ ],
+ "agenda": []
 }
