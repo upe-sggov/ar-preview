@@ -41,7 +41,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -78,7 +78,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -112,7 +112,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -151,7 +151,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "2026-12-03 11:48",
     "ultimas": [
@@ -228,7 +228,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "2026-11-22 12:04",
     "ultimas": [
@@ -311,7 +311,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -350,11 +350,11 @@
     }
    ],
    "cobertura": {
-    "n": 139,
-    "n7": 5,
-    "n7ant": 12,
+    "n": 135,
+    "n7": 4,
+    "n7ant": 9,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "2026-12-25 07:18",
     "ultimas": [
@@ -413,12 +413,6 @@
       "Jornal de Negócios",
       "Elevador da Glória: Carris constituída arguida no processo do acidente",
       "https://www.jornaldenegocios.pt/empresas/detalhe/elevador-da-gloria-carris-constituida-arguida-no-processo-do-acidente"
-     ],
-     [
-      "2026-12-18 14:06",
-      "Correio da Manhã",
-      "Elevador da Glória: Carris constituída arguida no processo do acidente",
-      "https://www.cmjornal.pt/portugal/detalhe/elevador-da-gloria-carris-constituida-arguida-no-processo-do-acidente"
      ],
      [
       "2026-12-18 07:13",
@@ -1193,24 +1187,6 @@
       "Jornal Económico",
       "Inteligência artificial está a obrigar a Critical Software a refundar-se",
       "https://jornaleconomico.sapo.pt/noticias/inteligencia-artificial-esta-a-obrigar-a-critical-software-a-refundar-se/"
-     ],
-     [
-      "2026-10-26 16:44",
-      "Healthnews",
-      "Greve dos enfermeiros no Santo António: ULS aponta 53,49% de adesão e sindicato fala em 100%",
-      "https://healthnews.pt/2026/10/26/greve-dos-enfermeiros-no-santo-antonio-uls-aponta-5349-de-adesao-e-sindicato-fala-em-100/#utm_source=rss&utm_medium=rss&utm_campaign=greve-dos-enfermeiros-no-santo-antonio-uls-aponta-5349-de-adesao-e-sindicato-fala-em-100"
-     ],
-     [
-      "2026-10-26 14:47",
-      "Healthnews",
-      "Técnicos de diagnóstico e terapêutica da ULS Amadora/Sintra voltam à greve e concentram-se no Ministério da Saúde",
-      "https://healthnews.pt/2026/10/26/tecnicos-de-diagnostico-e-terapeutica-da-uls-amadora-sintra-voltam-a-greve-e-concentram-se-no-ministerio-da-saude/#utm_source=rss&utm_medium=rss&utm_campaign=tecnicos-de-diagnostico-e-terapeutica-da-uls-amadora-sintra-voltam-a-greve-e-concentram-se-no-ministerio-da-saude"
-     ],
-     [
-      "2026-10-26 11:21",
-      "Healthnews",
-      "SITEU aponta adesão de 100% à greve na ULS Santo António",
-      "https://healthnews.pt/2026/10/26/siteu-aponta-adesao-de-100-a-greve-na-uls-santo-antonio/#utm_source=rss&utm_medium=rss&utm_campaign=siteu-aponta-adesao-de-100-a-greve-na-uls-santo-antonio"
      ]
     ]
    }
@@ -1254,7 +1230,7 @@
     "n7": 2,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "2026-12-24 08:56",
     "ultimas": [
@@ -1362,7 +1338,7 @@
     "n7": 0,
     "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "2026-12-16 23:04",
     "ultimas": [
@@ -1566,7 +1542,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1603,9 +1579,9 @@
    "cobertura": {
     "n": 20,
     "n7": 1,
-    "n7ant": 4,
+    "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "2026-12-21 01:06",
     "ultimas": [
@@ -1785,7 +1761,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1828,7 +1804,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1867,7 +1843,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1913,11 +1889,11 @@
     "Proposta de Lei n.º 110/XVII"
    ],
    "cobertura": {
-    "n": 228,
-    "n7": 12,
-    "n7ant": 12,
+    "n": 226,
+    "n7": 7,
+    "n7ant": 15,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "expressoes",
     "ultima": "2026-12-23 20:41",
     "ultimas": [
@@ -3296,18 +3272,6 @@
       "Observador",
       "7h.PM e PR pressionados a falar sobre protestos da habitação",
       "https://observador.pt/programas/noticiario/as-noticias-das-7h-2545/"
-     ],
-     [
-      "2026-10-26 22:36",
-      "Diário de Notícias",
-      "OE 2027: Finanças têm na mão 2,4 mil milhões de euros em despesa cativada",
-      "https://www.dn.pt/economia/oe-2027-finanas-tm-na-mo-24-mil-milhes-de-euros-em-despesa-cativada"
-     ],
-     [
-      "2026-10-26 16:05",
-      "Jornal de Negócios",
-      "CFP: Juros sobrestimados e mais inflação podem aumentar “pequeno excedente” do OE 2027",
-      "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/cfp-juros-sobrestimados-e-mais-inflacao-podem-aumentar-pequeno-excedente-do-oe-2027"
      ]
     ]
    }
@@ -3339,7 +3303,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3376,7 +3340,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3410,7 +3374,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3444,7 +3408,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3478,7 +3442,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3512,7 +3476,7 @@
     "n7": 0,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "2026-12-15 22:56",
     "ultimas": [
@@ -3572,7 +3536,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3609,7 +3573,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3646,7 +3610,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3680,7 +3644,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3714,7 +3678,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3748,7 +3712,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3782,7 +3746,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3816,7 +3780,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "2026-11-05 18:37",
     "ultimas": [
@@ -3867,7 +3831,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3903,7 +3867,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3937,7 +3901,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3955,8 +3919,8 @@
   "fecho": "2026-12-25",
   "fechoLabel": "25 de dezembro de 2026",
   "alteracoes": [],
-  "atualizado": "2026-12-25T22:41+00:00",
-  "atualizadoLabel": "25 de dezembro, 22h41",
+  "atualizado": "2026-12-26T14:06+00:00",
+  "atualizadoLabel": "26 de dezembro, 14h06",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "25 de dezembro"
@@ -4301,7 +4265,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 228
+    "encontradas": 226
    },
    "base": {
     "ultima": "2026-12-23 20:41",
@@ -4362,29 +4326,15 @@
    "ligacoes": [],
    "varrimento": "2026-12-29-49048-grupo-de-trabalho-de-acompanhamento-da-plat",
    "cobertura": {
-    "n": 1,
+    "n": 0,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-25",
+    "ref": "2026-12-26",
     "metodo": "expressoes",
-    "ultima": "2026-10-26 12:26",
-    "ultimas": [
-     {
-      "data": "2026-10-26",
-      "fonte": "RTP Notícias",
-      "titulo": "Bruxelas aceita plano da Temu para corrigir falhas no combate a produtos ilegais na UE",
-      "url": "https://www.rtp.pt/noticias/economia/bruxelas-aceita-plano-da-temu-para-corrigir-falhas-no-combate-a-produtos-ilegais-na-ue_n1774422"
-     }
-    ],
-    "todas": [
-     [
-      "2026-10-26 12:26",
-      "RTP Notícias",
-      "Bruxelas aceita plano da Temu para corrigir falhas no combate a produtos ilegais na UE",
-      "https://www.rtp.pt/noticias/economia/bruxelas-aceita-plano-da-temu-para-corrigir-falhas-no-combate-a-produtos-ilegais-na-ue_n1774422"
-     ]
-    ]
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
    },
    "amalia": {
     "assunto": "Plataforma Eletrónica do Orçamento do Estado",
