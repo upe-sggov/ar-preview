@@ -41,7 +41,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -78,7 +78,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -112,7 +112,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -151,7 +151,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "2026-12-03 11:48",
     "ultimas": [
@@ -228,7 +228,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "2026-11-22 12:04",
     "ultimas": [
@@ -311,7 +311,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -350,11 +350,11 @@
     }
    ],
    "cobertura": {
-    "n": 135,
+    "n": 134,
     "n7": 4,
-    "n7ant": 9,
+    "n7ant": 8,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "2026-12-25 07:18",
     "ultimas": [
@@ -1181,12 +1181,6 @@
       "RTP Notícias",
       "Ténicos de diagnóstico em greve",
       "https://www.rtp.pt/noticias/pais/tenicos-de-diagnostico-em-greve_v1775348"
-     ],
-     [
-      "2026-10-27 11:11",
-      "Jornal Económico",
-      "Inteligência artificial está a obrigar a Critical Software a refundar-se",
-      "https://jornaleconomico.sapo.pt/noticias/inteligencia-artificial-esta-a-obrigar-a-critical-software-a-refundar-se/"
      ]
     ]
    }
@@ -1230,7 +1224,7 @@
     "n7": 2,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "2026-12-24 08:56",
     "ultimas": [
@@ -1338,7 +1332,7 @@
     "n7": 0,
     "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "2026-12-16 23:04",
     "ultimas": [
@@ -1542,7 +1536,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1581,7 +1575,7 @@
     "n7": 1,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "2026-12-21 01:06",
     "ultimas": [
@@ -1761,7 +1755,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1804,7 +1798,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1843,7 +1837,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1889,14 +1883,20 @@
     "Proposta de Lei n.º 110/XVII"
    ],
    "cobertura": {
-    "n": 226,
-    "n7": 7,
-    "n7ant": 15,
+    "n": 212,
+    "n7": 8,
+    "n7ant": 12,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "expressoes",
-    "ultima": "2026-12-23 20:41",
+    "ultima": "2026-12-27 00:06",
     "ultimas": [
+     {
+      "data": "2026-12-27",
+      "fonte": "Observador",
+      "titulo": "OE 2027- investir para transformar, transformar para crescer",
+      "url": "https://observador.pt/opiniao/oe-2027-investir-para-transformar-transformar-para-crescer/"
+     },
      {
       "data": "2026-12-23",
       "fonte": "Jornal de Notícias",
@@ -1908,15 +1908,15 @@
       "fonte": "RTP Notícias",
       "titulo": "Centromarca diz que fiscalização sucessiva é atitude sensata do PR",
       "url": "https://www.rtp.pt/noticias/economia/centromarca-diz-que-fiscalizacao-sucessiva-e-atitude-sensata-do-pr_n1787517"
-     },
-     {
-      "data": "2026-12-23",
-      "fonte": "RTP Notícias",
-      "titulo": "Fiscalização das normas não é problema porque \"não têm aplicação imediata\"",
-      "url": "https://www.rtp.pt/noticias/economia/fiscalizacao-das-normas-nao-e-problema-porque-nao-tem-aplicacao-imediata_n1787512"
      }
     ],
     "todas": [
+     [
+      "2026-12-27 00:06",
+      "Observador",
+      "OE 2027- investir para transformar, transformar para crescer",
+      "https://observador.pt/opiniao/oe-2027-investir-para-transformar-transformar-para-crescer/"
+     ],
      [
       "2026-12-23 20:41",
       "Jornal de Notícias",
@@ -1982,12 +1982,6 @@
       "Renascença",
       "OE 2027. Paulo Raimundo sugere ao Presidente da República que vete decreto",
       "https://rr.pt/noticia/politica/2026/12/19/oe-2027-paulo-raimundo-sugere-ao-presidente-da-republica-que-vete-decreto/498230/"
-     ],
-     [
-      "2026-12-19 12:11",
-      "Executive Digest",
-      "OE2027: Paulo Raimundo sugere ao Presidente da República que vete decreto",
-      "https://executivedigest.sapo.pt/oe2027-paulo-raimundo-sugere-ao-presidente-da-republica-que-vete-decreto/"
      ],
      [
       "2026-12-18 07:00",
@@ -3188,90 +3182,6 @@
       "Observador",
       "Parlamento continua debate e vota a proposta do OE 2027",
       "https://observador.pt/liveblogs/parlamento-continua-debate-e-vota-a-proposta-do-orcamento-do-estado-2027/"
-     ],
-     [
-      "2026-10-27 22:22",
-      "Público",
-      "“O povo unido jamais será vencido”: manifestantes pela habitação concentram-se em frente à Assembleia da República",
-      "https://www.publico.pt/2026/10/27/video/povo-unido-jamais-vencido-manifestantes-enchem-praca-frente-assembleia-republica-20261027-215653"
-     ],
-     [
-      "2026-10-27 20:42",
-      "RTP Notícias",
-      "Luís Montenegro acredita que OE2027 \"é bom para os portugueses\"",
-      "https://www.rtp.pt/noticias/pais/luis-montenegro-acredita-que-oe2027-e-bom-para-os-portugueses_v1774847"
-     ],
-     [
-      "2026-10-27 16:32",
-      "RTP Notícias",
-      "OE 2027: Visões diametralmente opostas dos deputados eleitos pelos Açores",
-      "https://acores.rtp.pt/radio/oe-2027-visoes-diametralmente-opostas-dos-deputados-eleitos-pelos-acores/"
-     ],
-     [
-      "2026-10-27 16:13",
-      "ECO",
-      "CPI a mandatos de Luís Neves na PJ suspensa durante debate do Orçamento",
-      "https://eco.sapo.pt/2026/10/27/cpi-a-mandatos-de-luis-neves-na-pj-suspensa-durante-debate-do-orcamento/"
-     ],
-     [
-      "2026-10-27 15:56",
-      "RTP Notícias",
-      "Comissão de inquérito a mandatos de Luís Neves suspensa durante debate do OE2027",
-      "https://www.rtp.pt/noticias/politica/comissao-de-inquerito-a-mandatos-de-luis-neves-suspensa-durante-debate-do-oe2027_n1774738"
-     ],
-     [
-      "2026-10-27 14:59",
-      "ECO",
-      "“Onde é que o primeiro-ministro andou? Andou a trabalhar”, responde Montenegro. Siga aqui",
-      "https://eco.sapo.pt/2026/10/27/parlamento-comeca-a-debater-oe2027-com-ruido-de-protestos-na-habitacao-siga-aqui/"
-     ],
-     [
-      "2026-10-27 14:56",
-      "Público",
-      "Ventura pergunta onde andou o primeiro-ministro. “A trabalhar”, responde Montenegro | Orçamento do Estado 2027",
-      "https://www.publico.pt/2026/10/27/politica/noticia/montenegro-ar-dia-seguro-demarcou-accao-psp-manifestacoes-2192803"
-     ],
-     [
-      "2026-10-27 13:38",
-      "RTP Notícias",
-      "Partidos antecipam debate do OE 2027",
-      "https://www.rtp.pt/noticias/pais/partidos-antecipam-debate-do-oe-2027_v1774710"
-     ],
-     [
-      "2026-10-27 08:39",
-      "TSF",
-      "Arranque do debate do OE 2027 e eleições legislativas em Israel",
-      "https://www.tsf.pt/programa/cafe-duplo-jose-manuel-pureza-e-teresa-leal-coelho?ep=18141494"
-     ],
-     [
-      "2026-10-27 08:00",
-      "Healthnews",
-      "Parlamento começa hoje a discutir o Orçamento de 2027, com a Saúde a perder 1,5% após o fim do PRR",
-      "https://healthnews.pt/2026/10/27/parlamento-comeca-hoje-a-discutir-o-orcamento-de-2027-com-a-saude-a-perder-15-apos-o-fim-do-prr/#utm_source=rss&utm_medium=rss&utm_campaign=parlamento-comeca-hoje-a-discutir-o-orcamento-de-2027-com-a-saude-a-perder-15-apos-o-fim-do-prr"
-     ],
-     [
-      "2026-10-27 07:51",
-      "Visão",
-      "Parlamento começa hoje a debater da proposta de OE2027 do Governo",
-      "https://visao.pt/atualidade/economia/2026-10-27-parlamento-comeca-hoje-a-debater-da-proposta-de-oe2027-do-governo/?utm_source=rss&utm_medium=rss&utm_campaign=parlamento-comeca-hoje-a-debater-da-proposta-de-oe2027-do-governo"
-     ],
-     [
-      "2026-10-27 07:35",
-      "ECO",
-      "Salários elevados? É só querer",
-      "https://eco.sapo.pt/opiniao/salarios-elevados-e-so-querer/"
-     ],
-     [
-      "2026-10-27 07:23",
-      "ECO",
-      "Acampada de Lisboa vai montar tendas em frente à AR após discussão do OE2027",
-      "https://eco.sapo.pt/2026/10/27/acampada-de-lisboa-vai-montar-tendas-em-frente-a-ar-apos-discussao-do-oe2027/"
-     ],
-     [
-      "2026-10-27 07:20",
-      "Observador",
-      "7h.PM e PR pressionados a falar sobre protestos da habitação",
-      "https://observador.pt/programas/noticiario/as-noticias-das-7h-2545/"
      ]
     ]
    }
@@ -3303,7 +3213,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3340,7 +3250,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3374,7 +3284,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3408,7 +3318,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3442,7 +3352,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3476,7 +3386,7 @@
     "n7": 0,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "2026-12-15 22:56",
     "ultimas": [
@@ -3536,7 +3446,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3573,7 +3483,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3610,7 +3520,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3644,7 +3554,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3678,7 +3588,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3712,7 +3622,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3746,7 +3656,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3780,7 +3690,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "2026-11-05 18:37",
     "ultimas": [
@@ -3831,7 +3741,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3867,7 +3777,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3901,7 +3811,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3919,8 +3829,8 @@
   "fecho": "2026-12-25",
   "fechoLabel": "25 de dezembro de 2026",
   "alteracoes": [],
-  "atualizado": "2026-12-26T21:38+00:00",
-  "atualizadoLabel": "26 de dezembro, 21h38",
+  "atualizado": "2026-12-27T14:27+00:00",
+  "atualizadoLabel": "27 de dezembro, 14h27",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "25 de dezembro"
@@ -4265,13 +4175,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 226
+    "encontradas": 212
    },
    "base": {
     "ultima": "2026-12-23 20:41",
     "em": "2026-12-24"
    },
-   "novas": 0,
+   "novas": 1,
    "enquadramento": "O debate sobre o Orçamento do Estado para 2027 (OE2027) começou em outubro de 2026, com o primeiro-ministro Montenegro a apresentar a proposta na Assembleia da República. A cobertura mediática focou-se em temas como despesa controlada, críticas ao aumento da despesa corrente primária e propostas de alteração por parte de partidos como o Chega e o PS. O OE2027 foi aprovado com apoio do PSD e CDS-PP, mas o Chega votou contra a redação final, levando a que o documento fosse enviado para o Palácio de Belém. O Presidente da República promulgou o OE2027, mas requereu a fiscalização sucessiva do Tribunal Constitucional sobre normas como o IVA Zero. A cobertura evoluiu de debates iniciais sobre a despesa e o custo de vida para a análise das alterações propostas e a eventual contestação judicial."
   },
   "2027-01-13-49028-plen-rio-15-00-debate-com-o-primeiro-minist": {
@@ -4330,7 +4240,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-26",
+    "ref": "2026-12-27",
     "metodo": "expressoes",
     "ultima": "",
     "ultimas": [],
