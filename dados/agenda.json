@@ -41,7 +41,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -78,7 +78,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -112,7 +112,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -151,7 +151,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "2026-12-03 11:48",
     "ultimas": [
@@ -228,7 +228,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "2026-11-22 12:04",
     "ultimas": [
@@ -311,7 +311,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -350,14 +350,20 @@
     }
    ],
    "cobertura": {
-    "n": 134,
+    "n": 135,
     "n7": 4,
     "n7ant": 8,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
-    "ultima": "2026-12-25 07:18",
+    "ultima": "2026-12-28 07:44",
     "ultimas": [
+     {
+      "data": "2026-12-28",
+      "fonte": "Healthnews",
+      "titulo": "Hospital de Chaves enfrenta dificuldades no preenchimento de escalas médicas",
+      "url": "https://healthnews.pt/2026/12/28/hospital-de-chaves-enfrenta-dificuldades-no-preenchimento-de-escalas-medicas/"
+     },
      {
       "data": "2026-12-25",
       "fonte": "Healthnews",
@@ -369,15 +375,15 @@
       "fonte": "Jornal de Negócios",
       "titulo": "Vice de Moedas \"poupou\" 605 mil euros em impostos por \"assessoria\" ter sido faturada através da empresa unipessoal",
       "url": "https://www.jornaldenegocios.pt/economia/autarquias/detalhe/vice-de-moedas-poupou-605-mil-euros-em-impostos-por-assessoria-ter-sido-faturada-atraves-da-empresa-unipessoal"
-     },
-     {
-      "data": "2026-12-22",
-      "fonte": "ECO",
-      "titulo": "Teresa Brantuas é a nova presidente da SanlamAllianz",
-      "url": "https://eco.sapo.pt/2026/12/22/teresa-brantuas-assume-presidencia-da-sanlamallianz-em-angola/"
      }
     ],
     "todas": [
+     [
+      "2026-12-28 07:44",
+      "Healthnews",
+      "Hospital de Chaves enfrenta dificuldades no preenchimento de escalas médicas",
+      "https://healthnews.pt/2026/12/28/hospital-de-chaves-enfrenta-dificuldades-no-preenchimento-de-escalas-medicas/"
+     ],
      [
       "2026-12-25 07:18",
       "Healthnews",
@@ -1221,10 +1227,10 @@
    "varrimento": "2027-01-06-49034-comiss-o-de-assuntos-constitucionais-direit",
    "cobertura": {
     "n": 9,
-    "n7": 2,
-    "n7ant": 1,
+    "n7": 1,
+    "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "2026-12-24 08:56",
     "ultimas": [
@@ -1332,7 +1338,7 @@
     "n7": 0,
     "n7ant": 4,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "2026-12-16 23:04",
     "ultimas": [
@@ -1536,7 +1542,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1572,10 +1578,10 @@
    ],
    "cobertura": {
     "n": 20,
-    "n7": 1,
-    "n7ant": 2,
+    "n7": 0,
+    "n7ant": 3,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "2026-12-21 01:06",
     "ultimas": [
@@ -1755,7 +1761,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1798,7 +1804,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1837,7 +1843,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -1883,11 +1889,11 @@
     "Proposta de Lei n.º 110/XVII"
    ],
    "cobertura": {
-    "n": 212,
+    "n": 204,
     "n7": 8,
-    "n7ant": 12,
+    "n7ant": 9,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "expressoes",
     "ultima": "2026-12-27 00:06",
     "ultimas": [
@@ -3134,54 +3140,6 @@
       "Healthnews",
       "Montenegro aponta despesa controlada e critica “alarmismo” de Centeno no debate do OE2027",
       "https://healthnews.pt/2026/10/29/montenegro-aponta-despesa-controlada-e-critica-alarmismo-de-centeno-no-debate-do-oe2027/#utm_source=rss&utm_medium=rss&utm_campaign=montenegro-aponta-despesa-controlada-e-critica-alarmismo-de-centeno-no-debate-do-oe2027"
-     ],
-     [
-      "2026-10-28 21:57",
-      "Jornal de Negócios",
-      "Habitação pressiona OE na especialidade. Governo diz que margem é curta",
-      "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/habitacao-pressiona-oe-na-especialidade-governo-diz-que-margem-e-curta"
-     ],
-     [
-      "2026-10-28 19:13",
-      "Observador",
-      "20h. OE 2027 foi aprovado na generalidade no parlamento",
-      "https://observador.pt/programas/noticiario/as-noticias-das-20h-2076/"
-     ],
-     [
-      "2026-10-28 18:57",
-      "RTP Notícias",
-      "OE2027 foi aprovado na generalidade com votos do PSD e CDS, PS abstém-se",
-      "https://www.rtp.pt/noticias/politica/oe2027-foi-aprovado-na-generalidade-com-votos-do-psd-e-cds-ps-abstem-se_e1774900"
-     ],
-     [
-      "2026-10-28 18:46",
-      "ECO",
-      "Orçamento do Estado para 2027 aprovado na generalidade com abstenção do PS",
-      "https://eco.sapo.pt/2026/10/28/orcamento-do-estado-para-2027-aprovado-na-generalidade-com-abstencao-do-ps/"
-     ],
-     [
-      "2026-10-28 12:18",
-      "SIC Notícias",
-      "Imagens do segundo dia de debate do OE 2027",
-      "https://sicnoticias.pt/especiais/orcamento-do-estado/2026-10-28-imagens-do-segundo-dia-de-debate-do-oe-2027-55fdafd6"
-     ],
-     [
-      "2026-10-28 11:34",
-      "TSF",
-      "OE 2027: Livre vai votar contra proposta do Goveno na generalidade",
-      "https://www.tsf.pt/politica/artigo/oe-2027-livre-vai-votar-contra-proposta-do-goveno-na-generalidade/18141891"
-     ],
-     [
-      "2026-10-28 10:12",
-      "Público",
-      "Miguel Pinto Luz: “Nunca se apoiou tanto a habitação como neste Governo” | Orçamento do Estado 2027",
-      "https://www.publico.pt/2026/10/28/politica/noticia/governo-volta-parlamento-aprovacao-orcamento-estado-2192872"
-     ],
-     [
-      "2026-10-28 07:24",
-      "Observador",
-      "Parlamento continua debate e vota a proposta do OE 2027",
-      "https://observador.pt/liveblogs/parlamento-continua-debate-e-vota-a-proposta-do-orcamento-do-estado-2027/"
      ]
     ]
    }
@@ -3213,7 +3171,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3250,7 +3208,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3284,7 +3242,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3318,7 +3276,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3352,7 +3310,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3384,9 +3342,9 @@
    "cobertura": {
     "n": 2,
     "n7": 0,
-    "n7ant": 2,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "2026-12-15 22:56",
     "ultimas": [
@@ -3446,7 +3404,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3483,7 +3441,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3496,8 +3454,8 @@
    "hora": "10h00",
    "interveniente": "",
    "tipoLabel": "Plenário · Reunião n.º 34 · Plenário",
-   "resumo": "ORDEM DO DIA  \n 10:00 \n 1 - Proposta de Lei n.º 113/XVII/2.ª (Governo) \n Aprova o regime aplicável às entidades licenciadas na Zona Franca da Madeira a partir de 1 de janeiro de 2027, procedendo à alteração do Estatuto dos Benefícios Fiscais\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m ",
-   "ordemTrabalhos": "ORDEM DO DIA  \n 10:00 \n 1 - Proposta de Lei n.º 113/XVII/2.ª (Governo) \n Aprova o regime aplicável às entidades licenciadas na Zona Franca da Madeira a partir de 1 de janeiro de 2027, procedendo à alteração do Estatuto dos Benefícios Fiscais\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 2 -  Proposta de Lei n.º 107/XVII/2.ª (Governo) \n Autoriza o Governo a aprovar o regime jurídico da interoperabilidade de dados e documentos para a administração pública\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 3 -  Proposta de Lei n.º 88/XVII/1.ª (Governo) \n Autoriza o Governo a alterar a Lei das Comunicações Eletrónicas\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 4 -  Proposta de Resolução n.º 22/XVII/2.ª (Governo) \n Aprova as Grandes Opções do Conceito Estratégico de Defesa Nacional\n Tempos \n GOV* ** \n 10 m \n PSD \n 10 m \n CH \n 8 m 30 \n PS \n 8 m 30 \n IL \n 6 m \n L \n 5 m \n PCP \n 3 m 30 \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 57 m 30 \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n *** No caso de agendamento potestativo, o proponente dispõe do mesmo tempo do maior GP [artigo 145.º, n.º 2, alínea f)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 5- Votações regimentais",
+   "resumo": "ORDEM DO DIA  \n 10:00 \n 1 - Proposta de Lei n.º 113/XVII/2.ª (GOV) \n Aprova o regime aplicável às entidades licenciadas na Zona Franca da Madeira a partir de 1 de janeiro de 2027, procedendo à alteração do Estatuto dos Benefícios Fiscais\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL",
+   "ordemTrabalhos": "ORDEM DO DIA  \n 10:00 \n 1 - Proposta de Lei n.º 113/XVII/2.ª (GOV) \n Aprova o regime aplicável às entidades licenciadas na Zona Franca da Madeira a partir de 1 de janeiro de 2027, procedendo à alteração do Estatuto dos Benefícios Fiscais\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 2 -  Proposta de Lei n.º 107/XVII/2.ª (GOV) \n Autoriza o Governo a aprovar o regime jurídico da interoperabilidade de dados e documentos para a administração pública\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 3 -  Proposta de Lei n.º 88/XVII/1.ª (GOV) \n Autoriza o Governo a alterar a Lei das Comunicações Eletrónicas\n Tempos \n GOV* ** \n 6 m \n PSD \n 6 m \n CH \n 5 m \n PS \n 5 m \n IL \n 3 m \n L \n 3 m \n PCP \n 3 m \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 37 m \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 4 -  Proposta de Lei n.º 111/XVII/2.ª (GOV) \n Densifica o conceito de atividades de elevado valor acrescentado para efeitos da aplicação do regime fiscal dos residentes não habituais\n Tempos \n GOV* ** \n 10 m \n PSD \n 10 m \n CH \n 8 m 30 \n PS \n 8 m 30 \n IL \n 6 m \n L \n 5 m \n PCP \n 3 m 30 \n CDS-PP \n 3 m \n BE \n 1 m \n PAN \n 1 m \n JPP \n 1 m \n Total \n 57 m 30 \n Notas: \n * Os autores das iniciativas dispõem de mais 1 minuto cada [artigo 145.º, n.º 2, alínea d)]. \n ** O autor do agendamento dispõe de um período adicional de 2 minutos para o encerramento [artigo 145.º, n.º 2, alínea e)]. \n *** No caso de agendamento potestativo, o proponente dispõe do mesmo tempo do maior GP [artigo 145.º, n.º 2, alínea f)]. \n Intervenção do proponente e dos autores dos arrastamentos. Os pedidos de esclarecimento ocorrem imediatamente após a intervenção que os gera. Tanto estes como as intervenções subsequentes respeitam a ordem de inscrição. \n 5- Votações regimentais",
    "orgao": "Plenário",
    "id_ar": 49026,
    "chave": "ar-49026",
@@ -3520,7 +3478,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3554,7 +3512,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3588,7 +3546,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3622,7 +3580,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3656,7 +3614,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3690,7 +3648,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "2026-11-05 18:37",
     "ultimas": [
@@ -3741,7 +3699,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3777,7 +3735,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3811,7 +3769,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -3829,8 +3787,8 @@
   "fecho": "2026-12-25",
   "fechoLabel": "25 de dezembro de 2026",
   "alteracoes": [],
-  "atualizado": "2026-12-27T22:02+00:00",
-  "atualizadoLabel": "27 de dezembro, 22h02",
+  "atualizado": "2026-12-28T17:14+00:00",
+  "atualizadoLabel": "28 de dezembro, 17h14",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "25 de dezembro"
@@ -4145,7 +4103,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 212
+    "encontradas": 204
    },
    "base": {
     "ultima": "2026-12-23 20:41",
@@ -4174,6 +4132,188 @@
    },
    "novas": 0,
    "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
+  },
+  "2026-12-29-49048-plataforma-eletr-nica-do-or-amento-do-estad": {
+   "titulo": "Plataforma Eletrónica do Orçamento do Estado",
+   "meta": "Grupo de Trabalho · Reunião n.º 13 · Sala 1 · terça, 29 dez, 14h30",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [
+    {
+     "data": "2026-11-03",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/11/03/oe2027-plataforma-digital-da-ar-ainda-nao-avanca-na-votacao-na-especialidade-deste-ano/",
+     "sintese": "A plataforma digital da AR ainda não avança na votação na especialidade deste ano, confirmou o coordenador do grupo de trabalho sobre o assunto na Comissão de Finanças.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-11-03",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/politica/3077896/oe2027-plataforma-digital-da-ar-nao-avanca-na-votacao-na-especialidade#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "A plataforma digital do parlamento para informatizar a apreciação dos orçamentos do Estado ainda não avança na votação na especialidade deste ano.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-04",
+     "fonte": "Diário de Notícias da Madeira",
+     "url": "https://www.dnoticias.pt/2026/11/4/511542-deputado-do-chega-apresenta-40-propostas-de-alteracao-ao-orcamento-do-estado/",
+     "sintese": "Deputado do Chega apresenta 40 propostas de alteração ao Orçamento do Estado",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-06",
+     "fonte": "RTP Notícias",
+     "url": "https://www.rtp.pt/noticias/economia/oe2027-ps-assegura-que-medidas-preservam-saldo-orcamental_v1777412",
+     "sintese": "O PS assegura que medidas preservam o saldo orçamental do Governo. Termina hoje a entrega de propostas de alteração ao Orçamento.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-06",
+     "fonte": "Observador",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2181/",
+     "sintese": "O PS vai apresentar 180 propostas de alteração ao Orçamento do Estado, com destaque para habitação e o custo de vida. O partido diz que as medidas preservam o saldo orçamental do Governo.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-06",
+     "fonte": "Lusa",
+     "url": "https://www.lusa.pt/article/48083163/partidos-j%C3%A1-entregaram-mais-de-2-500-propostas-de-altera%C3%A7%C3%A3o-ao-or%C3%A7amento-do-estado",
+     "sintese": "Partidos já entregaram mais de 2.500 propostas de alteração ao Orçamento do Estado — É um novo recorde.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-06",
+     "fonte": "Diário de Notícias da Madeira",
+     "url": "https://www.dnoticias.pt/2026/11/6/511935-partidos-ja-entregaram-mais-de-2500-propostas-de-alteracao-ao-orcamento-do-estado-para-2027/",
+     "sintese": "Partidos já entregaram mais de 2.500 propostas de alteração ao Orçamento do Estado para 2027 —",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-06",
+     "fonte": "CNN Portugal",
+     "url": "https://cnnportugal.iol.pt/oe2027/partidos/partidos-ja-entregaram-mais-de-2-500-propostas-de-alteracao-ao-orcamento-do-estado-e-um-novo-recorde/20261106/6aee1e81d34e5a653d7333d8",
+     "sintese": "Partidos já entregaram mais de 2.500 propostas de alteração ao Orçamento do Estado. É um novo recorde —",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-06",
+     "fonte": "Jornal Económico",
+     "url": "https://jornaleconomico.sapo.pt/noticias/oe2027-descida-do-iva-dos-combustiveis-e-reducao-da-idade-da-reforma-entre-as-medidas-que-o-chega-vai-insistir/",
+     "sintese": "O Chega apresentou cerca de 600 propostas de alteração ao Orçamento do Estado para 2027, insistindo na descida do IVA dos combustíveis, em medidas para reduzir o custo dos alimentos e no aumento do subsídio de refeição. André Ventura defende ainda uma redução gradual da idade da reforma.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-07",
+     "fonte": "JM Madeira",
+     "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30008777/pcp-apresenta-22-propostas-de-alteracao-ao-orcamento-do-estado-em-defesa-da-madeira-e-do-porto-santo.html",
+     "sintese": "PCP apresenta 22 propostas de alteração ao Orçamento do Estado em defesa da Madeira e do Porto Santo.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-09",
+     "fonte": "Público",
+     "url": "https://www.publico.pt/2026/11/09/politica/noticia/alteracoes-oe2027-ad-reforca-papel-freguesias-habitacao-2194371",
+     "sintese": "PSD/M apresenta 20 propostas de alteração ao Orçamento do Estado —",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-16",
+     "fonte": "Diário de Notícias da Madeira",
+     "url": "https://www.dnoticias.pt/2026/11/16/513101-psdm-apresenta-20-propostas-de-alteracao-ao-orcamento-do-estado/",
+     "sintese": "PSD/M apresenta 20 propostas de alteração ao Orçamento do Estado —",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-18",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/11/18/dos-profissionais-do-sns-aos-investimentos-o-que-os-partidos-querem-incluir-para-a-saude-no-oe2027/",
+     "sintese": "PSD/M apresenta 20 propostas de alteração ao Orçamento do Estado —",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-18",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/11/18/impostos-habitacao-pensoes-e-energia-as-principais-propostas-dos-partidos-para-o-oe2027/",
+     "sintese": "Os partidos voltaram a bater um novo recorde e entregaram mais de 2.800 propostas de alteração ao Orçamento do Estado para 2027 (OE2027).",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-20",
+     "fonte": "Jornal de Negócios",
+     "url": "https://www.jornaldenegocios.pt/economia/detalhe/mais-valias-pensoes-rendas-ou-cabaz-alimentar-as-grandes-alteracoes-ao-oe-que-passaram-no-parlamento",
+     "sintese": "Em coligação negativa em praticamente todos os casos, várias propostas de alteração ao Orçamento do Estado já aprovadas no Parlamento introduzem mudanças significativas na versão inicial do Governo.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-22",
+     "fonte": "Observador",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2094/",
+     "sintese": "Os partidos voltaram a bater um novo recorde e entregaram mais de 2.800 propostas de alteração ao Orçamento do Estado para 2027.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-23",
+     "fonte": "Renascença",
+     "url": "https://rr.pt/noticia/amp/politica/2026/11/24/terminou-a-maratona-de-votacoes-aprovadas-343-propostas-de-alteracao-ao-orcamento-do-estado/494839/",
+     "sintese": "O secretário-geral do PS esclarece: não houve quaisquer diálogos, negociações ou acordos com outros partidos para a viabilização de propostas de alteração ao Orçamento do Estado para 2027.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-11-24",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/11/24/programa-regressar-marca-o-derradeiro-dia-de-votacoes-na-especialidade-do-oe2027/",
+     "sintese": "Terminou a maratona de votações: aprovadas 343 propostas de alteração ao Orçamento do Estado.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-24",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/11/24/numeros-em-vez-de-acusacoes-liberais-querem-utao-a-medir-impacto-de-cada-alteracao-ao-orcamento/",
+     "sintese": "Programa Regressar marca o derradeiro dia de votações na especialidade do OE2027. Depois de três dias intensos de derrotas para o Governo, o quarto dia de votações de propostas de alteração ao Orçamento do Estado para 2027 fica marcado pela aprovação de mais de 130 iniciativas.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-12-11",
+     "fonte": "JM Madeira",
+     "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30011192/jpp-apresenta-propostas-de-alteracao-ao-orcamento-no-setor-da-habitacao.html",
+     "sintese": "A Iniciativa Liberal pretende que a UTAO realize uma avaliação do impacto orçamental das propostas de alteração ao Orçamento do Estado para 2027 aprovadas na especialidade.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    }
+   ],
+   "amostra": {
+    "analisadas": 20,
+    "encontradas": 45
+   },
+   "base": {
+    "ultima": "2026-12-11 14:28",
+    "em": "2026-12-28"
+   },
+   "novas": 0,
+   "enquadramento": "Nos últimos dias, a cobertura mediática tem-se focado na complexidade do processo de elaboração e votação das propostas de alteração ao Orçamento do Estado para 2027, com mais de 2.800 propostas entregues por diversos partidos políticos. A discussão sobre a plataforma digital para o Orçamento do Estado, que seria debatida na Assembleia da República a 29 de dezembro, tem sido mencionada em várias notícias, embora não tenha sido o foco principal. A cobertura evoluiu de um tom crítico, com referências a dificuldades na implementação da plataforma digital, para um enquadramento mais neutro, com ênfase no volume de propostas de alteração e no processo de votação. A maioria das notícias apresentadas são relevantes para a matéria, com exceção de algumas que abordam outros temas relacionados com o Orçamento do Estado, mas não diretamente a plataforma digital."
   }
  },
  "destaques": [
@@ -4200,26 +4340,320 @@
    "criterio": [
     "«orçamento do estado» (UPE)",
     "«orçamento do estado» (transversal)",
-    "assunto acompanhado pela área: Orçamento do Estado para 2027 — levantamento das propostas de alteração (DACDP, com apoio da UPE) → Imediato"
+    "assunto acompanhado pela área: Orçamento do Estado para 2027 — levantamento das propostas de alteração (DACDP, com apoio da UPE) → Imediato",
+    "expressões de pesquisa revistas pela UPE"
    ],
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 0,
+    "n": 45,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-27",
+    "ref": "2026-12-28",
     "metodo": "expressoes",
-    "ultima": "",
-    "ultimas": [],
-    "todas": []
+    "ultima": "2026-12-11 14:28",
+    "ultimas": [
+     {
+      "data": "2026-12-11",
+      "fonte": "JM Madeira",
+      "titulo": "JPP apresenta propostas de alteração ao Orçamento no setor da habitação",
+      "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30011192/jpp-apresenta-propostas-de-alteracao-ao-orcamento-no-setor-da-habitacao.html"
+     },
+     {
+      "data": "2026-12-04",
+      "fonte": "ECO",
+      "titulo": "OE2027. UTAO prevê só ter em junho avaliação de impacto de todas as alterações",
+      "url": "https://eco.sapo.pt/2026/12/04/oe2027-utao-preve-so-ter-em-junho-avaliacao-de-impacto-de-todas-as-propostas-de-alteracao/"
+     },
+     {
+      "data": "2026-11-24",
+      "fonte": "ECO",
+      "titulo": "“Números” em vez de “acusações”. Liberais querem UTAO a medir impacto de cada alteração ao Orçamento",
+      "url": "https://eco.sapo.pt/2026/11/24/numeros-em-vez-de-acusacoes-liberais-querem-utao-a-medir-impacto-de-cada-alteracao-ao-orcamento/"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-11 14:28",
+      "JM Madeira",
+      "JPP apresenta propostas de alteração ao Orçamento no setor da habitação",
+      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30011192/jpp-apresenta-propostas-de-alteracao-ao-orcamento-no-setor-da-habitacao.html"
+     ],
+     [
+      "2026-12-04 16:33",
+      "ECO",
+      "OE2027. UTAO prevê só ter em junho avaliação de impacto de todas as alterações",
+      "https://eco.sapo.pt/2026/12/04/oe2027-utao-preve-so-ter-em-junho-avaliacao-de-impacto-de-todas-as-propostas-de-alteracao/"
+     ],
+     [
+      "2026-11-24 19:36",
+      "ECO",
+      "“Números” em vez de “acusações”. Liberais querem UTAO a medir impacto de cada alteração ao Orçamento",
+      "https://eco.sapo.pt/2026/11/24/numeros-em-vez-de-acusacoes-liberais-querem-utao-a-medir-impacto-de-cada-alteracao-ao-orcamento/"
+     ],
+     [
+      "2026-11-24 14:44",
+      "ECO",
+      "Governo prevê défice de 0,2% no próximo ano após alterações da oposição ao Orçamento",
+      "https://eco.sapo.pt/2026/11/24/governo-preve-defice-de-02-no-proximo-ano-apos-alteracoes-da-oposicao-ao-orcamento/"
+     ],
+     [
+      "2026-11-24 00:44",
+      "ECO",
+      "Programa Regressar marca o derradeiro dia de votações na especialidade do OE2027",
+      "https://eco.sapo.pt/2026/11/24/programa-regressar-marca-o-derradeiro-dia-de-votacoes-na-especialidade-do-oe2027/"
+     ],
+     [
+      "2026-11-23 23:56",
+      "Renascença",
+      "Terminou a maratona de votações: aprovadas 343 propostas de alteração ao Orçamento do Estado",
+      "https://rr.pt/noticia/amp/politica/2026/11/24/terminou-a-maratona-de-votacoes-aprovadas-343-propostas-de-alteracao-ao-orcamento-do-estado/494839/"
+     ],
+     [
+      "2026-11-23 16:46",
+      "ECO",
+      "Governo terá de promover auditoria às concessões rodoviárias",
+      "https://eco.sapo.pt/2026/11/23/governo-tera-de-promover-auditoria-as-concessoes-rodoviarias/"
+     ],
+     [
+      "2026-11-23 08:52",
+      "ECO",
+      "Orçamento do Estado entra no quarto dia de debate e votações na especialidade. Siga aqui",
+      "https://eco.sapo.pt/2026/11/23/orcamento-do-estado-entra-no-quarto-dia-de-debate-e-votacoes-na-especialidade-siga-aqui/"
+     ],
+     [
+      "2026-11-22 20:17",
+      "Observador",
+      "20h. José Luís Carneiro nega \"jogos políticos\" para negociar",
+      "https://observador.pt/programas/noticiario/as-noticias-das-20h-2094/"
+     ],
+     [
+      "2026-11-20 14:25",
+      "Jornal de Negócios",
+      "Mais-valias, pensões, rendas ou cabaz alimentar. As grandes alterações ao OE que passaram no Parlamento",
+      "https://www.jornaldenegocios.pt/economia/detalhe/mais-valias-pensoes-rendas-ou-cabaz-alimentar-as-grandes-alteracoes-ao-oe-que-passaram-no-parlamento"
+     ],
+     [
+      "2026-11-19 13:54",
+      "RTP Notícias",
+      "PSD e PS trocam acusações sobre Orçamento. \"Sonsice\" e \"irresponsabilidade total\"",
+      "https://www.rtp.pt/noticias/entre-politicos/psd-e-ps-trocam-acusacoes-sobre-orcamento-sonsice-e-irresponsabilidade-total_a1780198"
+     ],
+     [
+      "2026-11-19 08:10",
+      "ECO",
+      "Propostas do PS podem levar excedente do Governo a défice de 0,3% em 2027",
+      "https://eco.sapo.pt/2026/11/19/propostas-do-ps-podem-levar-excedente-do-governo-a-defice-de-03-em-2027/"
+     ],
+     [
+      "2026-11-18 23:30",
+      "Jornal de Negócios",
+      "Medidas do PS atiram excedente de Sarmento para défice de 0,3%",
+      "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/medidas-do-ps-atiram-excedente-de-sarmento-para-defice-de-0-3"
+     ],
+     [
+      "2026-11-18 22:15",
+      "Observador",
+      "22h. Aprovada proposta de garantias públicas ao arrendamento",
+      "https://observador.pt/programas/noticiario/as-noticias-das-22h-1901/"
+     ],
+     [
+      "2026-11-18 10:58",
+      "Observador",
+      "PS quer isentar durante 10 anos 50% do IRS dos emigrantes",
+      "https://observador.pt/2026/11/18/ps-quer-isentar-durante-10-anos-50-do-irs-dos-rendimentos-dos-emigrantes/"
+     ],
+     [
+      "2026-11-18 07:03",
+      "ECO",
+      "Impostos, habitação, pensões e energia: as principais propostas dos partidos para o OE2027",
+      "https://eco.sapo.pt/2026/11/18/impostos-habitacao-pensoes-e-energia-as-principais-propostas-dos-partidos-para-o-oe2027/"
+     ],
+     [
+      "2026-11-18 07:02",
+      "ECO",
+      "Dos profissionais do SNS aos investimentos: o que os partidos querem incluir para a saúde no OE2027",
+      "https://eco.sapo.pt/2026/11/18/dos-profissionais-do-sns-aos-investimentos-o-que-os-partidos-querem-incluir-para-a-saude-no-oe2027/"
+     ],
+     [
+      "2026-11-16 18:41",
+      "Açoriano Oriental",
+      "Todas as propostas do PS/Madeira acolhidas pelo partido",
+      "https://www.acorianooriental.pt/noticia/todas-as-propostas-do-ps-madeira-acolhidas-pelo-partido-382123"
+     ],
+     [
+      "2026-11-16 14:31",
+      "Diário de Notícias da Madeira",
+      "PSD/M apresenta 20 propostas de alteração ao Orçamento do Estado",
+      "https://www.dnoticias.pt/2026/11/16/513101-psdm-apresenta-20-propostas-de-alteracao-ao-orcamento-do-estado/"
+     ],
+     [
+      "2026-11-09 22:02",
+      "Público",
+      "Nas alterações ao OE2027, AD reforça papel das freguesias na habitação",
+      "https://www.publico.pt/2026/11/09/politica/noticia/alteracoes-oe2027-ad-reforca-papel-freguesias-habitacao-2194371"
+     ],
+     [
+      "2026-11-09 16:59",
+      "JM Madeira",
+      "JPP anuncia propostas de alteração ao Orçamento do Estado",
+      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30008919/jpp-anuncia-propostas-de-alteracao-ao-orcamento-do-estado.html"
+     ],
+     [
+      "2026-11-09 16:28",
+      "Açoriano Oriental",
+      "Paulo Moniz entrega propostas de alteração ao OE2027",
+      "https://www.acorianooriental.pt/noticia/paulo-moniz-entrega-propostas-de-alteracao-ao-oe2027-381898"
+     ],
+     [
+      "2026-11-07 12:53",
+      "JM Madeira",
+      "PCP apresenta 22 propostas de alteração ao Orçamento do Estado em defesa da Madeira e do Porto Santo",
+      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30008777/pcp-apresenta-22-propostas-de-alteracao-ao-orcamento-do-estado-em-defesa-da-madeira-e-do-porto-santo.html"
+     ],
+     [
+      "2026-11-07 07:00",
+      "Healthnews",
+      "PCP quer integrar internato na carreira médica e apoiar regresso ao SNS",
+      "https://healthnews.pt/2026/11/07/pcp-quer-integrar-internato-na-carreira-medica-e-apoiar-regresso-ao-sns/#utm_source=rss&utm_medium=rss&utm_campaign=pcp-quer-integrar-internato-na-carreira-medica-e-apoiar-regresso-ao-sns"
+     ],
+     [
+      "2026-11-06 23:16",
+      "Observador",
+      "IL faz propostas orçamentais para \"aliviar custo de vida\"",
+      "https://observador.pt/2026/11/06/il-propoe-alteracoes-para-aliviar-custo-de-vida-focadas-na-habitacao/"
+     ],
+     [
+      "2026-11-06 22:08",
+      "Público",
+      "AD quer alargar garantia pública, Chega mais deduções e esquerda fim da renda moderada",
+      "https://www.publico.pt/2026/11/06/politica/noticia/ad-quer-alargar-garantia-publica-chega-deducoes-esquerda-fim-renda-moderada-2194114"
+     ],
+     [
+      "2026-11-06 21:50",
+      "ECO",
+      "Partidos apresentam 2.847 propostas de alteração ao Orçamento. Novo máximo histórico",
+      "https://eco.sapo.pt/2026/11/06/partidos-apresentam-2-847-propostas-de-alteracao-ao-orcamento-novo-maximo-historico/"
+     ],
+     [
+      "2026-11-06 20:20",
+      "Público",
+      "Baixar ISP, descer idade da reforma e fim das propinas: as prioridades dos partidos",
+      "https://www.publico.pt/2026/11/06/politica/noticia/baixar-isp-descer-idade-reforma-fim-propinas-prioridades-partidos-2194086"
+     ],
+     [
+      "2026-11-06 19:52",
+      "ECO",
+      "Chega insiste na descida da idade da reforma e do IVA dos combustíveis",
+      "https://eco.sapo.pt/2026/11/06/chega-insiste-na-descida-da-idade-da-reforma-e-do-iva-dos-combustiveis/"
+     ],
+     [
+      "2026-11-06 19:25",
+      "Jornal Económico",
+      "OE2027: Descida do IVA dos combustíveis e redução da idade da reforma entre as medidas que o Chega vai insistir",
+      "https://jornaleconomico.sapo.pt/noticias/oe2027-descida-do-iva-dos-combustiveis-e-reducao-da-idade-da-reforma-entre-as-medidas-que-o-chega-vai-insistir/"
+     ],
+     [
+      "2026-11-06 18:46",
+      "CNN Portugal",
+      "Partidos já entregaram mais de 2.500 propostas de alteração ao Orçamento do Estado. É um novo recorde",
+      "https://cnnportugal.iol.pt/oe2027/partidos/partidos-ja-entregaram-mais-de-2-500-propostas-de-alteracao-ao-orcamento-do-estado-e-um-novo-recorde/20261106/6aee1e81d34e5a653d7333d8"
+     ],
+     [
+      "2026-11-06 18:35",
+      "Diário de Notícias da Madeira",
+      "Partidos já entregaram mais de 2.500 propostas de alteração ao Orçamento do Estado para 2027",
+      "https://www.dnoticias.pt/2026/11/6/511935-partidos-ja-entregaram-mais-de-2500-propostas-de-alteracao-ao-orcamento-do-estado-para-2027/"
+     ],
+     [
+      "2026-11-06 18:30",
+      "Lusa",
+      "Partidos já entregaram mais de 2.500 propostas de alteração ao Orçamento do Estado",
+      "https://www.lusa.pt/article/48083163/partidos-j%C3%A1-entregaram-mais-de-2-500-propostas-de-altera%C3%A7%C3%A3o-ao-or%C3%A7amento-do-estado"
+     ],
+     [
+      "2026-11-06 17:22",
+      "Observador",
+      "PCP quer passes de transportes públicos a 20 euros",
+      "https://observador.pt/2026/11/06/pcp-quer-passes-de-transportes-publicos-a-20-euros-e-mais-complemento-solidario-para-idosos/"
+     ],
+     [
+      "2026-11-06 17:18",
+      "Observador",
+      "18h. Partido Socialista apresenta 180 propostas de alteração ao Orçamento de Estado de 2027",
+      "https://observador.pt/programas/noticiario/as-noticias-das-18h-2181/"
+     ],
+     [
+      "2026-11-06 16:44",
+      "RTP Notícias",
+      "Alterações ao Orçamento. AD admite novo \"bónus\" nas pensões, PS insiste na isenção de IVA no cabaz alimentar",
+      "https://www.rtp.pt/noticias/economia/alteracoes-ao-orcamento-ad-admite-novo-bonus-nas-pensoes-ps-insiste-na-isencao-de-iva-no-cabaz-alimentar_n1777449"
+     ],
+     [
+      "2026-11-06 16:44",
+      "RTP Notícias",
+      "Alterações ao Orçamento. AD admite novo \"bónus\" nas pensões, Chega insiste na descida da idade da reforma",
+      "https://www.rtp.pt/noticias/economia/alteracoes-ao-orcamento-ad-admite-novo-bonus-nas-pensoes-chega-insiste-na-descida-da-idade-da-reforma_n1777449"
+     ],
+     [
+      "2026-11-06 16:00",
+      "Jornal de Negócios",
+      "OE 2027: AD quer isentar comissões na amortização do crédito à habitação",
+      "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/oe2027-ad-quer-isentar-comissoes-na-amortizacao-do-credito-a-habitacao"
+     ],
+     [
+      "2026-11-06 14:27",
+      "RTP Notícias",
+      "OE2027. PS assegura que medidas preservam saldo orçamental",
+      "https://www.rtp.pt/noticias/economia/oe2027-ps-assegura-que-medidas-preservam-saldo-orcamental_v1777412"
+     ],
+     [
+      "2026-11-06 13:05",
+      "ECO",
+      "BE avança com 30 propostas para habitação e regresso do ‘autovoucher’ nos combustíveis",
+      "https://eco.sapo.pt/2026/11/06/be-avanca-com-30-propostas-para-habitacao-e-regresso-do-autovoucher-nos-combustiveis/"
+     ],
+     [
+      "2026-11-05 10:33",
+      "Ambiente Magazine",
+      "ACEMEL quer que tarifa social de eletricidade passe a ser financiada por receitas públicas",
+      "https://www.ambientemagazine.com/acemel-quer-que-tarifa-social-de-eletricidade-passe-a-ser-financiada-por-receitas-publicas/"
+     ],
+     [
+      "2026-11-04 08:55",
+      "Diário de Notícias da Madeira",
+      "Deputado do Chega apresenta 40 propostas de alteração ao Orçamento do Estado",
+      "https://www.dnoticias.pt/2026/11/4/511542-deputado-do-chega-apresenta-40-propostas-de-alteracao-ao-orcamento-do-estado/"
+     ],
+     [
+      "2026-11-03 19:29",
+      "Notícias ao Minuto",
+      "OE2027: Plataforma digital da AR não avança na votação na especialidade",
+      "https://www.noticiasaominuto.com/politica/3077896/oe2027-plataforma-digital-da-ar-nao-avanca-na-votacao-na-especialidade#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-11-03 18:32",
+      "ECO",
+      "OE2027: Plataforma digital da AR ainda não avança na votação na especialidade deste ano",
+      "https://eco.sapo.pt/2026/11/03/oe2027-plataforma-digital-da-ar-ainda-nao-avanca-na-votacao-na-especialidade-deste-ano/"
+     ],
+     [
+      "2026-11-01 16:00",
+      "Açoriano Oriental",
+      "OE2027: PCP/Açores vai avançar com propostas na Justiça e Lajes",
+      "https://www.acorianooriental.pt/noticia/oe2027-pcp-acores-vai-avancar-com-propostas-na-justica-e-lajes-381667"
+     ]
+    ]
    },
    "expressoes": [
-    "Plataforma Eletrónica",
-    "DACDP",
-    "DAPL"
-   ]
+    "plataforma digital da AR",
+    "propostas de alteração ao Orçamento",
+    "OE2027"
+   ],
+   "expressoesFixas": true,
+   "expressoesRevistas": true,
+   "varrimento": "2026-12-29-49048-plataforma-eletr-nica-do-or-amento-do-estad"
   }
  ],
  "agenda": []
