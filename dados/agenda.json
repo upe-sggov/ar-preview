@@ -3836,36 +3836,6 @@
   "desdeLabel": "25 de dezembro"
  },
  "fichas": {
-  "2026-12-29-49048-grupo-de-trabalho-de-acompanhamento-da-plat": {
-   "titulo": "Plataforma Eletrónica do Orçamento do Estado",
-   "meta": "Grupo de Trabalho · Reunião n.º 13 · Sala 1 · terça, 29 dez, 14h30",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-26",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/economia/bruxelas-aceita-plano-da-temu-para-corrigir-falhas-no-combate-a-produtos-ilegais-na-ue_n1774422",
-     "sintese": "A Comissão Europeia aceitou o plano de ação da plataforma eletrónica Temu para corrigir falhas no combate a produtos ilegais na UE.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 1,
-    "encontradas": 1
-   },
-   "base": {
-    "ultima": "2026-10-26 12:26",
-    "em": "2026-12-25"
-   },
-   "novas": 0,
-   "enquadramento": "A cobertura mediática relativa à Plataforma Eletrónica do Orçamento do Estado, conforme a agenda da Assembleia da República, centra-se na avaliação do progresso técnico da plataforma digital para o Orçamento do Estado. O grupo de trabalho discute a implementação de funcionalidades e a resolução de desafios no sistema informático. A informação disponível, contudo, limita-se a uma única notícia num período de 60 dias, não permitindo uma evolução detalhada da cobertura. A notícia de 26 de outubro de 2026, relativa à aceitação do plano da Temu por Bruxelas, não se relaciona diretamente com esta matéria."
-  },
   "2027-01-06-49034-comiss-o-de-assuntos-constitucionais-direit": {
    "titulo": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias",
    "meta": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 115 · quarta, 6 jan, 10h00",
@@ -4234,7 +4204,6 @@
    ],
    "periodo": "Tarde",
    "ligacoes": [],
-   "varrimento": "2026-12-29-49048-grupo-de-trabalho-de-acompanhamento-da-plat",
    "cobertura": {
     "n": 0,
     "n7": 0,
@@ -4245,22 +4214,6 @@
     "ultima": "",
     "ultimas": [],
     "todas": []
-   },
-   "amalia": {
-    "assunto": "Plataforma Eletrónica do Orçamento do Estado",
-    "resumo": "O grupo de trabalho avalia o progresso técnico da plataforma digital para o Orçamento do Estado. Discute-se a implementação de funcionalidades e a resolução de desafios no sistema informático.",
-    "uo": [
-     "DACDP",
-     "DAPL"
-    ],
-    "justificacao": "A DACDP coordena iniciativas legislativas e técnicas interministeriais, incluindo sistemas de apoio à decisão orçamental. A DAPL acompanha o processo legislativo e a implementação de diplomas relacionados com a gestão orçamental.",
-    "expressoes": [
-     "Orçamento do Estado",
-     "Plataforma Eletrónica",
-     "sistema informático",
-     "DACDP",
-     "DAPL"
-    ]
    },
    "expressoes": [
     "Plataforma Eletrónica",
