@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49071@ar-preview
+DTSTAMP:20261230T150804Z
+DTSTART:20270107T140000Z
+DTEND:20270107T160000Z
+SUMMARY:AR · Audição do Estrutura de Missão – Reconstrução da Regi
+ ão Centro do País
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão Eventual para a Resiliência Nacional\, Prevenção 
+ de Catástrofes Naturais e Acompanhamento do Portugal Transformação\, R
+ ecuperação e Resiliência (PTRR) · Reunião n.º 20\nPágina na AR: ht
+ tps://agenda.parlamento.pt/?contentAnchor=49071\nEmissões em direto (qua
+ ndo houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.
+ github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar
+ .
+URL:https://agenda.parlamento.pt/?contentAnchor=49071
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

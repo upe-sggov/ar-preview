@@ -1,36 +1,9 @@
 {
  "inicio": "2026-12-28",
  "fim": "2027-01-03",
- "recolha": "2026-12-29T23:21",
+ "recolha": "2026-12-30T15:01",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
- "itens": [
-  {
-   "id_ar": 49048,
-   "data": "2026-12-29",
-   "hora": "14h30",
-   "tema": "Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado",
-   "orgao": "Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado",
-   "interveniente": "",
-   "tipo": [
-    "Grupo de Trabalho"
-   ],
-   "tipoLabel": "Grupo de Trabalho · Reunião n.º 13 · Sala 1",
-   "resumo": "Formato Misto\n [Presencial + Videoconferência]\n Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n Outros assuntos.",
-   "ordemTrabalhos": "Formato Misto\n [Presencial + Videoconferência]\n Ponto de situação dos desenvolvimentos do sistema informático da plataforma do Orçamento do Estado;\n Outros assuntos.",
-   "ligacao": "",
-   "uo": [
-    "Transversal",
-    "UPE"
-   ],
-   "pertinencia": "Imediato",
-   "criterio": [
-    "«orçamento do estado» (UPE)",
-    "«orçamento do estado» (transversal)",
-    "assunto acompanhado pela área: Orçamento do Estado para 2027 — levantamento das propostas de alteração (DACDP, com apoio da UPE) → Imediato"
-   ],
-   "validado": false
-  }
- ],
+ "itens": [],
  "futuro": [
   {
    "id_ar": 49049,
@@ -171,6 +144,32 @@
    "validado": false
   },
   {
+   "id_ar": 49070,
+   "data": "2027-01-05",
+   "hora": "15h00",
+   "tema": "Comissão de Cultura, Comunicação, Juventude e Desporto",
+   "orgao": "Comissão de Cultura, Comunicação, Juventude e Desporto",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 62",
+   "resumo": "Informações:\n .\n Apreciação e votação da ata da reunião de 15 de dezembro de 2026.\n Fixação da redação final do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalís",
+   "ordemTrabalhos": "Informações:\n .\n Apreciação e votação da ata da reunião de 15 de dezembro de 2026.\n Fixação da redação final do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalísticos.\n Fixação da redação final do Projeto de resolução n.º 1250/XVII (2.ª) (PS) - Pela defesa, valorização e sustentabilidade do serviço público de rádio e de televisão.\n Fixação da redação final dos projetos de resolução n.º 1209/XVII (1.ª) (CH) e  n.º 1267/XVII (2.ª) (PSD) - Recomenda ao Governo a reestruturação da RTP e o reforço da transparência e do escrutínio da sua gestão, incluindo uma auditoria externa e independente.\n Apreciação da nota de admissibilidade da petição n.º 290/XVII (2.ª) - Pela não transmissão obrigatória de touradas na RTP:\n Deputado Relator: (PSD)\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia da República, do Projeto de resolução n.º 1377/XVII (2.ª) (CH) - Recomenda ao Governo que promova a preparação de uma candidatura da arte-xávega a Património Cultural Imaterial da Humanidade: \n Discussão conjunta, nos termos do artigo 128.º do Regimento da Assembleia da República:\n Projeto de resolução n.º 1378/XVII (2.ª) (CH) - Recomenda ao Governo que promova, em cooperação com a Região Autónoma da Madeira, a inscrição dos saberes e práticas tradicionais da pesca do peixe-espada-preto no Inventário Nacional do Património Cultural Imaterial:\n Projeto de resolução n.º 1411/XVII (2.ª) (PCP) - Inscrição dos saberes e práticas tradicionais da pesca do peixe-espada-preto no Inventário Nacional do Património Cultural Imaterial\n Apreciação e votação do relatório do Programa de Trabalho da Comissão para 2027 — Pela defesa mútua – Comunicação da Comissão ao Parlamento Europeu, ao Conselho, ao Comité Económico e Social Europeu e ao Comité das Regiões - ( COM(2026) 710 :\n Deputado Relator: Ricardo Aires (PSD)\n Votação do texto de fusão:\n Projeto de voto n.º 867/XVII (2.ª) (PS) - De pesar pelo falecimento de Gil Nave\n Projeto de voto n.º 873/XVII (2.ª) (PCP) - De pesar pelo falecimento de Gil Salgueiro Nave\n Outros assuntos.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/12CCCJD/Paginas/default.aspx",
+   "uo": [
+    "DCIRI",
+    "UPE"
+   ],
+   "pertinencia": "Registo",
+   "criterio": [
+    "«rtp» (UPE)",
+    "«cooperação» (DCIRI)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
    "id_ar": 49059,
    "data": "2027-01-05",
    "hora": "17h00",
@@ -264,6 +263,30 @@
    "validado": false
   },
   {
+   "id_ar": 49068,
+   "data": "2027-01-06",
+   "hora": "10h00",
+   "tema": "Comissão de Infraestruturas, Mobilidade e Habitação",
+   "orgao": "Comissão de Infraestruturas, Mobilidade e Habitação",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 76",
+   "resumo": "Audições no âmbito da apreciação na especialidade da Proposta de Lei n.º 103/XVII/1.ª (GOV) - «Autoriza o Governo a alterar o Novo Regime do Arrendamento Urbano, aprovado pela Lei n.º 6/2006, de 27 de fevereiro, o Código Civil, o Código de Processo Civil, o Decreto-Lei n.º 157/2006, de 8 de agosto, ",
+   "ordemTrabalhos": "Audições no âmbito da apreciação na especialidade da Proposta de Lei n.º 103/XVII/1.ª (GOV) - «Autoriza o Governo a alterar o Novo Regime do Arrendamento Urbano, aprovado pela Lei n.º 6/2006, de 27 de fevereiro, o Código Civil, o Código de Processo Civil, o Decreto-Lei n.º 157/2006, de 8 de agosto, que aprova o regime jurídico das obras em prédios arrendados, e legislação conexa»\n 10h00 – Rede Nacional de Estudos sobre Habitação (Rede H)\n 11h00 – Associação Portuguesa de Promotores e Investidores Imobiliários (APPII)\n 12h00 – Plataforma Casa para viver",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.aspx",
+   "uo": [
+    "DAPL"
+   ],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "«proposta de lei» (DAPL)",
+    "comissão acompanhada pela área (iniciativas legislativas de habitação trabalhadas pela área) → Imediato"
+   ],
+   "validado": false
+  },
+  {
    "id_ar": 49031,
    "data": "2027-01-06",
    "hora": "10h30",
@@ -317,11 +340,16 @@
    ],
    "tipoLabel": "Comissões Parlamentares · Reunião n.º 59",
    "resumo": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 74, de 16 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores\n Apreciação e votação do relatório f",
-   "ordemTrabalhos": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 74, de 16 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores\n Apreciação e votação do relatório final da Petição n.º 194/XVII/1.ª - Parar o Hotel no Quartel da Graça – Relator: Deputado Filipe Melo (CH);\n Outros assuntos.",
+   "ordemTrabalhos": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 74, de 16 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores\n Apreciação e votação do relatório final da Petição n.º 194/XVII/1.ª - Parar o Hotel no Quartel da Graça – Relator: Deputado Filipe Melo (CH);\n Apreciação e votação do requerimento apresentado pelo Grupo Parlamentar do PS, para audição do Ministro da Economia e da Coesão Territorial e do Dr. Pedro Dominguinhos «sobre a extinção da Comissão Nacional de Acompanhamento e o escrutínio da execução do PRR»;\n Outros assuntos.",
    "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx",
-   "uo": [],
+   "uo": [
+    "DACDP",
+    "UPE"
+   ],
    "pertinencia": "Imediato",
    "criterio": [
+    "«prr» (DACDP)",
+    "«prr» (UPE)",
     "comissão da área de cliente com pedidos à UPE (Secretário de Estado da Economia; Secretário de Estado do Turismo, Comércio e Serviços) → Imediato"
    ],
    "validado": false
@@ -424,6 +452,29 @@
    "validado": false
   },
   {
+   "id_ar": 49067,
+   "data": "2027-01-06",
+   "hora": "18h00",
+   "tema": "Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026",
+   "orgao": "Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 4",
+   "resumo": "Após Plenário\nParte I \n1. Audição, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, da Professora Rosário Alves, na qualidade de Diretora do Agrupamento de Escolas de Benfica.\n Parte II \n2. Designação de relator, nos termos do artigo 10.º do Regime Jurídico dos Inquéritos Pa",
+   "ordemTrabalhos": "Após Plenário\nParte I \n1. Audição, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, da Professora Rosário Alves, na qualidade de Diretora do Agrupamento de Escolas de Benfica.\n Parte II \n2. Designação de relator, nos termos do artigo 10.º do Regime Jurídico dos Inquéritos Parlamentares.\n3. Outros Assuntos.",
+   "ligacao": "",
+   "uo": [
+    "DACDP"
+   ],
+   "pertinencia": "Vigilância",
+   "criterio": [
+    "«comissão parlamentar de inquérito» → Vigilância"
+   ],
+   "validado": false
+  },
+  {
    "id_ar": 49051,
    "data": "2027-01-06",
    "hora": "10h30",
@@ -457,6 +508,48 @@
    "tipoLabel": "Assistências ao Plenário",
    "resumo": "15h00 - 16h15 - Um grupo de 128 alunos e professores do Colégio Valsassina - Lisboa\n15h00 - 16h15 - Um grupo de 22 alunos e professores da Escola Secundária Seomara da Costa Primo - Amadora\n15h00 - 16h15 - Um grupo de 28 alunos e professores da Escola Básica EB2,3 Delfim Santos - Lisboa",
    "ordemTrabalhos": "15h00 - 16h15 - Um grupo de 128 alunos e professores do Colégio Valsassina - Lisboa\n15h00 - 16h15 - Um grupo de 22 alunos e professores da Escola Secundária Seomara da Costa Primo - Amadora\n15h00 - 16h15 - Um grupo de 28 alunos e professores da Escola Básica EB2,3 Delfim Santos - Lisboa",
+   "ligacao": "",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49069,
+   "data": "2027-01-07",
+   "hora": "14h00",
+   "tema": "Comissão de Infraestruturas, Mobilidade e Habitação",
+   "orgao": "Comissão de Infraestruturas, Mobilidade e Habitação",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 7",
+   "resumo": "Audição de peticionários, relativo à Petição n.º 69/XVII/1.ª - «Petição pela Fiscalização da Acessibilidade nos Transportes Públicos» - a confirmar",
+   "ordemTrabalhos": "Audição de peticionários, relativo à Petição n.º 69/XVII/1.ª - «Petição pela Fiscalização da Acessibilidade nos Transportes Públicos» - a confirmar",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.aspx",
+   "uo": [],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "comissão acompanhada pela área (iniciativas legislativas de habitação trabalhadas pela área) → Imediato"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49071,
+   "data": "2027-01-07",
+   "hora": "14h00",
+   "tema": "Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR)",
+   "orgao": "Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR)",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 20",
+   "resumo": "Audição do Estrutura de Missão – Reconstrução da Região Centro do País, no âmbito do programa de Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR)\n Delegação:                                                           ",
+   "ordemTrabalhos": "Audição do Estrutura de Missão – Reconstrução da Região Centro do País, no âmbito do programa de Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR)\n Delegação:                                                                               \n Paulo Fernandes - Coordenador\n Ricardo Gonçalves - Assessor",
    "ligacao": "",
    "uo": [],
    "pertinencia": "Registo",

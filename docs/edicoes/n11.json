@@ -41,7 +41,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -78,7 +78,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -112,7 +112,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -151,7 +151,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "2026-12-03 11:48",
     "ultimas": [
@@ -228,7 +228,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "2026-11-22 12:04",
     "ultimas": [
@@ -317,14 +317,20 @@
    ],
    "varrimento": "2027-01-05-49065-comiss-o-da-reforma-do-estado-e-poder-local",
    "cobertura": {
-    "n": 945,
-    "n7": 45,
-    "n7ant": 83,
+    "n": 926,
+    "n7": 26,
+    "n7ant": 75,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
-    "ultima": "2026-12-29 18:39",
+    "ultima": "2026-12-30 13:58",
     "ultimas": [
+     {
+      "data": "2026-12-30",
+      "fonte": "Jornal Económico",
+      "titulo": "Governo dos Açores disponibiliza 3,5 milhões para construção de casa própria",
+      "url": "https://jornaleconomico.sapo.pt/noticias/governo-dos-acores-disponibiliza-35-milhoes-para-construcao-de-casa-propria/"
+     },
      {
       "data": "2026-12-29",
       "fonte": "Observador",
@@ -335,16 +341,16 @@
       "data": "2026-12-29",
       "fonte": "SIC Notícias",
       "titulo": "Processo Vórtex: PS suspende Miguel Reis e PSD mantém silêncio sobre Pinto Moreira",
-      "url": "https://sicnoticias.pt/pais/2026-12-29-video-processo-vortex-ps-suspende-miguel-reis-e-psd-mantem-silencio-sobre-pinto-moreira-69c25d26"
-     },
-     {
-      "data": "2026-12-29",
-      "fonte": "JM Madeira",
-      "titulo": "PSD-Madeira saúda os 40 anos do Núcleo Regional da Liga Portuguesa Contra o Cancro",
-      "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30012174/psd-madeira-sauda-os-40-anos-do-nucleo-regional-da-liga-portuguesa-contra-o-cancro.html"
+      "url": "https://sicnoticias.pt/pais/2026-12-29-video-processo-vortex-ps-suspende-miguel-reis-e-psd-mantem-silencio-sobre-pinto-moreira-69c25d26?utm_source=sicnot&utm_medium=content&utm_campaign=WEB&utm_content=/pais/2026-12-29-video-processo-vortex-ps-suspende-miguel-reis-e-psd-mantem-silencio-sobre-pinto-moreira-69c25d26"
      }
     ],
     "todas": [
+     [
+      "2026-12-30 13:58",
+      "Jornal Económico",
+      "Governo dos Açores disponibiliza 3,5 milhões para construção de casa própria",
+      "https://jornaleconomico.sapo.pt/noticias/governo-dos-acores-disponibiliza-35-milhoes-para-construcao-de-casa-propria/"
+     ],
      [
       "2026-12-29 18:39",
       "Observador",
@@ -355,7 +361,7 @@
       "2026-12-29 15:19",
       "SIC Notícias",
       "Processo Vórtex: PS suspende Miguel Reis e PSD mantém silêncio sobre Pinto Moreira",
-      "https://sicnoticias.pt/pais/2026-12-29-video-processo-vortex-ps-suspende-miguel-reis-e-psd-mantem-silencio-sobre-pinto-moreira-69c25d26"
+      "https://sicnoticias.pt/pais/2026-12-29-video-processo-vortex-ps-suspende-miguel-reis-e-psd-mantem-silencio-sobre-pinto-moreira-69c25d26?utm_source=sicnot&utm_medium=content&utm_campaign=WEB&utm_content=/pais/2026-12-29-video-processo-vortex-ps-suspende-miguel-reis-e-psd-mantem-silencio-sobre-pinto-moreira-69c25d26"
      ],
      [
       "2026-12-29 15:05",
@@ -368,6 +374,18 @@
       "Observador",
       "Vórtex. PS suspende militância de Miguel Reis",
       "https://observador.pt/liveblogs/vortex-ps-suspende-militancia-de-ex-autarca-de-espinho-miguel-reis-psd-em-silencio-sobre-pinto-moreira/"
+     ],
+     [
+      "2026-12-29 07:00",
+      "Sábado",
+      "Escritório de Pedro Santana Lopes recebe avenças de autarquia PSD",
+      "https://www.sabado.pt/portugal/detalhe/escritorio-de-pedro-santana-lopes-recebe-avencas-de-autarquia-psd"
+     ],
+     [
+      "2026-12-29 06:33",
+      "Público",
+      "Operação Vórtex : Miguel Reis suspenso do PS, PSD mantém silêncio sobre Pinto Moreira",
+      "https://www.publico.pt/2026/12/29/politica/noticia/operacao-vortex-miguel-reis-suspenso-ps-psd-mantem-silencio-pinto-moreira-2199507"
      ],
      [
       "2026-12-28 20:48",
@@ -2726,24 +2744,6 @@
       "JM Madeira",
       "Francisco Gomes acusa PS e PSD de \"destruírem a habitação\"",
       "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010331/francisco-gomes-acusa-ps-e-psd-de-destruirem-a-habitacao.html"
-     ],
-     [
-      "2026-11-28 13:02",
-      "JM Madeira",
-      "Mobilidade Aérea: JPP vai confrontar primeiro-ministro após chumbo do PSD/CDS e abstenção do PS",
-      "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010325/mobilidade-aerea-jpp-vai-confrontar-primeiro-ministro-apos-chumbo-do-psd-cds-e-abstencao-do-ps.html"
-     ],
-     [
-      "2026-11-28 12:32",
-      "Observador",
-      "Eleições Espanha. \"Viragem à direita dará mais estabilidade\"",
-      "https://observador.pt/programas/explicador/eleicoes-espanha-viragem-a-direita-dara-mais-estabilidade/"
-     ],
-     [
-      "2026-11-28 09:54",
-      "Diário de Notícias da Madeira",
-      "Francisco Gomes acusa PSD e PS de serem responsáveis pela crise habitacional e critica Montenegro por copiar propostas do CHEGA",
-      "https://www.dnoticias.pt/2026/11/28/514591-francisco-gomes-acusa-psd-e-ps-de-serem-responsaveis-pela-crise-habitacional-e-critica-montenegro-por-copiar-propostas-do-chega/"
      ]
     ]
    }
@@ -2775,12 +2775,13 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.aspx"
     }
    ],
+   "varrimento": "2027-01-05-49066-comiss-o-de-agricultura-e-pescas",
    "cobertura": {
     "n": 7,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "2026-12-07 11:03",
     "ultimas": [
@@ -2847,8 +2848,155 @@
       "https://jornaleconomico.sapo.pt/noticias/confagri-defende-alargamento-de-apoios-ao-combustivel-a-organizacoes-de-produtores-para-a-sanidade-animal/"
      ]
     ]
-   },
-   "varrimento": "2027-01-05-49066-comiss-o-de-agricultura-e-pescas"
+   }
+  },
+  {
+   "tema": "Comissão de Cultura, Comunicação, Juventude e Desporto",
+   "data": "2027-01-05",
+   "hora": "15h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Cultura, Comunicação, Juventude e Desporto · Reunião n.º 62",
+   "resumo": "Informações:\n .\n Apreciação e votação da ata da reunião de 15 de dezembro de 2026.\n Fixação da redação final do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalís",
+   "ordemTrabalhos": "Informações:\n .\n Apreciação e votação da ata da reunião de 15 de dezembro de 2026.\n Fixação da redação final do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalísticos.\n Fixação da redação final do Projeto de resolução n.º 1250/XVII (2.ª) (PS) - Pela defesa, valorização e sustentabilidade do serviço público de rádio e de televisão.\n Fixação da redação final dos projetos de resolução n.º 1209/XVII (1.ª) (CH) e  n.º 1267/XVII (2.ª) (PSD) - Recomenda ao Governo a reestruturação da RTP e o reforço da transparência e do escrutínio da sua gestão, incluindo uma auditoria externa e independente.\n Apreciação da nota de admissibilidade da petição n.º 290/XVII (2.ª) - Pela não transmissão obrigatória de touradas na RTP:\n Deputado Relator: (PSD)\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia da República, do Projeto de resolução n.º 1377/XVII (2.ª) (CH) - Recomenda ao Governo que promova a preparação de uma candidatura da arte-xávega a Património Cultural Imaterial da Humanidade: \n Discussão conjunta, nos termos do artigo 128.º do Regimento da Assembleia da República:\n Projeto de resolução n.º 1378/XVII (2.ª) (CH) - Recomenda ao Governo que promova, em cooperação com a Região Autónoma da Madeira, a inscrição dos saberes e práticas tradicionais da pesca do peixe-espada-preto no Inventário Nacional do Património Cultural Imaterial:\n Projeto de resolução n.º 1411/XVII (2.ª) (PCP) - Inscrição dos saberes e práticas tradicionais da pesca do peixe-espada-preto no Inventário Nacional do Património Cultural Imaterial\n Apreciação e votação do relatório do Programa de Trabalho da Comissão para 2027 — Pela defesa mútua – Comunicação da Comissão ao Parlamento Europeu, ao Conselho, ao Comité Económico e Social Europeu e ao Comité das Regiões - ( COM(2026) 710 :\n Deputado Relator: Ricardo Aires (PSD)\n Votação do texto de fusão:\n Projeto de voto n.º 867/XVII (2.ª) (PS) - De pesar pelo falecimento de Gil Nave\n Projeto de voto n.º 873/XVII (2.ª) (PCP) - De pesar pelo falecimento de Gil Salgueiro Nave\n Outros assuntos.",
+   "orgao": "Comissão de Cultura, Comunicação, Juventude e Desporto",
+   "id_ar": 49070,
+   "chave": "ar-49070",
+   "dataLabel": "terça, 5 jan",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "DCIRI",
+    "UPE"
+   ],
+   "pertinencia": "Registo",
+   "criterio": [
+    "«rtp» (UPE)",
+    "«cooperação» (DCIRI)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/12CCCJD/Paginas/default.aspx"
+    }
+   ],
+   "cobertura": {
+    "n": 14,
+    "n7": 1,
+    "n7ant": 1,
+    "dias": 60,
+    "ref": "2026-12-30",
+    "metodo": "palavras",
+    "ultima": "2026-12-30 04:47",
+    "ultimas": [
+     {
+      "data": "2026-12-30",
+      "fonte": "Executive Digest",
+      "titulo": "Estratégia Nacional de Combate à Pobreza",
+      "url": "https://executivedigest.sapo.pt/tag/estrategia-nacional-de-combate-a-pobreza/"
+     },
+     {
+      "data": "2026-12-21",
+      "fonte": "RTP Notícias",
+      "titulo": "Governo aprova plano de ação até 2030 com 115 medidas para combater a pobreza",
+      "url": "https://www.rtp.pt/noticias/economia/governo-aprova-plano-de-acao-ate-2030-com-115-medidas-para-combater-a-pobreza_n1787158"
+     },
+     {
+      "data": "2026-12-16",
+      "fonte": "Observador",
+      "titulo": "Governo aprova estratégia nacional de cibersegurança",
+      "url": "https://observador.pt/2026/12/16/governo-aprova-estrategia-nacional-de-ciberseguranca-para-os-proximos-quatro-anos/"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-30 04:47",
+      "Executive Digest",
+      "Estratégia Nacional de Combate à Pobreza",
+      "https://executivedigest.sapo.pt/tag/estrategia-nacional-de-combate-a-pobreza/"
+     ],
+     [
+      "2026-12-21 22:23",
+      "RTP Notícias",
+      "Governo aprova plano de ação até 2030 com 115 medidas para combater a pobreza",
+      "https://www.rtp.pt/noticias/economia/governo-aprova-plano-de-acao-ate-2030-com-115-medidas-para-combater-a-pobreza_n1787158"
+     ],
+     [
+      "2026-12-16 18:31",
+      "Observador",
+      "Governo aprova estratégia nacional de cibersegurança",
+      "https://observador.pt/2026/12/16/governo-aprova-estrategia-nacional-de-ciberseguranca-para-os-proximos-quatro-anos/"
+     ],
+     [
+      "2026-12-16 17:33",
+      "RTP Notícias",
+      "Conselho de Ministros. Governo aprova estratégia nacional de cibersegurança dos próximos quatro anos",
+      "https://www.rtp.pt/noticias/economia/conselho-de-ministros-governo-aprova-estrategia-nacional-de-ciberseguranca-dos-proximos-quatro-anos_n1785938"
+     ],
+     [
+      "2026-12-14 11:59",
+      "Jornal Económico",
+      "OE segue para Belém sem erros e contradições",
+      "https://jornaleconomico.sapo.pt/noticias/oe-segue-para-belem-sem-erros-e-contradicoes-2/"
+     ],
+     [
+      "2026-12-10 19:46",
+      "ECO",
+      "Impasse desbloqueado. Chega recua e aprova redação final do OE2027",
+      "https://eco.sapo.pt/2026/12/10/parlamento-aprova-redacao-final-do-oe2027/"
+     ],
+     [
+      "2026-12-10 12:13",
+      "Diário de Notícias",
+      "OE2027. Chega exige declaração anexa ao decreto para vincular Governo ao IVA zero em troca da aprovação da redação final",
+      "https://www.dn.pt/pol%C3%ADtica/chega-exige-declarao-anexa-ao-decreto-para-vincular-governo-ao-iva-zero"
+     ],
+     [
+      "2026-12-09 05:19",
+      "Observador",
+      "5h. Prevista para hoje fixação da redação final do OE 2027",
+      "https://observador.pt/programas/noticiario/as-noticias-das-5h-1589/"
+     ],
+     [
+      "2026-12-08 13:48",
+      "Jornal Económico",
+      "OE2027: Redação final fixada 4.ª feira mas ainda é incerta data de saída do decreto para Belém",
+      "https://jornaleconomico.sapo.pt/noticias/oe2027-redacao-final-fixada-4-a-feira-mas-ainda-e-incerta-data-de-saida-do-decreto-para-belem/"
+     ],
+     [
+      "2026-12-03 21:11",
+      "RTP Notícias",
+      "Brasil mobiliza 11 países em operação contra pirataria digital e bloqueia 2,7 mil sítios web",
+      "https://www.rtp.pt/noticias/mundo/brasil-mobiliza-11-paises-em-operacao-contra-pirataria-digital-e-bloqueia-2-7-mil-sitios-web_n1783199"
+     ],
+     [
+      "2026-11-30 21:30",
+      "SIC Notícias",
+      "Chega pode bloquear aprovação do OE 2027 através da redação final? A SIC Verifica",
+      "https://sicnoticias.pt/sicverifica/2026-11-30-video-chega-pode-bloquear-aprovacao-do-oe-2027-atraves-da-redacao-final--84eba922?utm_source=sicnot&utm_medium=category&utm_campaign=WEB&utm_content=/sicverifica/2026-11-30-video-chega-pode-bloquear-aprovacao-do-oe-2027-atraves-da-redacao-final--84eba922"
+     ],
+     [
+      "2026-11-26 11:36",
+      "Observador",
+      "Especialistas defendem estratégia de prevenção do bullying",
+      "https://observador.pt/2026/11/26/especialistas-defendem-estrategia-nacional-de-prevencao-e-combate-ao-bullying/"
+     ],
+     [
+      "2026-11-12 14:48",
+      "Jornal Económico",
+      "Banco de Portugal define estratégia para os pagamentos de retalho até 2030 com foco na segurança e inovação",
+      "https://jornaleconomico.sapo.pt/noticias/banco-de-portugal-define-estrategia-para-os-pagamentos-de-retalho-ate-2030-com-foco-na-seguranca-e-inovacao/"
+     ],
+     [
+      "2026-11-06 17:35",
+      "Açoriano Oriental",
+      "Estratégia Nacional de Segurança Rodoviária quer combater condução com álcool e droga",
+      "https://www.acorianooriental.pt/noticia/estrategia-nacional-de-seguranca-rodoviaria-quer-combater-conducao-com-alcool-e-droga-381831"
+     ]
+    ]
+   }
   },
   {
    "tema": "Audição dos peticionários da Petição n.º 237/XVII/2.ª - «Pela transparência, equidade e justiça no processo…",
@@ -2882,7 +3030,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -2921,11 +3069,11 @@
     }
    ],
    "cobertura": {
-    "n": 135,
-    "n7": 4,
-    "n7ant": 8,
+    "n": 132,
+    "n7": 3,
+    "n7ant": 6,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "2026-12-29 09:23",
     "ultimas": [
@@ -3740,24 +3888,6 @@
       "Healthnews",
       "Governo autoriza 4,56 milhões para projeto de ampliação do Hospital de Beja",
       "https://healthnews.pt/2026/10/31/governo-autoriza-456-milhoes-para-projeto-de-ampliacao-do-hospital-de-beja/#utm_source=rss&utm_medium=rss&utm_campaign=governo-autoriza-456-milhoes-para-projeto-de-ampliacao-do-hospital-de-beja"
-     ],
-     [
-      "2026-10-30 11:37",
-      "Healthnews",
-      "Articulação público/privado: quando o doente é o mesmo dos dois lados da rua",
-      "https://healthnews.pt/2026/10/30/articulacao-publico-privado-quando-o-doente-e-o-mesmo-dos-dois-lados-da-rua/#utm_source=rss&utm_medium=rss&utm_campaign=articulacao-publico-privado-quando-o-doente-e-o-mesmo-dos-dois-lados-da-rua"
-     ],
-     [
-      "2026-10-30 08:37",
-      "Healthnews",
-      "ULS Braga realiza 100 implantes de válvula aórtica por cateter",
-      "https://healthnews.pt/2026/10/30/uls-braga-realiza-100-implantes-de-valvula-aortica-por-cateter/#utm_source=rss&utm_medium=rss&utm_campaign=uls-braga-realiza-100-implantes-de-valvula-aortica-por-cateter"
-     ],
-     [
-      "2026-10-30 06:41",
-      "Healthnews",
-      "5. Previsibilidade, financiamento e pessoas: o que deve estar no Pacto para a Saúde",
-      "https://healthnews.pt/2026/10/30/5-previsibilidade-financiamento-e-pessoas-o-que-deve-estar-no-pacto-para-a-saude/#utm_source=rss&utm_medium=rss&utm_campaign=5-previsibilidade-financiamento-e-pessoas-o-que-deve-estar-no-pacto-para-a-saude"
      ]
     ]
    }
@@ -3801,7 +3931,7 @@
     "n7": 1,
     "n7ant": 2,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "2026-12-24 08:56",
     "ultimas": [
@@ -3883,6 +4013,111 @@
    }
   },
   {
+   "tema": "Comissão de Infraestruturas, Mobilidade e Habitação",
+   "data": "2027-01-06",
+   "hora": "10h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Infraestruturas, Mobilidade e Habitação · Reunião n.º 76",
+   "resumo": "Audições no âmbito da apreciação na especialidade da Proposta de Lei n.º 103/XVII/1.ª (GOV) - «Autoriza o Governo a alterar o Novo Regime do Arrendamento Urbano, aprovado pela Lei n.º 6/2006, de 27 de fevereiro, o Código Civil, o Código de Processo Civil, o Decreto-Lei n.º 157/2006, de 8 de agosto, ",
+   "ordemTrabalhos": "Audições no âmbito da apreciação na especialidade da Proposta de Lei n.º 103/XVII/1.ª (GOV) - «Autoriza o Governo a alterar o Novo Regime do Arrendamento Urbano, aprovado pela Lei n.º 6/2006, de 27 de fevereiro, o Código Civil, o Código de Processo Civil, o Decreto-Lei n.º 157/2006, de 8 de agosto, que aprova o regime jurídico das obras em prédios arrendados, e legislação conexa»\n 10h00 – Rede Nacional de Estudos sobre Habitação (Rede H)\n 11h00 – Associação Portuguesa de Promotores e Investidores Imobiliários (APPII)\n 12h00 – Plataforma Casa para viver",
+   "orgao": "Comissão de Infraestruturas, Mobilidade e Habitação",
+   "id_ar": 49068,
+   "chave": "ar-49068",
+   "dataLabel": "quarta, 6 jan",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "DAPL"
+   ],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "«proposta de lei» (DAPL)",
+    "comissão acompanhada pela área (iniciativas legislativas de habitação trabalhadas pela área) → Imediato"
+   ],
+   "periodo": "Manhã",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.aspx"
+    }
+   ],
+   "cobertura": {
+    "n": 7,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-30",
+    "metodo": "palavras",
+    "ultima": "2026-12-16 16:00",
+    "ultimas": [
+     {
+      "data": "2026-12-16",
+      "fonte": "Notícias ao Minuto",
+      "titulo": "Novo regime de arrendamento acessível conta com 6.000 inscrições",
+      "url": "https://www.noticiasaominuto.com/economia/3100719/novo-regime-de-arrendamento-acessivel-conta-com-6000-inscricoes-ministro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     },
+     {
+      "data": "2026-12-11",
+      "fonte": "Jornal Económico",
+      "titulo": "Plataforma Casa para Viver espera que manifestações de sábado passem “sinal claro ao poder político” da emergência nacional que país vive",
+      "url": "https://jornaleconomico.sapo.pt/noticias/plataforma-casa-para-viver-espera-que-manifestacoes-de-sabado-passem-sinal-claro-ao-poder-politico-da-emergencia-nacional-que-pais-vive/"
+     },
+     {
+      "data": "2026-11-24",
+      "fonte": "ECO",
+      "titulo": "Um terço dos senhorios inquiridos pela ALP admite retirar imóveis do arrendamento",
+      "url": "https://eco.sapo.pt/2026/11/24/um-terco-dos-senhorios-inquiridos-pela-alp-admite-retirar-imoveis-do-arrendamento/"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-16 16:00",
+      "Notícias ao Minuto",
+      "Novo regime de arrendamento acessível conta com 6.000 inscrições",
+      "https://www.noticiasaominuto.com/economia/3100719/novo-regime-de-arrendamento-acessivel-conta-com-6000-inscricoes-ministro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-12-11 15:05",
+      "Jornal Económico",
+      "Plataforma Casa para Viver espera que manifestações de sábado passem “sinal claro ao poder político” da emergência nacional que país vive",
+      "https://jornaleconomico.sapo.pt/noticias/plataforma-casa-para-viver-espera-que-manifestacoes-de-sabado-passem-sinal-claro-ao-poder-politico-da-emergencia-nacional-que-pais-vive/"
+     ],
+     [
+      "2026-11-24 18:22",
+      "ECO",
+      "Um terço dos senhorios inquiridos pela ALP admite retirar imóveis do arrendamento",
+      "https://eco.sapo.pt/2026/11/24/um-terco-dos-senhorios-inquiridos-pela-alp-admite-retirar-imoveis-do-arrendamento/"
+     ],
+     [
+      "2026-11-06 11:09",
+      "JM Madeira",
+      "Conselho de Ministros autoriza Governo a estabelecer novo regime para a Zona Franca da Madeira",
+      "https://www.jm-madeira.pt/not%C3%ADcias/economia/30008694/conselho-de-ministros-autoriza-governo-a-estabelecer-novo-regime-para-a-zona-franca-da-madeira.html"
+     ],
+     [
+      "2026-11-05 19:05",
+      "Diário de Notícias da Madeira",
+      "Conselho de Ministros autoriza Governo a estabelecer novo regime para a Zona Franca",
+      "https://www.dnoticias.pt/2026/11/5/511798-conselho-de-ministros-autoriza-governo-a-estabelecer-novo-regime-para-a-zona-franca/"
+     ],
+     [
+      "2026-11-03 15:14",
+      "ECO",
+      "Arrendamento: alguém acredita que é desta?",
+      "https://eco.sapo.pt/opiniao/arrendamento-alguem-acredita-que-e-desta/"
+     ],
+     [
+      "2026-11-02 17:19",
+      "Açoriano Oriental",
+      "Jovens principais beneficiários de habitações atribuídas com opção de compra",
+      "https://www.acorianooriental.pt/noticia/jovens-principais-beneficiarios-de-habitacoes-atribuidas-com-opcao-de-compra-381689"
+     ]
+    ]
+   },
+   "varrimento": "2027-01-06-49068-comiss-o-de-infraestruturas-mobilidade-e-ha"
+  },
+  {
    "tema": "Conferência de Líderes",
    "data": "2027-01-06",
    "hora": "10h30",
@@ -3907,9 +4142,9 @@
    "cobertura": {
     "n": 25,
     "n7": 0,
-    "n7ant": 4,
+    "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "2026-12-16 23:04",
     "ultimas": [
@@ -4113,7 +4348,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -4152,7 +4387,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "2026-12-21 01:06",
     "ultimas": [
@@ -4306,7 +4541,7 @@
    "interveniente": "",
    "tipoLabel": "Comissão de Economia e Coesão Territorial · Reunião n.º 59",
    "resumo": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 74, de 16 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores\n Apreciação e votação do relatório f",
-   "ordemTrabalhos": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 74, de 16 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores\n Apreciação e votação do relatório final da Petição n.º 194/XVII/1.ª - Parar o Hotel no Quartel da Graça – Relator: Deputado Filipe Melo (CH);\n Outros assuntos.",
+   "ordemTrabalhos": "Informações gerais;\n Apreciação e votação da ata da reunião n. o 74, de 16 de dezembro;\n Anúncio e distribuição de iniciativas: nomeação de relatores e deliberação sobre consultas a promover\n Anúncio e distribuição de iniciativas europeias e nomeação de relatores\n Apreciação e votação do relatório final da Petição n.º 194/XVII/1.ª - Parar o Hotel no Quartel da Graça – Relator: Deputado Filipe Melo (CH);\n Apreciação e votação do requerimento apresentado pelo Grupo Parlamentar do PS, para audição do Ministro da Economia e da Coesão Territorial e do Dr. Pedro Dominguinhos «sobre a extinção da Comissão Nacional de Acompanhamento e o escrutínio da execução do PRR»;\n Outros assuntos.",
    "orgao": "Comissão de Economia e Coesão Territorial",
    "id_ar": 49058,
    "chave": "ar-49058",
@@ -4314,9 +4549,14 @@
    "tipo": [
     "Comissões Parlamentares"
    ],
-   "uo": [],
+   "uo": [
+    "DACDP",
+    "UPE"
+   ],
    "pertinencia": "Imediato",
    "criterio": [
+    "«prr» (DACDP)",
+    "«prr» (UPE)",
     "comissão da área de cliente com pedidos à UPE (Secretário de Estado da Economia; Secretário de Estado do Turismo, Comércio e Serviços) → Imediato"
    ],
    "periodo": "Manhã",
@@ -4332,7 +4572,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -4375,7 +4615,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -4414,7 +4654,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -4460,11 +4700,11 @@
     "Proposta de Lei n.º 110/XVII"
    ],
    "cobertura": {
-    "n": 202,
-    "n7": 6,
-    "n7ant": 7,
+    "n": 197,
+    "n7": 1,
+    "n7ant": 11,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "expressoes",
     "ultima": "2026-12-27 00:06",
     "ultimas": [
@@ -4523,12 +4763,6 @@
       "RTP Notícias",
       "Seguro promulga OE2027 mas requer fiscalização sucessiva de algumas normas no TC",
       "https://www.rtp.pt/noticias/politica/seguro-promulga-oe2027-mas-requer-fiscalizacao-sucessiva-de-algumas-normas-no-tc_n1787472"
-     ],
-     [
-      "2026-12-22 23:05",
-      "Observador",
-      "OE 2027: envelhecer continua a ser um risco de pobreza",
-      "https://observador.pt/opiniao/orcamento-de-2027-envelhecer-continua-a-ser-um-risco-de-pobreza/"
      ],
      [
       "2026-12-22 12:16",
@@ -5675,30 +5909,6 @@
       "Agroportal",
       "Orçamento do Estado 2027 fica aquém em áreas como a proteção da floresta, a adaptação climática e a fiscalidade verde",
       "https://www.agroportal.pt/orcamento-do-estado-2027-fica-aquem-em-areas-como-a-protecao-da-floresta-a-adaptacao-climatica-e-a-fiscalidade-verde/"
-     ],
-     [
-      "2026-10-30 23:09",
-      "Jornal Económico",
-      "OE2027: Ministra atribui saldo negativo de 2.679 milhões do SNS a necessidades de financiamento",
-      "https://jornaleconomico.sapo.pt/noticias/oe2027-ministra-atribui-saldo-negativo-de-2-679-milhoes-do-sns-a-necessidades-de-financiamento/"
-     ],
-     [
-      "2026-10-30 19:58",
-      "ECO",
-      "PSD entregou proposta de alteração ao OE2027 para travar cortes nas transferências para as freguesia",
-      "https://eco.sapo.pt/2026/10/30/psd-entregou-proposta-de-alteracao-ao-oe2027-para-travar-cortes-nas-transferencias-para-as-freguesia/"
-     ],
-     [
-      "2026-10-30 19:12",
-      "RTP Notícias",
-      "OE 2027: Açores exigem mais verbas para voos interilhas",
-      "https://acores.rtp.pt/economia/oe-2027-acores-exigem-mais-verbas-para-voos-interilhas/"
-     ],
-     [
-      "2026-10-30 07:14",
-      "RTP Notícias",
-      "Situação de freguesias com corte no financiamento deve ficar corrigida na especialidade",
-      "https://www.rtp.pt/noticias/politica/situacao-de-freguesias-com-corte-no-financiamento-deve-ficar-corrigida-na-especialidade_n1775502"
      ]
     ]
    }
@@ -5730,7 +5940,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5767,11 +5977,127 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
     "todas": []
+   }
+  },
+  {
+   "tema": "Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026",
+   "data": "2027-01-06",
+   "hora": "18h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 · Reunião n.º 4",
+   "resumo": "Após Plenário\nParte I \n1. Audição, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, da Professora Rosário Alves, na qualidade de Diretora do Agrupamento de Escolas de Benfica.\n Parte II \n2. Designação de relator, nos termos do artigo 10.º do Regime Jurídico dos Inquéritos Pa",
+   "ordemTrabalhos": "Após Plenário\nParte I \n1. Audição, ao abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares, da Professora Rosário Alves, na qualidade de Diretora do Agrupamento de Escolas de Benfica.\n Parte II \n2. Designação de relator, nos termos do artigo 10.º do Regime Jurídico dos Inquéritos Parlamentares.\n3. Outros Assuntos.",
+   "orgao": "Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026",
+   "id_ar": 49067,
+   "chave": "ar-49067",
+   "dataLabel": "quarta, 6 jan",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [
+    "DACDP"
+   ],
+   "pertinencia": "Vigilância",
+   "criterio": [
+    "«comissão parlamentar de inquérito» → Vigilância"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "cobertura": {
+    "n": 10,
+    "n7": 2,
+    "n7ant": 2,
+    "dias": 60,
+    "ref": "2026-12-30",
+    "metodo": "palavras",
+    "ultima": "2026-12-28 09:00",
+    "ultimas": [
+     {
+      "data": "2026-12-28",
+      "fonte": "SIC Notícias",
+      "titulo": "Classificação digital dos exames nacionais: um início marcado por falhas, prazos adiados e pautas sem notas",
+      "url": "https://sicnoticias.pt/especiais/o-ano-em-revista/2026-12-28-classificacao-digital-dos-exames-nacionais-um-inicio-marcado-por-falhas-prazos-adiados-e-pautas-sem-notas-0883b270"
+     },
+     {
+      "data": "2026-12-27",
+      "fonte": "CNN Portugal",
+      "titulo": "Balanço do ano. Classificação digital dos exames estreou-se com falhas, prazos adiados e pautas sem notas",
+      "url": "https://cnnportugal.iol.pt/classificacao-digital/exames-nacionais/balanco-do-ano-classificacao-digital-dos-exames-estreou-se-com-falhas-prazos-adiados-e-pautas-sem-notas/20271227/6b218a0c0cf294b9345ee03a"
+     },
+     {
+      "data": "2026-12-17",
+      "fonte": "Público",
+      "titulo": "Conselho Nacional de Educação propõe que seja feito “um ensaio geral nacional” da classificação digital dos exames",
+      "url": "https://www.publico.pt/2026/12/17/sociedade/noticia/conselho-nacional-educacao-propoe-ensaio-geral-nacional-classificacao-digital-exames-2198638"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-28 09:00",
+      "SIC Notícias",
+      "Classificação digital dos exames nacionais: um início marcado por falhas, prazos adiados e pautas sem notas",
+      "https://sicnoticias.pt/especiais/o-ano-em-revista/2026-12-28-classificacao-digital-dos-exames-nacionais-um-inicio-marcado-por-falhas-prazos-adiados-e-pautas-sem-notas-0883b270"
+     ],
+     [
+      "2026-12-27 16:00",
+      "CNN Portugal",
+      "Balanço do ano. Classificação digital dos exames estreou-se com falhas, prazos adiados e pautas sem notas",
+      "https://cnnportugal.iol.pt/classificacao-digital/exames-nacionais/balanco-do-ano-classificacao-digital-dos-exames-estreou-se-com-falhas-prazos-adiados-e-pautas-sem-notas/20271227/6b218a0c0cf294b9345ee03a"
+     ],
+     [
+      "2026-12-17 13:15",
+      "Público",
+      "Conselho Nacional de Educação propõe que seja feito “um ensaio geral nacional” da classificação digital dos exames",
+      "https://www.publico.pt/2026/12/17/sociedade/noticia/conselho-nacional-educacao-propoe-ensaio-geral-nacional-classificacao-digital-exames-2198638"
+     ],
+     [
+      "2026-12-17 13:14",
+      "Público",
+      "Falhas na classificação digital dos exames mostraram “risco de a fazer depressa e sem a preparação necessária”",
+      "https://www.publico.pt/2026/12/17/sociedade/noticia/falhas-classificacao-digital-exames-mostraram-risco-depressa-preparacao-necessaria-2198617"
+     ],
+     [
+      "2026-12-11 09:28",
+      "RTP Notícias",
+      "Classificação digital dos exames estreou-se com falhas, prazos adiados e pautas sem notas",
+      "https://www.rtp.pt/noticias/pais/classificacao-digital-dos-exames-estreou-se-com-falhas-prazos-adiados-e-pautas-sem-notas_n1784759"
+     ],
+     [
+      "2026-12-11 09:00",
+      "Notícias ao Minuto",
+      "2026: Classificação digital dos exames estreou-se com falhas e sem notas",
+      "https://www.noticiasaominuto.com/pais/3097845/2026-classificacao-digital-dos-exames-estreou-se-com-falhas-prazos-adiados-e-pautas-sem-notas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2026-12-03 21:17",
+      "RTP Notícias",
+      "Comissão de inquérito aos exames suspende trabalhos para não \"desperdiçar\" tempo durante as férias do Parlamento",
+      "https://www.rtp.pt/noticias/politica/comissao-de-inquerito-aos-exames-suspende-trabalhos-para-nao-desperdicar-tempo-durante-as-ferias-do-parlamento_n1783223"
+     ],
+     [
+      "2026-12-02 20:11",
+      "Observador",
+      "21h. Comissão de Inquérito ao processo de classificação dos exames nacionais suspende trabalhos até 6 de janeiro",
+      "https://observador.pt/programas/noticiario/as-noticias-das-21h-1834/"
+     ],
+     [
+      "2026-12-02 08:01",
+      "RTP Notícias",
+      "Comissões de inquérito a exames e Luís Neves retomam trabalhos",
+      "https://www.rtp.pt/noticias/politica/comissoes-de-inquerito-a-exames-e-luis-neves-retomam-trabalhos_n1782842"
+     ],
+     [
+      "2026-12-02 07:00",
+      "Executive Digest",
+      "O que falta esclarecer sobre os exames nacionais? Comissão de inquérito avança hoje após suspensão de um mês",
+      "https://executivedigest.sapo.pt/o-que-falta-esclarecer-sobre-os-exames-nacionais-comissao-de-inquerito-avanca-hoje-apos-suspensao-de-um-mes/"
+     ]
+    ]
    }
   },
   {
@@ -5801,7 +6127,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5835,11 +6161,125 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
     "todas": []
+   }
+  },
+  {
+   "tema": "Audição de peticionários, relativo à Petição n.º 69/XVII/1.ª - «Petição pela Fiscalização da Acessibilidade…",
+   "data": "2027-01-07",
+   "hora": "14h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão de Infraestruturas, Mobilidade e Habitação · Reunião n.º 7",
+   "resumo": "Audição de peticionários, relativo à Petição n.º 69/XVII/1.ª - «Petição pela Fiscalização da Acessibilidade nos Transportes Públicos» - a confirmar",
+   "ordemTrabalhos": "Audição de peticionários, relativo à Petição n.º 69/XVII/1.ª - «Petição pela Fiscalização da Acessibilidade nos Transportes Públicos» - a confirmar",
+   "orgao": "Comissão de Infraestruturas, Mobilidade e Habitação",
+   "id_ar": 49069,
+   "chave": "ar-49069",
+   "dataLabel": "quinta, 7 jan",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [],
+   "pertinencia": "Imediato",
+   "criterio": [
+    "comissão acompanhada pela área (iniciativas legislativas de habitação trabalhadas pela área) → Imediato"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [
+    {
+     "titulo": "Agenda parlamentar",
+     "url": "https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.aspx"
+    }
+   ],
+   "tituloRegras": true,
+   "cobertura": {
+    "n": 0,
+    "n7": 0,
+    "n7ant": 0,
+    "dias": 60,
+    "ref": "2026-12-30",
+    "metodo": "palavras",
+    "ultima": "",
+    "ultimas": [],
+    "todas": []
+   },
+   "varrimento": "2027-01-07-49069-audi-o-de-peticion-rios-relativo-peti-o-n-6"
+  },
+  {
+   "tema": "Audição do Estrutura de Missão – Reconstrução da Região Centro do País",
+   "data": "2027-01-07",
+   "hora": "14h00",
+   "interveniente": "",
+   "tipoLabel": "Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR) · Reunião n.º 20",
+   "resumo": "Audição do Estrutura de Missão – Reconstrução da Região Centro do País, no âmbito do programa de Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR)\n Delegação:                                                           ",
+   "ordemTrabalhos": "Audição do Estrutura de Missão – Reconstrução da Região Centro do País, no âmbito do programa de Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR)\n Delegação:                                                                               \n Paulo Fernandes - Coordenador\n Ricardo Gonçalves - Assessor",
+   "orgao": "Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR)",
+   "id_ar": 49071,
+   "chave": "ar-49071",
+   "dataLabel": "quinta, 7 jan",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "periodo": "Tarde",
+   "ligacoes": [],
+   "tituloRegras": true,
+   "cobertura": {
+    "n": 3,
+    "n7": 1,
+    "n7ant": 1,
+    "dias": 60,
+    "ref": "2026-12-30",
+    "metodo": "palavras",
+    "ultima": "2026-12-30 07:16",
+    "ultimas": [
+     {
+      "data": "2026-12-30",
+      "fonte": "RTP Notícias",
+      "titulo": "Kristin. Falta \"consolidação\" de reparações, mas entidades estão mais preparadas para falhas",
+      "url": "https://www.rtp.pt/noticias/pais/kristin-falta-consolidacao-de-reparacoes-mas-entidades-estao-mais-preparadas-para-falhas_n1788500"
+     },
+     {
+      "data": "2026-12-23",
+      "fonte": "ECO",
+      "titulo": "Caças finlandeses abatem drone na região central do país",
+      "url": "https://eco.sapo.pt/2026/12/23/cacas-finlandeses-abatem-drone-na-regiao-central-do-pais/"
+     },
+     {
+      "data": "2026-12-07",
+      "fonte": "SIC Notícias",
+      "titulo": "PJ desmantela rede de tráfico de droga que operava na região centro e norte do país",
+      "url": "https://sicnoticias.pt/pais/2026-12-07-pj-desmantela-rede-de-trafico-de-droga-que-operava-na-regiao-centro-e-norte-do-pais-fdc99d03?utm_source=sicnot&utm_medium=category&utm_campaign=WEB&utm_content=/pais/2026-12-07-pj-desmantela-rede-de-trafico-de-droga-que-operava-na-regiao-centro-e-norte-do-pais-fdc99d03"
+     }
+    ],
+    "todas": [
+     [
+      "2026-12-30 07:16",
+      "RTP Notícias",
+      "Kristin. Falta \"consolidação\" de reparações, mas entidades estão mais preparadas para falhas",
+      "https://www.rtp.pt/noticias/pais/kristin-falta-consolidacao-de-reparacoes-mas-entidades-estao-mais-preparadas-para-falhas_n1788500"
+     ],
+     [
+      "2026-12-23 12:38",
+      "ECO",
+      "Caças finlandeses abatem drone na região central do país",
+      "https://eco.sapo.pt/2026/12/23/cacas-finlandeses-abatem-drone-na-regiao-central-do-pais/"
+     ],
+     [
+      "2026-12-07 12:14",
+      "SIC Notícias",
+      "PJ desmantela rede de tráfico de droga que operava na região centro e norte do país",
+      "https://sicnoticias.pt/pais/2026-12-07-pj-desmantela-rede-de-trafico-de-droga-que-operava-na-regiao-centro-e-norte-do-pais-fdc99d03?utm_source=sicnot&utm_medium=category&utm_campaign=WEB&utm_content=/pais/2026-12-07-pj-desmantela-rede-de-trafico-de-droga-que-operava-na-regiao-centro-e-norte-do-pais-fdc99d03"
+     ]
+    ]
    }
   },
   {
@@ -5869,7 +6309,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -5903,7 +6343,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "2026-12-15 22:56",
     "ultimas": [
@@ -5963,7 +6403,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6000,7 +6440,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6037,7 +6477,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6071,7 +6511,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6105,7 +6545,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6139,7 +6579,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6173,7 +6613,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6207,7 +6647,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "2026-11-05 18:37",
     "ultimas": [
@@ -6258,7 +6698,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6294,7 +6734,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6328,7 +6768,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6346,8 +6786,8 @@
   "fecho": "2026-12-25",
   "fechoLabel": "25 de dezembro de 2026",
   "alteracoes": [],
-  "atualizado": "2026-12-29T23:21+00:00",
-  "atualizadoLabel": "29 de dezembro, 23h21",
+  "atualizado": "2026-12-30T15:01+00:00",
+  "atualizadoLabel": "30 de dezembro, 15h01",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "25 de dezembro"
@@ -6662,7 +7102,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 202
+    "encontradas": 197
    },
    "base": {
     "ultima": "2026-12-23 20:41",
@@ -7047,13 +7487,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 945
+    "encontradas": 926
    },
    "base": {
     "ultima": "2026-12-29 18:39",
     "em": "2026-12-29"
    },
-   "novas": 0,
+   "novas": 1,
    "enquadramento": "Nos últimos 60 dias, a cobertura noticiosa focou-se principalmente em desenvolvimentos políticos e parlamentares, com destaque para a atividade do PSD e do Governo. Várias notícias abordaram críticas ao Governo, como a acusação de erros na gestão de crises e a crítica de partidos da oposição. Houve também anúncios e declarações positivas do PSD, como a defesa da ação do primeiro-ministro e a aprovação de medidas. O contexto geral inclui a cobertura de eventos políticos, como reuniões parlamentares e debates sobre políticas públicas."
   },
   "2027-01-05-49066-comiss-o-de-agricultura-e-pescas": {
@@ -7125,6 +7565,89 @@
    },
    "novas": 0,
    "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em questões relacionadas com a agricultura e as cooperativas agrícolas, com destaque para a Confederação dos Agricultores de Portugal (CAP), a Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal (CONFAGRI) e a Confederação Nacional da Agricultura (CNA). As notícias abordaram temas como o alargamento de apoios ao combustível para a Sanidade Animal, a necessidade de correção do 'IVA zero' e a procura de uma posição nacional forte nas negociações da Política Agrícola Comum. Embora algumas notícias tenham apresentado críticas ou pedidos de melhoria de políticas, a maioria refletiu posições relevantes e construtivas sobre o apoio ao setor agrícola. Não foram reportadas notícias diretamente relacionadas com a Comissão de Agricultura e Pescas, mas sim com temas relacionados com o setor."
+  },
+  "2027-01-06-49068-comiss-o-de-infraestruturas-mobilidade-e-ha": {
+   "titulo": "Comissão de Infraestruturas, Mobilidade e Habitação",
+   "meta": "Comissão de Infraestruturas, Mobilidade e Habitação · Reunião n.º 76 · quarta, 6 jan, 10h00",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [
+    {
+     "data": "2026-11-02",
+     "fonte": "Açoriano Oriental",
+     "url": "https://www.acorianooriental.pt/noticia/jovens-principais-beneficiarios-de-habitacoes-atribuidas-com-opcao-de-compra-381689",
+     "sintese": "A notícia 1 relata que jovens açorianos beneficiam de habitações atribuídas pelo Governo Regional em Regime de Arrendamento com Opção de Compra (RAOC), destacando o sucesso desta iniciativa.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    },
+    {
+     "data": "2026-11-03",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/opiniao/arrendamento-alguem-acredita-que-e-desta/",
+     "sintese": "A notícia 2 critica a instabilidade do regime de arrendamento urbano, apontando para a sua rápida evolução legislativa ao longo de vinte anos, em resposta a casos mediáticos e ideologias.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-11-24",
+     "fonte": "ECO",
+     "url": "https://eco.sapo.pt/2026/11/24/um-terco-dos-senhorios-inquiridos-pela-alp-admite-retirar-imoveis-do-arrendamento/",
+     "sintese": "A notícia 5 indica que um terço dos senhorios inquiridos pela ALP admite retirar imóveis do arrendamento, expressando desconfiança face aos benefícios fiscais do novo regime.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
+    },
+    {
+     "data": "2026-12-11",
+     "fonte": "Jornal Económico",
+     "url": "https://jornaleconomico.sapo.pt/noticias/plataforma-casa-para-viver-espera-que-manifestacoes-de-sabado-passem-sinal-claro-ao-poder-politico-da-emergencia-nacional-que-pais-vive/",
+     "sintese": "A notícia 6 reporta que a Plataforma Casa para Viver espera que as manifestações de sábado transmitam um sinal claro ao poder político sobre a emergência nacional na habitação.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2026-12-16",
+     "fonte": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/economia/3100719/novo-regime-de-arrendamento-acessivel-conta-com-6000-inscricoes-ministro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+     "sintese": "A notícia 7 afirma que o novo regime de arrendamento acessível conta com 6.000 inscrições, evidenciando um interesse público na solução proposta.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
+    }
+   ],
+   "amostra": {
+    "analisadas": 5,
+    "encontradas": 7
+   },
+   "base": {
+    "ultima": "2026-12-16 16:00",
+    "em": "2026-12-30"
+   },
+   "novas": 0,
+   "enquadramento": "Nos últimos 60 dias, a cobertura mediática tem-se focado em aspetos relacionados com o arrendamento urbano, incluindo alterações legislativas, perceções de mercado e iniciativas governamentais. A notícia 1 destaca o sucesso do Regime de Arrendamento com Opção de Compra (RAOC) para jovens nos Açores, enquanto a 2 critica a instabilidade do regime de arrendamento, apontando para a sua rápida evolução legislativa. A 3 e a 4, embora não diretamente relacionadas com a Proposta de Lei, indicam mudanças regulatórias em zonas económicas especiais, sugerindo um contexto de adaptação governamental. A 5 e a 6 reportam sobre o novo regime de arrendamento acessível, com a 6 a indicar um aumento de inscrições, enquanto a 7 enfatiza a procura pública por soluções de habitação. A 6 e a 7, embora positivas, não abordam diretamente a Proposta de Lei, mas contribuem para o debate sobre a acessibilidade habitacional."
+  },
+  "2027-01-07-49069-audi-o-de-peticion-rios-relativo-peti-o-n-6": {
+   "titulo": "Audição de peticionários, relativo à Petição n.º 69/XVII/1.ª - «Petição pela Fiscalização da Acessibilidade…",
+   "meta": "Comissão de Infraestruturas, Mobilidade e Habitação · Reunião n.º 7 · quinta, 7 jan, 14h00",
+   "nivel": "completa",
+   "origem": "amalia",
+   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
+   "atencao": [],
+   "blocos": [],
+   "tabelas": [],
+   "fundo": [],
+   "amostra": {
+    "analisadas": 0,
+    "encontradas": 0
+   },
+   "base": {
+    "ultima": "",
+    "em": "2026-12-30"
+   },
+   "novas": 0,
+   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
   }
  },
  "destaques": [
@@ -7161,7 +7684,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2026-12-29",
+    "ref": "2026-12-30",
     "metodo": "expressoes",
     "ultima": "2026-12-11 14:28",
     "ultimas": [

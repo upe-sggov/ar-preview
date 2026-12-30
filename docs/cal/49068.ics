@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49068@ar-preview
+DTSTAMP:20261230T150804Z
+DTSTART:20270106T100000Z
+DTEND:20270106T120000Z
+SUMMARY:AR · Comissão de Infraestruturas\, Mobilidade e Habitação
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Infraestruturas\, Mobilidade e Habitação · Reu
+ nião n.º 76\nSíntese: Audições no âmbito da apreciação na especia
+ lidade da Proposta de Lei n.º 103/XVII/1.ª (GOV) - «Autoriza o Governo
+  a alterar o Novo Regime…\nPágina na AR: https://www.parlamento.pt/sit
+ es/com/XVIILeg/14CIMH/Paginas/default.aspx\nEmissões em direto (quando h
+ ouver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.githu
+ b.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.asp
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

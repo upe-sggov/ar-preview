@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AR Preview
+BEGIN:VEVENT
+UID:ar-49070@ar-preview
+DTSTAMP:20261230T150804Z
+DTSTART:20270105T150000Z
+DTEND:20270105T170000Z
+SUMMARY:AR · Comissão de Cultura\, Comunicação\, Juventude e Desporto
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Cultura\, Comunicação\, Juventude e Desporto ·
+  Reunião n.º 62\nSíntese: Fixação da redação final do Projeto de r
+ esolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovaçã
+ o de uma Estratégia Nacional de…\nPágina na AR: https://www.parlament
+ o.pt/sites/com/XVIILeg/12CCCJD/Paginas/default.aspx\nEmissões em direto 
+ (quando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sg
+ gov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode m
+ udar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/12CCCJD/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
