@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-28",
  "fim": "2027-01-03",
- "recolha": "2026-12-30T15:33",
+ "recolha": "2026-12-30T23:29",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [],
  "futuro": [
@@ -47,6 +47,32 @@
    "criterio": [
     "«comissão parlamentar de inquérito» → Vigilância",
     "dossier acompanhado: Incêndios (UPE-2026-014) → Vigilância"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49070,
+   "data": "2027-01-05",
+   "hora": "14h00",
+   "tema": "Comissão de Cultura, Comunicação, Juventude e Desporto",
+   "orgao": "Comissão de Cultura, Comunicação, Juventude e Desporto",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 62",
+   "resumo": "Informações:\n .\n Apreciação e votação da ata da reunião de 15 de dezembro de 2026.\n Fixação da redação final do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalís",
+   "ordemTrabalhos": "Informações:\n .\n Apreciação e votação da ata da reunião de 15 de dezembro de 2026.\n Fixação da redação final do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalísticos.\n Fixação da redação final do Projeto de resolução n.º 1250/XVII (2.ª) (PS) - Pela defesa, valorização e sustentabilidade do serviço público de rádio e de televisão.\n Fixação da redação final dos projetos de resolução n.º 1209/XVII (1.ª) (CH) e  n.º 1267/XVII (2.ª) (PSD) - Recomenda ao Governo a reestruturação da RTP e o reforço da transparência e do escrutínio da sua gestão, incluindo uma auditoria externa e independente.\n Apreciação da nota de admissibilidade da petição n.º 290/XVII (2.ª) - Pela não transmissão obrigatória de touradas na RTP:\n Deputado Relator: (PSD)\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia da República, do Projeto de resolução n.º 1377/XVII (2.ª) (CH) - Recomenda ao Governo que promova a preparação de uma candidatura da arte-xávega a Património Cultural Imaterial da Humanidade: \n Discussão conjunta, nos termos do artigo 128.º do Regimento da Assembleia da República:\n Projeto de resolução n.º 1378/XVII (2.ª) (CH) - Recomenda ao Governo que promova, em cooperação com a Região Autónoma da Madeira, a inscrição dos saberes e práticas tradicionais da pesca do peixe-espada-preto no Inventário Nacional do Património Cultural Imaterial:\n Projeto de resolução n.º 1411/XVII (2.ª) (PCP) - Inscrição dos saberes e práticas tradicionais da pesca do peixe-espada-preto no Inventário Nacional do Património Cultural Imaterial\n Apreciação e votação do relatório do Programa de Trabalho da Comissão para 2027 — Pela defesa mútua – Comunicação da Comissão ao Parlamento Europeu, ao Conselho, ao Comité Económico e Social Europeu e ao Comité das Regiões - ( COM(2026) 710 :\n Deputado Relator: Ricardo Aires (PSD)\n Votação do texto de fusão:\n Projeto de voto n.º 867/XVII (2.ª) (PS) - De pesar pelo falecimento de Gil Nave\n Projeto de voto n.º 873/XVII (2.ª) (PCP) - De pesar pelo falecimento de Gil Salgueiro Nave\n Outros assuntos.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/12CCCJD/Paginas/default.aspx",
+   "uo": [
+    "DCIRI",
+    "UPE"
+   ],
+   "pertinencia": "Registo",
+   "criterio": [
+    "«rtp» (UPE)",
+    "«cooperação» (DCIRI)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
   },
@@ -144,27 +170,26 @@
    "validado": false
   },
   {
-   "id_ar": 49070,
+   "id_ar": 49073,
    "data": "2027-01-05",
-   "hora": "15h00",
-   "tema": "Comissão de Cultura, Comunicação, Juventude e Desporto",
-   "orgao": "Comissão de Cultura, Comunicação, Juventude e Desporto",
+   "hora": "16h00",
+   "tema": "Comissão de Trabalho, Segurança Social e Inclusão",
+   "orgao": "Comissão de Trabalho, Segurança Social e Inclusão",
    "interveniente": "",
    "tipo": [
     "Comissões Parlamentares"
    ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 62",
-   "resumo": "Informações:\n .\n Apreciação e votação da ata da reunião de 15 de dezembro de 2026.\n Fixação da redação final do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalís",
-   "ordemTrabalhos": "Informações:\n .\n Apreciação e votação da ata da reunião de 15 de dezembro de 2026.\n Fixação da redação final do Projeto de resolução n.º 1205/XVII (1.ª) (CH) - Recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de Conteúdos Audiovisuais, Desportivos e Jornalísticos.\n Fixação da redação final do Projeto de resolução n.º 1250/XVII (2.ª) (PS) - Pela defesa, valorização e sustentabilidade do serviço público de rádio e de televisão.\n Fixação da redação final dos projetos de resolução n.º 1209/XVII (1.ª) (CH) e  n.º 1267/XVII (2.ª) (PSD) - Recomenda ao Governo a reestruturação da RTP e o reforço da transparência e do escrutínio da sua gestão, incluindo uma auditoria externa e independente.\n Apreciação da nota de admissibilidade da petição n.º 290/XVII (2.ª) - Pela não transmissão obrigatória de touradas na RTP:\n Deputado Relator: (PSD)\n Discussão, nos termos do artigo 128.º do Regimento da Assembleia da República, do Projeto de resolução n.º 1377/XVII (2.ª) (CH) - Recomenda ao Governo que promova a preparação de uma candidatura da arte-xávega a Património Cultural Imaterial da Humanidade: \n Discussão conjunta, nos termos do artigo 128.º do Regimento da Assembleia da República:\n Projeto de resolução n.º 1378/XVII (2.ª) (CH) - Recomenda ao Governo que promova, em cooperação com a Região Autónoma da Madeira, a inscrição dos saberes e práticas tradicionais da pesca do peixe-espada-preto no Inventário Nacional do Património Cultural Imaterial:\n Projeto de resolução n.º 1411/XVII (2.ª) (PCP) - Inscrição dos saberes e práticas tradicionais da pesca do peixe-espada-preto no Inventário Nacional do Património Cultural Imaterial\n Apreciação e votação do relatório do Programa de Trabalho da Comissão para 2027 — Pela defesa mútua – Comunicação da Comissão ao Parlamento Europeu, ao Conselho, ao Comité Económico e Social Europeu e ao Comité das Regiões - ( COM(2026) 710 :\n Deputado Relator: Ricardo Aires (PSD)\n Votação do texto de fusão:\n Projeto de voto n.º 867/XVII (2.ª) (PS) - De pesar pelo falecimento de Gil Nave\n Projeto de voto n.º 873/XVII (2.ª) (PCP) - De pesar pelo falecimento de Gil Salgueiro Nave\n Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/12CCCJD/Paginas/default.aspx",
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 83",
+   "resumo": "Audição do Senhor Presidente do Conselho Diretivo da Caixa Geral de Aposentações (CGA), Dr. António Valente, a requerimento do Deputado Único Representante do BE e do Grupo Parlamentar do CH , sobre a redução dos valores fixados para as pensões por aposentação.",
+   "ordemTrabalhos": "Audição do Senhor Presidente do Conselho Diretivo da Caixa Geral de Aposentações (CGA), Dr. António Valente, a requerimento do Deputado Único Representante do BE e do Grupo Parlamentar do CH , sobre a redução dos valores fixados para as pensões por aposentação.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx",
    "uo": [
-    "DCIRI",
     "UPE"
    ],
    "pertinencia": "Registo",
    "criterio": [
-    "«rtp» (UPE)",
-    "«cooperação» (DCIRI)",
+    "«pensões» (UPE)",
+    "«caixa geral de aposentações» (UPE)",
     "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
@@ -212,30 +237,6 @@
    "validado": false
   },
   {
-   "id_ar": 49063,
-   "data": "2027-01-06",
-   "hora": "09h00",
-   "tema": "Comissão de Saúde",
-   "orgao": "Comissão de Saúde",
-   "interveniente": "",
-   "tipo": [
-    "Comissões Parlamentares"
-   ],
-   "tipoLabel": "Comissões Parlamentares · Reunião n.º 72",
-   "resumo": "1. Audição, a requerimento do CH e do BE , do Presidente do Conselho de Administração da Unidade Local de Saúde do Algarve, Tiago Botelho, sobre o funcionamento do Serviço de Urgência do Hospital de Portimão (a confirmar).\n 2. Audição, a requerimento do PS , do Diretor Executivo do SNS, sobre a situ",
-   "ordemTrabalhos": "1. Audição, a requerimento do CH e do BE , do Presidente do Conselho de Administração da Unidade Local de Saúde do Algarve, Tiago Botelho, sobre o funcionamento do Serviço de Urgência do Hospital de Portimão (a confirmar).\n 2. Audição, a requerimento do PS , do Diretor Executivo do SNS, sobre a situação dos serviços de urgência na Unidade Local de Saúde do Algarve, em particular das mortes ocorridas no Hospital de Portimão (a confirmar).\n 3. Discussão e votação da ata n.º 70, relativa à reunião de 16 de dezembro.\n 4. Informação da baixa à Comissão, para efeitos do n.º 2, do artigo 128.º, do Regimento, dos seguintes projetos de resolução:\n a) Projeto de Resolução n.º 389/XVII/1.ª (CH) - «Consagração do Dia Nacional da Comunicação»;\n b) Projeto de Resolução n.º 1382/XVII/2.ª (PS) - «Recomenda ao Governo a valorização da comunicação, a sensibilização para as suas perturbações e o reforço das respostas no âmbito das políticas de saúde»;\n c) Projeto de Resolução n.º 1390/XVII/2.ª (PAN) - «Procede à consagração do Dia Nacional da Comunicação»;\n d) Projeto de Resolução n.º 1394/XVII/2.ª (L) - «Recomenda ao Governo a Instituição do Dia Nacional da Comunicação».\n 5. Discussão e votação, na especialidade, do Projeto de Lei n.º 709/XVII/1.ª (PSD/CDS-PP) - «Alteração ao Estatuto da Ordem dos Médicos - Regime jurídico dos estágios de formação profissional em medicina para nacionais dos países da CPLP».\n 6. Fixação da redação final do Projeto de Resolução n.º 727/XVII/1.ª (CH) - «Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de Gâmetas e a consolidação do estatuto e instrumentos de regulação do Conselho Nacional de Procriação Medicamente Assistida».\n 7. Apreciação do projeto de voto de congratulação da UNITE.\n 8. Outros assuntos.",
-   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx",
-   "uo": [
-    "DCIRI"
-   ],
-   "pertinencia": "Registo",
-   "criterio": [
-    "«cplp» (DCIRI)",
-    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
-   ],
-   "validado": false
-  },
-  {
    "id_ar": 49034,
    "data": "2027-01-06",
    "hora": "10h00",
@@ -259,6 +260,30 @@
     "«diretiva» (DAPL)",
     "presença de cliente com pedidos à UPE (Ministro da Presidência) → Imediato",
     "comissão da área de cliente com pedidos à UPE (Ministro da Presidência; Secretário de Estado Adjunto da Presidência e Imigração) → Imediato"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49063,
+   "data": "2027-01-06",
+   "hora": "10h00",
+   "tema": "Comissão de Saúde",
+   "orgao": "Comissão de Saúde",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 72",
+   "resumo": "1. Audição, a requerimento do PS , do Diretor Executivo do SNS, sobre a situação dos serviços de urgência na Unidade Local de Saúde do Algarve, em particular das mortes ocorridas no Hospital de Portimão.\n 2. Audição, a requerimento do CH e do BE , do Presidente do Conselho de Administração da Unidad",
+   "ordemTrabalhos": "1. Audição, a requerimento do PS , do Diretor Executivo do SNS, sobre a situação dos serviços de urgência na Unidade Local de Saúde do Algarve, em particular das mortes ocorridas no Hospital de Portimão.\n 2. Audição, a requerimento do CH e do BE , do Presidente do Conselho de Administração da Unidade Local de Saúde do Algarve, Tiago Botelho, sobre o funcionamento do Serviço de Urgência do Hospital de Portimão.\n 3. Discussão e votação da ata n.º 70, relativa à reunião de 16 de dezembro.\n 4. Informação da baixa à Comissão, para efeitos do n.º 2, do artigo 128.º, do Regimento, dos seguintes projetos de resolução:\n a) Projeto de Resolução n.º 389/XVII/1.ª (CH) - «Consagração do Dia Nacional da Comunicação»;\n b) Projeto de Resolução n.º 1382/XVII/2.ª (PS) - «Recomenda ao Governo a valorização da comunicação, a sensibilização para as suas perturbações e o reforço das respostas no âmbito das políticas de saúde»;\n c) Projeto de Resolução n.º 1390/XVII/2.ª (PAN) - «Procede à consagração do Dia Nacional da Comunicação»;\n d) Projeto de Resolução n.º 1394/XVII/2.ª (L) - «Recomenda ao Governo a Instituição do Dia Nacional da Comunicação».\n 5. Discussão e votação, na especialidade, do Projeto de Lei n.º 709/XVII/1.ª (PSD/CDS-PP) - «Alteração ao Estatuto da Ordem dos Médicos - Regime jurídico dos estágios de formação profissional em medicina para nacionais dos países da CPLP».\n 6. Fixação da redação final do Projeto de Resolução n.º 727/XVII/1.ª (CH) - «Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de Gâmetas e a consolidação do estatuto e instrumentos de regulação do Conselho Nacional de Procriação Medicamente Assistida».\n 7. Apreciação do projeto de voto de congratulação da UNITE.\n 8. Outros assuntos.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/9CS/Paginas/default.aspx",
+   "uo": [
+    "DCIRI"
+   ],
+   "pertinencia": "Registo",
+   "criterio": [
+    "«cplp» (DCIRI)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
   },
@@ -375,6 +400,32 @@
    "criterio": [
     "«assuntos europeus» (DACDP)",
     "comissão acompanhada pela área (apoio da UPE à DCIRI em assuntos europeus) → Imediato"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49072,
+   "data": "2027-01-06",
+   "hora": "11h30",
+   "tema": "Comissão de Trabalho, Segurança Social e Inclusão",
+   "orgao": "Comissão de Trabalho, Segurança Social e Inclusão",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 84",
+   "resumo": "Apreciação e votação da ata da reunião n.º 81 e 82, de 15 e 16 de dezembro de 2026, respetivamente;\n Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n Discussão e vota",
+   "ordemTrabalhos": "Apreciação e votação da ata da reunião n.º 81 e 82, de 15 e 16 de dezembro de 2026, respetivamente;\n Comunicação de baixa à Comissão e distribuição de iniciativas - designação do Deputado relator e deliberação sobre a submissão a apreciação pública e eventuais consultas a realizar;\n Discussão e votação na especialidade da Apreciação Parlamentar n.º 18/XVII/1.ª (L, PCP e BE) — Decreto-Lei n.º 166/2026, de 13 de agosto “No uso da autorização legislativa concedida pela Lei n.º 36/2026, de 27 de julho, cria a prestação social única no âmbito do subsistema de solidariedade” e respetivas propostas de alteração [1] ;\n Fixação da redação final, nos termos do artigo 156.º do RAR, dos textos relativos às seguintes iniciativas:\n - Projeto de Resolução n.º 1162/XVII/1.ª (CDS-PP) — Recomenda ao Governo que introduza mecanismos de reforma a tempo parcial que permitam prolongar a vida ativa, continuar a trabalhar e a acumular rendimentos do trabalho e de pensões ;\n - Projeto de Resolução n.º 1293/XVII/2.ª (L) — Recomenda ao Governo o desenvolvimento de um modelo de reforma parcial, priorizando trabalhadores por turnos e com trabalho noturno ;\n Discussão e votação, nos termos dos n.ºs 8 e 9 do artigo 75.º do RAR, do Projeto de Voto n.º 849/XVII/2.ª (CH) - De saudação pelo Dia Internacional das Pessoas com Deficiência [2 ] ;\n Discussão e votação da admissibilidade das:\n - Petição n.º 289/XVII/2.ª  - Pedido de apreciação e fiscalização parlamentar da atuação administrativa do Instituto da Segurança Social, I.P. , da iniciativa de José Carlos Pereira Duarte, com 1 assinatura;\n - Petição n.º 296/XVII/2.ª   - Pela aplicação da nova licença parental aos bebés nascidos em 2026 e pela proteção das famílias sem creche , da iniciativa de Soraia Filipa Fernandes Marques, com 259 assinaturas;\n Discussão e votação do requerimento apresentado pelo Grupo Parlamentar do PCP para audição, com carácter de urgência, da FESETE - Federação dos Sindicatos dos Trabalhadores Têxteis, Lanifícios, Vestuário, Calçado e Peles de Portugal; do Presidente do Conselho de Gestão do Fundo de Garantia Salarial; do Presidente do Conselho Diretivo do Instituto de Segurança Social; e da Secretária de Estado da Segurança Social, sobre os alegados cortes no valor da prestação a pagar pelo Fundo de Garantia Salarial a trabalhadores do sector têxtil.\n Outros assuntos.\n [1] Adiado potestativamente, pelo GP da IL, previamente à reunião de 16/12/2026.\n [2] Adiado potestativamente, pelo GP do PS, na reunião de 16/12/2026.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx",
+   "uo": [
+    "DAPL",
+    "UPE"
+   ],
+   "pertinencia": "Vigilância",
+   "criterio": [
+    "«autorização legislativa» (DAPL)",
+    "«pensões» (UPE)",
+    "requerimento de audição de membro do Governo (Secretária de Estado da Segurança Social) → Vigilância"
    ],
    "validado": false
   },
