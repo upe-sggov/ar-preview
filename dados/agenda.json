@@ -4042,6 +4042,7 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.aspx"
     }
    ],
+   "varrimento": "2027-01-06-49068-comiss-o-de-infraestruturas-mobilidade-e-ha",
    "cobertura": {
     "n": 7,
     "n7": 0,
@@ -4114,8 +4115,7 @@
       "https://www.acorianooriental.pt/noticia/jovens-principais-beneficiarios-de-habitacoes-atribuidas-com-opcao-de-compra-381689"
      ]
     ]
-   },
-   "varrimento": "2027-01-06-49068-comiss-o-de-infraestruturas-mobilidade-e-ha"
+   }
   },
   {
    "tema": "Conferência de Líderes",
@@ -6195,7 +6195,7 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.aspx"
     }
    ],
-   "tituloRegras": true,
+   "varrimento": "2027-01-07-49069-audi-o-de-peticion-rios-relativo-peti-o-n-6",
    "cobertura": {
     "n": 0,
     "n7": 0,
@@ -6207,7 +6207,7 @@
     "ultimas": [],
     "todas": []
    },
-   "varrimento": "2027-01-07-49069-audi-o-de-peticion-rios-relativo-peti-o-n-6"
+   "tituloRegras": true
   },
   {
    "tema": "Audição do Estrutura de Missão – Reconstrução da Região Centro do País",
@@ -6231,7 +6231,6 @@
    ],
    "periodo": "Tarde",
    "ligacoes": [],
-   "tituloRegras": true,
    "cobertura": {
     "n": 3,
     "n7": 1,
@@ -6280,7 +6279,8 @@
       "https://sicnoticias.pt/pais/2026-12-07-pj-desmantela-rede-de-trafico-de-droga-que-operava-na-regiao-centro-e-norte-do-pais-fdc99d03?utm_source=sicnot&utm_medium=category&utm_campaign=WEB&utm_content=/pais/2026-12-07-pj-desmantela-rede-de-trafico-de-droga-que-operava-na-regiao-centro-e-norte-do-pais-fdc99d03"
      ]
     ]
-   }
+   },
+   "tituloRegras": true
   },
   {
    "tema": "Grupo de Trabalho - Audiências",
@@ -6786,8 +6786,8 @@
   "fecho": "2026-12-25",
   "fechoLabel": "25 de dezembro de 2026",
   "alteracoes": [],
-  "atualizado": "2026-12-30T15:01+00:00",
-  "atualizadoLabel": "30 de dezembro, 15h01",
+  "atualizado": "2026-12-30T15:33+00:00",
+  "atualizadoLabel": "30 de dezembro, 15h33",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "25 de dezembro"
