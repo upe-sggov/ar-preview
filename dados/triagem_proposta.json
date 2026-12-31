@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-28",
  "fim": "2027-01-03",
- "recolha": "2026-12-30T23:29",
+ "recolha": "2026-12-31T15:14",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
  "itens": [],
  "futuro": [
@@ -72,6 +72,27 @@
    "criterio": [
     "«rtp» (UPE)",
     "«cooperação» (DCIRI)",
+    "sem cliente, membro do Governo nem dossier acompanhado → Registo"
+   ],
+   "validado": false
+  },
+  {
+   "id_ar": 49074,
+   "data": "2027-01-05",
+   "hora": "14h30",
+   "tema": "Comissão de Transparência e Estatuto dos Deputados",
+   "orgao": "Comissão de Transparência e Estatuto dos Deputados",
+   "interveniente": "",
+   "tipo": [
+    "Comissões Parlamentares"
+   ],
+   "tipoLabel": "Comissões Parlamentares · Reunião n.º 64",
+   "resumo": "1 – Apreciação e votação das atas 62 e 63, correspondentes às reuniões da Comissão dos dias 15 e 17 de dezembro de 2026;\n 2 – Apreciação e votação do parecer setorial sobre o Programa de Trabalho da Comissão Europeia para 2027 – Autor(a) do parecer: Deputado Rodrigo Alves Taxa (CH);\n 3 – Apreciação ",
+   "ordemTrabalhos": "1 – Apreciação e votação das atas 62 e 63, correspondentes às reuniões da Comissão dos dias 15 e 17 de dezembro de 2026;\n 2 – Apreciação e votação do parecer setorial sobre o Programa de Trabalho da Comissão Europeia para 2027 – Autor(a) do parecer: Deputado Rodrigo Alves Taxa (CH);\n 3 – Apreciação e votação do relatório sobre a aplicação do Código de Conduta dos Deputados à Assembleia da República (matéria reservada) - Relatora: Deputada Andreia Neto (PSD);\n 4 – Distribuição de relatório sobre a aplicação do Código de Conduta dos Deputados à Assembleia da República (matéria reservada) - Relator(a) a indicar pelo Grupo Parlamentar da PS;\n 5 – Deliberação sobre a admissibilidade de participação(ões) e denúncia(s) enviadas à Comissão (matéria reservada);\n 6 – Outros assuntos.",
+   "ligacao": "https://www.parlamento.pt/sites/com/XVIILeg/15CTED/Paginas/default.aspx",
+   "uo": [],
+   "pertinencia": "Registo",
+   "criterio": [
     "sem cliente, membro do Governo nem dossier acompanhado → Registo"
    ],
    "validado": false
