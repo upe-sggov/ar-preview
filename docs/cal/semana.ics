@@ -3,20 +3,261 @@ VERSION:2.0
 PRODID:-//SGGov Suporte à Decisão//AR Preview//PT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:AR Preview · 28 de dezembro a 3 de janeiro de 2027
+X-WR-CALNAME:AR Preview · 4 a 10 de janeiro de 2027
 BEGIN:VEVENT
-UID:ar-49048@ar-preview
-DTSTAMP:20261231T232333Z
-DTSTART:20261229T143000Z
-DTEND:20261229T163000Z
-SUMMARY:AR · Plataforma Eletrónica do Orçamento do Estado
-LOCATION:Assembleia da República · Sala 1
-DESCRIPTION:Grupo de Trabalho · Reunião n.º 13 · Sala 1\nSíntese: For
- mato Misto\; [Presencial + Videoconferência]\nPágina na AR: https://age
- nda.parlamento.pt/?contentAnchor=49048\nEmissões em direto (quando houve
- r): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io
- /ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
-URL:https://agenda.parlamento.pt/?contentAnchor=49048
+UID:ar-49046@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270105T093000Z
+DTEND:20270105T113000Z
+SUMMARY:AR · Incêndios Rurais
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão Parlamentar de Inquérito aos Negócios dos Incêndi
+ os Rurais · Reunião n.º 58\nSíntese: I Parte - 0 9h30\; Audição\, a
+ o abrigo do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentare
+ s\, da Dra. Ana Vieira da Mata\, na…\nPágina na AR: https://agenda.par
+ lamento.pt/?contentAnchor=49046\nEmissões em direto (quando houver): htt
+ ps://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-pre
+ view/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49046
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-49065@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270105T150000Z
+DTEND:20270105T170000Z
+SUMMARY:AR · Reposição de telecomunicações após calamidade
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão da Reforma do Estado e Poder Local · Reunião n.º 
+ 67\nSíntese: Audição da Autoridade Nacional de Comunicações (ANACOM)
+ \, a requerimento do PSD  sobre «os constrangimentos na reposição das
+ …\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/13CREPL/P
+ aginas/default.aspx\nEmissões em direto (quando houver): https://canal.p
+ arlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora 
+ de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/13CREPL/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-49066@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270105T150000Z
+DTEND:20270105T170000Z
+SUMMARY:AR · Setor agroalimentar e pescas
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Agricultura e Pescas · Reunião n.º 77\nSíntes
+ e: Audição urgente da Confederação dos Agricultores de Portugal (CAP)
+ \, da Confederação Nacional das Cooperativas Agrícolas e do Crédito
+ …\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Pa
+ ginas/default.aspx\nEmissões em direto (quando houver): https://canal.pa
+ rlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora d
+ e fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.asp
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-49047@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270105T150000Z
+DTEND:20270105T170000Z
+SUMMARY:AR · Lei da Ciência
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Educação e Ciência · Reunião n.º 63\nSínte
+ se: Audições a requerimentos\; Por requerimento do Grupo Parlamentar do
+  PCP  sobre o Regime Jurídico do Sistema Nacional de Ciência\, Tecnolog
+ ia…\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Pa
+ ginas/default.aspx\nEmissões em direto (quando houver): https://canal.pa
+ rlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora d
+ e fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/8CEC/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-49034@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270106T100000Z
+DTEND:20270106T120000Z
+SUMMARY:AR · Ministra da Justiça\, do Coordenador do Centro Nacional de 
+ Cibersegurança\, do Secretário-Geral do SIRP\, do Presidente do Conselh
+ o de Administração da Caixa Geral de Depósitos\, do Presidente da Comi
+ ssão: Segurança do Ciberespaço
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Assuntos Constitucionais\, Direitos\, Liberdades 
+ e Garantias · Reunião n.º 115\nGoverno: Ministra da Justiça\, do Coor
+ denador do Centro Nacional de Cibersegurança\, do Secretário-Geral do S
+ IRP\, do Presidente do Conselho de Administração da Caixa Geral de Dep
+ ósitos\, do Presidente da Comissão · Ministro da Presidência\, da Min
+ istra da Justiça\, e do Coordenador do Centro Nacional de Ciberseguranç
+ a e mais 6 membros do Governo\nSíntese: Distribuição de iniciativas le
+ gislativas: nomeação de relatores e deliberação sobre consultas a pro
+ mover e nomeação de relator para…\nPágina na AR: https://www.parlam
+ ento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.aspx\nEmissões em dire
+ to (quando houver): https://canal.parlamento.pt/\nAR Preview: https://upe
+ -sggov.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pod
+ e mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/1CACDLG/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-49068@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270106T100000Z
+DTEND:20270106T120000Z
+SUMMARY:AR · Arrendamento Urbano
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Infraestruturas\, Mobilidade e Habitação · Reu
+ nião n.º 76\nSíntese: Audições no âmbito da apreciação na especia
+ lidade da Proposta de Lei n.º 103/XVII/1.ª (GOV) - «Autoriza o Governo
+  a alterar o Novo Regime…\nPágina na AR: https://www.parlamento.pt/sit
+ es/com/XVIILeg/14CIMH/Paginas/default.aspx\nEmissões em direto (quando h
+ ouver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.githu
+ b.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.asp
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-49058@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270106T110000Z
+DTEND:20270106T130000Z
+SUMMARY:AR · Aprovação de Relatório e Requerimento sobre PRR e Comiss
+ ão Nacional de Acompanhamento
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Economia e Coesão Territorial · Reunião n.º 5
+ 9\nSíntese: Informações gerais\; Anúncio e distribuição de iniciati
+ vas: nomeação de relatores e deliberação sobre consultas a promover\n
+ Página na AR: https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/
+ default.aspx\nEmissões em direto (quando houver): https://canal.parlamen
+ to.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim 
+ indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-49064@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270106T110000Z
+DTEND:20270106T130000Z
+SUMMARY:AR · Digitalização da gestão de processos no regresso\, readmi
+ ssão e reintegração
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Assuntos Europeus · Reunião n.º 69\nSíntese: 
+ Grupo de Trabalho – Escrutínio de Iniciativas Europeias\; Apreciação
+  e votação de pareceres da CAE no âmbito do escrutínio de iniciativas
+ …\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/4CAE/Pagi
+ nas/default.aspx\nEmissões em direto (quando houver): https://canal.parl
+ amento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de 
+ fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/4CAE/Paginas/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-49072@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270106T113000Z
+DTEND:20270106T133000Z
+SUMMARY:AR · Prestação Social Única e Reforma Parcial
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Trabalho\, Segurança Social e Inclusão · Reuni
+ ão n.º 84\nSíntese: Comunicação de baixa à Comissão e distribuiç
+ ão de iniciativas - designação do Deputado relator e deliberação sob
+ re a submissão a apreciação…\nPágina na AR: https://www.parlamento.
+ pt/sites/com/XVIILeg/10CTSSI/Paginas/default.aspx\nEmissões em direto (q
+ uando houver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggo
+ v.github.io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mud
+ ar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/10CTSSI/Paginas/default.as
+ px
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-49025@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270106T150000Z
+DTEND:20270106T170000Z
+SUMMARY:AR · Plenário — 15:00
+LOCATION:Assembleia da República · Sala das Sessões
+DESCRIPTION:Plenário · Reunião n.º 32 · Plenário\nGoverno: Governo (
+ intervenção prevista)\nSíntese: Fixação da Ordem do Dia\, requerida 
+ pelo BE\; Projeto de Lei n.º 850/XVII/2.ª (BE)\nPágina na AR: https://
+ agenda.parlamento.pt/?contentAnchor=49025\nEmissões em direto (quando ho
+ uver): https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github
+ .io/ar-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-49045@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270106T170000Z
+DTEND:20270106T190000Z
+SUMMARY:AR · Incêndios Rurais
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão Parlamentar de Inquérito aos Negócios dos Incêndi
+ os Rurais · Reunião n.º 59\nSíntese: Audição\, ao abrigo dos n.ºs 
+ 1 e 4 do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares\,
+  de Carlos Adelino Correia dos Santos…\nPágina na AR: https://agenda.p
+ arlamento.pt/?contentAnchor=49045\nEmissões em direto (quando houver): h
+ ttps://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-p
+ review/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49045
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-49067@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270106T180000Z
+DTEND:20270106T200000Z
+SUMMARY:AR · Classificação digital dos exames nacionais 2025 e 2026
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão Parlamentar de Inquérito relativa às decisões\, c
+ ontratações e responsabilidades na conceção e execução da classific
+ ação digital dos exames nacionais de 2025 e 2026 · Reunião n.º 4\nS
+ íntese: Após Plenário\; Audição\, ao abrigo do artigo 16.º do Regim
+ e Jurídico dos Inquéritos Parlamentares\, da Professora Rosário Alves\
+ , na qualidade…\nPágina na AR: https://agenda.parlamento.pt/?contentAn
+ chor=49067\nEmissões em direto (quando houver): https://canal.parlamento
+ .pt/\nAR Preview: https://upe-sggov.github.io/ar-preview/\nHora de fim in
+ dicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49067
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-49069@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270107T140000Z
+DTEND:20270107T160000Z
+SUMMARY:AR · Audição de peticionários\, relativo à Petição n.º 69/
+ XVII/1.ª - «Petição pela Fiscalização da Acessibilidade…
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão de Infraestruturas\, Mobilidade e Habitação · Reu
+ nião n.º 7\nPágina na AR: https://www.parlamento.pt/sites/com/XVIILeg/
+ 14CIMH/Paginas/default.aspx\nEmissões em direto (quando houver): https:/
+ /canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/ar-preview
+ /\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.asp
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-49044@ar-preview
+DTSTAMP:20270101T165923Z
+DTSTART:20270107T170000Z
+DTEND:20270107T190000Z
+SUMMARY:AR · Incêndios Rurais
+LOCATION:Assembleia da República
+DESCRIPTION:Comissão Parlamentar de Inquérito aos Negócios dos Incêndi
+ os Rurais · Reunião n.º 60\nSíntese: Audição\, ao abrigo dos n.ºs 
+ 1 e 4 do artigo 16.º do Regime Jurídico dos Inquéritos Parlamentares\,
+  de Marta Raquel Duque Mora Feria Barros…\nPágina na AR: https://agend
+ a.parlamento.pt/?contentAnchor=49044\nEmissões em direto (quando houver)
+ : https://canal.parlamento.pt/\nAR Preview: https://upe-sggov.github.io/a
+ r-preview/\nHora de fim indicativa\; a agenda da AR pode mudar.
+URL:https://agenda.parlamento.pt/?contentAnchor=49044
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

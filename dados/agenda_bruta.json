@@ -1,10 +1,9 @@
 {
- "inicio": "2026-12-28",
- "fim": "2027-01-03",
- "recolha": "2026-12-31T23:22",
+ "inicio": "2027-01-04",
+ "fim": "2027-01-10",
+ "recolha": "2027-01-01T15:46",
  "fonte": "Agenda Parlamentar da Assembleia da República — agenda.parlamento.pt (exportação JSON), completada pelos dados abertos; calendarização: dados abertos",
- "itens": [],
- "futuro": [
+ "itens": [
   {
    "id_ar": 49049,
    "data": "2027-01-04",
@@ -559,7 +558,9 @@
    "resumo": "10h00 - 11h15 - Um grupo de 23 alunos e professores da Escola secundária Filipa de Lencastre - Lisboa\n10h00 - 11h15 - Um grupo de 76 alunos e professores da Escola Secundária de Santo André - Barreiro\n10h00 - 11h15 - Um grupo de 17 alunos e professores da CIEE - Council on International Educational ",
    "ordemTrabalhos": "10h00 - 11h15 - Um grupo de 23 alunos e professores da Escola secundária Filipa de Lencastre - Lisboa\n10h00 - 11h15 - Um grupo de 76 alunos e professores da Escola Secundária de Santo André - Barreiro\n10h00 - 11h15 - Um grupo de 17 alunos e professores da CIEE - Council on International Educational Exchange - Lisboa\n10h00 - 11h15 - Um grupo de 45 alunos e professores da ATEC - Associação De Formação para a Industria - Palmela\n11h30 - 13h00 - Um grupo de 15 alunos e professores do Colégio do Sagrado Coração de Maria - Lisboa\n11h30 - 13h00 - Um grupo de 50 alunos e professores da Escola Secundária D. Inês de Castro - Alcobaça\n11h30 - 13h00 - Um grupo de 30 alunos e professores da Academia Profissional Prof. Albino de Matos - Paços de Ferreira\n11h30 - 13h00 - Um grupo de 28 alunos e professores da Escola Básica e Secundária Alfredo da Silva - Barreiro\n11h30 - 13h00 - Um grupo de 20 alunos e professores do Agrupamento de Escolas de Alvide - Cascais",
    "ligacao": ""
-  },
+  }
+ ],
+ "futuro": [
   {
    "id_ar": 49043,
    "data": "2027-01-12",
