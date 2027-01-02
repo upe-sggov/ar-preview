@@ -41,7 +41,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -75,7 +75,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "2026-11-05 18:37",
     "ultimas": [
@@ -126,7 +126,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -162,7 +162,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -196,7 +196,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -214,8 +214,8 @@
   "fecho": "2027-01-01",
   "fechoLabel": "1 de janeiro de 2027",
   "alteracoes": [],
-  "atualizado": "2027-01-01T23:27+00:00",
-  "atualizadoLabel": "1 de janeiro, 23h27",
+  "atualizado": "2027-01-02T14:25+00:00",
+  "atualizadoLabel": "2 de janeiro, 14h25",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "1 de janeiro"
@@ -394,13 +394,13 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 914
+    "encontradas": 913
    },
    "base": {
     "ultima": "2027-01-01 10:40",
     "em": "2027-01-01"
    },
-   "novas": 0,
+   "novas": 7,
    "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado principalmente em questões políticas e económicas, com destaque para as posições do PSD e do Governo em relação a várias medidas e políticas. Embora nenhuma das notícias diretamente aborde a reposição de telecomunicações após calamidade, algumas delas mencionam a ANACOM e a recuperação de serviços públicos, como a nova lei das rendas e a subida do ISP, que podem estar relacionadas com a recuperação de infraestruturas. A cobertura evoluiu para destacar a necessidade de medidas rápidas e eficazes para resolver problemas de serviços públicos, como a reposição de telecomunicações, embora não haja menção direta à matéria em discussão na Assembleia da República."
   },
   "2027-01-05-49066-comiss-o-de-agricultura-e-pescas": {
@@ -568,7 +568,7 @@
    ],
    "amostra": {
     "analisadas": 19,
-    "encontradas": 74
+    "encontradas": 73
    },
    "base": {
     "ultima": "2026-12-31 23:30",
@@ -1221,7 +1221,7 @@
    ],
    "amostra": {
     "analisadas": 20,
-    "encontradas": 197
+    "encontradas": 196
    },
    "base": {
     "ultima": "2026-12-23 20:41",
@@ -1687,7 +1687,7 @@
    ],
    "amostra": {
     "analisadas": 7,
-    "encontradas": 40
+    "encontradas": 39
    },
    "base": {
     "ultima": "2026-12-19 22:47",
@@ -1843,7 +1843,7 @@
    ],
    "amostra": {
     "analisadas": 8,
-    "encontradas": 32
+    "encontradas": 31
    },
    "base": {
     "ultima": "2026-12-27 11:38",
@@ -1892,34 +1892,76 @@
    ],
    "varrimento": "2027-01-05-49065-comiss-o-da-reforma-do-estado-e-poder-local",
    "cobertura": {
-    "n": 914,
-    "n7": 29,
-    "n7ant": 42,
+    "n": 913,
+    "n7": 34,
+    "n7ant": 40,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
-    "ultima": "2027-01-01 10:40",
+    "ultima": "2027-01-02 13:07",
     "ultimas": [
      {
+      "data": "2027-01-02",
+      "fonte": "Observador",
+      "titulo": "Mensagem de Ano Novo do PR. \"Podia ter ido muito mais além\"",
+      "url": "https://observador.pt/programas/explicador/mensagem-de-ano-novo-do-pr-podia-ter-ido-muito-mais-alem/"
+     },
+     {
+      "data": "2027-01-02",
+      "fonte": "Observador",
+      "titulo": "22h. Mensagem Ano Novo PR. PSD admite \"desafios importantes\"",
+      "url": "https://observador.pt/programas/noticiario/22h-mensagem-ano-novo-pr-psd-admite-desafios-importantes/"
+     },
+     {
       "data": "2027-01-01",
-      "fonte": "Jornal Económico",
-      "titulo": "Funchal passa a cobrar taxa turística de quatro euros a partir de hoje",
-      "url": "https://jornaleconomico.sapo.pt/noticias/funchal-passa-a-cobrar-taxa-turistica-de-quatro-euros-a-partir-de-hoje/"
-     },
-     {
-      "data": "2026-12-31",
-      "fonte": "RTP Notícias",
-      "titulo": "16h Subida do ISP gera troca de acusações entre PSD e PS",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/16h-subida-do-isp-gera-troca-de-acusacoes-entre-psd-e-ps_a1_1788801"
-     },
-     {
-      "data": "2026-12-31",
-      "fonte": "RTP Notícias",
-      "titulo": "Madeira prolonga apoios para compensar aumento dos combustíveis até março de 2027",
-      "url": "https://www.rtp.pt/noticias/economia/madeira-prolonga-apoios-para-compensar-aumento-dos-combustiveis-ate-marco-de-2027_n1788756"
+      "fonte": "Expresso",
+      "titulo": "\"Foi exigente e mobilizador\": os elogios do PSD ao Presidente e o que disseram os outros partidos",
+      "url": "https://expresso.pt/presidencia-republica/2027-01-01-foi-exigente-e-mobilizador-os-elogios-do-psd-ao-presidente-e-o-que-disseram-os-outros-partidos-35453715"
      }
     ],
     "todas": [
+     [
+      "2027-01-02 13:07",
+      "Observador",
+      "Mensagem de Ano Novo do PR. \"Podia ter ido muito mais além\"",
+      "https://observador.pt/programas/explicador/mensagem-de-ano-novo-do-pr-podia-ter-ido-muito-mais-alem/"
+     ],
+     [
+      "2027-01-02 00:25",
+      "Observador",
+      "22h. Mensagem Ano Novo PR. PSD admite \"desafios importantes\"",
+      "https://observador.pt/programas/noticiario/22h-mensagem-ano-novo-pr-psd-admite-desafios-importantes/"
+     ],
+     [
+      "2027-01-01 22:39",
+      "Expresso",
+      "\"Foi exigente e mobilizador\": os elogios do PSD ao Presidente e o que disseram os outros partidos",
+      "https://expresso.pt/presidencia-republica/2027-01-01-foi-exigente-e-mobilizador-os-elogios-do-psd-ao-presidente-e-o-que-disseram-os-outros-partidos-35453715"
+     ],
+     [
+      "2027-01-01 22:14",
+      "Notícias ao Minuto",
+      "PSD considera mensagem de Ano Novo de Seguro \"agregadora\" e \"exigente\"",
+      "https://www.noticiasaominuto.com/pais/3107580/psd-considera-mensagem-de-ano-novo-do-presidente-da-republica-agregadora-e-exigente#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
+     ],
+     [
+      "2027-01-01 21:37",
+      "SIC Notícias",
+      "PSD considera intervenção de Seguro \"exigente e mobilizadora\"",
+      "https://sicnoticias.pt/pais/politica/2027-01-01-video-psd-considera-intervencao-de-seguro-exigente-e-mobilizadora-32c89dd6"
+     ],
+     [
+      "2027-01-01 21:27",
+      "Renascença",
+      "PSD considera mensagem de Ano Novo do Presidente da República \"agregadora\" e \"exigente\"",
+      "https://rr.pt/noticia/politica/2027/01/01/psd-considera-mensagem-de-ano-novo-do-presidente-da-republica-agregadora-e-exigente/499608/"
+     ],
+     [
+      "2027-01-01 21:14",
+      "Executive Digest",
+      "PSD considera mensagem de Ano Novo do Presidente da República \"agregadora\" e \"exigente\"",
+      "https://executivedigest.sapo.pt/psd-considera-mensagem-de-ano-novo-do-presidente-da-republica-agregadora-e-exigente/"
+     ],
      [
       "2027-01-01 10:40",
       "Jornal Económico",
@@ -2099,12 +2141,6 @@
       "SIC Notícias",
       "PSD e CDS-PP elogiam mensagem de Natal de Luís Montenegro: \"É um PM com os pés bem assentes no chão\"",
       "https://sicnoticias.pt/especiais/governo/2026-12-25-psd-e-cds-pp-elogiam-mensagem-de-natal-de-luis-montenegro-e-um-pm-com-os-pes-bem-assentes-no-chao-1a1997a6"
-     ],
-     [
-      "2026-12-25 22:31",
-      "Jornal de Negócios",
-      "PSD diz que Montenegro revelou ligação à realidade dos portugueses",
-      "https://www.jornaldenegocios.pt/economia/detalhe/psd-diz-que-montenegro-revelou-ligacao-a-realidade-dos-portugueses-c-audio"
      ],
      [
       "2026-12-25 22:29",
@@ -4283,42 +4319,6 @@
       "Observador",
       "Era difícil fazer pior serviço ao PS. E ao país",
       "https://observador.pt/opiniao/era-dificil-fazer-pior-servico-ao-ps-e-ao-pais/"
-     ],
-     [
-      "2026-11-30 23:02",
-      "Observador",
-      "Sondagem da Aximage - Um PSD sem solução?",
-      "https://observador.pt/opiniao/sondagem-da-aximage-um-psd-sem-solucao/"
-     ],
-     [
-      "2026-11-30 20:01",
-      "Notícias ao Minuto",
-      "Valongo aprova com abstenção do PSD/CDS-PP orçamento para 2027",
-      "https://www.noticiasaominuto.com/pais/3092660/valongo-aprova-com-abstencao-do-psdcds-pp-orcamento-de-124-2-me-para-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-30 19:56",
-      "SIC Notícias",
-      "Novo partido de Isaltino Morais? PSD pode \"temer um bocadinho\"",
-      "https://sicnoticias.pt/pais/politica/2026-11-30-video-psd-pode-temer-um-bocadinho-novo-partido-de-isaltino-morais-avisa-rui-rio-ced0761d"
-     ],
-     [
-      "2026-11-30 19:24",
-      "ECO",
-      "Cascais aprova aumento de IMI e redução para primeira habitação e baixa no IRS",
-      "https://eco.sapo.pt/2026/11/30/cascais-aprova-aumento-de-imi-e-reducao-para-primeira-habitacao-e-baixa-no-irs/"
-     ],
-     [
-      "2026-11-30 18:12",
-      "Observador",
-      "PCP acusa PS de esconder que inviabilizou aumento de pensões",
-      "https://observador.pt/2026/11/30/pcp-acusa-ps-de-esconder-que-inviabilizou-aumentos-das-pensoes-e-pede-ao-chega-que-nao-brinque-com-o-assunto/"
-     ],
-     [
-      "2026-11-30 15:56",
-      "Notícias ao Minuto",
-      "Gondomar aprova com abstenção do PSD/IL e Chega orçamento para 2027",
-      "https://www.noticiasaominuto.com/pais/3092526/gondomar-aprova-com-abstencao-do-psdil-e-chega-orcamento-de-173-7-me-para-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
      ]
     ]
    },
@@ -4368,11 +4368,11 @@
    ],
    "varrimento": "2027-01-05-49066-comiss-o-de-agricultura-e-pescas",
    "cobertura": {
-    "n": 74,
+    "n": 73,
     "n7": 10,
-    "n7ant": 1,
+    "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "expressoes",
     "ultima": "2026-12-31 23:30",
     "ultimas": [
@@ -4455,12 +4455,6 @@
       "Observador",
       "5h. CNA apresenta hoje o último relatório sobre o PRR",
       "https://observador.pt/programas/noticiario/as-noticias-das-5h-1596/"
-     ],
-     [
-      "2026-12-25 06:22",
-      "Correio da Manhã",
-      "Líder da OpenAI diz que IA atingiu ponto de viragem e pede maior supervisão",
-      "https://www.cmjornal.pt/tecnologia/detalhe/lider-da-openai-diz-que-ia-atingiu-ponto-de-viragem-e-pede-maior-supervisao"
      ],
      [
       "2026-12-18 08:41",
@@ -4902,7 +4896,7 @@
     "n7": 0,
     "n7ant": 23,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "2026-12-24 08:56",
     "ultimas": [
@@ -5125,7 +5119,7 @@
     "n7": 1,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "expressoes",
     "ultima": "2026-12-29 21:48",
     "ultimas": [
@@ -5398,7 +5392,7 @@
     "n7": 2,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "expressoes",
     "ultima": "2026-12-28 18:23",
     "ultimas": [
@@ -5531,7 +5525,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "expressoes",
     "ultima": "",
     "ultimas": [],
@@ -5598,11 +5592,11 @@
     "Proposta de Lei n.º 110/XVII"
    ],
    "cobertura": {
-    "n": 197,
+    "n": 196,
     "n7": 1,
-    "n7ant": 10,
+    "n7ant": 6,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "expressoes",
     "ultima": "2026-12-27 00:06",
     "ultimas": [
@@ -6801,12 +6795,6 @@
       "ECO",
       "Ministérios vão ter mais autonomia na gestão das cativações no OE2027, conclui UTAO",
       "https://eco.sapo.pt/2026/11/03/ministerios-vao-ter-mais-autonomia-na-gestao-das-cativacoes-no-oe2027-conclui-utao/"
-     ],
-     [
-      "2026-11-02 16:47",
-      "Agroportal",
-      "Orçamento do Estado 2027 fica aquém em áreas como a proteção da floresta, a adaptação climática e a fiscalidade verde",
-      "https://www.agroportal.pt/orcamento-do-estado-2027-fica-aquem-em-areas-como-a-protecao-da-floresta-a-adaptacao-climatica-e-a-fiscalidade-verde/"
      ]
     ]
    }
@@ -6848,7 +6836,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6900,7 +6888,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -6937,7 +6925,7 @@
     "n7": 2,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "expressoes",
     "ultima": "2026-12-29 08:07",
     "ultimas": [
@@ -7227,7 +7215,7 @@
     "n7": 1,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "2026-12-30 04:47",
     "ultimas": [
@@ -7370,7 +7358,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7404,7 +7392,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -7447,7 +7435,7 @@
     "n7": 0,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "expressoes",
     "ultima": "2026-12-23 06:45",
     "ultimas": [
@@ -7626,7 +7614,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "2026-11-22 12:04",
     "ultimas": [
@@ -7709,11 +7697,11 @@
     }
    ],
    "cobertura": {
-    "n": 33,
+    "n": 32,
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "2026-12-17 10:00",
     "ultimas": [
@@ -7928,12 +7916,6 @@
       "Jornal de Negócios",
       "Pensionistas da CGA vão saber “nos próximos dias” como devolver dinheiro",
       "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/pensionistas-da-cga-vao-saber-nos-proximos-dias-como-devolver-dinheiro"
-     ],
-     [
-      "2026-11-02 11:43",
-      "Expresso",
-      "Frente Comum e Fenprof convocam protesto contra corte de quase 3000 pensões pela CGA",
-      "https://expresso.pt/economia/seguranca-social/2026-11-02-frente-comum-e-fenprof-convocam-protesto-contra-corte-de-quase-3000-pensoes-pela-cga-d4115028"
      ]
     ]
    },
@@ -7971,7 +7953,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8012,9 +7994,9 @@
    "cobertura": {
     "n": 89,
     "n7": 6,
-    "n7ant": 4,
+    "n7ant": 3,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "2026-12-31 19:42",
     "ultimas": [
@@ -8602,7 +8584,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "2026-12-16 23:04",
     "ultimas": [
@@ -8800,7 +8782,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -8839,7 +8821,7 @@
     "n7": 1,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "2026-12-31 14:49",
     "ultimas": [
@@ -9029,7 +9011,7 @@
     "n7": 15,
     "n7ant": 4,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "expressoes",
     "ultima": "2026-12-31 11:30",
     "ultimas": [
@@ -9315,7 +9297,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9350,7 +9332,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9383,11 +9365,11 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 40,
+    "n": 39,
     "n7": 0,
-    "n7ant": 1,
+    "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "expressoes",
     "ultima": "2026-12-19 22:47",
     "ultimas": [
@@ -9644,12 +9626,6 @@
       "Agroportal",
       "PEPAC 2023-2027: Restabelecimento do potencial produtivo | Incêndios rurais (7º Concurso)",
       "https://www.agroportal.pt/pepac-2023-2027-restabelecimento-do-potencial-produtivo-incendios-rurais-7o-concurso/"
-     ],
-     [
-      "2026-11-02 10:50",
-      "Ambiente Magazine",
-      "Governo mobiliza mais 10M€ para apoiar agricultores afetados por incêndios deste ano",
-      "https://www.ambientemagazine.com/governo-mobiliza-mais-10me-para-apoiar-agricultores-afetados-por-incendios-deste-ano/"
      ]
     ]
    },
@@ -9706,7 +9682,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "expressoes",
     "ultima": "2026-12-17 16:40",
     "ultimas": [
@@ -9965,7 +9941,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -9999,7 +9975,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10033,7 +10009,7 @@
     "n7": 1,
     "n7ant": 1,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "2026-12-30 07:16",
     "ultimas": [
@@ -10106,7 +10082,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10140,7 +10116,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "2026-12-15 22:56",
     "ultimas": [
@@ -10200,7 +10176,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10233,11 +10209,11 @@
    "periodo": "Tarde",
    "ligacoes": [],
    "cobertura": {
-    "n": 32,
+    "n": 31,
     "n7": 2,
-    "n7ant": 2,
+    "n7ant": 1,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "expressoes",
     "ultima": "2026-12-27 11:38",
     "ultimas": [
@@ -10446,12 +10422,6 @@
       "Notícias ao Minuto",
       "Dois helicópteros colidem no Monte Evereste. Há um morto e um ferido",
       "https://www.noticiasaominuto.com/mundo/3077507/dois-helicopteros-colidem-no-monte-evereste-ha-um-morto-e-um-ferido#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed"
-     ],
-     [
-      "2026-11-02 10:50",
-      "Ambiente Magazine",
-      "Governo mobiliza mais 10M€ para apoiar agricultores afetados por incêndios deste ano",
-      "https://www.ambientemagazine.com/governo-mobiliza-mais-10me-para-apoiar-agricultores-afetados-por-incendios-deste-ano/"
      ]
     ]
    },
@@ -10509,7 +10479,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10543,7 +10513,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10577,7 +10547,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
@@ -10611,7 +10581,7 @@
     "n7": 0,
     "n7ant": 0,
     "dias": 60,
-    "ref": "2027-01-01",
+    "ref": "2027-01-02",
     "metodo": "palavras",
     "ultima": "",
     "ultimas": [],
