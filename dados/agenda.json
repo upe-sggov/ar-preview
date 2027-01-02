@@ -214,8 +214,8 @@
   "fecho": "2027-01-01",
   "fechoLabel": "1 de janeiro de 2027",
   "alteracoes": [],
-  "atualizado": "2027-01-02T14:25+00:00",
-  "atualizadoLabel": "2 de janeiro, 14h25",
+  "atualizado": "2027-01-02T14:48+00:00",
+  "atualizadoLabel": "2 de janeiro, 14h48",
   "estado": "Classificação automática",
   "aviso": "A prioridade de cada matéria segue os critérios descritos no botão «i». As fichas de fundo mediático reúnem notícias do Radar de Notícias, com síntese e natureza atribuídas automaticamente pelo Amália, sem verificação de números.",
   "desdeLabel": "1 de janeiro"
@@ -235,15 +235,15 @@
      "data": "2026-11-06",
      "fonte": "Jornal de Notícias",
      "url": "https://www.jn.pt/pais/artigo/psd-quer-que-se-apurem-responsabilidades-sobre-predio-em-risco-de-ruir/18145565",
-     "sintese": "O PSD solicita uma investigação sobre um prédio em risco de ruir, o que pode estar relacionado com a segurança de infraestruturas críticas.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "O PSD levantou preocupações sobre um prédio em risco de ruir, criticando a gestão governamental da segurança habitacional.",
+     "natureza": "critica",
+     "naturezaLabel": "Crítica"
     },
     {
      "data": "2026-11-08",
      "fonte": "Público",
      "url": "https://www.publico.pt/2026/11/08/politica/noticia/carneiro-usa-palavras-cavaco-acusar-governo-incompetencia-habitacao-2194208",
-     "sintese": "O líder do PS recorda declarações de Cavaco Silva para criticar a competência do Governo na habitação.",
+     "sintese": "O líder do PS recordou declarações de Cavaco Silva para criticar a gestão governamental da habitação, acusando-a de incompetência.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     },
@@ -251,7 +251,7 @@
      "data": "2026-11-11",
      "fonte": "Healthnews",
      "url": "https://healthnews.pt/2026/11/11/psd-acores-acusa-francisco-cesar-de-confundir-estruturas-na-saude/",
-     "sintese": "O PSD/Açores acusa Francisco César de confundir estruturas na saúde, levantando questões sobre a gestão de serviços públicos.",
+     "sintese": "O PSD/Açores acusou Francisco César de confundir estruturas na saúde, levantando questões sobre a gestão regional da saúde.",
      "natureza": "critica",
      "naturezaLabel": "Crítica"
     },
@@ -259,7 +259,7 @@
      "data": "2026-11-18",
      "fonte": "Executive Digest",
      "url": "https://executivedigest.sapo.pt/oe2027-psd-muda-voto-em-cinco-propostas-sobre-habitacao-que-passam-a-aprovadas/",
-     "sintese": "O PSD altera o seu voto em cinco propostas sobre habitação, que passam a ser aprovadas.",
+     "sintese": "O PSD mudou o seu voto em cinco propostas de habitação no OE2027, que passaram a ser aprovadas, indicando um alinhamento com a política governamental.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -267,55 +267,55 @@
      "data": "2026-11-22",
      "fonte": "Renascença",
      "url": "https://rr.pt/noticia/politica/2026/11/22/chega-em-busca-do-eleitorado-que-ainda-falha-bruno-nunes-aponta-a-parte-mais-a-direita-do-psd/494596/",
-     "sintese": "O Chega critica a votação final do Orçamento, acusando o PSD de birra e infantilidade.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
+     "sintese": "O Chega criticou a estratégia eleitoral do PSD, apontando para a 'parte mais à direita do PSD', sugerindo uma divisão interna.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2026-11-23",
      "fonte": "CNN Portugal",
      "url": "https://cnnportugal.iol.pt/videos/face-aquilo-que-se-passou-com-o-orcamento-o-psd-estava-em-condicoes-de-na-votacao-final-votar-contra/6b04930d0cf29f111c0f45e9",
-     "sintese": "O PSD/Açores acusa Francisco César de confundir estruturas na saúde, levantando questões sobre a gestão de serviços públicos.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
+     "sintese": "O PSD destacou uma nova descida do IRC para 12,6% em 2027, promovendo uma política fiscal favorável ao investimento.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-11-29",
      "fonte": "Diário de Notícias da Madeira",
      "url": "https://www.dnoticias.pt/2026/11/29/514681-psd-destaca-nova-descida-do-irc-para-126-em-2027/",
-     "sintese": "O PSD destaca uma nova descida do IRC para 12,6% em 2027, promovendo um ambiente favorável ao investimento.",
-     "natureza": "positivo",
-     "naturezaLabel": "Positiva"
+     "sintese": "Montenegro afirmou que Sá Carneiro teria apoiado a política do PSD, reforçando a narrativa do partido.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-12-04",
      "fonte": "Diário de Notícias",
      "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-s-carneiro-faria-uma-apreciao-muito-convergente-com-o-que-o-psd-tem-vindo-a-fazer",
-     "sintese": "Montenegro afirma que Sá Carneiro teria uma visão convergente com as ações do PSD.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "sintese": "O PSD rejeitou acusações de pressão no jogo 'online', defendendo a sua posição contra o jogo ilegal.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
     },
     {
      "data": "2026-12-09",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/blogues/blogue_politica/2026-12-09-aguiar-branco-falou-com-ventura-logo-apos-chega-ter-chumbado-redacao-final-do-orcamento-do-estado-0c496d70?utm_source=expresso&utm_medium=content&utm_campaign=WEB&utm_content=/blogues/blogue_politica/2026-12-09-aguiar-branco-falou-com-ventura-logo-apos-chega-ter-chumbado-redacao-final-do-orcamento-do-estado-0c496d70",
-     "sintese": "Aguiar-Branco contacta Ventura após o chumbo do Chega, levando a acusações de birra e infantilidade por parte do PSD.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
+     "fonte": "Sábado",
+     "url": "https://www.sabado.pt/portugal/detalhe/psd-rejeita-qualquer-pressao-no-jogo-online-e-acusa-ps-e-chega-de-ignorancia-e-ma-fe",
+     "sintese": "O PSD elogiou o poder local democrático no 50º Aniversário das primeiras eleições autárquicas em Portugal.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
     },
     {
      "data": "2026-12-13",
      "fonte": "JM Madeira",
      "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30011274/psd-enaltece-papel-do-poder-local-democratico-no-50aniversario-das-primeiras-eleicoes-autarquicas-em-portugal.html",
-     "sintese": "O PSD enaltece o papel do poder local democrático no 50º Aniversário das primeiras eleições autárquicas em Portugal.",
-     "natureza": "positivo",
-     "naturezaLabel": "Positiva"
+     "sintese": "O PSD destacou o papel do poder local democrático, reforçando a sua posição sobre a governação local.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-12-17",
      "fonte": "Notícias ao Minuto",
      "url": "https://www.noticiasaominuto.com/pais/3101686/brilhante-dias-oferece-a-montenegro-propostas-antigas-do-psd-para-comandar-governo-do-ps#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "Brilhante Dias oferece propostas antigas do PSD a Montenegro.",
+     "sintese": "Brilhante Dias ofereceu propostas antigas do PSD a Montenegro, indicando um alinhamento político.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -323,39 +323,31 @@
      "data": "2026-12-23",
      "fonte": "Jornal de Negócios",
      "url": "https://www.jornaldenegocios.pt/economia/detalhe/oe2027-psd-sauda-promulgacao-e-destaca-que-nenhuma-norma-enviada-para-tc-e-do-governo",
-     "sintese": "Montenegro afirma que a mensagem de Natal de Sá Carneiro revelou uma ligação à realidade dos portugueses.",
+     "sintese": "O PSD saudou a promulgação do OE2027 e destacou que nenhuma norma enviada para o TC era do Governo.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
     {
-     "data": "2026-12-26",
-     "fonte": "TSF",
-     "url": "https://www.tsf.pt/politica/artigo/psd-diz-que-mensagem-de-natal-de-montenegro-revelou-ligacao-a-realidade-dos-portugueses/18162776",
-     "sintese": "O PSD questiona a Entidade Reguladora sobre um anúncio televisivo 'Obrigado, Mãe'.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "data": "2026-12-27",
+     "fonte": "Jornal Económico",
+     "url": "https://jornaleconomico.sapo.pt/noticias/montenegro-assinala-mil-dias-de-governacao-sem-promessas-desgarradas-ou-ilusoes/",
+     "sintese": "Montenegro assinalou mil dias de governação, enfatizando a sua gestão sem promessas desgarradas.",
+     "natureza": "relevante",
+     "naturezaLabel": "Relevante"
     },
     {
      "data": "2026-12-28",
      "fonte": "Açoriano Oriental",
      "url": "https://www.acorianooriental.pt/noticia/movimento-ponta-delgada-para-todos-diz-que-pdl2026-nao-deixa-legado-383227",
-     "sintese": "O PSD refuta acusações de aumento de impostos sobre combustíveis, defendendo que não houve um 'truque' para obter uma via verde.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-29",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/29/chega-quer-voltar-a-desencadear-revisao-constitucional-na-quarta-feira/",
-     "sintese": "O PSD questiona a Entidade Reguladora sobre um anúncio televisivo 'Obrigado, Mãe'.",
+     "sintese": "O PSD manteve o silêncio sobre o processo Vórtex, enquanto o PS suspendeu Miguel Reis.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
     {
-     "data": "2026-12-30",
+     "data": "2026-12-29",
      "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/pais/2026-12-30-video-nova-lei-das-rendas-ventura-admite-dialogo-com-o-psd-para-evitar-despejos-como-o-de-ilarina-3f32cf05",
-     "sintese": "Ventura admite diálogo com o PSD para evitar despejos como o de Ilarina.",
+     "url": "https://sicnoticias.pt/pais/2026-12-29-video-processo-vortex-ps-suspende-miguel-reis-e-psd-mantem-silencio-sobre-pinto-moreira-69c25d26?utm_source=sicnot&utm_medium=content&utm_campaign=WEB&utm_content=/pais/2026-12-29-video-processo-vortex-ps-suspende-miguel-reis-e-psd-mantem-silencio-sobre-pinto-moreira-69c25d26",
+     "sintese": "O PSD questionou a Entidade Reguladora sobre um anúncio televisivo 'Obrigado, Mãe', levantando questões sobre a publicidade governamental.",
      "natureza": "relevante",
      "naturezaLabel": "Relevante"
     },
@@ -363,15 +355,15 @@
      "data": "2026-12-30",
      "fonte": "Correio da Manhã",
      "url": "https://www.cmjornal.pt/tv-media/detalhe/psd-questiona-entidade-reguladora-sobre-anuncio-televisivo-obrigado-mae",
-     "sintese": "O PSD questiona a Entidade Reguladora sobre um anúncio televisivo 'Obrigado, Mãe'.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
+     "sintese": "O PSD acusou o PS de usar um 'truque' para aumentar os impostos sobre combustíveis sem passar pelo parlamento.",
+     "natureza": "positivo",
+     "naturezaLabel": "Positiva"
     },
     {
      "data": "2026-12-31",
      "fonte": "ECO",
      "url": "https://eco.sapo.pt/2026/12/31/psd-acusa-ps-de-alarmismo-e-diz-ser-falso-que-impostos-sobre-combustiveis-vao-aumentar/",
-     "sintese": "O PSD questiona a Entidade Reguladora sobre um anúncio televisivo 'Obrigado, Mãe'.",
+     "sintese": "O PS suspendeu Miguel Reis no processo Vórtex, enquanto o PSD manteve o silêncio sobre Pinto Moreira.",
      "natureza": "contexto",
      "naturezaLabel": "Contextual"
     },
@@ -379,17 +371,25 @@
      "data": "2026-12-31",
      "fonte": "RTP Notícias",
      "url": "https://www.rtp.pt/noticias/noticiario-antena1/16h-subida-do-isp-gera-troca-de-acusacoes-entre-psd-e-ps_a1_1788801",
-     "sintese": "O PSD e o PS trocam acusações sobre a subida do ISP, levantando questões sobre a gestão de serviços públicos.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
+     "sintese": "O PSD acusou o PS de manipular os impostos sobre combustíveis, enquanto o PS e o Chega criticaram a mensagem de Ano Novo do Presidente.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     },
     {
      "data": "2027-01-01",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/funchal-passa-a-cobrar-taxa-turistica-de-quatro-euros-a-partir-de-hoje/",
-     "sintese": "O PSD/Funchal aprova uma taxa turística de quatro euros, visando o turismo e a sustentabilidade económica.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
+     "fonte": "Expresso",
+     "url": "https://expresso.pt/presidencia-republica/2027-01-01-foi-exigente-e-mobilizador-os-elogios-do-psd-ao-presidente-e-o-que-disseram-os-outros-partidos-35453715",
+     "sintese": "O PSD elogiou a mensagem de Ano Novo do Presidente, enquanto o PS e o Chega a consideraram 'certeira' ou 'prudente'.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
+    },
+    {
+     "data": "2027-01-02",
+     "fonte": "Observador",
+     "url": "https://observador.pt/programas/explicador/mensagem-de-ano-novo-do-pr-podia-ter-ido-muito-mais-alem/",
+     "sintese": "O PSD e o PS elogiaram a mensagem de Ano Novo do Presidente, enquanto o Chega a criticou por não abordar problemas institucionais.",
+     "natureza": "contexto",
+     "naturezaLabel": "Contextual"
     }
    ],
    "amostra": {
@@ -397,11 +397,11 @@
     "encontradas": 913
    },
    "base": {
-    "ultima": "2027-01-01 10:40",
-    "em": "2027-01-01"
+    "ultima": "2027-01-02 13:07",
+    "em": "2027-01-02"
    },
-   "novas": 7,
-   "enquadramento": "Nos últimos seis meses, a cobertura mediática tem-se focado principalmente em questões políticas e económicas, com destaque para as posições do PSD e do Governo em relação a várias medidas e políticas. Embora nenhuma das notícias diretamente aborde a reposição de telecomunicações após calamidade, algumas delas mencionam a ANACOM e a recuperação de serviços públicos, como a nova lei das rendas e a subida do ISP, que podem estar relacionadas com a recuperação de infraestruturas. A cobertura evoluiu para destacar a necessidade de medidas rápidas e eficazes para resolver problemas de serviços públicos, como a reposição de telecomunicações, embora não haja menção direta à matéria em discussão na Assembleia da República."
+   "novas": 0,
+   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em questões políticas e económicas, com algumas menções a calamidades e a ANACOM. Embora a Assembleia da República tenha agendado uma discussão sobre a reposição de telecomunicações após uma calamidade, a cobertura não se centrou diretamente nesta matéria. As notícias abrangem temas como a habitação, o Orçamento do Estado, a governação e a política partidária, com algumas referências a calamidades e a ANACOM, mas sem um foco direto na questão das telecomunicações. A cobertura evoluiu para destacar a ação governamental, as críticas políticas e as discussões sobre políticas públicas, mas não se concentrou na reposição de telecomunicações após uma calamidade."
   },
   "2027-01-05-49066-comiss-o-de-agricultura-e-pescas": {
    "titulo": "Setor agroalimentar e pescas",
