@@ -120,7 +120,6 @@
    ],
    "periodo": "Tarde",
    "ligacoes": [],
-   "varrimento": "2027-01-13-49028-plen-rio-15-00-debate-com-o-primeiro-minist",
    "cobertura": {
     "n": 0,
     "n7": 0,
@@ -221,362 +220,6 @@
   "desdeLabel": "1 de janeiro"
  },
  "fichas": {
-  "2027-01-05-49065-comiss-o-da-reforma-do-estado-e-poder-local": {
-   "titulo": "Reposição de telecomunicações após calamidade",
-   "meta": "Comissão da Reforma do Estado e Poder Local · Reunião n.º 67 · terça, 5 jan, 15h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-11-06",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/pais/artigo/psd-quer-que-se-apurem-responsabilidades-sobre-predio-em-risco-de-ruir/18145565",
-     "sintese": "O PSD levantou preocupações sobre um prédio em risco de ruir, criticando a gestão governamental da segurança habitacional.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-08",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/08/politica/noticia/carneiro-usa-palavras-cavaco-acusar-governo-incompetencia-habitacao-2194208",
-     "sintese": "O líder do PS recordou declarações de Cavaco Silva para criticar a gestão governamental da habitação, acusando-a de incompetência.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-11",
-     "fonte": "Healthnews",
-     "url": "https://healthnews.pt/2026/11/11/psd-acores-acusa-francisco-cesar-de-confundir-estruturas-na-saude/",
-     "sintese": "O PSD/Açores acusou Francisco César de confundir estruturas na saúde, levantando questões sobre a gestão regional da saúde.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-18",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/oe2027-psd-muda-voto-em-cinco-propostas-sobre-habitacao-que-passam-a-aprovadas/",
-     "sintese": "O PSD mudou o seu voto em cinco propostas de habitação no OE2027, que passaram a ser aprovadas, indicando um alinhamento com a política governamental.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-22",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/politica/2026/11/22/chega-em-busca-do-eleitorado-que-ainda-falha-bruno-nunes-aponta-a-parte-mais-a-direita-do-psd/494596/",
-     "sintese": "O Chega criticou a estratégia eleitoral do PSD, apontando para a 'parte mais à direita do PSD', sugerindo uma divisão interna.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-23",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/videos/face-aquilo-que-se-passou-com-o-orcamento-o-psd-estava-em-condicoes-de-na-votacao-final-votar-contra/6b04930d0cf29f111c0f45e9",
-     "sintese": "O PSD destacou uma nova descida do IRC para 12,6% em 2027, promovendo uma política fiscal favorável ao investimento.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-29",
-     "fonte": "Diário de Notícias da Madeira",
-     "url": "https://www.dnoticias.pt/2026/11/29/514681-psd-destaca-nova-descida-do-irc-para-126-em-2027/",
-     "sintese": "Montenegro afirmou que Sá Carneiro teria apoiado a política do PSD, reforçando a narrativa do partido.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-s-carneiro-faria-uma-apreciao-muito-convergente-com-o-que-o-psd-tem-vindo-a-fazer",
-     "sintese": "O PSD rejeitou acusações de pressão no jogo 'online', defendendo a sua posição contra o jogo ilegal.",
-     "natureza": "positivo",
-     "naturezaLabel": "Positiva"
-    },
-    {
-     "data": "2026-12-09",
-     "fonte": "Sábado",
-     "url": "https://www.sabado.pt/portugal/detalhe/psd-rejeita-qualquer-pressao-no-jogo-online-e-acusa-ps-e-chega-de-ignorancia-e-ma-fe",
-     "sintese": "O PSD elogiou o poder local democrático no 50º Aniversário das primeiras eleições autárquicas em Portugal.",
-     "natureza": "positivo",
-     "naturezaLabel": "Positiva"
-    },
-    {
-     "data": "2026-12-13",
-     "fonte": "JM Madeira",
-     "url": "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30011274/psd-enaltece-papel-do-poder-local-democratico-no-50aniversario-das-primeiras-eleicoes-autarquicas-em-portugal.html",
-     "sintese": "O PSD destacou o papel do poder local democrático, reforçando a sua posição sobre a governação local.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-17",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/pais/3101686/brilhante-dias-oferece-a-montenegro-propostas-antigas-do-psd-para-comandar-governo-do-ps#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "Brilhante Dias ofereceu propostas antigas do PSD a Montenegro, indicando um alinhamento político.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-23",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/detalhe/oe2027-psd-sauda-promulgacao-e-destaca-que-nenhuma-norma-enviada-para-tc-e-do-governo",
-     "sintese": "O PSD saudou a promulgação do OE2027 e destacou que nenhuma norma enviada para o TC era do Governo.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-27",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/montenegro-assinala-mil-dias-de-governacao-sem-promessas-desgarradas-ou-ilusoes/",
-     "sintese": "Montenegro assinalou mil dias de governação, enfatizando a sua gestão sem promessas desgarradas.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-28",
-     "fonte": "Açoriano Oriental",
-     "url": "https://www.acorianooriental.pt/noticia/movimento-ponta-delgada-para-todos-diz-que-pdl2026-nao-deixa-legado-383227",
-     "sintese": "O PSD manteve o silêncio sobre o processo Vórtex, enquanto o PS suspendeu Miguel Reis.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-29",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/pais/2026-12-29-video-processo-vortex-ps-suspende-miguel-reis-e-psd-mantem-silencio-sobre-pinto-moreira-69c25d26?utm_source=sicnot&utm_medium=content&utm_campaign=WEB&utm_content=/pais/2026-12-29-video-processo-vortex-ps-suspende-miguel-reis-e-psd-mantem-silencio-sobre-pinto-moreira-69c25d26",
-     "sintese": "O PSD questionou a Entidade Reguladora sobre um anúncio televisivo 'Obrigado, Mãe', levantando questões sobre a publicidade governamental.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-30",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/tv-media/detalhe/psd-questiona-entidade-reguladora-sobre-anuncio-televisivo-obrigado-mae",
-     "sintese": "O PSD acusou o PS de usar um 'truque' para aumentar os impostos sobre combustíveis sem passar pelo parlamento.",
-     "natureza": "positivo",
-     "naturezaLabel": "Positiva"
-    },
-    {
-     "data": "2026-12-31",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/31/psd-acusa-ps-de-alarmismo-e-diz-ser-falso-que-impostos-sobre-combustiveis-vao-aumentar/",
-     "sintese": "O PS suspendeu Miguel Reis no processo Vórtex, enquanto o PSD manteve o silêncio sobre Pinto Moreira.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-31",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/noticiario-antena1/16h-subida-do-isp-gera-troca-de-acusacoes-entre-psd-e-ps_a1_1788801",
-     "sintese": "O PSD acusou o PS de manipular os impostos sobre combustíveis, enquanto o PS e o Chega criticaram a mensagem de Ano Novo do Presidente.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2027-01-01",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/presidencia-republica/2027-01-01-foi-exigente-e-mobilizador-os-elogios-do-psd-ao-presidente-e-o-que-disseram-os-outros-partidos-35453715",
-     "sintese": "O PSD elogiou a mensagem de Ano Novo do Presidente, enquanto o PS e o Chega a consideraram 'certeira' ou 'prudente'.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2027-01-02",
-     "fonte": "Observador",
-     "url": "https://observador.pt/programas/explicador/mensagem-de-ano-novo-do-pr-podia-ter-ido-muito-mais-alem/",
-     "sintese": "O PSD e o PS elogiaram a mensagem de Ano Novo do Presidente, enquanto o Chega a criticou por não abordar problemas institucionais.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 20,
-    "encontradas": 913
-   },
-   "base": {
-    "ultima": "2027-01-02 13:07",
-    "em": "2027-01-02"
-   },
-   "novas": 0,
-   "enquadramento": "Nos últimos 60 dias, a cobertura mediática focou-se principalmente em questões políticas e económicas, com algumas menções a calamidades e a ANACOM. Embora a Assembleia da República tenha agendado uma discussão sobre a reposição de telecomunicações após uma calamidade, a cobertura não se centrou diretamente nesta matéria. As notícias abrangem temas como a habitação, o Orçamento do Estado, a governação e a política partidária, com algumas referências a calamidades e a ANACOM, mas sem um foco direto na questão das telecomunicações. A cobertura evoluiu para destacar a ação governamental, as críticas políticas e as discussões sobre políticas públicas, mas não se concentrou na reposição de telecomunicações após uma calamidade."
-  },
-  "2027-01-05-49066-comiss-o-de-agricultura-e-pescas": {
-   "titulo": "Setor agroalimentar e pescas",
-   "meta": "Comissão de Agricultura e Pescas · Reunião n.º 77 · terça, 5 jan, 15h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-11-06",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/confagri-defende-alargamento-de-apoios-ao-combustivel-a-organizacoes-de-produtores-para-a-sanidade-animal/",
-     "sintese": "A Confagri defendeu o alargamento de apoios aos combustíveis às Organizações de Produtores para a Sanidade Animal, alertando para os custos crescentes.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-12",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/economia/cap-rene-se-segunda-feira-para-decidir-prximas-aes-sobre-apoios-e-futuro-da-pac",
-     "sintese": "A CAP reúne-se para decidir ações futuras sobre apoios e o futuro da PAC.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-13",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/economia/3083692/cna-apresenta-15-medidas-para-a-agricultura-em-congresso-em-vila-real#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "A CNA apresenta 15 medidas para a agricultura num congresso em Vila Real.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-16",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/agricultores-portugueses-em-desvantagem-face-a-espanha-cap-reune-o-orgao-maximo-e-exige-200-milhoes-em-apoios/",
-     "sintese": "Agricultores portugueses em desvantagem face a Espanha? A CAP exige 200 milhões em apoios.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-24",
-     "fonte": "The Guardian · Europe",
-     "url": "https://www.theguardian.com/business/2026/nov/24/eu-cap-chinese-hybrid-ev-imports-tariff-uk",
-     "sintese": "A UE ameaça impor um limite às importações de carros híbridos chineses.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-25",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/confagri-apresenta-agricoopjovem-para-reforcar-renovacao-geracional-no-setor-cooperativo/",
-     "sintese": "A Confagri apresenta a AgriCoopJovem para reforçar a renovação geracional no setor cooperativo.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/cna-alerta-para-tentativa-de-subverter-propriedade-comunitaria-dos-baldios/",
-     "sintese": "A CNA alerta para a tentativa de subverter a propriedade comunitária dos baldios.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/pais/3091334/cna-alerta-sobre-tentativa-de-subverter-propriedade-comunitaria-dos-baldios#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "A CNA contesta alterações à Lei dos Baldios aprovadas no OE2027.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "Agroportal",
-     "url": "https://www.agroportal.pt/cap-presente-em-encontro-do-presidente-da-republica-com-jovens-agricultores/",
-     "sintese": "A CAP participa num encontro do Presidente da República com jovens agricultores.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-13",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/videos/trump-esta-numa-situacao-de-maior-pressao-por-se-aperceber-que-vai-ter-de-redimensionar-aquilo-que-tem-sido-uma-parca-ajuda-dos-eua-a-ucrania/6b1eb71c0cf29f111c0f6af0",
-     "sintese": "A CNA comenta a situação da ajuda dos EUA à Ucrânia.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-17",
-     "fonte": "Agroportal",
-     "url": "https://www.agroportal.pt/cap-opoe-se-a-utilizacao-exclusiva-de-aguardente-do-douro-para-beneficiacao-do-vinho-do-porto/",
-     "sintese": "A CAP opõe-se à utilização exclusiva de aguardente do Douro para beneficiar o Vinho do Porto.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-28",
-     "fonte": "Observador",
-     "url": "https://observador.pt/programas/noticiario/as-noticias-das-5h-1596/",
-     "sintese": "A CNA apresenta o último relatório sobre o PRR.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-28",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/28/extincao-antecipada-da-cna-impede-acompanhamento-final-do-prr/",
-     "sintese": "A extinção antecipada da CNA trava o acompanhamento final do PRR.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-28",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/28/extincao-antecipada-da-cna-impede-acompanhamento-final-do-prr/",
-     "sintese": "O Governo fala de 12 mil casas novas no PRR, mas os números não batem certo para a CNA.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-28",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/12/28/economia/noticia/governo-fala-12-mil-casas-novas-prr-numeros-nao-batem-certo-cna-2199597?ref=habitacao&cx=page__content",
-     "sintese": "O Governo celebra os primeiros mil dias de governação da AD.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-31",
-     "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/loterias/20261231/11720112/grossa-cap-d-any-2026-comprobar-resultado-premios-sorteo-hoy-directo.html",
-     "sintese": "O Governo fala de 12 mil casas novas no PRR, mas os números não batem certo para a CNA.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-31",
-     "fonte": "The Guardian · Mundo",
-     "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
-     "sintese": "A CNA apresenta o último relatório sobre o PRR.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-31",
-     "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/loterias/20261231/11720177/38065-primer-premio-grossa-cap-d-any-2026.html",
-     "sintese": "A UE espera uma queda de apenas 1% no preço máximo da energia em abril devido a custos de atualizações da rede.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-31",
-     "fonte": "El País",
-     "url": "https://elpais.com/espana/catalunya/2026-12-31/38065-el-premio-mayor-de-la-grossa-de-cap-dany-de-2026.html",
-     "sintese": "O prémio maior da Grossa de Cap d'Any 2026 é 38065.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 19,
-    "encontradas": 73
-   },
-   "base": {
-    "ultima": "2026-12-31 23:30",
-    "em": "2027-01-01"
-   },
-   "novas": 0,
-   "enquadramento": "Nos últimos seis meses, a cobertura noticiosa focou-se principalmente em questões relacionadas com o setor agroalimentar e as pescas, incluindo discussões sobre apoios, desafios e medidas de fiscalização. A Confagri e a CNA apresentaram propostas e críticas sobre apoios e legislação, enquanto a CAP reuniu para decidir ações futuras. Houve também menções a eventos e relatórios relacionados com o PRR e a agricultura, embora não diretamente relacionados com a crise atual. A cobertura evoluiu de discussões sobre apoios e legislação para a preparação de audições urgentes na Assembleia da República."
-  },
   "2027-01-06-49034-comiss-o-de-assuntos-constitucionais-direit": {
    "titulo": "Ministra da Justiça, do Coordenador do Centro Nacional de Cibersegurança, do Secretário-Geral do SIRP, do Presidente do Conselho de Administração da Caixa Geral de Depósitos, do Presidente da Comissão: Segurança do Ciberespaço",
    "meta": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias · Reunião n.º 115 · quarta, 6 jan, 10h00",
@@ -758,597 +401,6 @@
    },
    "novas": 0,
    "enquadramento": "Nos últimos dias, o Governo português tem enfrentado um aumento significativo de ciberataques, com destaque para o ataque à Caixa Geral de Depósitos (CGD), que motivou a convocação do Conselho Superior de Segurança do Ciberespaço. Este conselho reuniu-se em várias ocasiões, discutindo a gravidade da situação e a necessidade de reforçar a resposta nacional. Paralelamente, foi publicado o Plano de resposta a incidentes em grande escala e a Estratégia Nacional de Segurança do Ciberespaço 2027-2031, que definem medidas para mitigar as ameaças. A cobertura mediática tem sido intensa, com foco na urgência da situação e na proatividade do Governo face a esta ameaça."
-  },
-  "2027-01-06-49068-comiss-o-de-infraestruturas-mobilidade-e-ha": {
-   "titulo": "Arrendamento Urbano",
-   "meta": "Comissão de Infraestruturas, Mobilidade e Habitação · Reunião n.º 76 · quarta, 6 jan, 10h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-11-10",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/amp/politica/2026/11/10/plataforma-casa-para-viver-vai-reunir-com-ps-pcp-be-e-livre/492911/",
-     "sintese": "A Plataforma Casa Para Viver anunciou reuniões com PS, PCP, BE e Livre, enfatizando a sua postura ativa e a procura de audiências com o Presidente da República, o Governo e o PSD.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-10",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/habitacao-plataforma-casa-para-viver-vai-reunir-com-ps-pcp-be-e-livre/",
-     "sintese": "A Plataforma Casa Para Viver confirmou reuniões com partidos políticos antes de uma manifestação nacional pela habitação, demonstrando a sua estratégia de pressão política.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-10",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/habitacao/crise-na-habitacao/crise-da-habitacao-plataforma-casa-para-viver-vai-reunir-se-com-ps-pcp-be-e-livre/20261110/6af2fa50d34e9ce6f1b43cc1",
-     "sintese": "A Plataforma Casa Para Viver organizou uma reunião com partidos políticos, preparando-se para uma manifestação nacional pela habitação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-10",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/economia/habitacao/2026-11-10-plataforma-casa-para-viver-reune-se-com-partidos-antes-de-manifestacao-nacional-pela-habitacao-2703ac0b?utm_source=sicnot&utm_medium=category&utm_campaign=WEB&utm_content=/economia/habitacao/2026-11-10-plataforma-casa-para-viver-reune-se-com-partidos-antes-de-manifestacao-nacional-pela-habitacao-2703ac0b",
-     "sintese": "A Plataforma Casa Para Viver confirmou reuniões com partidos políticos antes de uma manifestação nacional pela habitação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-11",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/11/acampadas-reunem-com-presidente-da-republica-na-sexta-feira/",
-     "sintese": "As Acampadas do Porto e Lisboa reuniram-se com o Presidente da República, revelando a importância da plataforma na procura de soluções para a crise da habitação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-13",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/presidente-deu-sinal-politico-e-movimentos-pela-habitacao-pediram-mediacao-com-governo",
-     "sintese": "Dezoito representantes das Acampadas do Porto e Lisboa reuniram-se com o Presidente da República, numa reunião que durou quase três horas, evidenciando a pressão sobre o poder político.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-14",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/14/manifestacao-pela-habitacao-sai-hoje-a-rua-em-32-cidades/",
-     "sintese": "Mais de 30 cidades em Portugal saíram às ruas pelo direito à habitação, convocadas pela Plataforma Casa Para Viver, exigindo a reversão da nova lei do arrendamento.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-14",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/pais/centenas-de-pessoas-exigem-no-porto-uma-casa-para-morar_n1779158",
-     "sintese": "Várias centenas de pessoas manifestaram-se no Porto pela Plataforma Casa Para Viver, exigindo o direito à habitação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-15",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/detalhe/habitacao-nuno-melo-contra-turba-de-radicalistas-que-quer-atacar-a-democracia",
-     "sintese": "Mais de 30 cidades em Portugal saíram às ruas pelo direito à habitação, convocadas pela Plataforma Casa Para Viver, exigindo a reversão da nova lei do arrendamento.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-19",
-     "fonte": "Construir",
-     "url": "https://construir.pt/2026/11/19/appii-leva-a-copip-ao-porto",
-     "sintese": "A Plataforma Casa Para Viver criticou a nova lei do arrendamento, defendendo a sua reversão e a necessidade de uma nova legislação.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-20",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/pais/2026/11/20/uso-de-bastao-plataforma-casa-para-viver-elogia-a-coragem-e-preocupacao-da-provedoria-de-justica/494335/",
-     "sintese": "A Plataforma Casa Para Viver elogiou a Provedoria de Justiça pela sua preocupação com o uso de bastão durante protestos.",
-     "natureza": "positivo",
-     "naturezaLabel": "Positiva"
-    },
-    {
-     "data": "2026-12-06",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/06/acampada-de-lisboa-marca-nova-pernoita-para-o-proximo-sabado/",
-     "sintese": "A Plataforma Casa Para Viver decidiu organizar uma nova pernoita em Lisboa, juntando-se à manifestação convocada pela plataforma.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-10",
-     "fonte": "Construir",
-     "url": "https://construir.pt/2026/12/10/35-anos-de-appii-o-interesse-por-portugal-nao-desapareceu-o-que-cai-e-a-decisao-de-vir",
-     "sintese": "A Plataforma Casa Para Viver destacou o interesse contínuo em Portugal, apesar de desafios na decisão de investir no país.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-11",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/plataforma-casa-para-viver-espera-que-manifestacoes-de-sabado-passem-sinal-claro-ao-poder-politico-da-emergencia-nacional-que-pais-vive/",
-     "sintese": "A Plataforma Casa Para Viver espera que as manifestações de sábado transmitam um sinal claro ao poder político sobre a emergência nacional na habitação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-11",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/pais/3098164/luta-pela-habitacao-plataforma-casa-para-viver-volta-as-ruas-este-sabado#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "A Plataforma Casa Para Viver organizou manifestações em 18 cidades contra a crise na habitação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-11",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/mais-cm/especiais/manifestacoes-pela-habitacao/detalhe/plataforma-casa-para-viver-organiza-manifestacoes-em-18-cidades-contra-crise-na-habitacao-este-sabado",
-     "sintese": "A Plataforma Casa Para Viver convocou manifestações em 18 cidades contra a crise na habitação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-12",
-     "fonte": "Observador",
-     "url": "https://observador.pt/programas/noticiario/6h-habitacao-plataforma-casa-para-viver-sai-hoje-a-rua-em-18-cidades-diferentes/",
-     "sintese": "A Plataforma Casa Para Viver promoveu manifestações em 18 cidades contra a crise na habitação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-12",
-     "fonte": "Observador",
-     "url": "https://observador.pt/programas/noticiario/6h-habitacao-plataforma-casa-para-viver-sai-hoje-a-rua-em-18-cidades-diferentes/",
-     "sintese": "A Plataforma Casa Para Viver promoveu manifestações em 18 cidades contra a crise na habitação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-12",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/12/plataforma-casa-para-viver-promove-manifestacoes-pela-habitacao-em-18-cidades/",
-     "sintese": "A Plataforma Casa Para Viver organizou manifestações em 18 cidades contra a crise na habitação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-29",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/12/29/publico-brasil/noticia/plataforma-casa-viver-eleita-personalidade-2026-imprensa-estrangeira-portugal-2199762",
-     "sintese": "A Plataforma Casa Para Viver foi eleita Personalidade de 2026 pela imprensa estrangeira em Portugal, reconhecendo a sua mobilização histórica.",
-     "natureza": "positivo",
-     "naturezaLabel": "Positiva"
-    }
-   ],
-   "amostra": {
-    "analisadas": 20,
-    "encontradas": 31
-   },
-   "base": {
-    "ultima": "2026-12-29 21:48",
-    "em": "2027-01-01"
-   },
-   "novas": 0,
-   "enquadramento": "A cobertura mediática focou-se na crise da habitação e na Plataforma Casa Para Viver, que organizou manifestações em várias cidades, exigindo a reversão da nova lei do arrendamento. A plataforma reuniu-se com partidos políticos e com o Presidente da República, recebendo apoio e atenção mediática. A cobertura evoluiu de protestos para a discussão de soluções políticas e a pressão sobre o Governo. A Plataforma Casa Para Viver foi reconhecida como personalidade de 2026, destacando a sua mobilização histórica."
-  },
-  "2027-01-06-49058-comiss-o-de-economia-e-coes-o-territorial": {
-   "titulo": "Aprovação de Relatório e Requerimento sobre PRR e Comissão Nacional de Acompanhamento",
-   "meta": "Comissão de Economia e Coesão Territorial · Reunião n.º 59 · quarta, 6 jan, 11h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-11-20",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/20/mandato-de-pedro-dominguinhos-termina-no-final-do-ano/",
-     "sintese": "O mandato de Pedro Dominguinhos na Comissão Nacional de Acompanhamento do Plano de Recuperação e Resiliência (PRR) termina no final do ano, com a entrega do último relatório. A CNA tem 30 dias para emitir o seu parecer antes de ser extinta.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-24",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/contas-do-estado-mocambicano-de-2025-com-parecer-com-reservas-do-tribunal/",
-     "sintese": "O Tribunal Administrativo moçambicano aponta fragilidades na informação financeira e na fiabilidade da execução da despesa pública, embora não diretamente relacionado com a CNA portuguesa.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-24",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/tribunal-administrativo-mocambicano-identifica-atrasos-no-pagamento-da-divida-em-2025/",
-     "sintese": "O Tribunal Administrativo moçambicano identifica divergências contabilísticas de 925 milhões de euros nas contas do Estado moçambicano, indicando problemas de fiabilidade financeira.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-25",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/economia/tribunal-aponta-divergencia-contabilistica-de-925-me-nas-contas-do-estado-mocambicano_n1781470",
-     "sintese": "O Tribunal Administrativo moçambicano conclui que a Conta Geral do Estado 2025 mantém problemas de fiabilidade e exatidão na execução da despesa pública.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/27/relatorio-final-do-prr-ja-foi-entregue-mandato-de-dominguinhos-termina-a-28-de-dezembro/",
-     "sintese": "O Tribunal Administrativo moçambicano aponta divergências contabilísticas de 69,1 mil milhões de meticais (925 milhões de euros) nas contas do Estado moçambicano.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/fundos-europeus/2026-11-27-comissao-nacional-de-acompanhamento-do-prr-extingue-se-ate-28-de-dezembro-d2f6ff8d?utm_source=expresso&utm_medium=content&utm_campaign=WEB&utm_content=/fundos-europeus/2026-11-27-comissao-nacional-de-acompanhamento-do-prr-extingue-se-ate-28-de-dezembro-d2f6ff8d",
-     "sintese": "A Comissão Nacional de Acompanhamento do PRR extingue-se até 28 de dezembro, após a entrega do relatório final.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-28",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/28/mobilidade-e-habitacao-com-as-maiores-revisao-em-baixa/",
-     "sintese": "A Comissão Nacional de Acompanhamento do PRR alerta para a persistência de obstáculos na execução e para o risco de incumprimento formal, apesar da reprogramação.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-28",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/fundos-comunitarios/detalhe/comissao-lamenta-extincao-antecipada-e-alerta-para-falha-no-acompanhamento-final-do-prr",
-     "sintese": "A Comissão Nacional de Acompanhamento do PRR lamenta a extinção antecipada e alerta para potenciais falhas no acompanhamento final do plano.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    }
-   ],
-   "amostra": {
-    "analisadas": 8,
-    "encontradas": 8
-   },
-   "base": {
-    "ultima": "2026-12-28 18:23",
-    "em": "2027-01-01"
-   },
-   "novas": 0,
-   "enquadramento": "Nos últimos seis meses, a cobertura mediática focou-se na conclusão do Plano de Recuperação e Resiliência (PRR) e na extinção da Comissão Nacional de Acompanhamento (CNA). O relatório final do PRR foi entregue em novembro de 2026, e a CNA, liderada por Pedro Dominguinhos, tem 30 dias para emitir o seu parecer antes de ser extinta a 28 de dezembro. A CNA expressou preocupações sobre a reprogramação do PRR e os obstáculos que persistem na execução, embora não tenha criticado diretamente o Governo. A extinção antecipada da CNA foi lamentada por esta comissão, que alertou para potenciais falhas no acompanhamento final do plano. O contexto económico, incluindo a contração do PIB em 2025, foi mencionado em várias notícias, mas não está diretamente relacionado com a CNA."
-  },
-  "2027-01-06-49064-comiss-o-de-assuntos-europeus": {
-   "titulo": "Digitalização da gestão de processos no regresso, readmissão e reintegração",
-   "meta": "Comissão de Assuntos Europeus · Reunião n.º 69 · quarta, 6 jan, 11h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [],
-   "amostra": {
-    "analisadas": 0,
-    "encontradas": 0
-   },
-   "base": {
-    "ultima": "",
-    "em": "2026-12-23"
-   },
-   "novas": 0,
-   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
-  },
-  "2027-01-06-49025-plen-rio-15-00": {
-   "titulo": "Plenário — 15:00",
-   "meta": "Plenário · Reunião n.º 32 · Plenário · quarta, 6 jan, 15h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-10-27",
-     "fonte": "Visão",
-     "url": "https://visao.pt/atualidade/economia/2026-10-27-parlamento-comeca-hoje-a-debater-da-proposta-de-oe2027-do-governo/?utm_source=rss&utm_medium=rss&utm_campaign=parlamento-comeca-hoje-a-debater-da-proposta-de-oe2027-do-governo",
-     "sintese": "O Parlamento iniciou o debate da proposta de Orçamento do Estado para 2027, com o primeiro-ministro Montenegro a apresentar a proposta na Assembleia da República.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-10-29",
-     "fonte": "Healthnews",
-     "url": "https://healthnews.pt/2026/10/29/montenegro-aponta-despesa-controlada-e-critica-alarmismo-de-centeno-no-debate-do-oe2027/#utm_source=rss&utm_medium=rss&utm_campaign=montenegro-aponta-despesa-controlada-e-critica-alarmismo-de-centeno-no-debate-do-oe2027",
-     "sintese": "Montenegro aponta despesa controlada e critica o 'alarmismo' de Centeno no debate do OE2027, no primeiro dia de debate à generalidade.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-02",
-     "fonte": "Agroportal",
-     "url": "https://www.agroportal.pt/orcamento-do-estado-2027-fica-aquem-em-areas-como-a-protecao-da-floresta-a-adaptacao-climatica-e-a-fiscalidade-verde/",
-     "sintese": "O Orçamento do Estado 2027 fica aquém em áreas como a proteção da floresta, a adaptação climática e a fiscalidade verde.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-06",
-     "fonte": "Expresso",
-     "url": "https://expresso.pt/orcamento-do-estado/orcamento-do-estado-2027/2026-11-06-do-irc-trocado-por-combustiveis-a-descida-do-irs-veja-aqui-algumas-das-mais-duas-mil-alteracoes-que-os-partidos-querem-fazer-ao-oe-2027-257a06b8",
-     "sintese": "Do IRC trocado por combustíveis à descida do IRS: veja aqui algumas das mais duas mil alterações que os partidos querem fazer ao OE 2027.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-14",
-     "fonte": "Açoriano Oriental",
-     "url": "https://www.acorianooriental.pt/noticia/oe2027-chega-apresenta-22-medidas-especificas-para-os-acores-382068",
-     "sintese": "Chega apresenta 22 medidas específicas para os Açores no âmbito do Orçamento do Estado para 2027, abrangendo áreas fundamentais para os açorianos.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-18",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/pol%C3%ADtica/oe-2027-assembleia-comea-debate-na-especialidade-esta-quarta-feira",
-     "sintese": "OE2027: Chega vota contra a redação final do Orçamento do Estado para 2027, rejeitando as sugestões de alteração à redação do documento propostas por partidos e pelos serviços da Assembleia.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-11-21",
-     "fonte": "SIC Notícias",
-     "url": "https://sicnoticias.pt/programas/linhas-vermelhas/2026-11-21-video-oe-2027-as-medidas-do-ps-e-do-chega-vao-trazer-de-volta-o-defice--c12f2574",
-     "sintese": "OE 2027: Governo diz que propostas da oposição condenariam país a 'procedimento por défice excessivo'.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-24",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/politica/3089597/orcamento-do-estado-2027-aprovado-com-apoio-de-psd-e-cds-pp#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "OE 2027: As medidas do PS e do Chega vão trazer de volta o défice?",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-25",
-     "fonte": "Sábado",
-     "url": "https://www.sabado.pt/dinheiro/amp/oe-2027-iva-dos-bilhetes-de-jogos-de-futebol-fica-nos-23",
-     "sintese": "OE 2027 aprovado com apoio de PSD e CDS-PP.",
-     "natureza": "positivo",
-     "naturezaLabel": "Positiva"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "TSF",
-     "url": "https://www.tsf.pt/programa/tem-a-palavra?ep=18152647",
-     "sintese": "IVA dos bilhetes de jogos de futebol fica nos 23%.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/12/04/politica/noticia/ventura-quer-saber-seguro-deu-respaldo-governo-condena-cedencia-ps-2197238",
-     "sintese": "Ventura quer saber se Seguro 'deu respaldo' ao Governo e condena 'cedência' do PS no OE2027.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-12-09",
-     "fonte": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/09/chega-vota-contra-redacao-final-do-orcamento-do-estado-para-2027/",
-     "sintese": "Chega vota contra a redação final do Orçamento do Estado para 2027, rejeitando as sugestões de alteração à redação do documento propostas por partidos e pelos serviços da Assembleia.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-12-18",
-     "fonte": "Nascer do SOL",
-     "url": "https://sol.iol.pt/politica/noticias/oe-2027-chegou-a-belem-com-menos-uma-folha/20261218/6b24262e0cf29f111c0f7344",
-     "sintese": "OE 2027 chegou a Belém com menos uma folha.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-19",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/politica/2026/12/19/oe-2027-paulo-raimundo-sugere-ao-presidente-da-republica-que-vete-decreto/498230/",
-     "sintese": "OE 2027: Paulo Raimundo sugere ao Presidente da República que vete decreto.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-19",
-     "fonte": "Jornal Económico",
-     "url": "https://jornaleconomico.sapo.pt/noticias/oe2027-paulo-raimundo-sugere-ao-presidente-da-republica-que-vete-decreto/",
-     "sintese": "OE 2027: Paulo Raimundo sugere ao Presidente da República que vete decreto.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-19",
-     "fonte": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/detalhe/joao-leao-defende-promulgacao-do-oe-2027-preferia-garantia-de-estabilidade",
-     "sintese": "João Leão defende promulgação do OE 2027: 'Preferia garantia de estabilidade'.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-22",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/orcamento-do-estado-2027/presidente-da-republica/montenegro-aguarda-decisao-de-seguro-sobre-o-oe-2027-e-diz-que-pr-e-um-pilar-da-estabilidade/20261222/6b2a6a390cf29f111c0f7bb5",
-     "sintese": "Montenegro aguarda decisão de Seguro sobre o OE 2027 e diz que PR é um pilar da estabilidade.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-22",
-     "fonte": "Observador",
-     "url": "https://observador.pt/opiniao/orcamento-de-2027-envelhecer-continua-a-ser-um-risco-de-pobreza/",
-     "sintese": "OE 2027: envelhecer continua a ser um risco de pobreza.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-23",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/politica/seguro-promulga-oe2027-mas-requer-fiscalizacao-sucessiva-de-algumas-normas-no-tc_n1787472",
-     "sintese": "Seguro promulpa OE2027 mas requer fiscalização sucessiva de algumas normas no TC.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-23",
-     "fonte": "Jornal de Notícias",
-     "url": "https://www.jn.pt/nacional/artigo/notas-do-dia-seguro-envia-normas-do-oe-para-o-constitucional-igas-investiga-morte-no-sao-joao-e-asae-desmantela-matadouro-ilegal/18162236",
-     "sintese": "Seguro promulpa OE 2027, IGAS investiga morte e ASAE desmantela matadouro.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 20,
-    "encontradas": 196
-   },
-   "base": {
-    "ultima": "2026-12-23 20:41",
-    "em": "2026-12-24"
-   },
-   "novas": 1,
-   "enquadramento": "O debate sobre o Orçamento do Estado para 2027 (OE2027) começou em outubro de 2026, com o primeiro-ministro Montenegro a apresentar a proposta na Assembleia da República. A cobertura mediática focou-se em temas como despesa controlada, críticas ao aumento da despesa corrente primária e propostas de alteração por parte de partidos como o Chega e o PS. O OE2027 foi aprovado com apoio do PSD e CDS-PP, mas o Chega votou contra a redação final, levando a que o documento fosse enviado para o Palácio de Belém. O Presidente da República promulgou o OE2027, mas requereu a fiscalização sucessiva do Tribunal Constitucional sobre normas como o IVA Zero. A cobertura evoluiu de debates iniciais sobre a despesa e o custo de vida para a análise das alterações propostas e a eventual contestação judicial."
-  },
-  "2027-01-07-49069-audi-o-de-peticion-rios-relativo-peti-o-n-6": {
-   "titulo": "Audição de peticionários, relativo à Petição n.º 69/XVII/1.ª - «Petição pela Fiscalização da Acessibilidade…",
-   "meta": "Comissão de Infraestruturas, Mobilidade e Habitação · Reunião n.º 7 · quinta, 7 jan, 14h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [],
-   "amostra": {
-    "analisadas": 0,
-    "encontradas": 0
-   },
-   "base": {
-    "ultima": "",
-    "em": "2026-12-30"
-   },
-   "novas": 0,
-   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
-  },
-  "2027-01-13-49028-plen-rio-15-00-debate-com-o-primeiro-minist": {
-   "titulo": "Plenário — 15:00 Debate com o Primeiro-Ministro Debate com o Primeiro-Ministro [alínea b) do n.º 2 do art.º 224.º-A do R",
-   "meta": "Plenário · Reunião n.º 35 · Plenário · quarta, 13 jan, 15h00",
-   "nivel": "completa",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [],
-   "amostra": {
-    "analisadas": 0,
-    "encontradas": 0
-   },
-   "base": {
-    "ultima": "",
-    "em": "2026-12-16"
-   },
-   "novas": 0,
-   "enquadramento": "Sem notícias sobre esta matéria nos órgãos de comunicação social acompanhados pelo Radar de Notícias nos últimos 60 dias (expressões usadas: palavras do assunto). A ficha é refeita automaticamente quando surgirem notícias."
-  },
-  "2027-01-05-49046-inc-ndios-rurais": {
-   "titulo": "Incêndios Rurais",
-   "meta": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 58 · terça, 5 jan, 09h30",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-11-10",
-     "fonte": "Público",
-     "url": "https://www.publico.pt/2026/11/10/politica/noticia/chega-forca-audicao-carlos-alexandre-cpi-acesso-contas-neves-gera-duvidas-2194481",
-     "sintese": "Chega força audição de Carlos Alexandre na CPI, acesso a contas de Neves gera dúvidas — a notícia refere a chegada de Carlos Alexandre para audição na CPI e a investigação de contas de Luís Neves.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/politica/2026/12/02/cristina-rodrigues-e-a-relatora-da-cpi-aos-mandatos-de-luis-neves-na-pj/495957/",
-     "sintese": "Cristina Rodrigues é a relatora da CPI aos mandatos de Luís Neves na PJ — a notícia indica que Cristina Rodrigues foi nomeada relatora da CPI para investigar os mandatos de Luís Neves na Polícia Judiciária.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-08",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/topic/cpi-lus-neves",
-     "sintese": "CPI Luís Neves — a notícia refere a existência de uma Comissão Parlamentar de Inquérito sobre os mandatos de Luís Neves na PJ.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-12",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/12/todos-foram-avisados-mas-ninguem-sabia-trabalhadores-do-inem-fazem-duras-criticas-ao-poder-politico-na-reta-final-da-cpi/",
-     "sintese": "CPI Luís Neves — Trabalhadores do INEM deixam críticas no final da CPI — Após as últimas audições da CPI do INEM, a Comissão de Trabalhadores critica a falta de responsabilização política pela greve de 2024. \"Há responsáveis máximos, mas responsabilidades mínimas\", acusa.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-12-17",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/politica/3101287/cpi-sobre-mandatos-de-luis-neves-inicia-audicoes-a-12-de-janeiro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "CPI sobre mandatos de Luís Neves inicia audições a 12 de janeiro — a notícia anuncia que a CPI sobre os mandatos de Luís Neves começará as audições a 12 de janeiro.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-28",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/economia/anac-sem-incidentes-de-ciberseguranca-reportados-em-2026-mas-aponta-ia-como-desafio-para-2027_n1788152",
-     "sintese": "ANAC sem incidentes de cibersegurança reportados em 2026 mas aponta IA como desafio para 2027 — A Autoridade Nacional da Aviação Civil (ANAC) não teve qualquer reporte de ciberataques em 2026, mas recebeu comunicações sobre vulnerabilidades, e identifica a inteligência artificial e a rapidez de exploração de falhas como desafios para 2027.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-29",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/tag/autoridade-nacional-da-aviacao-civil/",
-     "sintese": "Autoridade Nacional da Aviação Civil — a notícia refere a Autoridade Nacional da Aviação Civil (ANAC) e a sua posição sobre a cibersegurança e a inteligência artificial.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 7,
-    "encontradas": 34
-   },
-   "base": {
-    "ultima": "2026-12-29 08:07",
-    "em": "2027-01-01"
-   },
-   "novas": 0,
-   "enquadramento": "As notícias fornecidas não descrevem a matéria da Assembleia da República sobre incêndios rurais. Relatam, em vez disso, audições da CPI, questões de cibersegurança da ANAC e outros temas não relacionados. Não existe informação factual sobre a reunião de 5 de janeiro para esta matéria."
   },
   "2027-01-05-49047-lei-da-ci-ncia": {
    "titulo": "Lei da Ciência",
@@ -1617,240 +669,6 @@
    },
    "novas": 0,
    "enquadramento": "Nos últimos meses, a cobertura mediática focou-se na Prestação Social Única (PSU) e nas suas implicações, com a Área Metropolitana de Lisboa (AML) a solicitar adiamentos e planos de transição. O Governo, através da ministra do Trabalho, rejeitou propostas de alteração da idade da reforma e comprometeu-se com um prazo para a reforma parcial. A Comissão de Trabalho da Assembleia da República adiou a votação de alterações à PSU a pedido da Iniciativa Liberal, enquanto a prestação entrava em vigor a 1 de janeiro sem alterações parlamentares. A cobertura inclui também críticas e preocupações sobre o Fundo de Garantia Salarial e cortes em apoios sociais, embora não diretamente relacionados com a PSU."
-  },
-  "2027-01-06-49045-inc-ndios-rurais": {
-   "titulo": "Incêndios Rurais",
-   "meta": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 59 · quarta, 6 jan, 17h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-11-19",
-     "fonte": "Correio da Manhã",
-     "url": "https://www.cmjornal.pt/sociedade/detalhe/incendios-rurais-no-algarve-aumentaram-56-mas-area-ardida-diminuiu-face-a-2025",
-     "sintese": "Aumento de 56% nos incêndios rurais no Algarve em 2026, com diminuição da área ardida face a 2025.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/politica/2026/12/02/cristina-rodrigues-e-a-relatora-da-cpi-aos-mandatos-de-luis-neves-na-pj/495957/",
-     "sintese": "Cristina Rodrigues é a relatora da CPI aos mandatos de Luís Neves na PJ.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/noticiario-antena1/1h-cpi-ao-inem-volta-a-chamar-a-ministra-da-saude_a1_1783251",
-     "sintese": "A CPI ao INEM volta a chamar a Ministra da Saúde numa audição de 1 hora.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-10",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/relatorio-preliminar-da-cpi-ao-inem-devera-ser-entregue-em-06-de-janeiro/",
-     "sintese": "O relatório preliminar da CPI ao INEM deverá ser entregue a 6 de janeiro.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-12",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/12/todos-foram-avisados-mas-ninguem-sabia-trabalhadores-do-inem-fazem-duras-criticas-ao-poder-politico-na-reta-final-da-cpi/",
-     "sintese": "Os trabalhadores do INEM criticam a falta de responsabilização política pela greve de 2024.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-12-13",
-     "fonte": "Diário de Notícias da Madeira",
-     "url": "https://www.dnoticias.pt/2026/12/13/516176-camara-de-lobos-foi-o-concelho-com-mais-incendios-rurais-em-2026/",
-     "sintese": "Câmara de Lobos foi o concelho com mais incêndios rurais em 2026.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-17",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/politica/3101287/cpi-sobre-mandatos-de-luis-neves-inicia-audicoes-a-12-de-janeiro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "A CPI sobre mandatos de Luís Neves inicia audições a 12 de janeiro.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    }
-   ],
-   "amostra": {
-    "analisadas": 7,
-    "encontradas": 39
-   },
-   "base": {
-    "ultima": "2026-12-19 22:47",
-    "em": "2027-01-01"
-   },
-   "novas": 0,
-   "enquadramento": "Os incêndios rurais no Algarve aumentaram 56% em 2026, mas a área ardida diminuiu face a 2025. A CPI ouve o representante da Agro-Montiar sobre práticas da empresa em operações de combate a incêndios."
-  },
-  "2027-01-06-49067-classifica-o-digital-dos-exames-nacionais-2": {
-   "titulo": "Classificação digital dos exames nacionais 2025 e 2026",
-   "meta": "Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 · Reunião n.º 4 · quarta, 6 jan, 18h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-12-02",
-     "fonte": "Renascença",
-     "url": "https://rr.pt/noticia/politica/2026/12/02/cristina-rodrigues-e-a-relatora-da-cpi-aos-mandatos-de-luis-neves-na-pj/495957/",
-     "sintese": "A CPI investiga falhas na conceção e execução da classificação digital dos exames nacionais, com foco nas decisões e contratações. A Professora Rosário Alves é ouvida sobre a gestão escolar e a implementação técnica.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/noticiario-antena1/1h-cpi-ao-inem-volta-a-chamar-a-ministra-da-saude_a1_1783251",
-     "sintese": "Ministra da Saúde vai ser novamente ouvida na CPI ao INEM — Ana Paula Martins já tinha admitido, em abril, que a gestão das duas greves do INEM em 2024 \"poderia ter sido mais bem feita\". Agora voltará a ser ouvida na comissão parlamentar de inquérito.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-12-08",
-     "fonte": "Diário de Notícias",
-     "url": "https://www.dn.pt/topic/cpi-lus-neves",
-     "sintese": "1h CPI ao INEM volta a chamar a Ministra da Saúde —",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-10",
-     "fonte": "Executive Digest",
-     "url": "https://executivedigest.sapo.pt/relatorio-preliminar-da-cpi-ao-inem-devera-ser-entregue-em-06-de-janeiro/",
-     "sintese": "Relatório preliminar da CPI ao INEM deverá ser entregue em 06 de janeiro —",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-12",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/12/todos-foram-avisados-mas-ninguem-sabia-trabalhadores-do-inem-fazem-duras-criticas-ao-poder-politico-na-reta-final-da-cpi/",
-     "sintese": "Trabalhadores do INEM deixam críticas no final da CPI — Após as últimas audições da CPI do INEM, a Comissão de Trabalhadores critica a falta de responsabilização política pela greve de 2024. \"Há responsáveis máximos, mas responsabilidades mínimas\", acusa.",
-     "natureza": "critica",
-     "naturezaLabel": "Crítica"
-    },
-    {
-     "data": "2026-12-17",
-     "fonte": "Notícias ao Minuto",
-     "url": "https://www.noticiasaominuto.com/politica/3101287/cpi-sobre-mandatos-de-luis-neves-inicia-audicoes-a-12-de-janeiro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-     "sintese": "CPI sobre mandatos de Luís Neves inicia audições a 12 de janeiro —",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    }
-   ],
-   "amostra": {
-    "analisadas": 6,
-    "encontradas": 31
-   },
-   "base": {
-    "ultima": "2026-12-17 16:40",
-    "em": "2027-01-01"
-   },
-   "novas": 0,
-   "enquadramento": "A CPI investiga falhas na conceção e execução da classificação digital dos exames nacionais, com foco nas decisões e contratações. A Professora Rosário Alves é ouvida sobre a gestão escolar e a implementação técnica."
-  },
-  "2027-01-07-49044-inc-ndios-rurais": {
-   "titulo": "Incêndios Rurais",
-   "meta": "Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais · Reunião n.º 60 · quinta, 7 jan, 17h00",
-   "nivel": "curta",
-   "origem": "amalia",
-   "gerado_por": "Radar de Notícias — amostra lida e classificada pelo Amália",
-   "atencao": [],
-   "blocos": [],
-   "tabelas": [],
-   "fundo": [
-    {
-     "data": "2026-11-03",
-     "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/vida/20261103/11674811/brutal-choque-dos-helicopteros-everest-deja-turista-muerto-herido.html",
-     "sintese": "Um brutal choque entre dois helicópteros no Evereste deixa um turista morto e outro ferido, durante uma tentativa de aterragem na região do Nepal.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-05",
-     "fonte": "Nascer do SOL",
-     "url": "https://sol.iol.pt/geral/noticias/colisao-entre-dois-helicopteros-junto-ao-evereste-faz-um-morto-e-tres-feridos-acidente-volta-a-levantar-alertas-sobre-voos-turisticos/20261105/6aec62ab0cf2aafa0453d58c",
-     "sintese": "Colisão entre dois helicópteros junto ao Evereste faz um morto e três feridos, levantando alertas sobre voos turísticos.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-11-09",
-     "fonte": "El País",
-     "url": "https://elpais.com/espana/2026-11-09/los-helicopteros-pioneros-que-salvaron-vidas-en-el-accidente-de-urda-perdimos-la-cuenta-de-la-gente-a-la-que-llegamos-a-atender.html",
-     "sintese": "Os helicópteros pioneiros salvaram vidas no acidente de Urda, permitindo transfusões em aeronaves e evitando que a cifra de falecidos fosse maior.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-11-19",
-     "fonte": "RTP Notícias",
-     "url": "https://www.rtp.pt/noticias/pais/governo-autoriza-13-milhoes-de-euros-para-manutencao-de-helicopteros-e-aquisicao-de-14-viaturas-taticas_n1780337",
-     "sintese": "O Governo autoriza 13 milhões de euros para a manutenção de helicópteros e aquisição de 14 viaturas táticas.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-11",
-     "fonte": "Observador",
-     "url": "https://observador.pt/2026/12/11/governo-autoriza-contrato-de-14-milhoes-para-helicopteros-do-combate-a-incendios-rurais-entre-2027-e-2031/",
-     "sintese": "Foi aprovada a contratação de três helicópteros para a Força Aérea entre 2027 e 2031.",
-     "natureza": "relevante",
-     "naturezaLabel": "Relevante"
-    },
-    {
-     "data": "2026-12-13",
-     "fonte": "Diário de Notícias da Madeira",
-     "url": "https://www.dnoticias.pt/2026/12/13/516176-camara-de-lobos-foi-o-concelho-com-mais-incendios-rurais-em-2026/",
-     "sintese": "Câmara de Lobos foi o concelho com mais incêndios rurais em 2026.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-27",
-     "fonte": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
-     "sintese": "O USS Hershel 'Woody' Williams, um navio de guerra dos EUA, foi visto perto das costas de Cuba, com quatro helicópteros na sua cuberta.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    },
-    {
-     "data": "2026-12-27",
-     "fonte": "CNN Portugal",
-     "url": "https://cnnportugal.iol.pt/videos/430-doentes-e-seis-helicopteros-num-so-dia-a-pressao-sobre-o-hospital-de-santa-maria/6b30f2940cf294b9345ef446",
-     "sintese": "430 doentes e seis helicópteros foram atendidos num só dia no Hospital de Santa Maria.",
-     "natureza": "contexto",
-     "naturezaLabel": "Contextual"
-    }
-   ],
-   "amostra": {
-    "analisadas": 8,
-    "encontradas": 31
-   },
-   "base": {
-    "ultima": "2026-12-27 11:38",
-    "em": "2027-01-01"
-   },
-   "novas": 0,
-   "enquadramento": "As notícias relatam incidentes com helicópteros, incluindo uma colisão no Evereste, a autorização de manutenção e aquisição de helicópteros pelo Governo, a contratação de três helicópteros para a Força Aérea e a pressão sobre o Hospital de Santa Maria devido ao uso de helicópteros. Não existe informação sobre operações de helicópteros no combate a incêndios rurais."
   }
  },
  "destaques": [
@@ -1890,7 +708,6 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/13CREPL/Paginas/default.aspx"
     }
    ],
-   "varrimento": "2027-01-05-49065-comiss-o-da-reforma-do-estado-e-poder-local",
    "cobertura": {
     "n": 913,
     "n7": 34,
@@ -4321,22 +3138,6 @@
       "https://observador.pt/opiniao/era-dificil-fazer-pior-servico-ao-ps-e-ao-pais/"
      ]
     ]
-   },
-   "amalia": {
-    "assunto": "Reposição de telecomunicações após calamidade",
-    "resumo": "A ANACOM apresenta constrangimentos na reposição das telecomunicações após a calamidade. A comissão discute medidas para acelerar a recuperação do serviço.",
-    "uo": [
-     "DACDP",
-     "DAPL"
-    ],
-    "justificacao": "A DACDP coordena iniciativas legislativas e a DAPL assegura a conformidade e publicação de diplomas relacionados com calamidades.",
-    "expressoes": [
-     "ANACOM",
-     "telecomunicações",
-     "calamidade",
-     "reposição",
-     "Comissão Reforma Estado e Poder Local"
-    ]
    }
   },
   {
@@ -4366,7 +3167,6 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/7CAPes/Paginas/default.aspx"
     }
    ],
-   "varrimento": "2027-01-05-49066-comiss-o-de-agricultura-e-pescas",
    "cobertura": {
     "n": 73,
     "n7": 10,
@@ -4836,20 +3636,6 @@
      ]
     ]
    },
-   "amalia": {
-    "assunto": "Setor agroalimentar e pescas",
-    "resumo": "Audições urgentes de confederações agrícolas e associações sobre a crise no setor agroalimentar e os desafios das pescas, com discussão de resoluções sobre a cadeia alimentar e fiscalização.",
-    "uo": [],
-    "justificacao": "A DAPL (Divisão de Apoio ao Processo Legislativo) presta apoio técnico em todas as fases do procedimento legislativo, incluindo audições parlamentares e elaboração de resoluções e projetos de lei.",
-    "expressoes": [
-     "CAP",
-     "CONFAGRI",
-     "CNA",
-     "PARCA",
-     "Copombal",
-     "COM/2026/0613"
-    ]
-   },
    "expressoes": [
     "CAP",
     "CONFAGRI",
@@ -5113,7 +3899,6 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.aspx"
     }
    ],
-   "varrimento": "2027-01-06-49068-comiss-o-de-infraestruturas-mobilidade-e-ha",
    "cobertura": {
     "n": 31,
     "n7": 1,
@@ -5331,22 +4116,6 @@
      ]
     ]
    },
-   "amalia": {
-    "assunto": "Arrendamento Urbano",
-    "resumo": "Audições sobre a Proposta de Lei que altera o Novo Regime do Arrendamento Urbano. Debate sobre impacto nas relações locatícias e legislação conexa.",
-    "uo": [
-     "DACDP",
-     "DAPL"
-    ],
-    "justificacao": "A DACDP coordena iniciativas legislativas transversais e a DAPL apoia o processo legislativo.",
-    "expressoes": [
-     "Novo Regime do Arrendamento Urbano",
-     "Rede H",
-     "APPII",
-     "Plataforma Casa para viver",
-     "Lei n.º 6/2006"
-    ]
-   },
    "expressoes": [
     "Novo Regime do Arrendamento Urbano",
     "Rede H",
@@ -5386,7 +4155,6 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/6CECT/Paginas/default.aspx"
     }
    ],
-   "varrimento": "2027-01-06-49058-comiss-o-de-economia-e-coes-o-territorial",
    "cobertura": {
     "n": 8,
     "n7": 2,
@@ -5466,22 +4234,6 @@
      ]
     ]
    },
-   "amalia": {
-    "assunto": "Aprovação de Relatório e Requerimento sobre PRR e Comissão Nacional de Acompanhamento",
-    "resumo": "A Comissão debate a extinção da Comissão Nacional de Acompanhamento do PRR e a execução do plano de recuperação, com escrutínio parlamentar.",
-    "uo": [
-     "DACDP",
-     "UPE"
-    ],
-    "justificacao": "A DACDP coordena iniciativas legislativas relacionadas com o PRR, enquanto a UPE fornece dados estatísticos sobre a execução do plano.",
-    "expressoes": [
-     "PRR",
-     "Comissão Nacional de Acompanhamento",
-     "Deputado Filipe Melo",
-     "PS",
-     "Conta Geral do Estado"
-    ]
-   },
    "expressoes": [
     "PRR",
     "Comissão Nacional de Acompanhamento",
@@ -5519,7 +4271,6 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/4CAE/Paginas/default.aspx"
     }
    ],
-   "varrimento": "2027-01-06-49064-comiss-o-de-assuntos-europeus",
    "cobertura": {
     "n": 0,
     "n7": 0,
@@ -5530,22 +4281,6 @@
     "ultima": "",
     "ultimas": [],
     "todas": []
-   },
-   "amalia": {
-    "assunto": "Digitalização da gestão de processos no regresso, readmissão e reintegração",
-    "resumo": "A Comissão de Assuntos Europeus debate a proposta de regulamento que visa digitalizar a gestão de processos relacionados com o regresso, readmissão e reintegração, com relatórios da CACDLG e CREPL. A discussão inclui a apreciação de pareceres e a preparação de uma conferência sobre Inteligência Artificial.",
-    "uo": [
-     "DAPL",
-     "UPE"
-    ],
-    "justificacao": "A DAPL assegura o apoio técnico ao processo legislativo, incluindo a análise de iniciativas europeias, enquanto a UPE fornece informação estatística e relatórios relevantes para o escrutínio de políticas europeias.",
-    "expressoes": [
-     "COM(2026) 1037",
-     "CACDLG",
-     "CREPL",
-     "Regulamento UE",
-     "Digitalização processos"
-    ]
    },
    "expressoes": [
     "COM(2026) 1037",
@@ -5583,7 +4318,6 @@
    ],
    "periodo": "Tarde",
    "ligacoes": [],
-   "varrimento": "2027-01-06-49025-plen-rio-15-00",
    "expressoes": [
     "OE 2027",
     "OE2027",
@@ -6830,7 +5564,6 @@
      "url": "https://www.parlamento.pt/sites/com/XVIILeg/14CIMH/Paginas/default.aspx"
     }
    ],
-   "varrimento": "2027-01-07-49069-audi-o-de-peticion-rios-relativo-peti-o-n-6",
    "cobertura": {
     "n": 0,
     "n7": 0,
@@ -6842,22 +5575,7 @@
     "ultimas": [],
     "todas": []
    },
-   "tituloRegras": true,
-   "amalia": {
-    "assunto": "Acessibilidade nos Transportes Públicos",
-    "resumo": "Audição de peticionários que solicitam fiscalização da acessibilidade nos transportes públicos. Comissão de Infraestruturas, Mobilidade e Habitação discute a questão.",
-    "uo": [
-     "DACDP",
-     "UPE"
-    ],
-    "justificacao": "A DACDP pode coordenar iniciativas interministeriais para avaliar a implementação de políticas de acessibilidade, enquanto a UPE fornece dados estatísticos sobre a utilização e acessibilidade dos transportes públicos.",
-    "expressoes": [
-     "Petição n.º 69/XVII/1.ª",
-     "Fiscalização da Acessibilidade",
-     "Transportes Públicos",
-     "Comissão de Infraestruturas, Mobilidade e Habitação"
-    ]
-   }
+   "tituloRegras": true
   }
  ],
  "agenda": [
@@ -7155,28 +5873,11 @@
      ]
     ]
    },
-   "amalia": {
-    "assunto": "Incêndios Rurais",
-    "resumo": "Audição de responsáveis da aviação civil e de sindicatos florestais para apurar responsabilidades e falhas na prevenção e combate aos incêndios.",
-    "uo": [
-     "DACDP",
-     "UPE"
-    ],
-    "justificacao": "A DACDP pode coordenar a articulação interministerial e a análise de políticas públicas relacionadas com a gestão de risco de incêndio, enquanto a UPE fornece dados estatísticos sobre ocorrências e impacto.",
-    "expressoes": [
-     "CPI",
-     "Autoridade Nacional da Aviação Civil",
-     "Sindicato Independente dos Trabalhadores da Floresta",
-     "incêndios florestais",
-     "prevenção e combate"
-    ]
-   },
    "expressoes": [
     "CPI",
     "Autoridade Nacional da Aviação Civil",
     "Sindicato Independente dos Trabalhadores da Floresta"
-   ],
-   "varrimento": "2027-01-05-49046-inc-ndios-rurais"
+   ]
   },
   {
    "tema": "Comissão de Cultura, Comunicação, Juventude e Desporto",
@@ -9629,29 +8330,12 @@
      ]
     ]
    },
-   "amalia": {
-    "assunto": "Incêndios Rurais",
-    "resumo": "A CPI ouve o representante da Agro-Montiar sobre práticas da empresa em operações de combate a incêndios. A audição visa esclarecer eventuais irregularidades na prestação de serviços aéreos.",
-    "uo": [
-     "DACDP",
-     "DAPL"
-    ],
-    "justificacao": "A DACDP pode coordenar iniciativas legislativas relacionadas com a prevenção e combate a incêndios, enquanto a DAPL pode auxiliar no processo legislativo de diplomas relacionados com a segurança aérea.",
-    "expressoes": [
-     "CPI",
-     "Agro-Montiar",
-     "Serviços Aéreos",
-     "Incêndios Rurais",
-     "Regime Jurídico dos Inquéritos Parlamentares"
-    ]
-   },
    "expressoes": [
     "CPI",
     "Agro-Montiar",
     "Serviços Aéreos",
     "Incêndios Rurais"
-   ],
-   "varrimento": "2027-01-06-49045-inc-ndios-rurais"
+   ]
   },
   {
    "tema": "Classificação digital dos exames nacionais 2025 e 2026",
@@ -9894,25 +8578,11 @@
      ]
     ]
    },
-   "amalia": {
-    "assunto": "Classificação digital dos exames nacionais 2025 e 2026",
-    "resumo": "A CPI investiga falhas na conceção e execução da classificação digital dos exames nacionais, com foco nas decisões e contratações. A Professora Rosário Alves é ouvida sobre a gestão escolar e a implementação técnica.",
-    "uo": [],
-    "justificacao": "A DAPL tem competência no apoio ao processo legislativo e acompanhamento de iniciativas setoriais, incluindo a análise de conformidade e boas práticas legislativas.",
-    "expressoes": [
-     "CPI",
-     "classificação digital",
-     "exames nacionais",
-     "Diretora do Agrupamento de Escolas de Benfica",
-     "Regime Jurídico dos Inquéritos Parlamentares"
-    ]
-   },
    "expressoes": [
     "CPI",
     "Diretora do Agrupamento de Escolas de Benfica",
     "Regime Jurídico dos Inquéritos Parlamentares"
-   ],
-   "varrimento": "2027-01-06-49067-classifica-o-digital-dos-exames-nacionais-2"
+   ]
   },
   {
    "tema": "Audiências do Grupo Parlamentar do PS",
@@ -10425,29 +9095,12 @@
      ]
     ]
    },
-   "amalia": {
-    "assunto": "Incêndios Rurais",
-    "resumo": "Audição da HTA sobre operações de helicópteros no combate a incêndios rurais. A comissão pretende apurar responsabilidades e falhas na prevenção e resposta.",
-    "uo": [
-     "DACDP",
-     "DAPL"
-    ],
-    "justificacao": "A DACDP coordena iniciativas intersetoriais relacionadas com a eficácia das medidas de combate a incêndios, enquanto a DAPL assegura o processo legislativo de diplomas relacionados com a proteção civil e segurança aérea.",
-    "expressoes": [
-     "HTA",
-     "Helicópteros",
-     "Operações",
-     "Incêndios Rurais",
-     "Comissão de Inquérito"
-    ]
-   },
    "expressoes": [
     "HTA",
     "Helicópteros",
     "Operações",
     "Incêndios Rurais"
-   ],
-   "varrimento": "2027-01-07-49044-inc-ndios-rurais"
+   ]
   },
   {
    "tema": "Plenário — 10:00",
